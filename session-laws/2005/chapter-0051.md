@@ -1,0 +1,3 @@
+# HB 2483: Repeal the section of the West Virginia Code relating to escape of convicts and rewards
+
+ENROLLED H. B. 2483 (By Delegates Perry, Beach, Hartman, Pino, Leach and Michael ) [Passed March 7, 2005; in effect ninety days from passage .] AN ACT to repeal §28-5-26 of the Code of West Virginia, 1931, as amended, relating to escape of convicts and rewards. Be it enacted by the Legislature of West Virginia: §1. Repeal of section relating to escape of convicts and rewards. Section twenty-six, article five, chapter twenty-eight of the Code of West Virginia, one thousand nine hundred thirty-one, as amended, is hereby repealed.
