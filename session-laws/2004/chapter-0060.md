@@ -1,0 +1,3 @@
+# HB 4286: Repealing the section of the code relating to coverage for alcoholic treatment because it is superseded by another part of the code
+
+ENROLLED H. B. 4286 (By Delegates H. White and Hrutkay) [Passed March 2, 2004; in effect ninety days from passage .] AN ACT to repeal §33-16-3c of the code of West Virginia, 1931, as amended, relating to mental health parity. Be it enacted by the Legislature of West Virginia: ARTICLE 16. GROUP ACCIDENT AND SICKNESS INSURANCE. §33-16-3c. Repeal of section relating to coverage for alcoholic treatment. Section three-c, article sixteen, chapter thirty-three of the code of West Virginia, as amended, is hereby repealed.
