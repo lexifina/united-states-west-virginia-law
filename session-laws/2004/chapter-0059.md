@@ -1,0 +1,3 @@
+# HB 4622: Repealing the section of the code relating to the exemption of lottery prizes from taxation
+
+ENROLLED H. B. 4622 (By Delegates Michael, Doyle, Campbell and Boggs) [Passed March 12, 2004; in effect from passage.] AN ACT to repeal §29-22-22 of the code of West Virginia, 1931, as amended, relating to exemption of lottery prizes from taxation. Be it enacted by the Legislature of West Virginia: §1. Repeal of exemption of lottery prizes from taxation. Section twenty-two, article twenty-two, chapter twenty-nine of the code of West Virginia, one thousand nine hundred thirty-one, as amended, is hereby repealed.
