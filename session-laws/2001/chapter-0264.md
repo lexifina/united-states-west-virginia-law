@@ -1,0 +1,19 @@
+# SB 479: Relating to fees and charges for services of secretary of state and special revenue account
+
+Key: Green = existing Code. Red = new code to be enacted
+
+## CHAPTER 11. TAXATION.
+
+### CHAPTER 29. MISCELLANEOUS BOARDS AND OFFICERS.
+
+### ARTICLE 4. NOTARIES PUBLIC AND COMMISSIONERS.
+
+## CHAPTER 29C. UNIFORM NOTARY ACT.
+
+## CHAPTER 31B. UNIFORM LIMITED LIABILITY COMPANY ACT.
+
+### ARTICLE 1. GENERAL PROVISIONS.
+
+## CHAPTER 33. INSURANCE.
+
+### ARTICLE 4. GENERAL PROVISIONS.
