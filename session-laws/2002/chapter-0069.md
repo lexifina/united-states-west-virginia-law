@@ -1,0 +1,39 @@
+# HB 2899: West Virginia Nonprofit Corporation Act
+
+Key: Green = existing Code. Red = new code to be enacted
+
+## CHAPTER 31E. WEST VIRGINIA NONPROFIT CORPORATION ACT.
+
+## §31E-1-101. Short title.
+
+## §31E-1-123. Effective time and date of document.
+
+## SECRETARY OF STATE.
+
+## DEFINITIONS.
+
+## PURPOSES AND POWERS.
+
+## DIRECTORS AND OFFICERS.
+
+## MEETINGS AND ACTION OF THE BOARD.
+
+## DIRECTORS.
+
+## §31E-8-830. Standards of conduct for directors.
+
+## OFFICERS.
+
+## INDEMNIFICATION AND ADVANCE FOR EXPENSES.
+
+## AMENDMENT OF BYLAWS.
+
+## JUDICIAL DISSOLUTION.
+
+## WITHDRAWAL.
+
+## REVOCATION OF CERTIFICATE OF AUTHORITY.
+
+## ARTICLE 15.
+
+## RECORDS AND REPORTS.
