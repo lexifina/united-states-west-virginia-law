@@ -1,801 +1,722 @@
 # CHAPTER 5
 
-(H. B. 3023 - By Delegate• Doyle, MlchHI, 
-Thompaon, Pettit, Laird and Facemyer) 
-[Passed March 13, 1999; in effect from passage. Approved by the Governor.] 
-AN ACT to repeal section thirty, article three-a, chapter sixty of the 
-code of West Virginia, one thousand nine hundred thirty-one, as 
-amended; to amend and reenact sections three, four, five, six, 
+(S. B. 1002 - By Senators Tomblin, Mr. President, and Sprouse) 
+(By Request of the Executive) 
+[Passed March 22, 1999; in effect from passage. Approved by the Go11emor.] 
+AN ACT to repeal article ten, chapter forty-nine of the code of West 
+Virginia, one thousand nine hundred thirty-one, as amended; to 
+amend and reenact section one, article one of said chapter; to 
+amend and reenact sections thirteen, thirteen-e and fourteen, 
 
-12 ALcOHOLIC LIQUORS [Ch. 5 
-seven, eight, ten, ten-a, twelve, seventeen and twenty-nine of said 
-article; to further amend said article by adding thereto four new 
-sections, designated sections two-a, ten-b, ten-c and twenty­
-seven-a; and to amend and reenact section eleven, article seven of 
-said chapter, all relating generally to the sale of liquor at retail; 
-further legislative findings, declaration and purpose; operation of 
-state store by commissioner in certain circumstances; revising 
-definitions; appointments to retail liquor licensing board; powers 
-and duties of commissioner; modification of market zones; 
-increasing number of Class B licenses in a market zone in limited 
-circumstances; limitation on number of licenses held; principal 
-officers, partners and members of applicants for licenses; 
-requirement that applicant for license hold federal license to sell 
-liquor at wholesale; bidding procedures; preference for resident 
-bidders; bids for licenses issued for a ten-year period beginning 
-the first day of July, two thousand and for every ten-year period 
-thereafter; determination of minimum bids; rejection of bids; 
-notice to current licensee of highest bid in certain circumstances; 
-issuance of license to current licensee in certain circumstances; 
-bid preference for current licensee; new bids for licenses in 
-certain circumstances; unlawful inducement of another to refrain 
-from bidding for a license or from operating an outlet; criminal 
-and civil penalties; expiration of licenses for the period ending on 
-the thirtieth day of June, two thousand and for every ten-year 
-period thereafter; the annual license fees; the imposition of 
-municipal licenses and fees on retail licensees; providing for 
-payment by electronic funds transfer by retail licensees; surety 
-bonds guaranteeing payment for liquor; establishing minimum 
-prices for sale of liquor by retail licensees; revocation of license 
-· for failure to operate outlet; reduction of authorized outlets for 
-failure to operate; issuance of Class B license in the stead of an 
-unoperated Class A license outlet; restriction on bids; legislative 
-rules governing determination of failure to operate; review of 
-revocation or reduction; purchases of liquor from licensee where 
-license revoked, expired or surrendered; and contracts for 
-delivery of liquor by retail licensee. 
+1724 CHILD WELFARE [Ch. 5 
+article five of said chapter; to amend and reenact section six-a, 
+article five-a of said chapter; to amend and reenact section four, 
+article five-b of said chapter; to amend and reenact sections one, 
+three, five and six, article five-e of said chapter; to further amend 
+said article by adding thereto two new sections, designated 
+sections five-a and eight; and to amend and reenact sections one 
+and twenty-nine, article seven of said chapter, all relating to the 
+state's system of child welfare and juvenile justice; stating 
+· purpose; defining certain responsibilities and duties of state 
+agencies and courts; providing for proposal of a joint plan to the 
+designated legislative task force for juvenile oversight by the 
+department of health and human resources and the division of 
+juvenile services regarding a coordinated system of child welfare 
+and juvenile justice and requiring regular reports as to its progress 
+before completion; clarifying provisions relating to juvenile 
+proceedings; requiring certain plans be reported annually; 
+requiring the development of criteria for determining the con­
+struction, renovation, expansion or replacement of regional 
+detention facilities; requiring regular reports and annual updates 
+of the plan to the designated legislative oversight committee; 
+authorizing director of the division of juvenile services to seek 
+modification of dispositional order; mandating certain coopera­
+tive arrangements or agreements between the division and the 
+department; eliminating obsolete language regarding the Ohio 
+County jail; specifying requirements relating to the medical and 
+other care or treatment of juveniles committed to the division's 
+custody; setting forth arrest authority of juvenile correctional 
+officers; setting forth priority of hiring with regard to juvenile 
+detention and corrections facilities; providing for confidentiality 
+of records; directing the development of certain uniform court 
+orders; and repealing article establishing child placement 
+alternatives corporation. 
 Be it enacted by the Legislature of West Virginia: 
+That article ten, chapter forty-nine of the code of West Virginia, 
+one thousand nine hundred thirty-one, as amended, be repealed; that 
+section one, article one of said chapter be amended and reenacted; that 
+sections thirteen , thirteen-e and fourteen, article five of said chapter 
+be amended and reenacted; that section six-a, article five-a of said 
 
-Ch. 5] ALCOHOLIC LIQUORS 13 
-That section thirty, article three-a, chapter sixty of the code of 
-West Virginia, one thousand nine hundred thirty-one, as amended, be 
-repealed; that sections three, four, five, six, seven, eight, ten, ten-a, 
-twelve, seventeen and twenty-nine of said article be amended and 
-reenacted; that said article be further amended by adding thereto four 
-new sections, designated sections two-a, ten-b, ten-c and twenty­
-seven-a; and that section eleven, article seven of said chapter be 
-amended and reenacted, all to read as follows: 
+Ch. 7] INVESTMENTS 1725 
+chapter be amended and reenacted; that section four, article five-b of 
+said chapter be amended and reenacted; that sections one, three, five 
+and six, article five-e of said chapter be amended and reenacted; that 
+said article be further amended by adding thereto two new sections, 
+designated sections five-a and eight; and that sections one and twenty­
+nine, article seven of said chapter be amended and reenacted, all to 
+read as follows: 
 Article 
-3A. Sales by Retail Liquor Licensees. 
-7. Licenses to Private Clubs. 
-ARTICLE 3A. SALES BY RETAIL LIQUOR LICENSEES. 
-§60-3A-2a Further legislative findings, declarations and purpose. 
-§60-3A-3 . Sale of liquor by retail licensees permitted; cessation of retail sale of 
-liquor by state. 
-§60-3A-4. Definitions. 
-§60-3A-5. Creation of retail liquor licensing board; members, terms, meetings and 
-officers; general provisions . 
-§60-3A-6 . General powers and duties of board and commissioner . 
-§60-3A-7 . Market zones ; Class A and Class B retail licenses. 
-§60-3A-8 . Retail license application requirements; retail licensee qualifications. 
-§60-3A-10 . Bidding procedure. 
-§60-3A-10a. Preference for resident bidders. 
-§60-3A-1 Ob. Bidding procedure for licenses issued for the ten-year period beginning 
-July I, 2000. and licenses issued for each ten-year period thereafter. 
-§60-3A-10c. Criminal penalties for unlawful inducement. 
-§60-3A-l 2. Annual retail license fee; expiration and renewal or retail licenses. 
-§60-3A-17 . Whol esale prices set by commissioner; retail licensees to purchase 
-liquor from state; transportation and storage; method of payment. 
-§60-3A-27a. Revocation of license or reduction of authority to operate retail outlet 
-for failure to operate retail outlet. 
-§60-3A-29. Disposition of inventory upon revocation or surrender of retail license. 
-§60-3A-2a. Further legislative find.in~, declarations and purpose. 
-1 (a) In addition to the findings and declarations set forth in 
-2 subsection ( a), section two of this article, the Legislature hereby 
-3 finds and declares that: 
-4 (I) The provisions of this article as enacted during the 
-5 regular session of the Legislature in the year one thousand nine 
-6 hundred ninety were intended to require that all licenses issued 
-7 for the retail sale of liquor expire as of the first day of July, two 
+1. 
+5. 
+SA. 
+SB. 
+SE. 
+7. 
+Purposes; Definitions. 
+Juvenile Proceedings. 
+Juvenile Referee System. 
+West Virginia Juvenile Offender Rehabilitation Act. 
+Division of Juvenile Services. 
+General Provisions. 
+ARTICLE 1. PURPOSES; DEFINITIONS. 
+§49-1-1. Purpose. 
+1 (a) The purpose of this chapter is to provide a coordinated 
+2 system of child welfare and juvenile justice for the children of 
+3 this state that has goals to: 
+4 (1) Assure each child care, safety and guidance; 
+5 (2) Serve the mental and physical welfare of the child; 
+6 (3) Preserve and strengthen the child's family ties; 
+7 ( 4) Recognize the fundamental rights of children and 
+8 parents; 
+9 (5) Adopt procedures and establish programs that are 
+10 family-focused rather than focused on specific family members, 
+11 except where the best interests of the child or the safety of the 
+12 community are at risk; 
+13 (6) Involve the child and his or her family or caregiver in 
+14 the planning and delivery of programs and services; 
+15 (7) Provide services that are community-based , in the least 
+16 restrictive settings that are consonant with the needs and 
+17 potentials of the child and his or her family; 
 
-14 ALCOHOLIC LIQUORS [Ch. 5 
-8 thousand, and that the issuance of retail licenses for the ten-year 
-9 period beginning the first day of July, two thousand, and for 
-10 each ten-year period thereafter, be based on sealed competitive 
-11 bids; 
-12 (2) It is the intention of the Legislature to provide that all 
-13 retail licenses issued beginning the first day of July, two 
-14 thousand, expire ten-years from the date of issuance and that 
-15 every ten-years the issuance of retail licenses be based on 
-16 competitive bids; 
-17 (3) The purposes set forth in subsection (b), section two of 
-18 this article remain the purposes of the Legislature; 
-19 (4) Many of those persons who currently hold retail licenses 
-20 have not only provided the services to the public contemplated 
-21 by this article, but in many instances have provided employ-
-22 ment and otherwise made substantial contributions to the 
-23 economic and civic development of the communities in which 
-24 they conduct business, and therefore, current licensees should 
-25 be afforded special consideration if their bids for the licenses 
-26 issued for the ten-year period beginning the first day of July, 
-27 two thousand, be unsuccessful; 
-28 (5) Those persons who are issued a retail license for the ten-
-29 year period beginning on the first day of July, two thousand, 
-30 and for any ten-year period thereafter should also be afforded 
-31 special consideration if their bids for a retail license are 
-32 unsuccessful; and 
-33 (6) Further statutory changes are desirable to effect the 
-34 purposes set forth in subsection (b), section two of this article. 
-35 (b) It is, therefore, the further purposes of the Legislature in 
-36 providing for the retail sale of liquor to: 
-37 (1) Require that all licenses issued for the ten-year period 
-38 beginning the first day of July, two thousand, and for each ten-
-39 year period thereafter be based on sealed competitive bids; 
-40 (2) Provide current licensees who, having bid in the manner 
-41 required by the provisions of this article, fail to submit the 
-42 highest bid for licenses issued for the ten-year period beginning 
+1726 CHILD WELFARE [Ch. 5 
+18 (8) Provide for early identification of the problems of 
+19 children and their families, and respond appropriately with 
+20 measures and services to prevent abuse and neglect or delin-
+21 quency; 
+22 (9) Provide a system for the rehabilitation of status offend-
+23 ers and juvenile delinquents; 
+24 (10) Provide a system for the secure detention of certain 
+25 juveniles alleged or adjudicated delinquent; 
+26 (11) Provide a system for the secure incarceration of 
+27 juveniles adjudicated delinquent and committed to the custody 
+28 of the director of the division of juvenile services; and 
+29 (12) Protect the welfare of the general public. 
+30 (b) In pursuit of these goals it is the intention of the 
+31 Legislature to provide for removing the child from the custody 
+32 of his or her parents only when the child's welfare or the safety 
+33 and protection of the public cannot be adequately safeguarded 
+34 without removal; and, when the child has to be removed from 
+35 his or her family, to secure for the child custody, care and 
+36 discipline consistent with the child's best interests and other 
+37 goals herein set out. It is further the intention of the Legislature 
+38 to require that any reunification, permanency or preplacement 
+39 preventative services address the safety of the child. 
+40 (c) The child welfare service of the state shall be adminis-
+41 tered by the department of health and human resources. The 
+42 division of juvenile services of the department of military 
+43 affairs and public safety shall administer the secure 
+44 predispositional juvenile detention and juvenile correctional 
+45 facilities of the state. Notwithstanding any other provision of 
+46 this code to the contrary, the administrative authority of the 
+47 division of juvenile services over any child in this state extends 
+48 only to those detained or committed to a secure detention 
+49 facility or secure correctional facility operated and maintained 
+50 by the division by an order of a court of competent jurisdiction 
+51 during the period of actual detention or confinement in the 
+52 facility. 
 
-Ch. 5] ALCOHOLIC LIQUORS 15 
-43 the first day of July, two thousand, and for each ten-year period 
-44 thereafter an additional opportunity to obtain the license; and 
-45 (3) Effect statutory changes to further the purposes pro-
-46 vided in this section and section two of this article. 
-§60-3A-3. Sale of liquor by retail licensees pennitted; cessation of 
-retail sale of liquor by state. 
+• 
+Ch. 5] CHILD WELFARE 1727 
+53 (d) The department of health and human resources is 
+54 designated as the agency to cooperate with the United States 
+55 department of health and human services and United States 
+56 department of justice in extending and improving child welfare 
+57 services, to comply with regulations thereof, and to receive and 
+58 expend federal funds for these services. The division of juvenile 
+59 services of the department of military affairs and public safety 
+60 is designated as the agency to cooperate with the United States 
+61 department of health and human services and United States 
+62 department of justice in operating, maintaining and improving 
+63 juvenile correction facilities and centers for the predispositional 
+64 detention of children, to comply with regulations thereof, and 
+65 to receive and expend federal funds for these services . 
+66 (e) The department of health and human resources and the 
+67 division of juvenile services shall present a joint plan for a 
+68 coordinated system of child welfare and juvenile justice, 
+69 including specific provisions for juveniles who have been 
+70 accused of an act of delinquency through the filing of a formal 
+71 petition pursuant to section seven, article five of this chapter, to 
+72 the designated legislative task force for juvenile oversight on or 
+73 before the first day of September, one thousand nine hundred 
+74 ninety-nine. The department and division shall report regularly 
+75 during the interim period to the designated task force before 
+76 completion of the plan to advise the Legislature as to progress 
+77 of the plan's development. 
+ARTICLE S. JUVENILE PROCEEDINGS. 
+§49-5-13. Disposition of juvenile delinquents: appeal. 
+§49-5- l 3e. Comprehensive plan for juveniles. 
+§49-5-14. Modification of dispositional orders . 
+§49-5-13. Disposition of juvenile delinquents; appeal. 
+1 (a) In aid of disposition of juvenile delinquents, the juvenile 
+2 probation officer assigned to the court shall, upon request of the 
+3 court, make an investigation of the environment of the juvenile 
+4 and the alternative dispositions possible. The court, upon its 
+5 own motion, or upon request of counsel, may order a psycho-
+6 logical examination of the juvenile. The report of such exarni-
+7 nation and other i~vestigative and social reports shall not be 
+
+1728 CHILD WELFARE [Ch. 5 
+8 made available to the court until after the adjudicatory hearing . 
+9 Unless waived, copies of the report shall be provided to counsel 
+10 for the petitioner and counsel for the juvenile no later than 
+11 seventy-two hours prior to the dispositional hearing. 
+12 (b) Following the adjudicat ion, the court shall conduct the 
+13 dispositional proceeding, giving all parties an opportunity to be 
+14 heard . In disposition the court shall not be limited to the relief 
+15 sought in the petition and shall, in electing from the following 
+16 alternatives, consider the best interests of the juvenile and the 
+17 welfare of the public: 
+18 ( 1) Dismiss the petition; 
+19 (2) Ref er the juvenile and the juvenile's parent or custodian 
+20 to a community agency for needed assistance and dismiss the 
+21 petition; 
+22 (3) Upon a finding that the juvenile is in need of ex-
+23 tra-parental supervision : (A) Place the juvenile under the 
+24 supervision of a probation officer of the court or of the court of 
+25 the county where the juvenile has his or her usual place of 
+26 abode or other person while leaving the juvenile in custody of 
+27 his or her parent or custodian; and (B) prescribe a program of 
+28 treatment or therapy or limit the juvenile's activities under 
+29 terms which are reasonable and within the child's ability to 
+30 perf onn, including participation _ in the litter control program 
+31 established pursuant to section twenty-five, article seven, 
+32 chapter twenty of this code, or other appropriate programs of 
+33 community service; 
+34 (4) Upon a finding that a parent or custodian is not willing 
+35 or able to take custody of the juvenile, that a juvenile is not 
+36 willing to reside in the custody of his parent or custodian, or 
+37 that a pai_:ent or custodian cannot provide the necessary supervi-
+38 sion .and care of the juvenile, the court may place the juvenile 
+39 jn temporary foster care or temporarily commit the juvenile to 
+40· the department or a child welfare agency . The court order shall 
+41 state that continuation in the home is contrary to the best 
+42 interest of the juvenile and why; and whether or not the 
+43 department made a reasonable effort to prevent the placement 
+
+Ch. 5] CHILD WELFARE 1729 
+44 or that the emergency situation made such efforts unreasonable 
+45 or impossible. Whenever the court transfers custody of a youth 
+46 to the department, an appropriate order of financial support by 
+47 the parents or guardians shall be entered in accordance with 
+48 section five, article seven of this chapter and guidelines 
+49 promulgated by the supreme court of appeals; 
+50 (5) Upon a finding that the best interests of the juvenile or 
+51 the welfare of the public require it, and upon an adjudication of 
+52 delinquency pursuant to subdivision (1), section four, article 
+53 one of this chapter, the court may commit the juvenile to the 
+54 custody of the director of the division of juvenile services for 
+55 placement in a juvenile correctional facility for the treatment, 
+56 instruction and rehabilitation of juveniles: Provided, That the 
+57 court maintains discretion to consider alternat ive sentencing 
+58 arrangements . Commitments shall not exceed the maximum 
+59 term for which an adult could have been sentenced for the same 
+60 offense and any such maximum allowable sentence to be served 
+61 in a juvenile correctional facility may take into account any 
+62 time served by the juvenile in a detention center pending 
+63 adjudication , disposition or transfer. The order shall state that 
+64 continuation in the home is contrary to the best interests of the 
+65 juvenile and why; and whether or not the state department made 
+66 a reasonable effort to prevent the placement or that the emer-
+67 gency situation made such efforts unreasonable or impossible; 
+68 or 
+69 (6) After a hearing conducted under the procedures set out 
+70 in subsections (c) and (d), section four, article five, chapter 
+71 twenty-seven of this code, commit the juvenile to a mental 
+72 health facility in accordance with the juvenile's treatment plan; 
+73 the director of the mental health facility may release a juvenile 
+74 and return him or her to the court for further disposition. The 
+75 order shall state that continuation in the home is contrary to the 
+76 best interests of the juvenile and why; and whether or not the 
+77 state department made a reasonable effort to prevent the 
+78 placement or that the emergency situation made such efforts 
+79 unreasonable or impossible. 
+80 (c) The disposition of the juvenile shall not be affected by 
+81 the fact that the juvenile demanded a trial by jury or made a 
+
+1730 CHILD WELFARE [Ch. 5 
+82 plea of denial. Any dispositional order is subject to appeal to 
+83 the supreme court of appeals . 
+84 (d) Following disposition, the court shall inquire whether 
+85 the juvenile wishes to appeal and the response shall be tran-
+86 scribed; a negative response shall not be construed as a waiver . 
+87 The evidence shall be transcribed as soon as practicable and 
+88 made available to the juvenile or his or her counsel, if the same 
+89 is requested for purposes of further proceedings. A judge may 
+90 grant a stay of execution pending further proceedings . 
+91 (e) Notwithstanding any other provision of this code to the 
+92 contrary, if a juvenile charged with delinquency under this 
+93 chapter is transferred to adult jurisdiction and there tried and 
+94 convicted, the court may make its disposition in accordance 
+95 with this section in lieu of sentencing such person as an adult. 
+§49-5-13e. Comprehensive plan for juveniles. 
+1 (a) The division of juvenile services shall develop and 
+2 annually update a comprehensive plan to establish a unified 
+3 state system for social and rehabilitative programming and 
+4 treatment of juveniles who are detained or incarcerated in 
+5 predispositional detention centers and in juvenile correction 
+6 facilities and a comprehensive plan for regional juvenile 
+7 detention facilities and programs . These plans and updates are 
+8 to be submitted to the West Virginia Legislature no later than 
+9 the first day of January each year . 
+10 (b) The comprehensive plan for regional detention pro-
+11 grams and facilities shall be based on the need for secure 
+12 juvenile detention services in a given county or region . The 
+13 secretary of the department of health and human resources, the 
+14 secretary of the department of military affairs and public safety 
+15 and the executive director of the regional jail and correctional 
+16 facility authority shall develop and agree to the criteria to be 
+17 considered in determining the construction, renovation, 
+18 acquisition or repair of projects proposed after the effective date 
+19 of this article . These criteria are to be reviewed periodically and 
+20 included in the annual report required pursuant to this section. 
+21 The comprehensive plan may propose locating newly con-
+22 structed detention facilities on or near a planned or existing 
+
+Ch. 5] CHILD WELFARE 1731 
+23 regional jail facility, with common facilities and administration 
+24 as permitted by federal law. 
+§49-5-14. Modification of dispositional orders. 
+1 (a) A dispositional order of the court may be modified: 
+2 (1) Upon the motion of the probation officer, a department 
+3 official, the director of the division of juvenile services or 
+4 prosecuting attorney; or 
+5 (2) Upon the request of the child or a child's parent or 
+6 custodian who alleges a change of circumstances relating to 
+7 disposition of the child . 
+8 (b) Upon such a motion or request, the court shall conduct 
+9 a review proceeding, except that if the last dispositional order 
+10 was within the previous six months the court may deny a 
+11 request for review. Notice in writing of a review proceeding 
+12 shall be given to the child, the child's parent or custodian and 
+13 all counsel not less than seventy-two hours prior to the proceed-
+14 ing. The court shall review the performance of the child, the 
+15 child's parent or custodian, the child's social worker and other 
+16 persons providing assistance to the child or child's family. If 
+17 the motion or request for review of disposition is based upon an 
+18 alleged violation of a court order, the court may modify the 
+19 dispositional order to a more restrictive alternative if it finds 
+20 clear and convincing proof of substantial violation . In the 
+21 absence of such proof, the court may decline to modify the 
+22 dispositional order or may modify the order to one of th~ less 
+23 restrictive alternatives set forth in section thirteen of this article . 
+24 No juvenile may be required to seek a modification order as 
+25 provided in this section in order to exercise his or her right to 
+26 seek release by habeas corpus. 
+27 (c) In a hearing for modification of a dispositional order, or 
+28 in any other dispositional hearing, the court shall consider the 
+29 best interests of the child and the welfare of the public. 
+ARTICLE SA. JUVENILE REFEREE SYSTEM. 
+§49-5A-6a. State plan for predispositional detention centers for 
+juveniles. 
+
+1732 CHILD WELFARE [Ch. 5 
+1 (a) The division of juvenile services of the department of 
+2 military affairs and public safety shall develop a comprehensive 
+3 plan to maintain and improve a unified state system of regional 
+4 predispositional detention centers for juveniles . The plan shall 
+5 be predicated upon the maximum utilization of existing 
+6 resources, facilities and procedures and shall take into consider-
+7 ation recommendations from the department of health and 
+8 human resources, the regional jail and correctional facility 
+9 · authority , the division of corrections, the governor's committee 
+10 on crime, delinquency and correction, the supreme court of 
+11 appeals, the state board of education, detention center person-
+12 nel, juvenile probation · officers and judicial and law-enforce-
+13 ment officials from throughout the state . 
+14 The principal purpose of the plan shall be, through state-
+15 ments of policy and program goals, to provide first for the 
+16 effective and efficient use of existing regional juvenile deten-
+17 tion facilities and the prudent allocation of resources for any 
+18 future expansion or addition. 
+19 (b) The plan shall identify operational problems of secure 
+20 detention centers, including , but not limited to, overcrowding, 
+21 security and violence within centers, difficulties in moving 
+22 juveniles through the centers within required time periods, 
+23 health needs, educational needs, transportation problems, staff 
+24 turnover and morale and other perceived problem areas . The 
+25 plan shall further provide recommendations directed to alleviate 
+26 the problems. 
+27 (c) The plan shall include, but not be limited to, statements 
+28 of policies and goals in the following areas: 
+29 ( 1) Licensing of secure detention centers; 
+30 (2) Criteria for placing juveniles in detention; 
+31 (3) Alternatives to secure detention; 
+32 (4) Allocation of fiscal resources to the costs of secure 
+33 detention facilities; 
+34 (5) Information and referral services; and 
+
+Ch. 5] CHILD WELFARE 1733 
+35 (6) Educational regulations developed and approved by the 
+36 West Virginia board of education. 
+37 (d) The president of the Senate and the speaker of the 
+38 House of Delegates shall designate a committee or task force 
+39 thereof, to act in a continuing capacity as an oversight commit-
+40 tee, which shall assist the director of the division of juvenile 
+41 services in the development, periodic review and update of the 
+42 state plan for the predispositional detention centers for juve-
+43 niles. To this end, the director shall make regular reports to the 
+44 designated legislative oversight body during the interim period 
+45 and immediately before any regular session of the Legislature, 
+46 which reports shall include any recommendations for legislative 
+47 enactment, together with drafts of any proposed legislation 
+48 necessary to effectuate those recommendations. 
+ARTICLE SB. WEST VIRGINIA JUVENILE OFFENDER REHABILITA­
+TION ACT. 
+§49-SB-4. Responsibilities of the department of health and human 
+resources and division of juvenile services of the 
+department of military affairs and public safety. 
+1 (a) The depart:nent of health and human resources and the 
+2 division of juvenile services of the department of military 
+3 affairs and public safety are empowered to jointly establish, and 
+4 shall establish, subject to the limits of funds available or 
+5 otherwise appropriated therefor, programs and services de-
+6 signed to prevent juvenile delinquency, to divert juveniles from 
+7 the juvenile justice system, to provide community -based 
+8 alternatives to juvenile detention and correctional facilities and 
+9 to encourage a diversity of alternatives within the child welfare 
+10 and juvenile justice system. The development, maintenance and 
+11 expansion of programs and services may include, but not be 
+12 limited to, the following: 
+13 (1) Community-based programs and services for the 
+14 prevention and treatment of juvenile delinquency through the 
+15 development of foster-care and shelter-care homes, group 
+16 homes, halfway houses, homemaker and home health services, 
+17 twenty-four hour intake screening, volunteer and crisis home 
+
+1734 CHILD WELFARE [Ch. 5 
+18 programs, day treatment and any other designated community-
+19 based diagnostic, treatment or rehabilitative service; 
+20 (2) Community-based programs and services to work with 
+21 parents and other family members to maintain and strengthen 
+22 the family unit so that the juvenile may be retained in his or her 
+23 home; 
+24 (3) Youth service bureaus and other community-based 
+25 programs to divert youth from the juvenile court or to support, 
+26 counsel, or provide work and recreational opportunities for 
+27 status offenders, juvenile delinquents and other youth to help 
+28 prevent delinquency; 
+29 (4) Projects designed to develop and implement programs 
+30 stressing advocacy activities aimed at improving services for 
+31 and protecting rights of youth affected by the juvenile justice 
+32 system; 
+33 (5) Educational programs or supportive services designed 
+34 to encourage status offenders , juvenile delinquents, and other 
+35 youth to remain in elementary and secondary schools or in 
+36 alternative learning situations; 
+37 (6) Expanded use of professional and paraprofessional 
+38 personnel and volunteers to work effectively with youth; 
+39 (7) Youth initiated programs and outreach programs 
+40 designed to assist youth who otherwise would not be reached by 
+41 traditional youth assistance programs; and 
+42 (8) A statewide program designed to reduce the number of 
+43 commitments of juveniles to any form of juvenile facility as a 
+44 percentage of the state juvenile population; to increase the use 
+45 of nonsecure community -based facilities as a percentage of 
+46 total commitments to juvenile facilities; and to discourage the 
+47 use of secure incarceration and detention. 
+48 (b) The department of health and human resources shall 
+49 establish , within the funds available, an individualized program 
+50 of rehabilitation for each status offender referred to the depart-
+51 ment and to each alleged juvenile delinquent referred to the 
+52 department after being allowed an improvement period by the 
+
+Ch. 5) CHILD WELFARE 1735 
+53 juvenile court, and for each adjudicated juvenile delinquent 
+54 who, after adjudication, is referred to the department for 
+55 investigation or treatment or whose custody is vested in the 
+56 department. Such individualized program of rehabilitation shall 
+57 take into account the programs and services to be provided by 
+58 other public or private agencies or personnel which are avail-
+59 able in the community to deal with the circumstances of the 
+60 particular juvenile. For alleged juvenile delinquents and status 
+61 offenders, such individualized program of rehabilitation shall 
+62 be furnished to the juvenile court and shall be available to 
+63 counsel for the juvenile; it may be modified from time to time 
+64 at the direction of the department or by order of the juvenile 
+65 court. The department may develop an individualized program 
+66 of rehabilitation for any juvenile referred for noncustodial 
+67 counseling under section five, article three of this chapter, for 
+68 any juvenile receiving counsel and advice under section three-a, 
+69 article five of this chapter, or for any other juvenile upon the 
+70 request of a public or private agency . 
+71 (c) The department of health and human resources and the 
+72 division of juvenile services are authorized and directed to enter 
+73 into cooperative arrangements and agreements 'Yith each other 
+74 and with private agencies or with agencies of the state and its 
+75 political subdivisions to fulfill their respective duties under this 
+76 article and chapter. 
+ARTICLE SE. DIVISION OF JUVENILE SERVICES. 
+§49-5E-1. Policy. 
+§49-5E-3. Transfer of functions; duties and powers; employment of comprehensive 
+strategy . 
+§49-5E-5 . Rules for specialized training for juvenile corrections officers and 
+detention center employees . 
+§49-5E-5a . Juvenile detention and corrections facilities; employees; priority of 
+hiring. 
+§49-5E-6. Medical and other treatment of juveniles in custody of the division; 
+coordination of care and claims processing and administration by the 
+department; authorization of certain cooperative agreements. 
+§49-5E-8. Arrest authority of juvenile correctional and detention officers. 
+§49-SE-1. Policy. 
+1 It is the policy of the state to provide a coordinated contin-
+2 uµm of care for its children who have been charged with an 
+
+1736 CHILD WELFARE [Ch. 5 
+3 offense which would be a crime if committed by an adult, 
+4 whether they are taken into custody and securely detained or 
+5 released pending adjudication by the court. It is further the 
+6 policy of the state to ensure the safe and efficient custody of a 
+7 securely detained child through the entire juvenile justice 
+8 process, and this can best be accomplished by the state by 
+9 providing for cooperation and coordination between the 
+10 agencies of government which are charged with responsibilities 
+11 for the children of the state . Accordingly, whenever any 
+12 juvenile is ordered by the court to be transferred from the 
+13 custody of one of these agencies into the custody of the other, 
+14 the department of health and human resources and the division 
+15 of juvenile services shall cooperate with each other to the 
+16 maximum extent necessary in order to ease the child's transi-
+17 tion and to reduce unnecessary cost, duplication and delay. 
+§49-SE-3. Transfer of functions; duties and powers; employment 
+of comprehensive strategy. 
+1 The division of juvenile services shall assume the following 
+2 duties previously performed by the department of health and 
+3 human resources as to juveniles in detention facilities or 
+4 juvenile corrections facilities : 
+5 (1) Cooperating with the United States department of 
+6 justice in operating, maintaining and improving juvenile 
+7 correction facilities and predispositional detention centers, 
+8 complying with regulations thereof , and receiving and expend -
+9 ing federal funds for the services, as set forth in section one, 
+10 article one of this chapter; 
+11 (2) Providing care for children needing secure detention 
+12 pending disposition by a court having juvenile jurisdiction or 
+13 temporary care following such court action, as set forth in 
+14 section sixteen, article two of this chapter; 
+15 (3) Assigning the necessary personnel and providing 
+16 adequate space for the support and operation of any facility 
+17 providing for the secure detention of children committed to the 
+18 care of the division of juvenile services, as set forth in section 
+19 six, article five-a of this chapter; 
+
+Ch. 5] CmLD WELFARE 1737 
+20 (4) Proposing rules which outline policies and procedures 
+21 governing the operation of correctional, detention and other 
+22 facilities in its division wherein juveniles may be securely 
+23 housed, as set forth in section sixteen-a, article five of this 
+24 chapter; 
+25 (5) Assigning the necessary personnel and providing 
+26 adequate space for the support and operation of its facilities, as 
+27 set forth in section six, article five-a of this chapter; 
+28 (6) Developing a comprehensive plan to maintain and 
+29 improve a unified state system of regional predispositional 
+30 detention centers for juveniles, as set forth in section thirteen-e, 
+31 article five and section six-a, article five-a of this chapter; 
+32 (7) Working in cooperation with the department of health 
+33 and human resources in establishing, maintaining, and continu-
+34 ously refining and developing a balanced and comprehensive 
+35 state program for children who have been adjudicated delin-
+36 quent, as set forth in section two, article six-b of this chapter; 
+37 (8) In cooperation with the department of health and human 
+38 resources establishing programs and services within available 
+39 funds, designed to prevent juvenile delinquency, to divert 
+40 juveniles from the juvenile justice system, to provide 
+41 community-based alternatives to juvenile detention and 
+42 correctional facilities and to encourage a diversity of alterna-
+43 tives within the juvenile justice system, as set forth in section 
+44 four, article five-b of this chapter. 
+45 Working in collaboration with the department of health and 
+46 human resources, the division of juvenile services shall employ 
+47 a comprehensive strategy for the social and rehabilitative 
+48 programming and treatment of juveniles, consistent with the 
+49 principles adopted by the office of juvenile justice and delin-
+50 quency prevention of the office of justice programs of the 
+51 United States department of justice. 
+§49-SE-5. Rules for specialized training for juvenile corrections 
+officers and detention center employees. 
+
+1738 CHILD WELFARE [Ch . 5· 
+1 The division of juvenile services shall propose legislative 
+2 rules to be promulgated by the Legislature according to the 
+3 provisions of chapter twenty-nine-a of this code, to require 
+4 juvenile correction~ officers and detention center employees to 
+5 complete specialized training and certification. The training 
+6 programs shall meet the standards of those offered or endorsed 
+7 by the office of juvenile justice and delinquency prevention of 
+8 the office of justice programs of the United States department 
+9 of justice. 
+§49-SE-Sa. Juvenile detention and corrections facilities; employ-
+ees; priority of hiring. 
 1 (a) Notwithstanding any provision of this code to the 
-2 contrary, the sale of liquor by retail licensees in accordance 
-3 with the provisions of this article is lawful. 
-4 (b) Upon the opening of a retail outlet in any market zone, 
-5 the state shall, as soon as practicable, discontinue operating any 
-6 and all state liquor stores and agency stores within the market 
-7 zone so long as a retail outlet is in operation in the market zone. 
-8 (c) No provision of this section shall prevent the commis-
-9 sioner, with the consent of the board, from operating a state 
-10 liquor store in a market zone pursuant to the provisions of 
-11 article three of this chapter where there are no retail outlets in 
-12 operation, and the operation of any retail outlet in the market 
-13 zone is prevented by a matter in controversy pending judicial 
-14 adjudication or the licensee is unable or unwilling to open a 
-15 retail outlet: Provided, That, the board determines that the 
-16 resolution of the controversy will continue for such duration 
-17 that the opening of a state liquor store is necessary to meet 
-18 reasonable consumer concerns of availability of liquor. 
-§60-3A-4. Definitions. 
-I (a) "Applicant" means any person who bids for a retail 
-2 license, or who seeks the commissioner's approval to purchase 
-3 or otherwise acquire a retail license from a retail licensee, in 
-4 accordance with the provisions of this article. 
-5 (b) "Application" means the form prescribed by the 
-6 commissioner which must be filed with the commissioner by 
-7 any person bidding for a retail license. 
-8 (c) "Board" means the retail liquor licensing board created 
-9 by this article . 
+2 contrary, the division, when employing any persons to complete 
+3 the approved staffing plan of any of its juvenile detention or 
+4 corrections facilities shall employ any person otherwise 
+5 qualified who applies for a position at the juvenile detention or 
+6 corrections facility who was also employed in good standing at 
+7 a county or local jail facility, at the time of its closing, that was 
+8 closed due to the completion of a regional jail. 
+9 (b) All persons employed at a juvenile detention or correc-
+t O tions facility shall be employed at a salary and with benefits 
+11 consistent with the approved plan of compensation of the 
+12 division of personnel, created under section five, article six, 
+13 chapter twenty-nine of this code; all such employees shall also 
+14 be covered by the policies and procedures of the education and 
+15 state employees grievance board, created under section five, 
+16 article six-a, chapter twenty-nine of this code and the classified-
+17 exempt service protection policies of the division of personnel. 
+§49-SE-6. Medical and other treatment of juveniles in custody of 
+the division; coordination of care a~d claims 
+processing and administration by the department; 
+authorizatfon of certain cooperative agreements. 
+1 (a) Notwithstanding any other provision of law to the 
+2 contrary, the director, or his or her designee, is hereby autho-
+3 rized to consent to the medical or . other treatment of any 
+4 juvenile in the legal or physical custody _ of the director or the 
+5 division. 
 
-16 ALCOHOLIC LIQUORS [Ch. 5 
-10 (d) "Class A retail license" means a retail license permitting 
-11 the retail sale of liquor at more than one retail outlet. 
-12 (e) "Class B retail license" means a retail license permitting 
-13 the sale of liquor at only one retail outlet. 
-14 (f) "Current licensee" means a person who holds a retail 
-15 license at the time of the reenactment of this section in the year 
-16 one thousand nine hundred ninety-nine or that person's succes-
-17 sor or any person who holds a retail license when it expires at 
-18 the end of a ten-year period. 
-19 (g) "Designated areas" means one or more geographic areas 
-20 within a market zone designated as such by the board. 
-21 (h) "Executive officer" means the president or other 
-22 principal officer, partner or member of an applicant or retail 
-23 licensee, any vice president or other principal officer, partner or 
-24 member of an applicant or retail licensee in charge of a princi-
-25 pal business unit or division, or any other officer, partner or 
-26 member of an applicant or retail licensee who performs a 
-27 policy-making function. 
-28 (i) "Liquor" means alcoholic liquor as defined in section 
-29 five, article one of this chapter, and also includes both wine and 
-30 fortified wines as those terms are defined in section two, article 
-31 eight of this chapter. 
-32 (j) "Market zone" means a geographic area designated as 
-33 such by the board for the purpose of issuing retail licenses. 
-34 (k) "Person" means an individual, firm, corporation, 
-35 association, partnership, limited partnership, limited liability 
-36 company or other entity, regardless of its form, structure or 
-37 nature. 
-38 (l) "Retail license" means a license issued under the 
-39 provisions of this article permitting the sale of liquor at retail. 
-40 (m) "Retail licensee" means the holder of a retail license. 
-41 (n) "Retail outlet" means a specific location where liquor 
-42 may be lawfully sold by a retail licensee under the provisions 
-43 of this article. 
+Ch.5] CHILD WELFARE 1739 
+6 (b) In providing or arranging for the necessary medical and 
+7 other care and . treatment of juveniles committed to the divi-
+8 sion's custody, the director shall utilize service providers who 
+9 provide the same or similar services to juveniles under existing 
+10 contracts with the department of health and human resources. 
+11 In order to obtain the most advantageous reimbursement rates, 
+12 to capitalize on an economy of scale and to avoid duplicative 
+13 systems and procedures, the department shall administer and 
+14 process all claims for medical or other treatment of juveniles 
+15 committed to the division's custody. 
+16 . (c) For purposes of implementing the mandates of this 
+17 section, the director is hereby authorized and directed to enter 
+18 into any necessary agreements with the department of health 
+19 and human resources. Any such agreement shall specify, at a 
+20 minimum, for the direct and incidental costs associated with 
+21 such care and treatment to be paid by the division of juvenile 
+22 services . 
+§49-SE-8. Arrest authority of juvenile correctional and detention 
+officers. 
+1 (a) Persons employed by the division of juvenile services as 
+2 juvenile correctional officers or detention officers are autho-
+3 rized and empowered to arrest persons already in the custody of 
+4 the division of juvenile services for violations of law that occur 
+5 in the officer's presence, including escape . 
+6 (b) Nothing in this section shall be construed as to make a 
+7 juvenile correctional or detention officer employed by the 
+8 division of juvenile services a law-enforcement officer as 
+9 defined in section one, article twenty-nine, chapter thirty of this 
+IO code. 
+ARTICLE 7. GENERAL PROVISIONS. 
+§49-7-1 . Confidentiality of records . 
+§49-7-29 . General provisions to read uniform court orders regarding custody; 
+promulgation of rules. 
+§49-7-1. Confidentiality of records. 
+1 (a) Except as otherwise provided in this chapter or by order 
+2 of the court, all records and information concerning a child or 
 
-Ch. 5] ALCOHOLIC LIQUORS 17 
-§60-3A-S. Creation of retail liquor licensing board; members, 
-terms, meetings and officers; general provisions. 
-1 (a) There is hereby continued the state retail liquor licens-
-2 ing board which shall be composed of five members, three of 
-3 whom shall be appointed by the governor by and with the 
-4 advice and consent of the Senate, one of whom shall be the 
-5 secretary of tax and revenue, and one of whom shall be the 
-6 commissioner. The secretary of tax and revenue and the 
-7 commissioner shall serve as the chairman and secretary, 
-8 respectively, of the board. No more than two of the three 
-9 members appointed by the governor shall be of the same 
-10 political party. No member of the board may hold a retail 
-11 license or have any financial interest, directly or indirectly, in 
-12 any retail licensee. 
-13 (b) The provisions of this subsection apply to the three 
-14 members appointed by the governor. They shall be appointed 
-15 for overlapping terms of three years each and until their 
-16 respective successors have been appointed and have qualified. 
-17 Members may be reappointed for any number of terms. Before 
-18 entering upon the performance of his or her duties, each 
-19 member shall take and subscribe to the oath required by Section 
-20 5, Article IV of the constitution of this state. Vacancies shall be 
-21 filled by appointment by the governor for the unexpired term of 
-22 the member whose office is vacant and the appointment shall be 
-23 made within sixty days of the occurrence of the vacancy. Any 
-24 member may be removed by the governor in case of incompe-
-25 tency, neglect of duty, gross immorality or malfeasance in 
-26 office . Members shall receive compensation of one hundred 
-27 dollars per day for each day actually engaged in the perfor-
-28 mance of their duties as board members, and in addition shall 
-29 be reimbursed for all reasonable and necessary expenses 
-30 actually incurred in the performance of their duties. Appoint-
-31 ments to fill vacancies made after the amendment to this section 
-32 made in one thousand nine hundred ninety-nine shall be made 
-33 to provide that after the next two appointments, and thereafter, 
-34 there is a member from each of the congressional districts of 
-35 this state as delineated in accordance with section three, article 
-36 two, chapter one of this code. 
+1740 CHILD WELFARE [Ch. 5 
+3 juvenile which are maintained by the division of juvenile 
+4 services, the department of health and human resources, a child 
+5 agency or facility, court or law-enforcement agency shall be 
+6 kept confidential and shall not be released or disclosed to 
+7 anyone, including any federal or state agency . 
+8 (b) Notwithstanding the provisions of subsection (a) of this 
+9 section or any other provision of this code to the contrary, 
+10 records concerning a child or juvenile, except adoption records, 
+11 juvenile court records and records disclosing the identity of a 
+12 person making a complaint of child abuse or neglect shall be 
+13 made available: 
+14 (1) Where otherwise authorized by this chapter; 
+15 (2) To: 
+16 (A) The child; 
+17 (B) A parent whose parental rights have not been termi-
+18 nated; or 
+19 (C) The attorney of the child or parent; 
+20 (3) With the written consent of the child or of someone 
+21 authorized to act on the child's behalf; or 
+22 (4) Pursuant to a subpoena or order of a court of record; 
+23 however, a subpoena for such records may be quashed by a 
+24 court for good cause. 
+25 (c) In addition to those persons or entities to whom infor-
+26 mation may be disclosed under subsection (b) of this section, 
+27 information related to child abuse or neglect proceedings, 
+28 except information relating to the identity of the person 
+29 reporting or making a complaint of child abuse or neglect, shall 
+30 be made available, upon request, to: 
+31 (1) Federal, state or local government entities, or any agent 
+32 of such entities, including law-enforcement agencies and 
+33 prosecuting attorneys, having a need for such information in 
+34 order to carry out its responsibilities under law to protect 
+35 children from abuse and neglect; 
+36 (2) The child fatality review team; 
 
-18 ALCOHOLIC LIQUORS [Ch. 5 
-37 (c) A majority of the members of the board constitutes a 
-38 quorum and meetings shall be held at the call of the chairman. 
-39 (d) Staff, office facilities and costs of operation of the board 
-40 shall be provided by the commissioner. 
-§60-3A-6. General powers and duties of board and commissioner. 
-1 (a) The board shall create, based on economic and demo-
-2 graphic factors, market zones within the state for the issuance 
-3 of Class A and Class B retail licenses, and, if deemed necessary 
-4 or desirable by the board.Jo create one or more designated 
-5 areas within such market zones for the issuance of Class B 
-6 retail licenses. 
-7 (b) The commissioner shall: 
-8 (1) Prescribe application forms for persons desiring to 
-9 acquire retail licenses and adopt an orderly procedure and 
-10 timetable for investigating, processing and approving applica-
-11 tions; 
-12 (2) Develop a form of retail license to be issued to each 
-13 retail licensee under the provisions of this article; 
-14 (3) Disseminate to the public information relating to the 
-15 issuance of retail licenses; 
-16 (4) Promulgate standards for advertising the sale, availabil-
-17 ity, price and selection of liquor; 
-18 (5) Set minimum standards for retail outlets regarding the 
-19 amount and variety of alcoholic liquors which they must offer 
-20 for sale at each retail outlet; 
-21 (6) Enforce the provisions of this article; 
-22 (7) Impose civil penalties upon retail licensees; 
-23 (8) Enter the retail outlet of any retail licensee at reasonable 
-24 times for the purpose of inspecting the same, and determining 
-25 the compliance of such retail licensee with the provisions of 
-26 this article and any rules promulgated by the board or the 
-27 commissioner pursuant to the provisions of this article; and 
+Ch. 5] CHILD WELFARE 1741 
+37 (3) Child abuse citizen review panels; 
+38 (4) Multidisciplinary investigative and treatment teams; or 
+39 (5) A grand jury, circuit court or family law master, upon 
+40 a finding that information in the records is necessary for the 
+41 determination of an issue before the grand jury, circuit court or 
+42 family law master. 
+43 (d) In the event of a child fatality or near fatality due to 
+44 child abuse and neglect, information relating to such fatality or 
+45 near fatality shall be made public by the department of health 
+46 and human resources and to the entities described in subsection 
+47 (c) of this section, all under the circumstances described in that 
+48 subsection: Provided, That information released by the depart-
+49 ment of health and human resources pursuant to this subsection 
+50 shall not include the identity of a person reporting or making a 
+51 complaint of child abuse or neglect. For purposes of this 
+52 subsection, "near fatality" means any medical condition of the 
+53 child which is certified by the attending physician to be life-
+54 threatening. 
+55 (e) Except in juvenile proceedings which are transferred to 
+56 criminal proceedings, law-enforcement records and files 
+57 concerning a child or juvenile shall be kept separate from the 
+58 records and files of adults and not included within the court 
+59 
+60 
+61 
+62 
+files. Law-enforcement records and files concerning a child or 
+juvenile shall only be open to inspection pursuant to the 
+provisions of sections seventeen and eighteen, article five of 
+this chapter. 
+63 (f) Any person who willfully violates the provisions of this 
+64 section is guilty of a misdemeanor and, upon conviction 
+65 thereof, shall be fined not more than one thousand dollars, or 
+66 confined in the county or regional jail for not mor~ than six 
+67 months, or be both fined and confined. A person c~nvicted of 
+68 violating the provisions of this section shall also be liable for 
+69 damages in the amount of three hundred dollars or actual 
+70 damages, whichever is greater. 
+71 (g) Notwithstanding the provisions of this section, or any 
+72 other provision of this code to the contrary, the name and 
 
-Ch. 5) ALCOHOLIC LIQUORS 19 
-28 (9) Issue subpoenas and subpoenas duces tecum for the 
-29 purpose of conducting hearings under the provisions of section 
-30 twenty-six or section twenty-eight of this article, which 
-31 subpoenas and subpoenas duces tecum shall be issued in the 
-32 time, for the fees, and shall be enforced in the manner specified 
-33 in section one, article five, chapter twenty-nine-a of this code 
-34 with like effect as if such section was set forth in extenso 
-35 herein . 
-36 ( c) The board and the commissioner shall each: 
-37 (1) Engage accounting, legal and other necessary profes-
-38 sional consultants to assist them in carrying out their respective 
-39 duties under this article; and 
-40 (2) Adopt, amend, or repeal such procedural, interpretive 
-41 and legislative rules, consistent with the policy and objectives 
-42 of this article, as they may deem necessary or desirable for the 
-43 public interest in carrying out the provisions of this article. 
-44 Such rules shall be adopted, amended and repealed in accor-
-45 dance with the provisions of chapter twenty-nine-a of this code. 
-§60-3A-7. Market zones; Class A and Class B retail licenses. 
-1 (a) The market zones established by the board for the retail 
-2 sale of liquor within this state under the enactment of this 
-3 section in one thousand nine hundred ninety may not be 
-4 modified by the board unless authorized by the Legislature. For 
-5 each market zone established, the commissioner may issue one 
-6 Class A retail license and one or more Class B retail licenses. 
-7 Each Class A retail license shall permit the holder of the license 
-8 to operate the number of retail outlets the board authorized for 
-9 that market zone . The number of Class B retail licenses to be 
-10 
-11 
-12 
-13 
-14 
-15 
-16 
-17 
-issued by the commissioner within each market zone shall not 
-exceed fifty percent of the number of retail outlets authorized 
-for the Class A retail license for that market zone, except as 
-otherwise authorized by subsection (e) of this section or section 
-twenty-seven-a of this article: Provided, That, except as 
-authorized by subsection (e) of this section or section twenty­
-seven-a of this article, in a market zone where the number of 
-retail outlets authorized under the Class A retail license is an 
-
-20 ALCOHOLIC LIQUORS [Ch. 5 
-18 odd number, the number of Class B retail licenses which may 
-19 be issued in that market zone shall be rounded up to the next 
-20 highest whole number following that number which is equal to 
-21 fifty percent of the number of retail outlets authorized under the 
-22 Class A retail license. 
-23 (b) If the board detennines that a market zone is not suited 
-24 for the issuance of a Class A retail license, then only Class B 
-25 retail licenses may be authorized for that market zone and the 
-26 board shall determine the maximum number of Class B retail 
-27 licenses which may be issued for that market zone. 
-28 (c) When authorizing Class B retail licenses for a market 
-29 zone, the board may create one or more designated areas within 
-30 the market zone and authorize one Class B retail license for 
-31 each designated area. For each market zone, the commissioner 
-32 may issue additional Class B retail licenses for retail outlets to 
-33 be located outside any designated area, but the number of 
-34 additional Class B retail licenses, when added to the total 
-35 number of Class B retail licenses issued for all designated areas 
-36 within the market zone, shall not exceed the maximum number 
-37 of Class B retail licenses pennitted under subsection (a) of this 
-38 section for that market zone, except as authorized by subsection 
-39 (e) of this section or section twenty-seven-a of this article. 
-40 ( d) A person may hold one or more Class A retail licenses 
-41 and one or more Class B retail licenses, but for the same market 
-42 zone no person shall hold a Class A retail license and a Class B 
-43 retail license or more than one Class B retail license. 
-44 (e) Notwithstanding any provision of subsection (a) or (c) 
-45 of this section, no later than sixty days prior to the receipt of the 
-46 bids described in section ten-b of this article, the board may 
-47 authorize the commissioner to issue an additional Class B 
-48 license in a market zone for the ten-year period which begins 
-49 next following first day of July, where the board determines 
-50 that : 
-51 (1) Each outlet authorized to operate in the market zone has 
-52 been open and in operation for not less than one year; 
-
-Ch. 5] ALCOHOLIC LIQUORS 21 
-53 (2) Changes in economic and demographic factors, includ-
-54 ing substantial population increases within the market zone, 
-55 clearly demonstrate the need for an additional retail outlet or 
-56 outlets within the market area to meet an increase in consumer 
-57 demand; and 
-58 (3) The issuance of an additional Class B license in the 
-59 market zone will not significantly impair the efforts to procure 
-60 the revenues described in subsection (b ), section ten-b of this 
-61 article. 
-62 (f) The board shall establish the minimum bid for any 
-63 additional Class B licenses authorized under subsection (e) of 
-64 this section. 
-65 (g) No person may hold a combination of licenses that, in 
-66 the aggregate, authorizes the operation of more than twenty-five 
-67 percent of the total number of retail outlets authorized under the 
-68 provisions of this article to operate in this state. 
-§60-3A-8. Retail license application requirements; retail licensee 
-qualifications. 
-1 (a) Prior to or simultaneously with the submission of a bid 
-2 for a retail license, each applicant shall file an application with 
-3 the commissioner, stating under oath the following: 
-4 (1) If the applicant is an individual, his or her name and 
-5 residence address; 
-6 (2) If the applicant is other than an individual, the name and 
-7 business address of the applicant; the state of its incorporation 
-8 or organization; the names and residence addresses of each 
-9 executive officer and other principal officer, partner or member 
-10 of the entity; a copy of the entity's charter or other agreement 
-11 under which the entity operates; and the names and residence 
-12 addresses of any person owning, directly or indirectly, at least 
-13 twenty percent of the outstanding stock, partnership, or other 
-14 interests in the applicant; and 
-15 (3) That the applicant has never been convicted in this state 
-16 or any other state of any felony or other crime involving moral 
-17 turpitude or convicted of any felony in this or any other state 
-
-22 ALCOHOLIC LIQUORS [Ch. 5 
-18 court or any federal court for a violation of any state or federal 
-19 liquor law, and if the applicant is other than an individual, that 
-20 none of its executive officers, other principal officers, partners 
-21 or members, or any person owning, directly or indirectly, at 
-22 least twenty percent of the outstanding stock, partnership, or 
-23 other interests in the applicant, has been convicted. 
-24 (b) An applicant shall provide the commissioner any 
-25 additional information requested by the commissioner . 
-26 (c) Whenever a change occurs in any information provided 
-27 to the commissioner, the change shall immediately be reported 
-28 to the commissioner in the same manner as originally provided. 
-29 (d) The commissioner shall disqualify each bid submitted 
-30 by an applicant under section ten of this article, and no appli-
-31 cant shall be issued or eligible to hold a retail license under this 
-32 article, if: 
-33 (1) The applicant has been convicted in this state of any 
-34 felony or other crime involving moral turpitude or convicted of 
-35 any felony in this or any other state court or any federal court 
-36 for a violation of any state or federal liquor law; or 
-37 (2) Any executive officer or other principal officer, partner 
-38 or member of the applicant, or any person owning, directly or 
-39 indirectly, at least twenty percent of the outstanding stock, 
-40 partnership, or other interests in the applicant, has been 
-41 convicted in this state of any felony or other crime involving 
-42 moral turpitude or convicted of any felony in this or any other 
-43 state court or any federal court for a violation of any state or 
-44 federal liquor law. 
-45 (e) The commissioner shall not issue a retail license to an 
-46 applicant which does not hold a license issued pursuant to 
-47 federal law to sell liquor at wholesale. 
-§60-3A-10. Bidding procedure. 
-1 (a) Except as provided in section ten-b of this article, bids 
-2 for licenses shall be governed by the provisions of this section. 
-3 (b) The issuance of retail licenses shall be based on sealed 
-4 competitive bids in accordance with the provisions of this 
-
-Ch. 5) ALCOHOLIC LIQUORS 23 
-5 section. Bids for the issuance of retail licenses shall be obtained 
-6 by public notice published as a Class 11-0 legal advertisement 
-7 in compliance with the provisions of article three, chapter 
-8 fifty-nine of this code, and the publication area for the publica-
-9 tion shall be each market zone within which a retail outlet shall 
-10 be located. The second publication of the notice shall appear 
-11 more than sixty days next preceding the final day for submitting 
-12 bids. 
-13 ( c) Each bid shall indicate the market zone for which the 
-14 retail license is sought, whether the bid is for a Class A retail 
-15 license or Class B retail license, and, if the board has created 
-16 one or more designated areas for the market zone, whether the 
-17 bid is for the Class B retail license to be issued for any desig-
-18 nated area. No bid shall be altered or withdrawn after the 
-19 appointed hour for the opening of the bids. Subject to the 
-20 provisions of section ten-b of this article, each retail license 
-21 shall be awarded to the highest bidder. In market zones where 
-22 two or more Class B retail licenses are authorized ( other than 
-23 for a designated area or areas), the licenses shall be awarded to 
-24 those persons submitting the highest bids. No bid shall be 
-25 considered unless the bond required under section eleven of this 
-26 article is submitted to the commissioner . All bids for a retail 
-27 license may be rejected by the board if the board determines 
-28 that the highest bid is inadequate, in which event the commis-
-29 sioner shall begin anew the bidding process for that retail 
-30 license . 
-31 (d) Each person desiring to submit a bid shall file the bid 
-32 with the commissioner prior to the specified date and hour for 
-33 the bid openings. The failure to deliver or the nonreceipt of a 
-34 bid prior to the appointed date and hour constitutes sufficient 
-35 reason for the rejection of a bid. After the award of the retail 
-36 license, the commissioner shall indicate upon the successful bid 
-37 that it was the successful bid. Thereafter, a copy of the bid and 
-38 the bidder's application shall be maintained as a public record, 
-39 shall be open to public inspection in the commissioner's office 
-40 and shall not be destroyed without the written consent of the 
-41 legislative auditor. 
-
-24 ALCOHOLIC LIQUORS [Ch. 5 
-42 (e) Prior to the issuance of the retail license to the success-
-43 ful bidder, the bid price and the annual retail license fee, as 
-44 specified in section twelve of this article, shall be paid to the 
-45 commissioner by money order, certified check or cashier's 
-46 check. All retail licenses shall be signed by the commissioner 
-47 in the name of the state. 
-48 (f) If the successful bidder fails to pay to the commissioner 
-49 the bid price and the annual retail license fee, at the time 
-50 specified by the commissioner, the bond provided for in section 
-51 eleven of this article shall be forfeited and the bidder shall not 
-52 be issued the retail license . The commissioner shall then issue 
-53 the retail license to the next highest bidder for the retail license 
-54 · or reject all bids and start anew the bidding procedure for the 
-55 retail license. 
-§60-3A-10a. Preference for resident bidders. 
-1 In determining the highest bidder for purposes of section 
-2 ten of this article, the board shall afford a five percent prefer-
-3 ence for West Virginia resident bidders, which shall be com-
-4 puted by adding five percent of the bid price to the bid price 
-5 submitted by each resident bidder. For purposes of this section 
-6 a bidder shall be considered to be a West Virginia resident if the 
-7 bidder: ( 1) Has resided in this state for at least four years 
-8 immediately prior to the date on which the bid is opened; or, if 
-9 the bidder is an applicant other than an individual, has had its 
-10 headquarters or principal place of business in this state for at 
-11 least four years immediately prior to that date; and (2) meets the 
-12 requirements set forth in section forty-four, article three, 
-13 chapter five-a of this code relating to a residency of vendors, 
-14 except for the requirement of having paid business and occupa-
-15 tion taxes. 
-§60-3A-10b. Bidding procedure for licenses issued for the ten­
-year period beginning July 1, 2000, and licenses 
-issued for each ten-year period thereafter. 
-1 (a) The issuance of Class A licenses and Class B licenses 
-2 for the ten-year period beginning the first day of July, two 
-3 thousand, and for each ten-year period thereafter, shall be based 
-
-Ch. 5] ALCOHOLIC LIQUORS 25 
-4 upon sealed competitive bid in accordance with the provisions 
-5 of section ten of this article except as provided in this section. 
-6 (b) Prior to accepting bids for Class A licenses and Class B 
-7 licenses to be issued for the ten-year period beginning the first 
-8 day of July, two thousand, the board shall determine the 
-9 minimum bid for each license based upon a review of the sales 
-10 at each retail outlet permitted to operate under the license and 
-11 such other factors as the board may determine to generate the 
-12 revenues from liquor license renewal projected by the gover-
-13 nor' s official revenue estimates for fiscal year two tliousand as 
-14 presented to the regular session of the Legislature in the year 
-15 one thousand nine hundred ninety-nine. 
-( c) Prior to accepting bids for Class A licenses and Class B 16 
-17 licenses to be issued for the ten-year periods beginning the first 
-18 day of July, two thousand ten, and the first day of July every 
-19 ten-years thereafter, the board shall determine the minimum bid 
-20 for each license based upon a review of the sales at each retail 
-21 outlet permitted to operate under the license and such other 
-22 factors as the board may determine to generate the revenues 
-23 from liquor license renewal projected by the governor's official 
-24 revenue estimates for the fiscal year preceding the expiration of 
-25 the retail licenses. 
-26 
-27 
-28 
-29 
-30 
-31 
-32 
-33 
-34 
-35 
-36 
-37 
-38 
-39 
-40 
-41 
-(d) All bids for a retail license for the ten-year period 
-beginning the first day of July, two thousand, or for any ten­
-year period thereafter may be rejected by the board if the board 
-determines that the highest bid fails to meet the minimum bid. 
-The board may also reject any or all bids for a market zone 
-where, in the aggregate, the bids for all of the retail licenses in 
-the market zone fail to meet the minimum aggregate bid for that 
-market zone. Where the board determines the highest bid meets 
-or exceeds the minimum bid, the board shall determine 
-whether, at the time of the bid, the same retail license was held 
-for the period ending the thirtieth day of June, two thousand, or 
-for any ten-year period thereafter, on the thirtieth day of June 
-preceding the expiration of the license. If the current licensee 
-holding the same retail license at the time of submission of the 
-bid for the period ending the thirtieth day of June, two thou­
-sand, or for any ten-year period thereafter, on the thirtieth day 
-
-26 ALCOHOLIC LIQUORS [Ch. 5 
-42 of June preceding the expiration of the retail license, submitted 
-43 a bid that was not less than the minimum bid and is, after 
-44 considering any preference applicable under the provisions of 
-45 section ten-a of this article, an unsuccessful bidder for the 
-46 license for the period beginning the first day of July, two 
-47 thousand, or for any ten-year period thereafter, on the first day 
-48 of July when the retail license expires, the commissioner shall 
-49 notify the person that upon paying the amount of the highest 
-50 bid, subject to the provisions of subsection (e) of this section, 
-51 and upon compliance with all other requirements imposed by 
-52 the provisions of this article for the issuance of the license, the 
-53 retail license for the ten-year period beginning the first day of 
-54 July, two thousand, or for any ten-year period thereafter, shall 
-55 be issued to the current licensee. If, within the time determined 
-56 by the commissioner, the current licensee pays the amount to 
-57 the commissioner and complies with all other requirements 
-58 imposed by the provisions of this article for the issuance of the 
-59 license, the retail license for the ten-year period beginning the 
-60 first day of July, two thousand, or for any ten-year period 
-61 thereafter, shall be issued to the current licensee . 
-62 (e) The board shall, in determining the amount a current 
-63 licensee who is an unsuccessful bidder shall pay as described in 
-64 subsection (d) of this section, afford the unsuccessful bidder a 
-65 preference. If the unsuccessful bidder is a West Virginia 
-66 resident as defined in section ten-a of this article, the board 
-67 shall afford the unsuccessful bidder a five percent preference in 
-68 addition to the five percent preference afforded under section 
-69 ten-a of this article. Jf the unsuccessful bidder is not a West 
-70 Virginia resident, the board shall afford the unsuccessful bidder 
-71 a five percent preference. The preference shall be computed by 
-72 subtracting the preference percentage of the highest bid price 
-73 from the highest bid price: Provided, That under no circum-
-74 stances may the preference bring the price of the bid below the 
-75 minimum bid established by the board: Provided, however, 
-76 That a current licensee who is not operating any of the retail 
-77 outlets for which he or she is authorized under the license is not 
-78 
-79 
-80 
-eligible for the preference provided for under this section . 
-(f) In the event all bids submitted for a license fail to meet 
-the minimum bid amount for the license as determined by the 
-
-Ch. 5] ALCOHOLIC LIQUORS 27 
-81 board, the board may offer the license for bid again after it 
-82 determines a new minimum bid amount for the license. 
-§60-3A-10c. Criminal penalties for unlawful inducement. 
-1 (a) Any person who gives another person any thing of value 
-2 to induce the other to refrain from bidding for a retail license is 
-3 guilty of a misdemeanor and, upon conviction, shall be fined 
-4 not more than ten thousand dollars, and, in addition, shall be 
-5 subject to a civil penalty payable to the commissioner of not 
-6 more than one million dollars. 
-7 (b) Any person who gives a person any thing of value to 
-8 induce the other to refrain from operating an outlet authorized 
-9 under a retail license is guilty of a misdemeanor and, upon 
-10 conviction, shall be fined not more than ten thousand dollars, 
-11 and, in addition, shall be subject to a civil penalty payable to the 
-12 commissioner of not more than one million dollars. 
-§60-3A-12. Annual retail license fee; expiration and renewal of 
-retail licenses. 
-1 (a) The annual retail license period is from the first day of 
-2 July to the thirtieth day of June of the following year. The 
-3 annual retail license fee for a Class A retail license is the sum 
-4 obtained by multiplying the number of retail outlets operated by 
-5 the retail licensee in the market zone to which the Class A retail 
-6 license applies by one thousand dollars . The annual retail 
-7 license fee for a Class B retail license is one thousand dollars . 
-8 The annual retail license fee for the initial year of issuance shall 
-9 be prorated based on the number of days remaining between the 
-10 date of issuance and the following thirtieth day of June. 
-11 (b) All retail licenses expire on the thirtieth day of June of 
-12 each year and may be renewed only upon the submission to the 
-13 commissioner of the same information required for the issuance 
-14 of the license and any additional information requested by the 
-15 commissioner on the forms and by the date prescribed by the 
-16 commissioner, together with the payment to the commiss ioner 
-17 of the applicable annual retail license fee required under this 
-18 section. 
-
-28 ALCOHOLIC LIQUORS [Ch. 5 
-19 (c) No person may sell liquor at any retail outlet if the retail 
-20 license applicable to the outlet has been suspended or revoked, 
-21 or has expired. 
-22 ( d) All retail licenses issued or renewed under the provi-
-23 sions of this article for the period ending the thirtieth day of 
-24 June, two thousand, or on the thirtieth day of June for any ten-
-25 year period thereafter, expire and are of no further force or 
-26 effect as of the first day of July, in the year two thousand, or as 
-27 of the first day of July every ten years thereafter . 
-28 (e) Notwithstanding any provision of section eighteen, 
-29 article four of this chapter to the contrary, a municipality may 
-30 invoke the authority granted by section four, article thirteen, 
-31 chapter eight of this code to require an annual license from each 
-32 retail licensee and require payment for :he license in amounts 
-33 not to exceed the amounts provided in subsection (a) of this 
-34 section. 
-§60-3A-17. Wholesale prices set by commissioner; retail licensees 
-to purchase liquor from state; transportation and 
-storage; method of payment. 
-1 (a) The commissioner shall fix wholesale prices for the sale 
-2 of liquor, other than wine, to retail licensees. The commissioner 
-3 shall sell liquor, other than wine, to retail licensees according 
-4 to a uniform pricing schedule. The commissioner shall obtain 
-5 if possible, upon request, any liquor requested by a retail 
-6 licensee. 
-7 (b) Wholesale prices shall be established in order to yield 
-8 a net profit for the general fund of not less than six million five 
-9 hundred thousand dollars annually on an annual volume of 
-10 business equal to the average for the past three years. The net 
-11 revenue derived from the sale of alcoholic liquors shall be 
-12 deposited into the general revenue fund in the manner provided 
-13 in section seventeen, article three of this chapter. 
-14 (c) The commissioner shall specify the maximum wholesale 
-15 markup percentage which may be applied to the prices paid by 
-16 the commissioner for all liquor, other than wine, in order to 
-17 determine the prices at which all liquor, other than wine, will be 
-
-Ch. 5) ALCOHOLIC LIQUORS 29 
-18 sold to retail licensees. A retail licensee shall purchase all 
-19 liquor, other than wine, for resale in this state only from the 
-20 commissioner, and the provisions of sections twelve and 
-21 thirteen, article six of this chapter shall not apply to the 
-22 transportation of the liquor : Provided, That a retail licensee 
-23 shall purchase wine from a wine distributor who is duly 
-24 licensed under article eight of this chapter . All liquor, other 
-25 than wine, purchased by retail licensees shall be stored in the 
-26 state at the retail outlet or outlets operated by the retail licensee: 
-27 Provided, however, That the commissioner, in his or her 
-28 discretion, may upon written request permit a retail licensee to 
-29 store liquor at a site other than the retail outlet or outlets. 
-30 ( d) The sale of liquor by the commissioner to retail licens-
-31 ees shall be paid by electronic funds transfer which shall be 
-32 initiated by the commissioner on the business day following the 
-33 retail licensees order or by money order, certified check or 
-34 cashier's check which shall be received by the commissioner at 
-35 least twenty-four hours prior to the shipping of the alcoholic 
-36 liquors: Provided, That if a retail licensee posts with the 
-37 commissioner an irrevocable letter of credit or bond with surety 
-38 acceptable to the commissioner from a financial institution 
-39 acceptable to the commissioner guaranteeing payment of 
-40 checks, then the commissioner may accept the retail licensee's 
-41 checks in an amount up to the amount of the letter of credit. 
-42 (e)(l) A retail licensee may not sell liquor to persons 
-43 licensed under the provisions of article seven of this chapter at 
-44 less than one hundred ten percent of the retail licensee's cost as 
-45 defined in section six, article eleven-a , chapter forty-seven of 
-46 this code. 
-47 (2) A retail licensee may not sell liquor to the general 
-48 public at less than one hundred ten percent of the retail 
-49 licensee's cost as defined in section six, article eleven-a, 
-50 chapter forty-seven of this code. 
-§60-3A-27a. Revocation of license or reduction of authority to 
-operate retail outlet for failure to operate retail 
-outlet. 
-
-30 ALCOHOLIC LIQUORS [Ch. 5 
-1 (a)(l) The commissioner may revoke a Class A retail 
-2 license if the licensee fails to operate at least one of the retail 
-3 outlets authorized under the license. The commissioner may 
-4 revoke a Class B retail license if the licensee fails to operate the 
-5 retail outlet authorized under the license. 
-6 (2) The commissioner may not accept the bid of a person 
-7 who has had a license revoked pursuant to subdivision (1) of 
-8 this subsection when the license is offered for bid following the 
-9 revocation. 
-10 (b )(1) Where a person operates at least one of the retail 
-11 outlets authorized under a Class A license, but fails to operate 
-12 the full number of retail outlets authorized under the license, the 
-13 commissioner may reduce the number of retail outlets the 
-14 person is authorized to operate under the license by the number 
-15 that is not being operated. 
-16 (2) Notwithstanding any provision of section seven of this 
-17 article to the contrary, the board may authorize the commis-
-18 sioner to issue, subject to the bid requirements of section ten of 
-19 this article, a Class B license in the stead of each retail outlet 
-20 for which authority to operate under a Class A license has been 
-21 reduced under subdivision (1) of this subsection. 
-22 (3) The commissioner may not accept the bid of a person 
-23 who has had the number of retail outlets authorized under a 
-24 license reduced pursuant to subdivision (1) of this subsection 
-25 for any Class B license issued in the stead of a retail outlet 
-26 previously authorized under the reduced license. 
-27 (c) The board shall propose legislative rules for promulga-
-28 tion pursuant to the provisions of article three, chapter twenty-
-29 nine-a of this code prescribing the criteria under which the 
-30 commissioner is to determine whether a retail licensee has 
-31 failed to operate an outlet. 
-32 (d) A revocation or reduction under this section is subject 
-33 to the provisions for notice, hearing and review prescribed in 
-34 section twenty-eight of this article. 
-§60-3A-29. Disposition of inventory upon revocation or surrender 
-of retail license. 
-
-Ch. 5) ALCOHOLIC LIQ{JORS 31 
-1 In the event of the revocation, expiration or surrender of 
-2 any retail license in accordance with the provisions of this 
-3 article, the commissioner may, in his or her discretion, pur-
-4 chase, or authorize another person to purchase, all or any 
-5 portion of the liquor inventory of the retail licensee. If the 
-6 commissioner elects to purchase, or authorizes another person 
-7 to purchase, the inventory or any portion of the inventory, the 
-8 retail licensee shall sell the inventory as directed by, and upon 
-9 terms determined by, the commissioner . 
-ARTICLE 7. LICENSES TO PRIVATE CLUBS. 
-§60-7-11. Licensee must purchase alcoholic liquors from or 
-through commissioner or retail licensee; excep­
-tions. 
-1 (a)(l) All licensees shall purchase all alcoholic liquors sold 
-2 by them from the West Virginia alcohol beverage control 
-3 commissioner at prices established by the commissioner for 
-4 sales of the alcoholic liquors to the public generally or from any 
-5 retail licensee licensed under the provisions of article three-a of 
-6 this chapter, except that the licensees may purchase those wines 
-7 permitted to be sold at retail pursuant to article eight of this 
-8 chapter from those distributors licensed pursuant to said article 
-9 at the same prices the distributors sell the wines to retailers 
-10 licensed pursuant to said article. 
-11 (2) A licensee may by contract approved by the commis-
-12 sioner receive deliveries of alcoholic liquor from a retail liquor 
-13 store, and the provisions of sections twelve and thirteen, article 
-14 six of this chapter shall not apply to the transportation of that 
-15 alcoholic liquor. 
-16 (b) In all reports filed under section sixteen, article fifteen, 
-17 chapter eleven of this code, retail licensees licensed under the 
-18 provisions of article three-a of this chapter shall separately 
-19 identify the amount of sales tax on sales of liquor to licensees 
-20 in the manner required by the tax commissioner. 
-21 (c) Notwithstanding the provisions of section thirty, article 
-22 fifteen, chapter eleven of this code to the contrary, the amount 
-23 of the sales taxes collected by the tax commissioner shall be 
-
-32 • ANIMALS [Ch. 6 
-24 deposited in a revolving fund account in the state treasurer's 
-25 office, designated the "drunk driving prevention fund", and 
-26 administered by the commission on drunk driving prevention, 
-27 subject to appropriations by the Legislature.
+1742 GAMBLING [Ch. ~ 
+73 identity of anyjuvenile adjudicated or convicted of a violent or 
+74 felonious crime shall be made available to the public . 
+§49-7-29. General provisions to read uniform court orders re-
+garding custody; promulgation of rules. 
+1 The supreme court shall, in consultation with the depart-
+2 ment of health and human resources and the division of juvenile 
+3 services, develop and cause to be implemented, as soon as 
+4 practicable but no later than the first day of September, one 
+5 thousand nine hundred ninety-nine, forms for court orders 
+6 which are consistent with the provision of chapter forty-nine of 
+7 this code, including provisions for authorizing disclosure and 
+8 transfer of juvenile records betwe~n agencies while requiring 
+9 maintenance of confidentiality, as well as the provisions of 
+10 Title 142 U.S.C. Section 620, et seq., and Title .42 U.S.C. 
+11 Section 670, et seq., relating to the promulgation of uniform 
+12 court orders for placement of minor children and the regulations 
+13 promulgated thereunder, for use in the magistrate and circuit 
+14 courts of the state.
