@@ -1,0 +1,3 @@
+# SB 491: Repealing article establishing compact for out-of-state parolee supervision
+
+ENROLLED Senate Bill No. 491 (By Senators Love, Facemyer and Bailey) ____________ [Passed April 6, 2005; in effect from passage.] ____________ AN ACT to repeal §28-6-1 and §28-6-2 of the Code of West Virginia, 1931, as amended, relating to the Compact for Out-of-State Parolee Supervision. Be it enacted by the Legislature of West Virginia: §1 . Repeal of article establishing the Compact for Out-of-State Parolee Supervision. Article six, chapter twenty-eight of the Code of West Virginia, one thousand nine hundred thirty-one, as amended, is hereby repealed.
