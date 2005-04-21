@@ -1,0 +1,3 @@
+# SB 104: Repealing section of code relating to working prisoners by county commissions
+
+ENROLLED Senate Bill No. 104 (By Senator Love) ____________ [Passed April 6, 2005; in effect from passage.] ____________ AN ACT to repeal §17-15-3 of the Code of West Virginia, 1931, as amended, relating to working prisoners by county commissions. Be it enacted by the Legislature of West Virginia: ARTICLE 15. COUNTY CONVICT ROAD FORCE. §1 . Repeal of section relating to working prisoners by county commissions. Section three, article fifteen, chapter seventeen of the Code of West Virginia, one thousand nine hundred thirty-one, as amended, is hereby repealed.
