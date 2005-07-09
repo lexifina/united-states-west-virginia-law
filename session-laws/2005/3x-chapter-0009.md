@@ -1,0 +1,3 @@
+# SB 3002: Repealing section relating to recycling assessment fee on disposal of solid waste
+
+ENROLLED Senate Bill No. 3002 (By Senators Tomblin, Mr. President, and Sprouse, By Request of the Executive) ____________ [Passed May 17, 2005; to take effect July 9, 2005.] ____________ AN ACT to repeal §20-11-5a of the Code of West Virginia, 1931, as amended, relating to a recycling assessment fee upon the disposal of solid waste. Be it enacted by the Legislature of West Virginia: §1. Repeal of section relating to a recycling assessment fee upon the disposal of solid waste. Section five-a, article eleven, chapter twenty of the Code of West Virginia, one thousand nine hundred thirty-one, as amended, is hereby repealed.
