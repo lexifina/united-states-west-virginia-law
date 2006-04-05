@@ -1,0 +1,3 @@
+# SB 497: Repealing requirement nonresidents post security for court costs
+
+ENROLLED Senate Bill No. 497 (By Senator Kessler) ____________ [Passed March 9, 2006; in effect from passage.] ____________ AN ACT to repeal §59-2-2 of the Code of West Virginia, 1931, as amended, relating to requiring nonresidents to post security for court costs. Be it enacted by the Legislature of West Virginia: ARTICLE 2. COSTS GENERALLY. §1. Repeal of section relating to requiring nonresidents to post security for court costs. Section two, article two, chapter fifty-nine of the Code of West Virginia, 1931, as amended, is hereby repealed.
