@@ -1,0 +1,3 @@
+# SB 138: Repealing code section relating to requirement nonresidents secure costs
+
+ENROLLED Senate Bill No. 138 (By Senators Kessler, Foster, Green, Jenkins, Minard, Stollings, Wells, White, Barnes, Caruth, Deem, Hall, McKenzie and Yoder) _____________ [Passed February 5, 2007; in effect ninety days from passage.] _____________ AN ACT to repeal §50-3-5 of the Code of West Virginia, 1931, as amended, relating to repealing the requirement that nonresidents secure costs. Be it enacted by the Legislature of West Virginia: §1. Repeal of section relating to security bond for costs. Section five, article three, chapter fifty of the code of West Virginia, one thousand nine hundred thirty-one, as amended, is hereby repealed.
