@@ -1,0 +1,3 @@
+# HB 2587: Continuing the Board of Optometry
+
+H. B. 2587 (By Delegates Ennis, Talbott and Blair) [Passed March 7, 2007; in effect from passage.] AN ACT to amend and reenact §30-8-11 of the Code of West Virginia, 1931, as amended, relating to continuation of the Board of Optometry. Be it enacted by the Legislature of West Virginia: That §30-8-11 of the Code of West Virginia, 1931, as amended, be amended and reenacted to read as follows: ARTICLE 8. OPTOMETRISTS. §30-8-11. Continuation of the Board of Optometry. Pursuant to the provisions of article ten, chapter four of this code, the West Virginia Board of Optometry shall continue to exist until the first day of July, two thousand eighteen,, unless sooner terminated, continued or reestablished.
