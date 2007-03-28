@@ -1,0 +1,3 @@
+# SB 511: Repealing code section relating to Hatfield-McCoy Regional Recreation Authority insurance policies
+
+ENROLLED Senate Bill No. 511 (By Senator Tomblin, Mr. President, and Plymale) ____________ [Passed March 10, 2007; in effect ninety days from passage.] ____________ AN ACT to repeal §20-14-10 of the Code of West Virginia, 1931, as amended, relating to insurance policies. Be it enacted by the Legislature of West Virginia: ARTICLE 14. HATFIELD-MCCOY REGIONAL RECREATION AUTHORITY. §1. Repeal of section relating to insurance policies. Section ten, article fourteen, chapter twenty of the Code of West Virginia, 1931, as amended, is hereby repealed.
