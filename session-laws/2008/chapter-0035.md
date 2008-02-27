@@ -1,0 +1,3 @@
+# SB 262: Repealing outdated code provisions relating to Denmar State Hospital
+
+ENROLLED Senate Bill No. 262 (By Senators Love, Hunter, McKenzie, White and Minard) ____________ [Passed February 14, 2008; in effect ninety days from passage.] ____________ AN ACT to repeal §26-6-1 and §26-6-2 of the Code of West Virginia, 1931, as amended, relating to Denmar State Hospital. Be it enacted by the Legislature of West Virginia: §1. Repeal of article relating to Denmar State Hospital. Sections one and two, article six, chapter twenty-six of the Code of West Virginia, one thousand nine hundred thirty-one, as amended, are hereby repealed.
