@@ -1,0 +1,3 @@
+# SB 258: Repealing outdated code provisions relating to Huttonsville Correctional Center
+
+ENROLLED Senate Bill No. 258 (By Senators Love, Hunter, White, McKenzie and Minard) ____________ [Passed February 14, 2008; in effect ninety days from passage.] ____________ AN ACT to repeal §28-5A-1, §28-5A-2, §28-5A-3, §28-5A-4 and §28-5A-5 of the Code of West Virginia, 1931, as amended, relating to the Huttonsville Correctional Center. Be it enacted by the Legislature of West Virginia: §1. Repeal of article relating to Huttonsville Correctional Center. Sections one, two, three, four and five, article five-a, chapter twenty-eight of the Code of West Virginia, one thousand nine hundred thirty-one, as amended, are hereby repealed.
