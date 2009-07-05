@@ -1,0 +1,3 @@
+# SB 572: Repealing section creating Public Employee Leave Benefit Analysis Board
+
+ENROLLED Senate Bill No. 572 (By Senator Bowman) ____________ [Passed April 6, 2009; in effect ninety days from passage.] ____________ AN ACT to repeal §5A-1-10 of the Code of West Virginia, 1931, as amended, relating to abolishing the Public Employee Leave Benefit Analysis Board. Be it enacted by the Legislature of West Virginia: ARTICLE 1. DEPARTMENT OF ADMINISTRATION. §1. Repeal of section relation to the Public Employees Leave Benefit Analysis Board. Section ten, article one, chapter five-a of the Code of West Virginia, 1931, as amended, is hereby repealed.
