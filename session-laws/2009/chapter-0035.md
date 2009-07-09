@@ -1,0 +1,3 @@
+# HB 3011: Repealing the section of code relating to limitation on political activity of officers or employees in the administration of the Vocational Rehabilitation Program
+
+ENROLLED H. B. 3011 (By Delegates Brown, Guthrie and Hatfield) [Passed April 11, 2009; in effect ninety days from passage.] AN ACT to repeal §18-10A-11 of the Code of West Virginia, 1931, as amended, relating to limitation on political activity of officers or employees in the administration of the Vocational Rehabilitation Program. Be it enacted by the Legislature of West Virginia: ARTICLE 10A. REHABILITATION SERVICES. §1. Repeal of section relating to limitation on political activity. §18-10A-11 of the Code of West Virginia, 1931, as amended, is hereby repealed.
