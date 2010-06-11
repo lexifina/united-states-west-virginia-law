@@ -1,0 +1,3 @@
+# SB 512: Increasing game trap markings
+
+ENROLLED Senate Bill No. 512 (By Senator Fanning) ____________ [Passed March 13, 2010; in effect ninety days from passage.] ____________ AN ACT to amend and reenact §20-2-19 of the Code of West Virginia, 1931, as amended, relating to trap markings . Be it enacted by the Legislature of West Virginia: That §20-2-19 of the Code of West Virginia, 1931, as amended, be amended and reenacted to read as follows: ARTICLE 2. WILDLIFE RESOURCES. §20-2-19. Marking of traps. All traps used for taking game or fur-bearing animals shall be marked with a durable plate or tag attached to the snare, trap or trap chain bearing the name and address of the owner of the trap.
