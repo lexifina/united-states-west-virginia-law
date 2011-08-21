@@ -1,97 +1,12935 @@
 # CHAPTER 3
 
-(S. B. 1007 - By Senators Kessler 
-(Acting President) and Hall) 
-[By Request of the Executive] 
-[Passed August 5, 2011; in effect from passage. 
-Approved by the Governor on August 10, 2011.] 
+(H.B. 201 - By Delegates Boggs, 
+Caputo, \\''bite, Swartzmiller, 
+Fragale, Staggers and Reynolds) 
+[Passed August 21, 2011; in effect from passage. 
+Approved by the Governor on September 2, 2011.] 
 [Ch. 3 
-AN ACT making a supplementary appropriation of public moneys 
-out of the Treasury from the balance of moneys remaining as 
-an unappropriated surplus balance in the State Fund, General 
-Revenue, to the Secretary of State, fund 0155, fiscal year 2012, 
-organization 1600, by supplementing and amending the 
-appropriations for the fiscal year ending June 30, 2012. 
-WHEREAS, The Governor submitted to the Legislature, a 
-statement of the State Fund, General Revenue, dated August 1, 
-2011, setting forth therein the cash balance as of July 1, 2011, and 
-further included the estimate of revenues for the fiscal year 2012, 
-less net appropriation balances forwarded and regular appropriations 
-for the fiscal year 2012; and 
-WHEREAS, It appears from the Statement of the State Fund, 
-General Revenue, there now remains an unappropriated surplus 
-balance in the State Treasury which is available for appropriation 
-during the fiscal year ending June 30, 2012; therefore 
+AN ACT to amend and reenact §1-2-2 of the Code of West 
+Virginia, 1931, as amended, relating to the apportionment of 
+membership of the House of Delegates; and defining terms. 
 Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2012, to fund 0155, fiscal year 2012, organization 1600, be supplemented 
-and amended by adding a new item of appropriation as follows: 
+That §1-2-2 of the Code of West Virginia, 1931, as amended, 
+be amended and reenacted to read as follows: 
+ARTICLE 2. APPORTIONMENT OF REPRESENTATION. 
+§ 1-2-2. Apportionment of membership of House of Delegates. 
+1 (a) As used in this section: 
+2 (1) "County" means the territory comprising a county of 
+3 this state as it existed on January 1, 2010, notwithstanding 
+4 any boundary changes made subsequent thereto; 
+5 (2) "Block" and "VTD" (voting district) mean those 
+6 geographic areas as defined by the Bureau of the Census of 
+7 the United States Department of Commerce for the taking of 
+8 the 20 l 0 census of population and described on census maps 
 
-Ch. 4] HIGHER EDUCATION 
-TITLE II--APPROPRIA TIONS. 
-Section 1. Appropriations from General Revenue. 
-EXECUTIVE 
-16-Secretary of State 
-(WV Code Chapters 3, 5 and 59) 
-Fund 0155 FY 2012 Org 1600 
-Activity 
-1 5a Technology Improvements 
-1929 
-State 
-Road 
-Fund 
-2 - Surplus .. . . . . . . . . . . . . . . . . . . 725 $ 310,000 
-3 The purpose of this supplemental appropriation bill is to 
-4 supplement, amend and add an item of appropriation in the 
-5 aforesaid account for the designated spending unit for 
-6 expenditure during the fiscal year 2012 . 
-• 
-CHAPTER4 
-(S. B. 1003 - By Senators Kessler 
-(Acting President) and Hall) 
-[By Request of the Executive] 
-[Passed August 5, 2011; in effect from passage.] 
-[ Approved by the Governor on August 23, 2011.] 
-AN ACT to amend and reenact § 18B-19-10 of the Code of West 
-Virginia, 1931, as amended, relating to proceeds from the sale, 
-lease, conveyance or other disposal of real prope11y that is used 
-jointly by state institutions of higher education or for statewide 
+Ch. 3] REDISTRICTING 2051 
+9 prepared by the Bureau of the Census. The maps are, at the 
+10 time of the reenactment of this section in the year 2011, 
+11 maintained by the Bureau of the Census and filed in 
+12 Redistricting Office of the Joint Committee on Government 
+13 and Finance. 
+14 (b) The House of Delegates is composed of one hundred 
+15 members elected from the delegate districts as described in 
+16 subsection ( c) of this section. Each delegate district is entitled 
+1 7 to representation as described in this subsection: 
+18 (1) District one is entitled to two delegates; 
+19 (2) District two is entitled to one delegate; 
+20 (3) District three is entitled to two delegates; 
+21 ( 4) District four is entitled to two delegates; 
+22 (5) District five is entitled to one delegate; 
+23 (6) District six is entitled to one delegate; 
+24 (7) District seven is entitled to one delegate; 
+25 (8) District eight is entitled to one delegate; 
+26 (9) District nine is entitled to one delegate; 
+2 7 ( 10) District ten is entitled to three delegates; 
+28 ( 11) District eleven is entitled to one delegate; 
+29 (12) District twelve is entitled to one delegate; 
+30 (13) District thirteen is entitled to two delegates; 
 
-1930 HIGHER EDUCATION [Ch. 4 
-programs under the jurisdiction of the Higher Education Policy 
-Commission or the Council for Community and Technical 
-College Education. 
-Be it enacted by the Legislature of West Virginia: 
-That § 18B-l 9-10 of the Code of West Virginia, 1931, as 
-amended, be amended and reenacted to read as follows: 
-ARTICLE 19. CAPITAL PROJECTS AND FACILITIES NEEDS. 
-§18B-19-10. Authorization to sell property; use of proceeds. 
-I (a) Notwithstanding any other provision oflaw or this code 
-2 to the contrary, the commission, council and governing boards 
-3 each may sell, lease, convey or otherwise dispose of all or part 
-4 of any real property that it owns, either by contract or at public 
-5 auction, and retain the proceeds of the transaction. 
-6 The commission, council and governing boards may not 
-7 sell, lease, convey or otherwise dispose of any real property 
-8 without first performing the following steps: 
-9 ( 1) Providing for property appraisal by two independent 
-10 licensed appraisers. The property may not be sold for less 
-11 than the average of the two appraisals; 
-12 (2) Providing notice to the public in the county in which the 
-13 real property is located by a Class II legal advertisement 
-14 pursuant to section two, article three, chapter fifty-nine of this 
-15 code; 
-16 (3) Holding a public hearing on the issue in the county in 
-17 which the real property is located; and 
-18 (4) In the case of the commission, notifying the Joint 
-19 Committee on Government and Finance. 
-20 (b) The commission, council or a governing board shall 
-21 deposit the net proceeds from the sale, lease, conveyance or 
+2052 REDISTRICTING [Ch. 3 
+31 ( 14) District fourteen is entitled to one delegate; 
+32 (15) District fifteen is entitled to one delegate; 
+33 (16) District sixteen is entitled to three delegates; 
+34 ( 17) District seventeen is entitled to two delegates; 
+35 (18) District eighteen is entitled to one delegate; 
+36 (19) District nineteen is entitled to two delegates; 
+37 (20) District twenty is entitled to one delegate; 
+38 (21) District twenty-one is entitled to one delegate; 
+39 (22) District twenty-two is entitled to two delegates; 
+40 (23) District twenty-three is entitled to one delegate; 
+41 (24) District twenty-four is entitled to two delegates; 
+42 (25) District twenty-five is entitled to one delegate; 
+43 (26) District twenty-six is entitled to one delegate; 
+44 (27) District twenty-seven is entitled to three delegates; 
+45 (28) District twenty-eight is entitled to two delegates; not 
+46 more than one delegate may be nominated, elected or 
+47 appointed who is a resident of any single county within the 
+48 district; 
+49 (29) District twenty-nine is entitled to one delegate; 
+50 (30) District thirty is entitled to one delegate; 
 
-Ch. 5] REDISTRICTING 1931 
-22 other disposal of real property into a special revenue account in 
-23 the State Treasury to be appropriated by the Legislature in the 
-24 annual budget bill for the purchase of additional real property, 
-25 equipment or technology, or for capital improvements or 
-26 maintenance at the institution that sold the surplus real property . 
-•
+Ch. 3] REDISTRICTING 2053 
+51 (31) District thirty-one is entitled to one delegate; 
+52 (32) District thirty-two is entitled to three delegates; 
+53 (33) District thirty-three is entitled to one delegate; 
+54 (34) District thirty-four is entitled to one delegate; 
+55 (35) District thirty-five is entitled to four delegates; 
+56 (36) District thirty-six is entitled to three delegates; 
+57 (37) District thirty-seven is entitled to one delegate; 
+58 (38) District thirty-eight is entitled to one delegate; 
+59 (39) District thirty-nine is entitled to one delegate; 
+60 ( 40) District forty is entitled to one delegate; 
+61 (41) District forty-one is entitled to one delegate; 
+62 (42) District forty-two is entitled to two delegates; 
+63 ( 43) District forty-three is entitled to two delegates; 
+64 ( 44) District forty-four is entitled to one delegate; 
+65 ( 45) District forty-five is entitled to one delegate; 
+66 ( 46) District forty-six is entitled to one delegate; 
+67 ( 4 7) District forty-seven is entitled to one delegate; 
+68 ( 48) District forty-eight is entitled to four delegates; 
+69 ( 49) District forty-nine is entitled to one delegate; 
+
+2054 REDISTRICTING [Ch. 3 
+70 (50) District fifty is entitled to three delegates; 
+71 (51) District fifty-one is entitled to five delegates; 
+72 (52) District fifty-two is entitled to one delegate; 
+73 (53) District fifty-three is entitled to one delegate; 
+7 4 ( 54) District fifty-four is entitled to one delegate; 
+75 (55) District fifty-five is entitled to one delegate; 
+76 (56) District fifty-six is entitled to one delegate; 
+77 (57) District fifty-seven is entitled to one delegate; 
+78 (58) District fifty-eight is entitled to one delegate; 
+79 (59) District fifty-nine is entitled to one delegate; 
+80 (60) District sixty is entitled to one delegate; 
+81 ( 61) District sixty-one is entitled to one delegate; 
+82 (62) District sixty-two is entitled to one delegate; 
+83 (63) District sixty-three is entitled to one delegate; 
+84 (64) District sixty-four is entitled to one delegate; 
+85 (65) District sixty-five is entitled to one delegate; 
+86 (66) District sixty-six is entitled to one delegate; and 
+87 (67) District sixty-seven is entitled to one delegate. 
+88 ( c) The delegate districts consist of the following areas: 
+
+Ch. 3] REDISTRICTING 2055 
+2010 CENSUS 
+POPULATION 
+89 District l 
+90 Brooke WV County 
+91 VTD: 24 1,568 
+92 VTD: 25 570 
+93 VTD: 26 1,020 
+94 VTD: 32B 412 
+95 VTD: 33 834 
+96 VTD: 34 1,091 
+97 VTD: 35A 663 
+98 VTD: 36 768 
+99 Brooke WV County Subtotal 6,926 
+100 Hancock WV County 30,676 
+101 District 1 Subtotal 37,602 
+102 District 2 
+103 Brooke WV County 
+104 VTD: 1 608 
+105 VTD: 11 456 
+106 VTD: 13 478 
+107 VTD: 14 1,398 
+108 VTD: 15 1,173 
+109 VTD: 16 618 
+110 VTD: 17 1,165 
+111 VTD: 20A 184 
+112 VTD: 20B 1,158 
+113 VTD: 21A 429 
+114 VTD: 21B 1,376 
+115 VTD: 23A 523 
+116 VTD: 23B 381 
+117 VTD: 23C 701 
+118 VTD: 23D 1,150 
+
+2056 REDISTRICTfNG [Ch. 3 
+119 VTD: 28 456 
+120 VTD: 31 715 
+121 VTD: 32A 1,027 
+122 VTD: 35B 950 
+123 VTD:4 660 
+124 VTD: 5 583 
+125 VTD: 6 954 
+126 Brooke WV County Subtotal 17,143 
+127 Ohio WV County 
+128 VTD: 12 
+129 Block: 540690020002000 0 
+130 Block: 540690020002001 95 
+131 Block: 540690020002002 0 
+132 Block: 540690020002003 0 
+133 Block: 540690020002004 0 
+134 Block: 540690020002005 2 
+135 Block: 540690020002006 3 
+136 Block: 540690020002007 0 
+137 Block: 540690020002009 0 
+138 Block: 540690020002010 0 
+139 Block: 540690020002011 3 
+140 Block: 540690020002014 0 
+141 Block: 540690020002015 8 
+142 Block: 540690020002022 0 
+143 Block: 540690020002079 49 
+144 Block: 540690020002080 10 
+145 Block: 540690020002081 0 
+146 Block: 540690020002085 0 
+147 Block: 540690020004002 8 
+148 Block: 540690020004009 7 
+149 Block: 540690021002017 0 
+
+Ch. 3] REDISTRICTING 2057 
+150 Block: 540690021002018 44 
+151 Block: 540690021002020 0 
+152 Block: 540690021002021 0 
+153 Block: 540690021002022 0 
+154 VTD 12 Subtotal 229 
+155 VTD: 158 
+156 Block: 540690020004000 6 
+157 Block: 540690020004001 12 
+158 Block: 540690021001019 6 
+159 Block: 540690021002007 0 
+160 Block: 540690021002008 1 
+161 Block: 540690021002009 5 
+162 Block: 540690021002010 9 
+163 Block: 540690021002011 2 
+164 Block: 540690021002012 26 
+165 Block: 540690021002013 31 
+166 Block: 540690021002014 2 
+167 Block: 540690021002015 9 
+168 Block: 540690021002016 0 
+169 Block: 540690021002019 1 
+170 Block: 540690021002023 5 
+171 Block: 540690021002024 0 
+172 Block: 540690021002025 0 
+173 Block: 540690021002026 113 
+174 Block: 540690021002027 0 
+175 Block: 540690021002028 0 
+176 Block: 540690021002029 0 
+177 Block: 540690021002030 273 
+178 Block: 540690021002031 7 
+179 Block: 540690021002032 90 
+180 Block: 540690021002033 44 
+
+2058 REDISTRICTING [Ch. 3 
+181 Block: 540690021002034 15 
+182 Block: 540690021002035 145 
+183 Block: 540690021002036 192 
+184 Block: 540690021002037 0 
+185 Block: 540690021002038 4 
+186 Block: 540690021002039 0 
+187 Block: 540690021002040 8 
+188 Block: 540690021002041 0 
+189 Block: 540690021002042 0 
+190 Block: 540690021002043 0 
+191 Block: 540690021002044 23 
+192 Block: 540690021002045 488 
+193 Block: 540690021002046 0 
+194 Block: 540690021002047 4 
+195 Block: 540690021002048 14 
+196 Block: 540690021002049 0 
+197 Block: 540690021002050 49 
+198 Block: 540690021002051 0 
+199 Block: 540690021002052 5 
+200 Block: 540690021002053 24 
+201 Block: 540690021002054 11 
+202 Block: 540690021002055 3 
+203 Block: 540690021002056 0 
+204 Block: 540690021002057 200 
+205 Block: 540690021002058 0 
+206 Block: 540690021002059 3 
+207 Block: 540690021002060 43 
+208 Block: 540690021002061 15 
+209 Block: 540690021002062 27 
+210 Block: 540690021002063 0 
+211 Block: 540690021002064 0 
+
+Ch. 3] REDISTRICTING 2059 
+212 Block: 540690021002071 0 
+213 Block: 540690021002072 2 
+214 Block: 540690021002073 0 
+215 Block: 540690021002074 0 
+216 Block: 540690021002089 0 
+217 VTD 158 Subtotal 1,917 
+218 Ohio WV County Subtotal 2,146 
+219 District 2 Subtotal 19,289 
+220 District 3 
+221 Ohio WV County 
+222 VTD: 1 1,045 
+223 VTD: 10 629 
+224 VTD: 100 
+225 Block: 540690006001051 0 
+226 Block: 540690026001008 11 
+227 Block: 540690026001017 0 
+228 Block: 540690026001018 0 
+229 Block: 540690026001019 2 
+230 Block: 540690026001046 6 
+231 Block: 540690026001047 16 
+232 Block: 540690026001048 10 
+233 Block: 540690026001050 14 
+234 Block: 540690026001051 14 
+235 Block: 540690026001052 24 
+236 Block: 540690026001053 15 
+237 Block: 540690026001054 0 
+238 Block: 540690026001055 2 
+239 Block: 540690026001056 13 
+240 Block: 540690026001057 5 
+241 Block: 540690026001061 5 
+242 Block: 540690026002021 0 
+
+2060 REDISTRICTING [Ch. 3 
+243 Block: 540690026002022 0 
+244 Block: 540690026002023 0 
+245 Block: 540690026002024 0 
+246 Block: 540690026002046 0 
+247 Block: 540690026002047 5 
+248 Block: 540690026002052 0 
+249 Block: 540690026002053 24 
+250 Block: 540690026002054 4 
+251 Block: 540690026002055 6 
+252 Block: 540690026002056 10 
+253 Block: 540690026002057 6 
+254 Block: 540690026002058 13 
+255 Block: 540690026002059 0 
+256 Block: 540690026002060 0 
+257 Block: 540690026002068 0 
+258 Block: 540690026004064 0 
+259 Block: 540690026004065 0 
+260 VTD 100 Subtotal 205 
+261 VTD: 104 1,696 
+262 VTD: 107 1,087 
+263 VTD: 108 1,387 
+264 VTD: 11 1,243 
+265 VTD: 113 600 
+266 VTD: 115 665 
+267 VTD: 116 705 
+268 VTD: 119 624 
+269 VTD: 12 
+270 Block: 540690020004003 207 
+271 Block: 540690020004004 19 
+272 Block: 540690020004005 1 
+273 Block: 540690020004006 0 
+
+Ch. 3] REDISTRICTING 2061 
+274 Block: 540690020004007 8 
+275 Block: 540690020004008 159 
+276 Block: 540690020004010 0 
+277 Block: 540690020004011 0 
+278 Block: 540690020004012 2 
+279 Block: 540690020004013 2 
+280 Block: 540690020004014 1 
+281 Block: 540690020004015 0 
+282 Block: 540690020004017 2 
+283 Block: 540690020004022 25 
+284 VTD 12 Subtotal 426 
+285 VTD: 120 891 
+286 VTD: 122 411 
+287 VTD: 124 772 
+288 VTD: 125 1,384 
+289 VTD: 127 1,625 
+290 VTD: 128 513 
+291 VTD: 129 1,025 
+292 VTD: 13 1,035 
+293 VTD: 130 942 
+294 VTD: 131 837 
+295 VTD: 135 1,469 
+296 VTD:137 
+297 Block: 540690018002005 0 
+298 Block:540690018002021 0 
+299 Block: 540690018002022 80 
+300 Block: 540690018002023 1 
+301 Block: 540690018003004 8 
+302 Block: 540690018003010 48 
+303 Block: 540690018003014 6 
+304 Block: 540690018005022 67 
+
+2062 REDISTRICTING [Ch. 3 
+305 Block: 540690018005039 20 
+306 Block: 540690018006012 0 
+307 Block: 540690018006013 4 
+308 Block: 540690018006014 43 
+309 Block: 540690018006015 9 
+310 Block: 540690018006016 56 
+311 Block: 540690018006017 0 
+312 Block: 540690018006018 4 
+313 Block: 540690018006019 0 
+314 Block: 540690018006025 28 
+315 Block: 540690018006026 28 
+316 Block: 540690018006027 0 
+317 VTD 137 Subtotal 402 
+318 VTD: 14 306 
+319 VTD: 141 617 
+320 VTD: 143 696 
+321 VTD: 146 
+322 Block: 540690018001063 0 
+323 Block: 540690018001064 0 
+324 Block: 540690018001068 0 
+325 Block: 540690018001069 0 
+326 Block: 540690018001070 48 
+327 Block: 540690018001071 0 
+328 Block: 540690018001072 2 
+329 Block: 540690018001079 0 
+330 Block: 540690018001080 13 
+331 Block: 540690018001081 0 
+332 Block: 540690018001082 1 
+333 Block: 540690018002000 0 
+334 Block: 540690022001018 108 
+335 Block: 540690022001019 10 
+
+Ch. 3] REDISTRICTING 2063 
+336 Block: 540690022001020 0 
+337 Block: 540690022001021 66 
+338 Block: 540690022001031 40 
+339 Block: 540690022001032 69 
+340 Block: 540690022001033 2 
+341 Block: 540690022001034 0 
+342 Block: 540690022001035 19 
+343 Block: 540690022001036 46 
+344 Block: 540690022001037 15 
+345 Block: 540690022001038 0 
+346 Block: 540690022001039 0 
+347 Block: 540690022001040 0 
+348 Block: 540690022001041 0 
+349 Block: 540690022001042 41 
+350 Block: 540690022001043 6 
+351 Block: 540690022001044 0 
+352 Block: 540690022001045 36 
+353 Block: 540690022001046 14 
+354 Block: 540690022001047 36 
+355 Block: 540690022001048 2 
+356 Block: 540690022001049 75 
+357 Block: 540690022001050 16 
+358 Block: 540690022001051 2 
+359 Block: 540690022001052 0 
+360 Block: 540690022001053 33 
+361 Block: 540690022001054 9 
+362 Block: 540690022001055 0 
+363 Block: 540690022001056 12 
+364 Block: 540690022001057 26 
+365 Block: 540690022001060 0 
+366 Block: 540690022001061 0 
+
+2064 REDISTRICTING [Ch. 3 
+367 Block: 540690022001062 67 
+368 Block:540690022001063 4 
+369 Block:540690022001064 0 
+370 Block:540690022001065 0 
+371 Block: 540690022001067 17 
+372 Block: 540690022001068 10 
+373 Block: 540690022002075 0 
+374 Block: 540690022002076 0 
+375 Block: 540690022002077 0 
+376 VTD 146 Subtotal 845 
+377 VTD: 148 904 
+378 VTD: 158 
+379 Block: 540690021001015 91 
+380 Block: 540690021001016 13 
+381 Block: 540690021001017 14 
+382 Block: 540690021001028 0 
+383 Block: 540690021001044 4 
+384 Block: 540690021001045 14 
+385 Block: 540690021002078 110 
+386 Block: 540690021002079 0 
+387 VTD 158 Subtotal 246 
+388 VTD: 16 1,087 
+389 VTD: 161 2,194 
+390 VTD: 20 981 
+391 VTD: 23 370 
+392 VTD: 24 570 
+393 VTD: 28 210 
+394 VTD: 29 1,047 
+395 VTD: 31 527 
+396 VTD: 36 585 
+397 VTD:4 1,106 
+
+Ch. 3] REDISTRICTING 2065 
+398 VTD: 49 587 
+399 VTD: 5 1,268 
+400 VTD: 60 1,113 
+401 VTD: 64 559 
+402 VTD: 69 844 
+403 VTD: 77 602 
+404 Ohio WV County Subtotal 38,882 
+405 District 3 Subtotal 38,882 
+406 District 4 
+407 Marshall WV County 33,107 
+408 Ohio WV County 
+409 VTD: 100 
+410 Block: 540690026001016 0 
+411 Block: 540690026001058 0 
+412 Block: 540690026001059 0 
+413 Block: 540690026001060 0 
+414 Block: 540690026002061 0 
+415 Block: 540690026003000 5 
+416 Block: 540690026003001 7 
+417 Block: 540690026003002 11 
+418 Block: 540690026003003 22 
+419 Block: 540690026003004 14 
+420 Block: 540690026003005 2 
+421 Block: 540690026003006 23 
+422 Block: 540690026003007 8 
+423 Block: 540690026003008 0 
+424 Block: 540690026003009 0 
+425 Block: 540690026003013 9 
+426 Block: 540690026003014 20 
+427 Block: 540690026003015 0 
+428 Block: 540690026003016 21 
+
+2066 REDISTRICTING [Ch. 3 
+429 Block: 540690026003017 11 
+430 Block: 540690026003018 1 
+431 Block: 540690026003019 37 
+432 Block: 540690026003020 5 
+433 Block: 540690026003021 10 
+434 Block: 540690026003022 10 
+435 Block: 540690026003023 2 
+436 Block: 540690026003024 17 
+437 Block: 540690026003025 5 
+438 Block: 540690026003026 22 
+439 Block: 540690026003027 20 
+440 Block: 540690026003046 0 
+441 VTD 100 Subtotal 282 
+442 VTD: 102 210 
+443 VTD: 103 650 
+444 VTD: 137 
+445 Block: 540690018003000 91 
+446 Block: 540690018003001 290 
+447 Block: 540690018003002 45 
+448 Block: 540690018003003 17 
+449 Block: 540690018003012 46 
+450 Block: 540690018006000 99 
+451 Block: 540690018006001 5 
+452 Block: 540690018006009 22 
+453 Block:540690018006010 11 
+454 Block: 540690018006011 0 
+455 Block: 540690018006020 0 
+456 Block: 540690018006021 22 
+457 Block: 540690018006022 21 
+458 Block: 540690018006023 27 
+459 Block: 540690018006024 39 
+
+Ch. 3] REDISTRICTING 2067 
+460 VTD 13 7 Subtotal 735 
+461 VTD: 146 
+462 Block: 540690018002001 0 
+463 Block: 540690018002003 0 
+464 Block: 540690018002024 38 
+465 Block: 540690018002025 0 
+466 Block: 540690018002026 5 
+467 Block: 540690022002000 0 
+468 Block: 540690022002001 21 
+469 Block: 540690022002002 30 
+470 Block: 540690022002003 0 
+471 Block: 540690022002004 6 
+472 Block: 540690022002005 0 
+473 Block: 540690022002006 46 
+474 Block: 540690022002007 0 
+475 Block: 540690022002008 15 
+476 Block: 540690022002009 0 
+477 Block: 540690022002010 0 
+478 Block: 540690022002011 7 
+479 Block: 540690022002012 59 
+480 Block: 540690022002013 0 
+481 Block: 540690022002014 0 
+482 Block: 540690022002015 0 
+483 Block: 540690022002016 1 
+484 Block: 540690022002017 0 
+485 Block: 540690022002018 7 
+486 Block: 540690022002019 0 
+487 Block: 540690022002020 0 
+488 Block: 540690022002021 0 
+489 Block: 540690022002022 12 
+490 Block: 540690022002023 0 
+
+2068 REDISTRICTING [Ch. 3 
+491 Block: 540690022002024 0 
+492 Block: 540690022002025 0 
+493 Block: 540690022002026 239 
+494 Block: 540690022002027 0 
+495 Block: 540690022002028 0 
+496 Block: 540690022002029 18 
+497 Block: 540690022002030 3 
+498 Block: 540690022002031 0 
+499 Block: 540690022002032 0 
+500 Block: 540690022002033 0 
+501 Block: 540690022002034 0 
+502 Block: 540690022002035 4 
+503 Block: 540690022002036 0 
+504 Block: 540690022002037 45 
+505 Block: 540690022002038 0 
+506 Block: 540690022002039 169 
+507 Block: 540690022002040 6 
+508 Block: 540690022002041 3 
+509 Block: 540690022002042 0 
+510 Block: 540690022002043 0 
+511 Block: 540690022002044 59 
+512 Block: 540690022002045 1 
+513 Block:540690022002046 0 
+514 Block: 540690022002047 20 
+515 Block: 540690022002048 0 
+516 Block: 540690022002049 0 
+517 Block: 540690022002050 8 
+518 Block: 540690022002051 0 
+519 Block: 540690022002052 83 
+520 Block: 540690022002053 11 
+521 Block: 540690022002054 0 
+
+Ch. 3] REDISTRICTING 2069 
+522 Block: 540690022002055 7 
+523 Block: 540690022002056 4 
+524 Block: 540690022002057 0 
+525 Block: 540690022002058 3 
+526 Block: 540690022002059 2 
+527 Block: 540690022002060 43 
+528 Block: 540690022002061 0 
+529 Block: 540690022002062 8 
+530 Block: 540690022002063 0 
+531 Block: 540690022002064 6 
+532 Block: 540690022002065 86 
+533 Block: 540690022002066 44 
+534 Block: 540690022002067 18 
+535 Block: 540690022002068 0 
+536 Block: 540690022002069 12 
+537 Block: 540690022002070 0 
+538 Block: 540690022002071 58 
+539 Block: 540690022002072 0 
+540 Block: 540690022002073 0 
+541 Block: 540690022002074 23 
+542 Block: 540690022002078 0 
+543 Block: 540690022002079 0 
+544 Block: 540690022002080 0 
+545 Block: 540690022002081 51 
+546 Block: 540690022002082 2 
+547 Block: 540690022002083 8 
+548 Block: 540690022002084 38 
+549 Block: 540690022002085 16 
+550 Block: 540690022002086 21 
+551 Block: 540690022002087 8 
+552 Block: 540690022002088 10 
+
+2070 REDISTRICTING [Ch. 3 
+553 Block: 540690022002089 20 
+554 Block: 540690022002090 0 
+555 Block: 540690022002091 89 
+556 Block: 540690022002092 0 
+557 Block: 540690022002093 1 
+558 Block: 540690022002094 2 
+559 Block: 540690022002095 22 
+560 Block: 540690022002096 0 
+561 Block: 540690022002097 4 
+562 Block: 540690022002098 0 
+563 Block: 540690022002099 16 
+564 VTD 146 Subtotal 1,538 
+565 Ohio WV County Subtotal 3,415 
+566 District 4 Subtotal 36,522 
+567 District 5 
+568 Monongalia WV County 
+569 VTD: 40 466 
+570 VTD: 42 567 
+571 Monongalia WV County 1,033 
+572 Wetzel WV County 16,583 
+573 District 5 Subtotal 17,616 
+574 District 6 
+575 Doddridge WV County 8,202 
+576 Pleasants WV County 
+577 VTD: 7 Arvilla 318 
+578 Pleasants WV County 318 
+579 Tyler WV County 9,208 
+580 District 6 Subtotal 17,728 
+581 District 7 
+582 Pleasants WV County 
+583 VTD: 1 Eureka 827 
+
+Ch. 3] REDISTRICTING 2071 
+584 VTD: 10 High School 548 
+585 VTD: 11 Pioneer 525 
+586 VTD: 2 Belmont 903 
+587 VTD: 3 Schultz 328 
+588 VTD: 4 Hebron 435 
+589 VTD: 5 N inemile 655 
+590 VTD:6PRT 1,589 
+591 VTD: 8 Calcutta 374 
+592 VTD: 9 Grade School 1,103 
+593 Pleasants WV County 7,287 
+594 Ritchie WV County 10,449 
+595 District 7 Subtotal 17,736 
+596 District 8 
+597 Wood WV County 
+598 VTD: 34A 
+599 Block: 541070001001029 2 
+600 Block: 541070105022030 0 
+601 Block: 541070105022032 0 
+602 Block: 541070105022035 0 
+603 Block: 541070105022073 0 
+604 Block: 541070105022074 0 
+605 Block: 541070105022075 0 
+606 Block: 541070105022076 0 
+607 Block: 541070105022077 0 
+608 Block: 541070105022078 0 
+609 Block: 541070105023035 0 
+610 Block: 541070105023036 0 
+611 Block: 541070105023043 0 
+612 Block: 541070105023046 2 
+613 VTD 34A Subtotal 4 
+614 VTD: 36B 
+
+2072 REDISTRICTING [Ch. 3 
+615 Block: 541070001002009 0 
+616 Block: 541070001002013 0 
+617 VTD 36B Subtotal 0 
+618 VTD: 38 
+619 Block: 541070106021070 0 
+620 VTD 38 Subtotal 0 
+621 VTD: 40 936 
+622 VTD: 40A 
+623 Block: 541070001001000 4 
+624 Block: 541070001001001 30 
+625 Block: 541070001001002 3 
+626 Block: 541070001001003 0 
+627 Block: 541070001001005 0 
+628 Block: 541070001001006 0 
+629 Block: 541070001001007 4 
+630 Block: 541070001001008 22 
+631 Block: 541070001001027 97 
+632 Block: 541070001001028 0 
+633 Block: 541070001001030 11 
+634 Block: 541070001001031 112 
+635 Block: 541070001001032 0 
+636 Block: 541070001001033 0 
+637 Block: 541070001001035 0 
+638 Block: 541070001001036 26 
+639 Block: 541070001001038 40 
+640 Block: 541070001001039 14 
+641 Block: 541070001001040 5 
+642 Block: 541070001001041 5 
+643 Block: 541070001001047 11 
+644 Block: 541070001001048 13 
+645 Block: 541070001001081 0 
+
+Ch. 3] REDISTRICTING 2073 
+646 Block: 541070101021020 0 
+647 Block: 541070101022016 315 
+648 Block: 541070101022020 3 
+649 Block: 541070101022021 3 
+650 Block: 541070101022022 0 
+651 Block: 541070101022023 4 
+652 Block: 541070101022024 17 
+653 Block: 541070101022025 0 
+654 Block: 541070101022026 0 
+655 Block: 541070101022027 0 
+656 Block: 541070101022034 8 
+657 Block: 541070101022035 0 
+658 Block:541070101022036 44 
+659 Block: 541070101022037 48 
+660 Block: 541070101022038 228 
+661 Block: 541070101022041 13 
+662 Block: 541070101022044 0 
+663 Block: 541070101022045 30 
+664 Block: 541070105021009 0 
+665 Block: 541070105021012 0 
+666 Block: 541070105021045 3 
+667 Block: 541070105022021 29 
+668 Block: 541070105022023 32 
+669 Block: 541070105022025 27 
+670 Block: 541070105022033 0 
+671 Block: 541070105022034 15 
+672 Block: 541070105022036 79 
+673 Block: 541070105022068 21 
+674 Block: 541070105022069 51 
+675 Block: 541070105022070 4 
+676 Block: 541070105022071 78 
+
+2074 REDISTRICTING [Ch. 3 
+677 Block: 541070105022079 0 
+678 Block: 541070105022083 0 
+679 Block: 541070105022084 3 
+680 Block: 541070105023004 2 
+681 Block: 541070105023007 10 
+682 Block: 541070105023027 47 
+683 Block: 541070105023028 0 
+684 Block: 541070105023044 81 
+685 Block: 541070105023045 53 
+686 Block: 541070105023047 10 
+687 VTD 40A Subtotal 1,655 
+688 VTD: 46B 
+689 Block: 541070101011065 6 
+690 VTD 46B Subtotal 6 
+691 VTD: 47 
+692 Block: 541070101011022 0 
+693 Block: 541070101011040 6 
+694 Block: 541070101011041 0 
+695 Block: 541070101011042 0 
+696 Block: 541070101011043 0 
+697 Block: 541070101011044 131 
+698 Block: 541070101011045 0 
+699 Block: 541070101011046 2 
+700 Block: 541070101011047 0 
+701 Block: 541070101011048 0 
+702 Block: 541070101011049 4 
+703 Block: 541070101011050 0 
+704 Block: 541070101011051 8 
+705 Block: 541070101011052 0 
+706 Block: 541070101011053 0 
+707 Block: 541070101011054 0 
+
+Ch. 3] REDISTRICTING 2075 
+708 Block: 541070101011055 18 
+709 Block: 541070101011058 129 
+710 Block: 541070101011059 2 
+711 Block: 541070101011060 4 
+712 Block: 541070101011061 3 
+713 Block: 541070101011062 0 
+714 Block: 541070101011063 1 
+715 Block: 541070101011064 6 
+716 Block: 541070101011066 3 
+717 Block: 541070101011075 3 
+718 Block: 541070101011076 0 
+719 Block: 541070101011077 0 
+720 Block: 541070101011078 4 
+721 Block: 541070101011079 6 
+722 Block: 541070101011080 0 
+723 Block: 541070103001000 37 
+724 Block: 541070103001002 5 
+725 Block: 541070103001003 0 
+726 Block: 541070103001004 0 
+727 Block: 541070103001005 0 
+728 Block: 541070103001009 28 
+729 Block: 541070103001010 0 
+730 Block: 541070103001011 0 
+731 Block: 541070103001012 0 
+732 Block: 541070103001031 0 
+733 Block: 541070103001051 53 
+734 Block: 541070103001057 65 
+735 Block: 541070103001058 8 
+736 Block: 541070103001059 3 
+737 Block: 541070103001060 0 
+738 Block: 541070103001061 0 
+
+2076 REDISTRICTING [Ch. 3 
+739 Block: 541070103001062 0 
+740 Block: 541070103001063 2 
+741 Block: 541070103001064 2 
+742 Block: 541070103001070 23 
+743 Block: 541070103002000 25 
+744 Block: 541070103002001 18 
+745 Block: 541070103002012 12 
+746 Block: 541070103002013 6 
+747 Block: 541070103002036 0 
+748 Block: 541070103002037 9 
+749 Block: 541070103002038 3 
+750 Block: 541070103002039 7 
+751 Block: 541070103002049 17 
+752 Block: 541070103002050 30 
+753 Block: 541070104001000 0 
+754 Block: 541070104001001 0 
+755 Block: 541070104001003 0 
+756 Block: 541070104001004 1 
+757 Block: 541070104001005 0 
+758 Block: 541070104001006 6 
+759 Block: 541070104001007 0 
+760 Block: 541070104001008 0 
+761 Block: 541070104001009 0 
+762 Block: 541070104001010 0 
+763 Block: 541070104001011 0 
+764 Block: 541070104001012 0 
+765 Block: 541070104001024 0 
+766 Block: 541070104001025 0 
+767 Block: 541070104001026 36 
+768 Block: 541070104001044 16 
+769 Block: 541070104001053 0 
+
+Ch. 3] REDISTRICTING 2077 
+770 Block: 541070104001055 2 
+771 Block: 541070104001056 0 
+772 Block: 541070104001057 0 
+773 Block: 541070104001058 0 
+774 Block: 541070104001059 1 
+775 Block: 541070105021000 0 
+776 Block: 541070105021001 2 
+777 Block: 541070105021008 0 
+778 VTD 4 7 Subtotal 747 
+779 VTD: 48 1,416 
+780 VTD: 49 1,601 
+781 VTD: 49A 932 
+782 VTD: 50 642 
+783 VTD: 51 1,910 
+784 VTD: 52 998 
+785 VTD: 53 1,014 
+786 VTD: 53A 919 
+787 VTD: 54 896 
+788 VTD: 54A 1,026 
+789 VTD: 56 658 
+790 VTD: 56A 1,121 
+791 VTD: 60 666 
+792 VTD: 61 1,281 
+793 Wood WV County Subtotal 18,428 
+794 District 8 Subtotal 18,428 
+795 District 9 
+796 Wirt WV County 5,717 
+797 Wood WV County 
+798 VTD: 38 
+799 Block: 541070008011000 0 
+800 Block: 541070008021000 0 
+
+2078 REDISTRICTING [Ch. 3 
+801 Block: 541070106021034 0 
+802 Block: 541070106021042 0 
+803 Block: 541070106021055 0 
+804 Block: 541070106021056 37 
+805 Block: 541070106021057 7 
+806 Block: 541070106021058 0 
+807 Block: 541070106021059 10 
+808 Block: 541070106021060 4 
+809 Block: 541070106021061 0 
+810 Block: 541070106021062 0 
+811 Block: 541070106021063 0 
+812 Block: 541070106021064 0 
+813 Block: 541070106021065 0 
+814 Block: 541070106021066 0 
+815 Block: 541070106021067 0 
+816 Block: 541070106021068 0 
+817 Block: 541070106021071 0 
+818 Block: 541070106021072 0 
+819 Block: 541070106021073 0 
+820 Block: 541070106021074 22 
+821 Block: 541070106021075 47 
+822 Block: 541070106021076 6 
+823 Block: 541070106021077 0 
+824 Block: 541070106021078 0 
+825 Block: 541070106021079 0 
+826 Block: 541070106021080 0 
+827 Block: 541070106021081 0 
+828 Block: 541070107011000 40 
+829 Block: 541070107011001 1 
+830 Block: 541070107011002 0 
+831 Block: 541070107011010 53 
+
+Ch. 3] REDISTRICTING 2079 
+832 Block: 541070107011011 22 
+833 Block: 541070107011012 2 
+834 Block: 541070107011013 0 
+835 Block: 541070107011014 0 
+836 Block: 541070107011015 0 
+837 Block: 541070107011016 0 
+838 Block: 541070107011017 0 
+839 Block: 541070107011018 0 
+840 Block: 541070107011019 0 
+841 Block: 541070107011020 4 
+842 Block: 541070107011021 0 
+843 Block: 541070107011022 0 
+844 Block: 541070107011023 0 
+845 Block: 541070107011024 0 
+846 Block: 541070107011025 0 
+847 Block: 541070107011026 0 
+848 Block: 541070107011027 0 
+849 Block: 541070107011028 0 
+850 Block: 541070107011029 0 
+851 Block: 541070107011030 0 
+852 Block: 541070107011031 44 
+853 Block: 541070107011032 0 
+854 Block: 541070107011033 0 
+855 Block: 541070107011034 0 
+856 Block: 541070107011035 0 
+857 Block: 541070107011036 12 
+858 Block: 541070107011037 0 
+859 Block: 541070107011038 0 
+860 Block: 541070107011039 0 
+861 Block: 541070107011040 0 
+862 Block: 541070107011042 0 
+
+2080 REDISTRICTING [Ch. 3 
+863 Block: 541070107011043 0 
+864 Block: 541070107011044 0 
+865 Block: 541070107011045 0 
+866 Block: 541070107011046 0 
+867 Block: 541070107011047 0 
+868 Block: 541070107011048 0 
+869 Block: 541070107011049 11 
+870 Block: 541070107011050 0 
+871 Block: 541070107011051 0 
+872 Block: 541070107011055 3 
+873 Block: 541070107011056 0 
+874 Block: 541070107011057 0 
+875 Block: 541070107011064 0 
+876 Block: 541070107011065 0 
+877 Block: 541070107012004 0 
+878 Block: 541070107012005 0 
+879 Block: 541070107012006 0 
+880 Block: 541070107012007 0 
+881 Block: 541070107012008 0 
+882 Block: 541070107012009 1 
+883 Block: 541070107012010 1 
+884 Block: 541070107012011 0 
+885 Block: 541070107012012 0 
+886 Block: 541070107012015 0 
+887 VTD 38 Subtotal 327 
+888 VTD: 57 959 
+889 VTD: 57A 
+890 Block: 541070107011052 0 
+891 Block: 541070107011062 0 
+892 Block: 541070107011063 0 
+893 Block: 541070107011066 18 
+
+Ch. 3] REDISTRICTING 2081 
+894 Block: 541070107011067 0 
+895 Block: 541070107011068 96 
+896 Block: 541070107011069 JO 
+897 Block: 541070107011070 0 
+898 Block: 541070107011071 4 
+899 Block: 541070107011072 0 
+900 Block: 541070107011073 0 
+901 Block: 541070107011074 8 
+902 Block: 541070107011075 34 
+903 Block: 541070107011076 16 
+904 Block: 541070107011077 5 
+905 Block: 541070107011078 9 
+906 Block: 541070107011079 81 
+907 Block: 541070107011080 0 
+908 Block: 541070107011081 0 
+909 Block: 541070107011082 11 
+910 Block: 541070107011083 0 
+911 Block: 541070107011084 0 
+912 Block: 541070107011085 97 
+913 Block: 541070107011086 24 
+914 Block: 541070107011087 3 
+915 Block: 541070107011088 0 
+916 Block: 541070107011089 0 
+917 Block: 541070107011090 0 
+918 Block: 541070107011091 206 
+919 Block: 541070107011092 0 
+920 Block: 541070107011094 0 
+921 Block: 541070107011095 0 
+922 Block: 541070107011098 0 
+923 Block: 541070107011099 1 
+924 Block: 541070107011100 6 
+
+2082 REDISTRICTING [Ch. 3 
+925 Block: 541070107011102 64 
+926 Block: 541070107011103 4 
+927 Block: 541070107011104 0 
+928 Block: 541070107011105 0 
+929 Block: 541070107011106 0 
+930 Block: 541070107011107 16 
+931 Block: 541070107011108 0 
+932 Block: 541070107011109 15 
+933 Block: 541070107011110 0 
+934 Block: 541070107011111 20 
+935 Block: 541070107011112 0 
+936 Block: 541070107011113 0 
+937 Block: 541070107011114 0 
+938 Block: 541070107011115 8 
+939 Block: 541070107011116 0 
+940 Block: 541070107012047 0 
+941 Block: 541070107012067 0 
+942 Block: 541070107012068 154 
+943 Block: 541070107012069 0 
+944 Block: 541070107012070 41 
+945 Block: 541070107012071 0 
+946 Block: 541070107012072 2 
+947 Block: 541070107012073 227 
+948 Block: 541070107012074 1 
+949 Block: 541070107012076 0 
+950 Block: 541070107012077 3 
+951 Block: 541070107012078 0 
+952 Block: 541070107012079 0 
+953 Block: 541070107012080 0 
+954 Block: 541070107012081 4 
+955 Block: 541070107012112 0 
+
+Ch. 3] REDISTRICTING 2083 
+956 Block: 541070107012118 38 
+957 Block: 541070107013000 64 
+958 Block: 541070107013001 0 
+959 Block: 541070107013002 7 
+960 Block: 541070107013003 9 
+961 Block: 541070107013004 451 
+962 Block: 541070107013005 0 
+963 Block: 541070107013006 0 
+964 Block: 541070107013007 0 
+965 Block: 541070107013008 12 
+966 Block: 541070107013009 27 
+967 Block: 541070107013010 76 
+968 Block: 541070107013011 13 
+969 Block: 541070107013012 0 
+970 Block: 541070107013013 44 
+971 Block: 541070107013014 0 
+972 Block: 541070107013015 91 
+973 Block: 541070107013016 46 
+974 Block: 541070107013017 107 
+975 Block: 541070107013018 37 
+976 Block: 541070107013019 43 
+977 Block: 541070107013020 0 
+978 Block: 541070107015010 73 
+979 Block: 541070107015017 14 
+980 Block: 541070107015023 8 
+981 Block: 541070107015043 11 
+982 Block: 541070107015044 138 
+983 Block: 541070107015045 0 
+984 Block: 541070107015046 0 
+985 Block: 541070107015047 0 
+986 Block: 541070107015048 9 
+
+2084 REDISTRICTING [Ch. 3 
+987 Block: 541070107021029 0 
+988 Block: 541070107021046 0 
+989 Block: 541070107025003 0 
+990 VTD 57 A Subtotal 2,506 
+991 VTD: 58 1,042 
+992 VTD: 79 
+993 Block: 541070107024075 0 
+994 VTD 79 Subtotal 0 
+995 VTD: 81 683 
+996 VTD: 82 1,159 
+997 VTD: 84 408 
+998 VTD: 85 
+999 Block: 541070107024071 20 
+1000 Block: 541070107024072 9 
+1001 Block: 541070107024073 7 
+1002 Block: 541070107024074 I 
+1003 Block: 541070107024098 7 
+1004 Block: 541070107024099 46 
+1005 Block: 541070107024100 5 
+1006 Block: 541070107024101 0 
+1007 Block: 541070107024104 2 
+1008 Block: 541070107024105 1 
+1009 Block: 541070107024106 0 
+1010 Block: 541070107024107 22 
+1011 Block: 541070107025130 0 
+1012 Block: 541070107025131 38 
+1013 Block: 541070107025132 0 
+1014 Block: 541070107025136 0 
+1015 Block: 541070107025137 3 
+1016 Block: 541070108001001 33 
+1017 Block: 541070108001002 3 
+
+Ch. 3] REDISTRICTING 2085 
+1018 Block: 541070108001008 38 
+1019 Block: 541070108001009 0 
+1020 Block: 541070108001010 0 
+1021 Block: 541070108001011 0 
+1022 Block: 541070108001012 0 
+1023 Block: 541070108001013 0 
+1024 Block: 541070108001014 0 
+1025 Block: 541070108001015 52 
+1026 Block: 541070108001016 23 
+1027 Block: 541070108001017 44 
+1028 Block: 541070108001018 2 
+1029 Block: 541070108001019 9 
+1030 Block: 541070108001020 1 
+1031 Block: 541070108001021 0 
+1032 Block: 541070108001022 30 
+1033 Block: 541070108001023 0 
+1034 Block: 541070108001024 0 
+1035 Block: 541070108001025 9 
+1036 Block: 541070108001026 8 
+1037 Block: 541070108001027 0 
+1038 Block: 541070108001028 0 
+1039 Block: 541070108001029 2 
+1040 Block: 541070108001030 34 
+1041 Block: 541070108001031 0 
+1042 Block: 541070108001032 0 
+1043 Block: 541070108001033 0 
+1044 Block: 541070108001034 0 
+1045 Block: 541070108001035 0 
+1046 Block: 541070108001036 11 
+1047 Block: 541070108001037 0 
+1048 Block: 541070108001038 0 
+
+2086 REDISTRICTING [Ch. 3 
+1049 Block: 541070108001039 16 
+1050 Block: 541070108001040 78 
+1051 Block: 541070108001041 0 
+1052 Block: 541070108001042 0 
+1053 Block: 541070108001043 0 
+1054 Block: 541070108001044 0 
+1055 Block: 541070108001045 0 
+1056 Block: 541070108001046 70 
+1057 Block: 541070108001047 0 
+1058 Block: 541070108001048 0 
+1059 Block: 541070108001049 0 
+1060 Block: 541070108001050 0 
+1061 Block: 541070108001051 0 
+1062 Block: 541070108001052 52 
+1063 Block: 541070108001054 30 
+1064 Block: 541070108001055 57 
+1065 Block: 541070108001056 0 
+1066 Block: 541070108001057 0 
+1067 Block: 541070108001058 0 
+1068 Block: 541070108001059 3 
+1069 Block: 541070108001089 14 
+1070 Block: 541070108001090 0 
+1071 Block: 541070108001091 3 
+1072 Block: 541070108001092 12 
+1073 Block: 541070108001093 0 
+1074 Block: 541070108001097 0 
+1075 Block: 541070108001098 0 
+1076 VTD 85 Subtotal 795 
+1077 VTD: 86 1,169 
+1078 VTD: 87 1,527 
+1079 VTD: 88 1,180 
+
+Ch. 3] REDISTRICTING 2087 
+1080 VTD: 89 816 
+1081 Wood WV County Subtotal 12,571 
+1082 District 9 Subtotal 18,288 
+1083 District 10 
+1084 Wood WV County 
+1085 VTD: l 567 
+1086 VTD: 10 1,102 
+1087 VTD: 13 959 
+1088 VTD: 16 476 
+1089 VTD: 17 833 
+1090 VTD: 19 1,476 
+1091 VTD: 23 787 
+1092 VTD: 24 946 
+1093 VTD: 27 914 
+1094 VTD: 29 1,000 
+1095 VTD: 31 901 
+1096 VTD: 32 1,971 
+1097 VTD: 33 802 
+1098 VTD: 34A 
+1099 Block: 541070001001049 0 
+1100 Block: 541070105022018 5 
+1101 Block: 541070105022019 0 
+1102 Block: 541070105022020 22 
+1103 Block: 541070105022022 0 
+1104 Block: 541070105022024 30 
+1105 Block: 541070105022027 3 
+1106 Block: 541070105022029 17 
+1107 Block: 541070105022031 38 
+1108 Block: 541070105022037 7 
+1109 Block: 541070105022038 20 
+1110 Block: 541070105022039 0 
+
+2088 REDISTRICTING [Ch. 3 
+1111 Block: 541070105022040 19 
+1112 Block: 541070105022041 0 
+1113 Block: 541070105022045 0 
+1114 Block: 541070105022058 0 
+1115 Block: 541070105022066 21 
+1116 Block: 541070105022087 1 
+1117 Block: 541070105023037 61 
+1118 Block: 541070105023038 6 
+1119 Block: 541070105023039 0 
+1120 Block: 541070105023040 9 
+1121 Block: 541070105023041 126 
+1122 Block: 541070110001000 43 
+1123 Block: 541070110001001 88 
+1124 Block: 541070110001002 190 
+1125 Block: 541070110001003 8 
+1126 Block: 541070110001004 0 
+1127 Block: 541070110001005 24 
+1128 Block: 541070110001006 51 
+1129 Block: 541070110001007 32 
+1130 Block: 541070110001011 7 
+1131 Block: 541070110001012 24 
+1132 Block: 541070110001013 30 
+1133 Block: 541070110001014 68 
+1134 Block: 541070110001020 23 
+1135 Block: 541070110001021 26 
+1136 Block: 541070110001022 6 
+1137 Block: 541070110001034 7 
+1138 Block: 541070110001122 18 
+1139 VTD 34A Subtotal 1,030 
+1140 VTD: 35 1,055 
+1141 VTD: 36 1,222 
+
+Ch. 3] REDISTRICTING 2089 
+1142 VTD: 36B 
+1143 Block: 541070001001004 0 
+1144 Block: 541070001001010 3 
+1145 Block: 541070001001059 0 
+1146 Block: 541070001001060 6 
+1147 Block: 541070001001061 30 
+1148 Block: 541070001001062 5 
+1149 Block: 541070001001063 0 
+1150 Block: 541070001001064 0 
+1151 Block: 541070001001065 71 
+1152 Block: 541070001001066 0 
+1153 Block: 541070001001067 0 
+1154 Block: 541070001001068 0 
+1155 Block: 541070001001069 0 
+1156 Block: 541070001001085 0 
+1157 Block: 541070001002007 0 
+1158 Block: 541070001002008 6 
+1159 Block: 541070001002011 20 
+1160 Block: 541070001002012 0 
+1161 Block: 541070001002029 54 
+1162 Block: 541070001002030 39 
+1163 Block: 541070001002031 32 
+1164 Block: 541070001002032 11 
+1165 Block: 541070001002033 0 
+1166 Block: 541070001002034 56 
+1167 Block: 541070001002035 44 
+1168 Block: 541070001002036 26 
+1169 Block: 541070001002037 39 
+1170 Block: 541070001002038 32 
+1171 Block: 541070001002039 3 
+1172 Block: 541070001002047 0 
+
+2090 REDISTRICTING [Ch. 3 
+1173 VTD 36B Subtotal 477 
+1174 VTD: 36C 721 
+1175 VTD: 37 524 
+1176 VTD: 37A 577 
+1177 VTD: 37B 571 
+1178 VTD: 37C 525 
+1179 VTD: 37D 539 
+1180 VTD: 38 
+1181 Block: 541070008011001 0 
+1182 VTD 38 Subtotal 0 
+1183 VTD: 40A 
+1184 Block: 541070104001018 0 
+1185 Block: 541070104001019 0 
+1186 Block: 541070104001020 7 
+1187 Block: 541070104001021 0 
+1188 Block: 541070104001062 0 
+1189 Block: 541070104001063 0 
+1190 Block: 541070104001068 0 
+1191 Block: 541070104002044 4 
+1192 Block: 541070104002045 0 
+1193 Block: 541070104002046 0 
+1194 Block: 541070104002048 0 
+1195 Block: 541070104002058 1 
+1196 Block: 541070104002059 2 
+1197 Block: 541070105012033 21 
+1198 Block: 541070105012034 28 
+1199 Block: 541070105012035 0 
+1200 Block: 541070105012042 0 
+1201 Block: 541070105012043 10 
+1202 Block: 541070105012044 0 
+1203 Block: 541070105012045 0 
+
+Ch. 3] REDISTRICTING 2091 
+1204 Block: 541070105012046 0 
+1205 Block: 541070105012047 0 
+1206 Block: 541070105012048 0 
+1207 Block: 541070105022026 0 
+1208 Block: 541070105022042 0 
+1209 Block: 541070105022056 0 
+1210 Block: 541070105022060 17 
+1211 Block: 541070105022061 0 
+1212 Block: 541070105022062 0 
+1213 Block: 541070105022064 7 
+1214 Block: 541070105022065 5 
+1215 Block: 541070105022088 0 
+1216 Block: 541070105023003 2 
+1217 Block: 541070105023042 0 
+1218 Block: 541070110002005 0 
+1219 Block: 541070110002006 0 
+1220 Block: 541070110002007 0 
+1221 Block: 541070110002008 0 
+1222 Block: 541070110002009 0 
+1223 Block: 541070110002015 0 
+1224 Block: 541070110002016 0 
+1225 Block: 541070110002017 0 
+1226 Block: 541070110002022 0 
+1227 Block: 541070110002026 0 
+1228 Block: 541070110002080 1 
+1229 VTD 40A Subtotal 105 
+1230 VTD: 41 906 
+1231 VTD: 42 862 
+1232 VTD: 42A 1,685 
+1233 VTD: 43A 1,442 
+1234 VTD: 44 1,019 
+
+2092 REDISTRICTING [Ch. 3 
+1235 VTD: 44A 745 
+1236 VTD: 45 560 
+1237 VTD: 45A 735 
+1238 VTD: 46 570 
+1239 VTD: 46A 785 
+1240 VTD: 46B 
+1241 Block: 541070103001001 25 
+1242 Block: 541070103001006 94 
+1243 Block: 541070103001007 0 
+1244 Block: 541070103001008 0 
+1245 Block: 541070103001013 155 
+1246 Block: 541070103001014 6 
+1247 Block: 541070103001015 49 
+1248 Block: 541070103001016 74 
+1249 Block: 541070103001017 301 
+1250 Block: 541070103001018 22 
+1251 Block: 541070103001019 42 
+1252 Block: 541070103001020 0 
+1253 Block: 541070103001021 22 
+1254 Block: 541070103001024 0 
+1255 Block: 541070103001025 4 
+1256 Block: 541070103001026 65 
+1257 Block: 541070103001027 7 
+1258 Block: 541070103001028 0 
+1259 Block: 541070103001029 8 
+1260 Block: 541070103001032 242 
+1261 Block: 541070103001033 0 
+1262 Block: 541070103001034 0 
+1263 Block: 541070103001036 0 
+1264 Block: 541070103001037 149 
+1265 Block: 541070103001042 27 
+
+Ch. 3] REDISTRICTING 2093 
+1266 Block: 541070103001065 20 
+1267 Block: 541070103001066 65 
+1268 Block: 541070103001067 20 
+1269 Block: 541070103001068 17 
+1270 Block: 541070103001071 3 
+1271 VTD 46B Subtotal 1,417 
+1272 VTD: 47 
+1273 Block: 541070103001022 7 
+1274 Block: 541070103002054 5 
+1275 Block: 541070103002084 7 
+1276 VTD 47 Subtotal 19 
+1277 VTD: 57A 
+1278 Block: 541070008021027 0 
+1279 Block: 541070008021028 0 
+1280 Block: 541070008021037 0 
+1281 Block: 541070008021045 0 
+1282 Block: 541070008021050 0 
+1283 Block: 541070107021000 0 
+1284 Block: 541070107021012 0 
+1285 Block: 541070107021013 0 
+1286 VTD 57 A Subtotal 0 
+1287 VTD: 62A 1,604 
+1288 VTD: 63 1,345 
+1289 VTD: 63A 952 
+1290 VTD: 63B 757 
+1291 VTD: 64 1,163 
+1292 VTD: 66 1,185 
+1293 VTD: 67 2,220 
+1294 VTD: 67A 1,927 
+1295 VTD: 69 797 
+1296 VTD: 71 527 
+
+2094 REDISTRICTING [Ch. 3 
+1297 VTD: 71U 281 
+1298 VTD: 74 1,015 
+1299 VTD: 74A 814 
+1300 VTD: 74B 1,482 
+1301 VTD: 74C 1,613 
+1302 VTD: 75 1,530 
+1303 VTD: 77 1,915 
+1304 VTD: 78 1,404 
+1305 VTD: 78A 852 
+1306 VTD: 79 
+1307 Block: 541070008021033 0 
+1308 Block: 541070008021042 0 
+1309 Block: 541070008021046 11 
+1310 Block: 541070008021047 0 
+1311 Block: 541070008021051 4 
+1312 Block: 541070008021052 21 
+1313 Block: 541070008022053 21 
+1314 Block: 541070107021001 22 
+1315 Block: 541070107021002 4 
+1316 Block: 541070107021003 0 
+1317 Block: 541070107021006 0 
+1318 Block: 541070107021007 0 
+1319 Block: 541070107021008 0 
+1320 Block: 541070107021009 0 
+1321 Block: 541070107021010 33 
+1322 Block: 541070107021011 10 
+1323 Block: 541070107021014 8 
+1324 Block: 541070107021015 0 
+1325 Block: 541070107021016 0 
+1326 Block: 541070107021017 3 
+1327 Block: 541070107021018 0 
+
+Ch. 3] REDISTRICTING 2095 
+1328 Block: 541070107021019 0 
+1329 Block: 541070107021020 0 
+1330 Block: 541070107021027 0 
+1331 Block: 541070107021030 0 
+1332 Block: 541070107021031 4 
+1333 Block: 541070107021032 0 
+1334 Block: 541070107021033 0 
+1335 Block: 541070107021034 0 
+1336 Block: 541070107021035 0 
+1337 Block: 541070107021036 0 
+1338 Block: 541070107021037 0 
+1339 Block: 541070107021038 0 
+1340 Block: 541070107021039 0 
+1341 Block: 541070107021109 0 
+1342 Block: 541070107021110 0 
+1343 Block: 541070107021111 0 
+1344 Block: 541070107021112 0 
+1345 Block: 541070107021113 4 
+1346 Block: 541070107021114 0 
+1347 Block: 541070107021115 0 
+1348 Block: 541070107021118 0 
+1349 Block: 541070107022006 0 
+1350 Block: 541070107022009 0 
+1351 Block: 541070107022025 43 
+1352 Block: 541070107022027 0 
+1353 Block: 541070107022029 0 
+1354 Block: 541070107022030 0 
+1355 Block: 541070107022031 0 
+1356 Block: 541070107022032 0 
+1357 Block: 541070107022033 32 
+1358 Block: 541070107022037 69 
+
+2096 REDISTRICTING [Ch. 3 
+1359 Block: 541070107022043 19 
+1360 Block: 541070107022044 3 
+1361 Block: 541070107022045 143 
+1362 Block: 541070107022046 42 
+1363 Block: 541070107022047 81 
+1364 Block: 541070107022048 29 
+1365 Block: 541070107022049 0 
+1366 Block: 541070107022050 25 
+1367 Block: 541070107022051 0 
+1368 Block: 541070107022052 0 
+1369 Block: 541070107022053 0 
+1370 Block: 541070107022054 0 
+1371 Block: 541070107022058 0 
+1372 Block: 541070107022066 0 
+1373 Block: 541070107022067 0 
+1374 Block: 541070107022068 0 
+1375 Block: 541070107022069 26 
+1376 Block: 541070107022070 0 
+1377 Block: 541070107022072 2 
+1378 Block: 541070107023050 0 
+1379 Block: 541070107023051 23 
+1380 Block: 541070107023052 2 
+1381 Block: 541070107023053 112 
+1382 Block: 541070107023054 27 
+1383 Block: 541070107023055 4 
+1384 Block: 541070107023056 0 
+1385 Block: 541070107023059 30 
+1386 Block: 541070107023060 2 
+1387 Block: 541070107023061 0 
+1388 Block: 541070107023062 3 
+1389 Block: 541070107023063 17 
+
+Ch. 3] REDISTRICTING 2097 
+1390 Block: 541070107023064 0 
+1391 Block: 541070107023065 0 
+1392 Block: 541070107023066 0 
+1393 Block: 541070107023067 24 
+1394 Block: 541070107023068 0 
+1395 Block: 541070107023069 0 
+1396 Block: 541070107023070 0 
+1397 Block: 541070107023071 0 
+1398 Block: 541070107023072 0 
+1399 Block: 541070107024028 0 
+1400 Block: 541070107024029 1 
+1401 Block: 541070107024030 1 
+1402 Block: 541070107024031 46 
+1403 Block: 541070107024032 0 
+1404 Block: 541070107024033 0 
+1405 Block: 541070107024034 0 
+1406 Block: 541070107024035 1 
+1407 Block: 541070107024036 4 
+1408 Block: 541070107024037 7 
+1409 Block: 541070107024038 0 
+1410 Block: 541070107024039 0 
+1411 Block: 541070107024040 21 
+1412 Block: 541070107024041 0 
+1413 Block: 541070107024042 0 
+1414 Block: 541070107024048 0 
+1415 Block: 541070107024049 0 
+1416 Block: 541070107024050 0 
+1417 Block: 541070107024051 0 
+1418 Block: 541070107024052 0 
+1419 Block: 541070107024053 7 
+1420 Block: 541070107024054 0 
+
+2098 REDISTRICTING [Ch. 3 
+1421 Block: 541070107024055 0 
+1422 Block: 541070107024056 9 
+1423 Block: 541070107024057 0 
+1424 Block: 541070107024058 48 
+1425 Block: 541070107024059 4 
+1426 Block: 541070107024060 5 
+1427 Block: 541070107024061 0 
+1428 Block:541070107024062 16 
+1429 Block: 541070107024063 29 
+1430 Block:541070107024064 0 
+1431 Block: 541070107024065 0 
+1432 Block: 541070107024066 0 
+1433 Block: 541070107024067 5 
+1434 Block: 541070107024069 0 
+1435 Block: 541070107024084 0 
+1436 VTD 79 Subtotal 1,107 
+1437 VTD: 8 640 
+1438 VTD: 85 
+1439 Block: 541070107024068 2 
+1440 Block: 541070107024070 0 
+1441 VTD 85 Subtotal 2 
+1442 Wood WV County Subtotal 55,957 
+1443 District 10 Subtotal 55,957 
+1444 District 11 
+1445 Jackson WV County 
+1446 VTD: 22 1,324 
+1447 VTD: 23 1,379 
+1448 VTD: 43 758 
+1449 Jackson WV County Subtotal 3,461 
+1450 Roane WV County 14,926 
+1451 District 11 Subtotal 18,387 
+
+Ch. 3] REDISTRICTING 2099 
+1452 District 12 
+1453 Jackson WV County 
+1454 VTD: 1 579 
+1455 VTD: 10 351 
+1456 VTD: 11 1,304 
+1457 VTD: 14 1,011 
+1458 VTD: 18 953 
+1459 VTD: 19 409 
+1460 VTD: 20 565 
+1461 VTD: 21 1,340 
+1462 VTD: 24 332 
+1463 VTD: 26 1,805 
+1464 VTD: 27 1,331 
+1465 VTD: 28 2,203 
+1466 VTD: 29 346 
+1467 VTD: 33 1,090 
+1468 VTD: 37 571 
+1469 VTD: 38 382 
+1470 VTD: 39 615 
+1471 VTD:4 1,246 
+1472 VTD: 5 698 
+1473 VTD:6 
+1474 Block: 540359633001002 0 
+1475 Block: 540359633001006 20 
+1476 Block: 540359633001007 4 
+1477 Block: 540359633001008 0 
+1478 Block: 540359633001009 0 
+1479 Block: 540359633001010 31 
+1480 Block: 540359633001013 0 
+1481 Block: 540359633001014 0 
+1482 Block: 540359633001015 0 
+
+2100 REDISTRICTING [Ch. 3 
+1483 Block: 540359633001016 0 
+1484 Block: 540359633001019 0 
+1485 Block: 540359633001020 0 
+1486 Block: 540359633001021 0 
+1487 Block: 540359633001022 6 
+1488 Block: 540359633001023 0 
+1489 Block: 540359633001024 55 
+1490 Block: 540359633001025 3 
+1491 Block: 540359633001026 116 
+1492 Block: 540359633001027 0 
+1493 Block: 540359633001029 0 
+1494 Block: 540359633001049 0 
+1495 Block: 540359633003058 0 
+1496 Block: 540359633003059 16 
+1497 Block: 540359633004006 248 
+1498 Block: 540359633004007 0 
+1499 Block: 540359633004009 13 
+1500 Block: 540359633004010 2 
+1501 Block: 540359633004011 21 
+1502 Block: 540359633004012 0 
+1503 Block: 540359633004013 0 
+1504 Block: 540359633004014 0 
+1505 Block: 540359633004015 9 
+1506 Block: 540359633004017 18 
+1507 Block: 540359633004018 2 
+1508 Block: 540359633004019 8 
+1509 Block: 540359633004020 19 
+1510 Block: 540359633004023 46 
+1511 Block: 540359633004040 16 
+1512 Block: 540359633004041 0 
+1513 Block: 540359633004048 0 
+
+Ch. 3] REDISTRICTING 2101 
+1514 Block: 540359633004053 0 
+1515 Block: 540359633004054 23 
+1516 Block: 540359633004056 16 
+1517 Block: 540359633004057 0 
+1518 Block: 540359633004058 0 
+1519 Block: 540359633004077 0 
+1520 Block: 540359633004079 7 
+1521 Block: 540359633004081 0 
+1522 VTD 6 Subtotal 699 
+1523 VTD: 9 
+1524 Block: 540359633004016 0 
+1525 Block: 540359633004021 0 
+1526 Block: 540359633004038 0 
+1527 Block: 540359633004039 0 
+1528 Block: 540359633004049 0 
+1529 VTD 9 Subtotal 0 
+1530 Jackson WV County Subtotal 17,830 
+1531 District 12 Subtotal 17,830 
+1532 District 13 
+1533 Jackson WV County 
+1534 VTD: 15 (5403515) 691 
+1535 VTD: 16 (5403516) 417 
+1536 VTD: 17 (54035 I 7) 909 
+1537 VTD: 30 1,895 
+1538 VTD: 32 1,350 
+1539 VTD:6 
+1540 Block: 540359633001028 0 
+1541 Block: 540359633004024 8 
+1542 VTD 6 Subtotal 8 
+1543 VTD: 7 (540357) 799 
+1544 VTD: 8 (540358) 1,021 
+
+2102 REDISTRICTING [Ch. 3 
+1545 VTD: 9 
+1546 Block: 540359633002010 59 
+1547 Block: 540359633002011 14 
+1548 Block: 540359633002019 59 
+1549 Block: 540359633003013 0 
+1550 Block: 540359633003014 0 
+1551 Block: 540359633003015 112 
+1552 Block: 540359633003016 0 
+1553 Block: 540359633003017 2 
+1554 Block: 540359633003018 2 
+1555 Block: 540359633003019 2 
+1556 Block: 540359633003023 0 
+1557 Block: 540359633003024 0 
+1558 Block: 540359633003025 0 
+1559 Block: 540359633003026 8 
+1560 Block: 540359633003027 9 
+1561 Block: 540359633003028 9 
+1562 Block: 540359633003029 7 
+1563 Block: 540359633003030 4 
+1564 Block: 540359633003039 13 
+1565 Block: 540359633003040 20 
+1566 Block: 540359633003041 16 
+1567 Block: 540359633003042 17 
+1568 Block: 540359633003043 10 
+1569 Block: 540359633003044 7 
+1570 Block: 540359633003045 77 
+1571 Block: 540359633003057 0 
+1572 Block: 540359633004025 17 
+1573 Block: 540359633004026 23 
+1574 Block: 540359633004027 28 
+1575 Block: 540359633004028 24 
+
+Ch. 3] REDISTRICTING 2103 
+1576 Block: 540359633004029 21 
+1577 Block: 540359633004030 39 
+1578 Block: 540359633004031 8 
+1579 Block: 540359633004032 16 
+1580 Block: 540359633004033 15 
+1581 Block: 540359633004034 3 
+1582 Block: 540359633004035 4 
+1583 Block: 540359633004036 28 
+1584 Block: 540359633004037 19 
+1585 Block: 540359633004042 22 
+1586 Block: 540359633004043 35 
+1587 Block: 540359633004044 17 
+1588 Block: 540359633004045 27 
+1589 Block: 540359633004046 18 
+1590 Block: 540359633004047 19 
+1591 VTD 9 Subtotal 830 
+1592 Jackson WV County Subtotal 7,920 
+1593 Mason WV County 
+1594 VTD: 1 887 
+1595 VTD: 10 997 
+1596 VTD: 11 706 
+1597 VTD: 12 
+1598 Block: 540539548023115 15 
+1599 Block: 540539548023116 4 
+1600 Block: 540539549001106 0 
+1601 Block: 540539549001109 18 
+1602 Block: 540539549001110 0 
+1603 Block: 540539549001117 178 
+1604 Block: 540539549001118 0 
+1605 Block: 540539549001119 10 
+1606 Block: 540539549001121 59 
+
+2104 REDISTRICTING [Ch. 3 
+1607 Block: 540539549001123 1 
+1608 Block: 540539549001124 197 
+1609 Block: 540539549001125 30 
+1610 Block: 540539549001126 17 
+1611 Block: 540539549001127 75 
+1612 Block: 540539549001128 27 
+1613 Block: 540539549002000 6 
+1614 Block: 540539549002001 6 
+1615 Block: 540539549002006 0 
+1616 Block: 540539549002050 7 
+1617 Block: 540539549002051 2 
+1618 Block: 540539549003034 10 
+1619 Block: 540539550001000 0 
+1620 Block: 540539550001001 0 
+1621 Block: 540539550001002 0 
+1622 Block: 540539550001003 3 
+1623 Block: 540539550001004 0 
+1624 Block: 540539550001005 0 
+1625 Block: 540539550001006 0 
+1626 Block: 540539550001007 0 
+1627 Block: 540539550001008 0 
+1628 Block: 540539550001009 0 
+1629 Block: 540539550001010 0 
+1630 Block: 540539550001011 0 
+1631 Block: 540539550001012 0 
+1632 Block: 540539550001013 0 
+1633 Block: 540539550001014 0 
+1634 Block: 540539550001019 14 
+1635 Block: 540539550001020 0 
+1636 Block: 540539550001021 0 
+1637 Block: 540539550001022 0 
+
+Ch. 3] REDISTRICTING 2105 
+1638 Block: 540539550001023 0 
+1639 Block: 540539550001024 0 
+1640 Block: 540539550001025 0 
+1641 Block: 540539550001026 3 
+1642 Block: 540539550001027 0 
+1643 Block: 540539550001028 0 
+1644 Block: 540539550001029 0 
+1645 Block: 540539550001030 0 
+1646 Block: 540539550001031 5 
+1647 Block: 540539550001032 0 
+1648 Block: 540539550001033 4 
+1649 Block: 540539550001034 12 
+1650 Block: 540539550001035 0 
+1651 Block: 540539550001036 0 
+1652 Block: 540539550001037 0 
+1653 Block: 540539550001038 0 
+1654 Block: 540539550001039 75 
+1655 Block: 540539550001040 0 
+1656 Block: 540539550001041 0 
+1657 Block: 540539550001042 123 
+1658 Block: 540539550001043 68 
+1659 Block: 540539550001044 0 
+1660 Block: 540539550001045 0 
+1661 Block: 540539550001047 0 
+1662 Block: 540539550001048 2 
+1663 Block: 540539550001049 0 
+1664 Block: 540539550001065 24 
+1665 Block: 540539550001077 0 
+1666 Block:540539550001078 9 
+1667 Block: 540539550001079 0 
+1668 Block: 540539550002000 78 
+
+2106 REDISTRICTING [Ch. 3 
+1669 Block: 540539550002001 6 
+1670 Block: 540539550002010 18 
+1671 Block: 540539550002011 2 
+1672 Block: 540539550002045 10 
+1673 Block: 540539550003000 2 
+1674 VTD 12 Subtotal 1,120 
+1675 VTD: 13 234 
+1676 VTD: 14 940 
+1677 VTD: 15 (5405315) 943 
+1678 VTD: 16 1,181 
+1679 VTD: 17 (5405317) 921 
+1680 VTD: 19 
+1681 Block: 540539550001066 0 
+1682 Block: 540539550001067 0 
+1683 Block: 540539550001068 0 
+1684 Block: 540539550001069 0 
+1685 Block: 540539550002024 5 
+1686 Block: 540539550002025 0 
+1687 Block: 540539550003001 4 
+1688 Block: 540539550003002 0 
+1689 Block: 540539550003003 4 
+1690 Block: 540539550003004 0 
+1691 VTD 19 Subtotal 13 
+1692 VTD:2 329 
+1693 VTD: 3 735 
+1694 VTD:4 978 
+1695 VTD:5 352 
+1696 VTD:6 614 
+1697 VTD: 7 795 
+1698 VTD: 8 676 
+1699 VTD:9 763 
+
+Ch. 3] REDISTRICTING 2107 
+1700 Mason WV County Subtotal 13,184 
+1701 Putnam WV County 
+1702 VTD: 1 (540791) 1,687 
+1703 VTD: 15 677 
+1704 VTD: 16 (5407916) 2,238 
+1705 VTD: 17 512 
+1706 VTD: 18 1,220 
+1707 VTD: 19 379 
+1708 VTD: 2 (540792) 855 
+1709 VTD: 21 565 
+1710 VTD: 23 2,079 
+1711 VTD: 34 910 
+1712 VTD: 35 382 
+1713 VTD: 36 795 
+1714 VTD: 37 670 
+1715 VTD: 38 886 
+1716 VTD: 4 (540794) 950 
+1717 VTD: 40 1,362 
+1718 Putnam WV County Subtotal 16,167 
+1719 District 13 Subtotal 37,271 
+1720 District 14 
+1721 Mason WV County 
+1722 VTD: 12 
+1723 Block: 540539550002003 0 
+1724 VTD 12 Subtotal 0 
+1725 VTD: 18 792 
+1726 VTD: 19 
+1727 Block: 540539550002002 23 
+1728 Block: 540539550002004 12 
+1729 Block: 540539550002005 2 
+1730 Block: 540539550002006 0 
+
+2108 REDISTRICTING [Ch. 3 
+1731 Block: 540539550002007 49 
+1732 Block: 540539550002008 0 
+1733 Block: 540539550002009 15 
+1734 Block: 540539550002012 8 
+1735 Block: 540539550002013 0 
+1736 Block: 540539550002014 15 
+1737 Block: 540539550002015 19 
+1738 Block: 540539550002016 11 
+1739 Block: 540539550002017 5 
+1740 Block:540539550002018 14 
+1741 Block: 540539550002019 4 
+1742 Block: 540539550002020 39 
+1743 Block: 540539550002021 8 
+1744 Block: 540539550002022 34 
+1745 Block: 540539550002023 27 
+1746 Block: 540539550002026 27 
+1747 Block: 540539550002027 69 
+1748 Block: 540539550002028 0 
+1749 Block: 540539550002029 46 
+1750 Block: 540539550002030 0 
+1751 Block: 540539550002031 34 
+1752 Block: 540539550002033 0 
+1753 Block: 540539550002034 0 
+1754 Block: 540539550002035 0 
+1755 Block: 540539550002036 41 
+1756 Block: 540539550002037 35 
+1757 VTD 19 Subtotal 537 
+1758 VTD: 20 355 
+1759 VTD: 21 430 
+1760 VTD: 22 715 
+1761 VTD: 23 837 
+
+Ch. 3] REDISTRICTING 2109 
+1762 VTD: 24 513 
+1763 VTD: 25 534 
+1764 VTD: 26 730 
+1765 VTD: 27 336 
+1766 VTD: 28 508 
+1767 VTD: 29 271 
+1768 VTD: 30 (5405330) 975 
+1769 VTD: 31 670 
+1770 VTD: 32 619 
+1771 VTD: 33 864 
+1772 VTD: 34 535 
+1773 VTD: 35 902 
+1774 VTD: 36 839 
+1775 VTD: 37 627 
+1776 VTD: 38 1,551 
+1777 Mason WV County Subtotal 14,140 
+1778 Putnam WV County 
+1779 VTD: 30 1,555 
+1780 VTD: 31 
+1781 Block: 540790203002043 7 
+1782 Block: 540790203002044 0 
+1783 Block: 540790203002045 51 
+1784 Block: 540790203002046 29 
+1785 Block: 540790203002047 72 
+1786 Block: 540790203002048 16 
+1787 Block: 540790203002049 13 
+1788 Block: 540790203002051 0 
+1789 Block: 540790203002052 0 
+1790 Block: 540790203002053 165 
+1791 Block: 540790203002054 2 
+1792 Block: 540790203002055 0 
+
+2110 REDISTRICTING [Ch. 3 
+1793 Block: 540790203002056 0 
+1794 Block: 540790203002057 2 
+1795 Block: 540790203002058 6 
+1796 Block: 540790203002059 7 
+1797 Block: 540790203002060 19 
+1798 Block: 540790203002061 5 
+1799 Block: 540790203002062 9 
+1800 Block: 540790203002063 81 
+1801 Block: 540790203002064 0 
+1802 Block: 540790203002065 4 
+1803 Block: 540790203002066 28 
+1804 Block: 540790203002067 0 
+1805 Block: 540790203002068 0 
+1806 Block: 540790203002069 0 
+1807 Block: 540790203002070 0 
+1808 Block: 540790203002071 113 
+1809 Block: 540790203002072 0 
+1810 Block: 540790203002073 0 
+1811 Block: 540790203002074 2 
+1812 Block: 540790203002075 0 
+1813 Block: 540790203002076 0 
+1814 Block: 540790203002077 0 
+1815 Block: 540790203002078 0 
+1816 Block: 540790203003109 146 
+1817 Block: 540790203003110 2 
+1818 Block: 540790203003112 0 
+1819 Block: 540790203003113 0 
+1820 Block: 540790203003114 0 
+1821 Block: 540790203003115 0 
+1822 Block: 540790203003116 0 
+1823 Block: 540790203003117 0 
+
+Ch. 3) REDISTRICTING 2111 
+1824 Block: 540790203003121 0 
+1825 Block: 540790203003122 60 
+1826 Block: 540790203003123 0 
+1827 Block: 540790203003124 6 
+1828 Block: 540790203003125 0 
+1829 Block: 540790203003126 0 
+1830 Block: 540790203003127 1 
+1831 Block: 540790203003128 16 
+1832 Block: 540790203003129 1 
+1833 Block: 540790203003139 0 
+1834 Block: 540790203003140 4 
+1835 Block: 540790203003141 48 
+1836 Block: 540790203003142 0 
+1837 Block: 540790203003143 0 
+1838 Block: 540790203003144 0 
+1839 Block: 540790203003145 0 
+1840 Block: 540790203003146 0 
+1841 Block: 540790203003147 0 
+1842 VTD 31 Subtotal 915 
+1843 VTD: 32 
+1844 Block: 540790203002017 15 
+1845 Block: 540790203002018 0 
+1846 Block: 540790203002019 0 
+1847 Block: 540790203002026 0 
+1848 Block: 540790203002027 0 
+1849 Block: 540790203002032 8 
+1850 Block: 540790203002033 6 
+1851 Block: 540790203002034 83 
+1852 Block: 540790203002035 6 
+1853 Block: 540790203002036 0 
+1854 Block: 540790203002037 6 
+
+2112 REDISTRICTING [Ch. 3 
+1855 Block: 540790203002038 0 
+1856 Block: 540790203002039 15 
+1857 Block: 540790203002040 0 
+1858 Block: 540790203002041 4 
+1859 Block: 540790203002042 0 
+1860 Block: 540790203003011 0 
+1861 Block: 540790203003012 0 
+1862 Block:540790203003013 0 
+1863 Block: 540790203003019 0 
+1864 Block: 540790203003020 0 
+1865 Block: 540790203003021 0 
+1866 Block: 540790203003022 0 
+1867 Block: 540790203003023 2 
+1868 Block: 540790203003024 0 
+1869 Block: 540790203003025 0 
+1870 Block: 540790203003031 5 
+1871 Block: 540790203003032 0 
+1872 Block: 540790203003034 11 
+1873 Block: 540790203003035 0 
+1874 Block: 540790203003036 0 
+1875 Block: 540790203003037 0 
+1876 Block: 540790203003038 0 
+1877 Block: 540790203003039 0 
+1878 Block: 540790203003042 0 
+1879 Block: 540790203003045 0 
+1880 Block: 540790203003046 0 
+1881 Block: 540790203003047 115 
+1882 Block: 540790203003048 0 
+1883 Block: 540790203003049 0 
+1884 Block: 540790203003050 3 
+1885 Block: 540790203003051 44 
+
+Ch. 3] REDISTRICTING 2113 
+1886 Block: 540790203003052 19 
+1887 Block: 540790203003053 28 
+1888 Block: 540790203003063 0 
+1889 Block: 540790203003064 7 
+1890 Block: 540790203003065 0 
+1891 Block: 540790203003066 18 
+1892 Block: 540790203003067 59 
+1893 Block: 540790203003068 0 
+1894 Block: 540790203003069 0 
+1895 Block: 540790203003070 4 
+1896 Block: 540790203003071 0 
+1897 Block: 540790203003072 0 
+1898 Block: 540790203003073 3 
+1899 Block: 540790203003074 5 
+1900 Block: 540790203003075 349 
+1901 Block: 540790203003076 31 
+1902 Block: 540790203003077 2 
+1903 Block: 540790203003078 4 
+1904 Block: 540790203003079 0 
+1905 Block: 540790203003080 9 
+1906 Block: 540790203003081 42 
+1907 Block: 540790203003082 34 
+1908 Block: 540790203003083 0 
+1909 Block: 540790203003084 18 
+1910 Block: 540790203003085 0 
+1911 Block: 540790203003105 0 
+1912 Block: 540790203003106 79 
+1913 Block: 540790203003107 0 
+1914 Block: 540790203003108 2 
+1915 Block: 540790203003118 0 
+1916 Block: 540790203003119 0 
+
+2114 REDISTRICTING [Ch. 3 
+1917 Block: 540790203003120 0 
+1918 Block: 540790203003130 7 
+1919 Block: 540790203003131 0 
+1920 Block: 540790203003148 0 
+1921 Block: 540790203003149 0 
+1922 Block: 540790203003150 24 
+1923 VTD 32 Subtotal 1,067 
+1924 Putnam WV County Subtotal 3,537 
+1925 District 14 Subtotal 17,677 
+1926 District 15 
+1927 Putnam WV County 
+1928 VTD: 24 1,038 
+1929 VTD: 25 2,850 
+1930 VTD: 26 
+1931 Block: 540790201003028 0 
+1932 Block: 540790203003040 0 
+1933 Block: 540790203003041 20 
+1934 Block: 540790203003043 0 
+1935 Block: 540790203003044 6 
+1936 Block: 540790203003054 128 
+1937 Block: 540790203003055 0 
+1938 Block: 540790203003056 0 
+1939 Block: 540790203003057 0 
+1940 Block: 540790203003058 0 
+1941 Block: 540790203003059 0 
+1942 Block: 540790203003060 12 
+1943 Block: 540790203003061 5 
+1944 Block: 540790203003062 0 
+1945 Block: 540790203003153 0 
+1946 Block: 540790204001000 840 
+1947 Block: 540790204001001 21 
+
+Ch. 3] REDISTRICTING 2115 
+1948 Block: 540790204001002 0 
+1949 Block: 540790204001003 0 
+1950 Block: 540790204001004 0 
+1951 Block: 540790204001005 0 
+1952 Block: 540790204001006 0 
+1953 Block: 540790204001007 0 
+1954 Block: 540790204001008 0 
+1955 Block: 540790204001009 6 
+1956 Block: 540790204001010 33 
+1957 Block: 540790204001011 12 
+1958 Block: 540790204001012 0 
+1959 Block: 540790204001013 0 
+1960 Block: 540790204001015 0 
+1961 Block: 540790204001016 116 
+1962 Block: 540790204001017 0 
+1963 Block: 540790204001018 0 
+1964 Block: 540790204001019 0 
+1965 Block: 540790204001020 14 
+1966 Block: 540790204001021 32 
+1967 Block: 540790204001022 35 
+1968 Block: 540790204001024 0 
+1969 Block: 540790204001025 0 
+1970 Block: 540790204001030 0 
+1971 Block: 540790204001043 6 
+1972 Block: 540790204001046 0 
+1973 Block: 540790204001047 0 
+1974 Block: 540790204001048 0 
+1975 Block: 540790204001049 0 
+1976 Block: 540790204001050 0 
+1977 Block: 540790204001060 0 
+1978 Block: 540790204002000 0 
+
+2116 REDISTRICTING [Ch. 3 
+1979 Block: 540790204002001 26 
+1980 Block: 540790204002002 0 
+1981 Block: 540790204002003 0 
+1982 Block: 540790204002004 24 
+1983 Block: 540790204002005 316 
+1984 Block: 540790204002006 30 
+1985 Block: 540790204002007 57 
+1986 Block: 540790204002008 177 
+1987 Block: 540790204002009 0 
+1988 Block: 540790204002010 17 
+1989 Block: 540790204002011 10 
+1990 Block: 540790204002012 0 
+1991 Block: 540790204002013 0 
+1992 Block: 540790204002014 0 
+1993 Block: 540790204002015 31 
+1994 Block: 540790204002016 8 
+1995 Block: 540790204002017 32 
+1996 Block: 540790204002018 15 
+1997 Block: 540790204002019 7 
+1998 Block: 540790204002020 0 
+1999 Block: 540790204002021 0 
+2000 Block: 540790204002022 16 
+2001 Block: 540790204002023 0 
+2002 Block: 540790204002024 25 
+2003 Block: 540790204002025 23 
+2004 Block: 540790204002026 6 
+2005 Block: 540790204002027 24 
+2006 Block: 540790204002028 0 
+2007 Block: 540790204002029 0 
+2008 Block: 540790204002030 0 
+2009 Block: 540790204002031 7 
+
+Ch. 3] REDISTRICTING 2117 
+2010 Block: 540790204002032 0 
+2011 Block: 540790204002033 4 
+2012 Block: 540790204002034 0 
+2013 Block: 540790204002035 32 
+2014 Block: 540790204002036 0 
+2015 Block: 540790204002037 0 
+2016 Block: 540790204002038 7 
+2017 Block: 540790204002039 14 
+2018 Block: 540790204002040 11 
+2019 Block: 540790204002041 0 
+2020 Block: 540790204002042 0 
+2021 Block: 540790204002043 31 
+2022 Block: 540790204002044 1 
+2023 Block: 540790204002045 0 
+2024 Block: 540790204002046 23 
+2025 Block: 540790204002047 17 
+2026 Block: 540790204002048 8 
+2027 Block: 540790204002049 0 
+2028 Block: 540790204002050 0 
+2029 Block: 540790204002051 0 
+2030 Block: 540790204002052 29 
+2031 Block: 540790204002053 22 
+2032 Block: 540790204002054 0 
+2033 Block: 540790204002055 0 
+2034 Block: 540790204002056 82 
+2035 Block: 540790204002057 23 
+2036 Block: 540790204002058 8 
+2037 Block: 540790204002059 0 
+2038 Block: 540790204002060 2 
+2039 Block: 540790204002061 0 
+2040 Block: 540790204002062 4 
+
+2118 REDISTRICTING [Ch. 3 
+2041 Block: 540790204002063 0 
+2042 Block: 540790204002064 2 
+2043 Block: 540790204002065 4 
+2044 Block: 540790204002066 0 
+2045 Block: 540790204002067 0 
+2046 Block: 540790204002068 0 
+2047 Block: 540790204002069 0 
+2048 Block: 540790204002070 0 
+2049 Block: 540790204002071 4 
+2050 Block: 540790204002072 6 
+2051 Block: 540790204002073 12 
+2052 Block: 540790204002074 19 
+2053 Block: 540790204002075 3 
+2054 Block: 540790204002076 2 
+2055 Block: 540790204002077 0 
+2056 Block: 540790204002078 7 
+2057 Block: 540790204002079 28 
+2058 Block: 540790204002080 1 
+2059 Block: 540790204002082 0 
+2060 Block: 540790204002083 74 
+2061 Block: 540790204002084 0 
+2062 Block: 540790204002085 10 
+2063 Block: 540790204002086 0 
+2064 Block: 540790204002089 76 
+2065 Block: 540790204002090 33 
+2066 Block: 540790204002096 0 
+2067 Block: 540790204002100 18 
+2068 Block: 540790204002101 10 
+2069 Block: 540790204002102 23 
+2070 Block: 540790204003000 3 
+2071 Block: 540790204003001 0 
+
+Ch. 3] REDISTRICTING 2119 
+2072 Block: 540790204003019 7 
+2073 Block: 540790204003020 13 
+2074 Block: 540790204003021 8 
+2075 Block: 540790204003022 1 
+2076 Block: 540790204003024 5 
+2077 Block: 540790204003025 0 
+2078 Block: 540790204003027 0 
+2079 Block: 540790204003028 0 
+2080 Block: 540790204003029 0 
+2081 VTD 26 Subtotal 2,824 
+2082 VTD: 29 3,488 
+2083 VTD: 31 
+2084 Block: 540790203003111 0 
+2085 Block: 540790203003134 0 
+2086 Block: 540790203003135 0 
+2087 Block: 540790203003136 0 
+2088 Block: 540790203003137 0 
+2089 Block: 540790203003138 0 
+2090 VTD 31 Subtotal 0 
+2091 VTD: 32 
+2092 Block: 540790203003086 0 
+2093 Block: 540790203003087 0 
+2094 Block: 540790203003088 0 
+2095 Block: 540790203003089 0 
+2096 Block: 540790203003103 0 
+2097 Block: 540790203003104 0 
+2098 Block: 540790203003132 0 
+2099 Block: 540790203003133 0 
+2100 VTD 32 Subtotal 0 
+2101 VTD: 33 1,672 
+2102 VTD: 41 1,180 
+
+2120 REDISTRICTING [Ch. 3 
+2103 VTD: 42 1,754 
+2104 VTD: 43 3,578 
+2105 Putnam WV County Subtotal 18,384 
+2106 District 15 Subtotal 18,384 
+2107 District 16 
+2108 Cabell WV County 
+2109 VTD: 10 1,395 
+2110 VTD: 11 
+2111 Block: 540110005001000 0 
+2112 Block: 540110005001004 0 
+2113 Block: 540110005001008 0 
+2114 Block: 540110005001009 0 
+2115 Block: 540110005001010 0 
+2116 Block: 540110005001011 0 
+2117 Block: 540110005001013 153 
+2118 Block: 540110005001016 0 
+2119 Block: 540110005001017 112 
+2120 Block: 540110005001022 0 
+2121 Block: 540110005001023 54 
+2122 Block: 540110005001024 29 
+2123 Block: 540110005001025 1 
+2124 Block: 540110005001026 0 
+2125 Block: 540110005001028 90 
+2126 Block: 540110005001029 58 
+2127 Block: 540110005001035 44 
+2128 Block: 540110005001036 23 
+2129 Block: 540110005001038 26 
+2130 Block: 540110005001039 93 
+2131 Block: 540110005001040 72 
+2132 Block: 540110005001041 53 
+2133 Block: 540110006001000 0 
+
+Ch. 3] REDISTRICTING 2121 
+2134 Block: 540110006001001 0 
+2135 Block: 540110006001002 0 
+2136 Block: 540110006001003 6 
+2137 Block: 540110006001004 0 
+2138 Block: 540110006001017 11 
+2139 Block: 540110006001018 7 
+2140 Block: 540110006001031 15 
+2141 Block: 540110006001050 12 
+2142 Block: 540110006001052 49 
+2143 Block: 540110006001053 13 
+2144 Block: 540110006001054 0 
+2145 Block: 540110109002045 1 
+2146 Block: 540110109002046 0 
+2147 VTD 11 Subtotal 922 
+2148 VTD: 12 1,382 
+2149 VTD: 13 1,253 
+2150 VTD: 16 1,158 
+2151 VTD: 17 1,177 
+2152 VTD: 18 534 
+2153 VTD: 19 2,204 
+2154 VTD: 20 2,413 
+2155 VTD: 21 1,177 
+2156 VTD: 22 
+2157 Block: 540110015001000 39 
+2158 Block: 540110020001000 69 
+2159 Block: 540110020001001 21 
+2160 Block: 540110020001002 126 
+2161 Block: 540110020001003 15 
+2162 Block: 540110020001004 13 
+2163 Block: 540110020001005 49 
+2164 Block: 540110020001006 35 
+
+2122 REDISTRICTING [Ch. 3 
+2165 Block: 540110020001009 0 
+2166 Block: 540110020001010 61 
+2167 Block: 540110020001011 18 
+2168 Block: 540110020001012 16 
+2169 Block: 540110020001013 37 
+2170 Block: 540110020001014 55 
+2171 Block: 540110020001015 55 
+2172 Block: 540110020001016 0 
+2173 Block: 540110020001017 44 
+2174 Block: 540110020002008 104 
+2175 Block: 540110020002010 89 
+2176 Block: 540110020002011 47 
+2177 Block: 540110020002012 12 
+2178 Block: 540110020002013 10 
+2179 Block: 540110020002024 4 
+2180 Block: 540110020002026 0 
+2181 Block: 540110020002027 13 
+2182 Block: 540110020002028 115 
+2183 Block: 540110020002036 0 
+2184 Block: 540110020002037 6 
+2185 Block: 540110020002038 64 
+2186 Block: 540110020002039 0 
+2187 VTD 22 Subtotal 1,117 
+2188 VTD: 23 1,574 
+2189 VTD: 24 939 
+2190 VTD: 25 
+2191 Block: 540110020002003 130 
+2192 Block: 540110020002004 99 
+2193 Block: 540110020002005 85 
+2194 Block: 540110020002006 151 
+2195 Block: 540110020002007 71 
+
+Ch. 3] REDISTRICTING 2123 
+2196 Block: 540110020002009 47 
+2197 Block: 540110020002014 63 
+2198 Block: 540110020002015 184 
+2199 Block: 540110020002018 0 
+2200 VTD 25 Subtotal 830 
+2201 VTD: 26 1,346 
+2202 VTD: 27 1,067 
+2203 VTD: 28 1,804 
+2204 VTD: 31 
+2205 Block: 540110020002022 2 
+2206 Block: 540110020002034 0 
+2207 Block: 540110020002035 4 
+2208 VTD 31 Subtotal 6 
+2209 VTD: 32 1,198 
+2210 VTD: 33 1,188 
+2211 VTD: 34-01 1,280 
+2212 VTD: 34-02 443 
+2213 VTD: 35 
+2214 Block: 540110021001051 292 
+2215 Block: 540110021002015 0 
+2216 Block: 540110021002017 0 
+2217 Block: 540110021002018 0 
+2218 Block: 540110021002022 0 
+2219 Block: 540110021002023 0 
+2220 Block: 540110021002024 0 
+2221 Block: 540110021002034 0 
+2222 VTD 35 Subtotal 292 
+2223 VTD: 52 
+2224 Block: 540110104004056 0 
+2225 Block: 540110104004058 0 
+2226 Block: 540110104004059 0 
+
+2124 REDISTRICTING (Ch. 3 
+2227 Block: 540110104004061 0 
+2228 Block: 540110104004062 0 
+2229 Block: 540110104004064 0 
+2230 Block: 540110104004066 6 
+2231 VTD 52 Subtotal 6 
+2232 VTD: 53 
+2233 Block: 540110103003000 152 
+2234 Block: 540110103003002 64 
+2235 Block: 540110103003003 0 
+2236 Block: 540110103003004 154 
+2237 Block: 540110103003005 53 
+2238 Block: 540110103003006 0 
+2239 Block: 540110103003007 0 
+2240 Block: 540110103003008 65 
+2241 Block: 540110103003009 15 
+2242 Block: 540110103003010 0 
+2243 Block: 540110103003012 0 
+2244 Block: 540110103003013 77 
+2245 Block: 540110103003015 0 
+2246 Block: 540110103003016 0 
+2247 Block: 540110103003017 0 
+2248 Block: 540110103003018 0 
+2249 Block:540110103003019 0 
+2250 Block: 540110103003029 0 
+2251 Block: 540110103003030 0 
+2252 Block: 540110103003031 187 
+2253 Block: 540110103003032 115 
+2254 Block: 540110103003033 0 
+2255 Block: 540110103003034 31 
+2256 Block: 540110103003036 7 
+2257 Block: 540110103003037 0 
+
+Ch. 3] REDISTRICTING 2125 
+2258 Block: 540110103003038 4 
+2259 Block: 540110103003039 0 
+2260 Block: 540110103003040 0 
+2261 Block: 540110103003041 0 
+2262 Block: 540110103003042 0 
+2263 Block: 540110103003043 0 
+2264 Block: 540110103003044 0 
+2265 Block: 540110103003045 0 
+2266 Block: 540110103003046 0 
+2267 Block: 540110103003050 0 
+2268 Block: 540110104004042 0 
+2269 Block: 540110104004043 0 
+2270 Block: 540110104004044 0 
+2271 Block: 540110104004045 0 
+2272 Block: 540110104004057 0 
+2273 Block: 540110104004060 0 
+2274 Block: 540110104004073 0 
+2275 Block: 540110104004074 0 
+2276 Block: 540110107001036 0 
+2277 Block: 540110107002037 0 
+2278 VTD 53 Subtotal 924 
+2279 VTD: 54 2,288 
+2280 VTD: 55 1,814 
+2281 VTD: 56 929 
+2282 VTD: 57 1,068 
+2283 VTD: 58 2,496 
+2284 VTD: 59 1,748 
+2285 VTD: 6 
+2286 Block: 540110021002002 0 
+2287 VTD 6 Subtotal 0 
+2288 VTD: 62 1,993 
+
+2126 REDISTRICTING [Ch. 3 
+2289 VTD: 63 1,830 
+2290 VTD: 64 1,409 
+2291 VTD: 65 1,071 
+2292 VTD: 66 1,198 
+2293 VTD: 67 1,272 
+2294 VTD: 6W 
+2295 Block: 540110021001048 0 
+2296 Block: 540110021001049 0 
+2297 Block: 540110021001050 0 
+2298 Block: 540110021002005 0 
+2299 Block: 540110021002006 126 
+2300 Block: 540110021002007 9 
+2301 Block: 540110021002014 142 
+2302 Block: 540110021002019 61 
+2303 Block: 540110021002033 0 
+2304 Block: 540110021002037 0 
+2305 VTD 6W Subtotal 338 
+2306 VTD:7 1,978 
+2307 Cabell WV County Subtotal 49,061 
+2308 Lincoln WV County 
+2309 VTD: 1 519 
+2310 VTD:2 488 
+2311 VTD: 25 
+2312 Block: 540439555002082 0 
+2313 Block: 540439556001000 117 
+2314 Block: 540439556001001 10 
+2315 Block: 540439556001002 3 
+2316 Block: 540439556001003 2 
+2317 Block: 540439556001004 0 
+2318 Block: 540439556001005 0 
+2319 Block: 540439556001006 0 
+
+Ch. 3] REDISTRICTING 2127 
+2320 Block: 540439556001007 0 
+2321 Block: 540439556001008 0 
+2322 Block: 540439556001009 6 
+2323 Block: 540439556001010 0 
+2324 Block: 540439556001013 11 
+2325 Block: 540439556001026 41 
+2326 Block: 540439556001027 0 
+2327 Block: 540439556001028 87 
+2328 Block: 540439556001029 4 
+2329 Block: 540439556001030 0 
+2330 Block: 540439556001031 0 
+2331 Block: 540439556001032 24 
+2332 Block: 540439556001033 3 
+2333 Block: 540439556001034 0 
+2334 Block: 540439556001062 11 
+2335 Block: 540439556002000 0 
+2336 Block: 540439556002001 5 
+2337 Block: 540439556002002 0 
+2338 Block: 540439556002013 11 
+2339 VTD 25 Subtotal 335 
+2340 VTD: 3 1,180 
+2341 VTD:4 360 
+2342 VTD: 5 867 
+2343 Lincoln WV County Subtotal 3,749 
+2344 District 16 Subtotal 52,810 
+2345 District 17 
+2346 Cabell WV County 
+2347 VTD: 1 1,057 
+2348 VTD: 11 
+2349 Block: 540110006001010 284 
+2350 Block: 540110006001011 0 
+
+2128 REDISTRICTING [Ch. 3 
+2351 Block: 540110006001012 0 
+2352 Block: 540110006001013 0 
+2353 Block: 540110006001016 47 
+2354 Block: 540110006001019 14 
+2355 Block: 540110006001020 18 
+2356 Block: 540110006001021 33 
+2357 Block: 540110006001022 57 
+2358 Block: 540110006001023 61 
+2359 Block: 540110006001024 42 
+2360 Block: 540110006001025 103 
+2361 Block: 540110006001026 21 
+2362 Block: 540110006001027 68 
+2363 Block: 540110006001028 40 
+2364 Block: 540110006001029 0 
+2365 Block: 540110006001032 22 
+2366 Block: 540110006001033 84 
+2367 Block: 540110006001034 73 
+2368 Block: 540110006001035 0 
+2369 Block: 540110006001036 0 
+2370 Block: 540110006001037 34 
+2371 Block: 540110006001038 9 
+2372 Block: 540110006001039 64 
+2373 Block: 540110006001040 34 
+2374 Block: 540110006001041 6 
+2375 Block: 540110006001042 74 
+2376 Block: 540110006001043 1 
+2377 Block: 540110006001044 28 
+2378 Block: 540110006001045 9 
+2379 Block: 540110006001046 97 
+2380 Block: 540110006001047 91 
+2381 Block: 540110006001048 48 
+
+Ch. 3] REDISTRICTING 2129 
+2382 Block: 540110006001049 43 
+2383 Block: 540110006001051 9 
+2384 Block: 540110109001000 137 
+2385 Block: 540110109001001 0 
+2386 Block: 540110109001012 0 
+2387 Block: 540110109001013 0 
+2388 Block: 540110109001014 0 
+2389 Block: 540110109001015 0 
+2390 Block: 540110109001025 7 
+2391 Block: 540110109001026 10 
+2392 Block: 540110109001027 1 
+2393 Block: 540110109001028 5 
+2394 Block: 540110109002000 0 
+2395 Block: 540110109002001 0 
+2396 Block: 540110109002024 2 
+2397 Block: 540110109002025 0 
+2398 Block: 540110109002026 0 
+2399 Block: 540110109002027 0 
+2400 Block: 540110109002043 199 
+2401 Block: 540110109002044 0 
+2402 VTD 11 Subtotal 1,875 
+2403 VTD: 14 1,485 
+2404 VTD: IA 1,049 
+2405 VTD:2 1,070 
+2406 VTD: 22 
+2407 Block: 540110020002048 22 
+2408 VTD 22 Subtotal 22 
+2409 VTD: 25 
+2410 Block: 540110020002017 156 
+2411 Block: 540110020002019 0 
+2412 Block: 540110020002043 0 
+
+2130 REDISTRTCTING [Ch. 3 
+2413 Block: 540110101025026 0 
+2414 Block: 540110101025027 0 
+2415 VTD 25 Subtotal 156 
+2416 VTD: 29 805 
+2417 VTD: 3 1,942 
+2418 VTD: 30 879 
+2419 VTD: 31 
+2420 Block: 540110001021031 17 
+2421 Block: 540110001022013 216 
+2422 Block: 540110001022015 70 
+2423 Block: 540110001022016 3 
+2424 Block: 540110001022017 210 
+2425 Block: 540110019002009 12 
+2426 Block: 540110019002010 184 
+2427 Block: 540110019002011 28 
+2428 Block: 540110019002012 55 
+2429 Block: 540110019002014 38 
+2430 Block: 540110019002015 4 
+2431 Block: 540110019002018 21 
+2432 Block: 540110020002000 115 
+2433 Block: 540110020002016 34 
+2434 Block: 540110020002020 82 
+2435 Block: 540110020002032 18 
+2436 Block: 540110020002033 0 
+2437 Block: 540110020002040 0 
+2438 Block: 540110020002042 0 
+2439 Block: 540110020002046 1 
+2440 Block: 540110020002047 0 
+2441 Block: 540110020002050 0 
+2442 Block: 540110101024000 0 
+2443 Block: 540110101024001 0 
+
+Ch. 3] REDISTRICTING 2131 
+2444 Block: 540110101024002 0 
+2445 Block: 540110101025009 0 
+2446 Block: 540110101025010 0 
+2447 Block: 540110101025011 0 
+2448 Block: 540110101025012 0 
+2449 Block: 540110101025013 0 
+2450 Block: 540110101025014 0 
+2451 Block: 540110101025017 37 
+2452 Block: 540110101025022 37 
+2453 Block: 540110101025023 7 
+2454 Block: 540110101025025 8 
+2455 Block: 540110101025028 26 
+2456 Block: 540110101025035 0 
+2457 Block: 540110101025036 0 
+2458 VTD 31 Subtotal 1,223 
+2459 VTD: 35 
+2460 Block: 540110021001019 9 
+2461 Block: 540110021001021 0 
+2462 Block: 540110021001024 23 
+2463 Block: 540110021001038 0 
+2464 Block: 540110021001042 0 
+2465 Block: 540110021001044 0 
+2466 Block: 540110021001054 15 
+2467 Block:540110021001057 6 
+2468 Block: 540110021001058 9 
+2469 Block: 540110021001059 20 
+2470 Block: 540110021001060 6 
+2471 Block: 540110021001061 2 
+2472 Block: 540110021001062 5 
+2473 Block: 540110021001063 0 
+2474 Block: 540110021001064 17 
+
+2132 REDISTRICTING [Ch. 3 
+2475 Block: 540110021001065 2 
+2476 Block: 540110021002016 0 
+2477 Block: 540110021002025 16 
+2478 Block: 540110021002027 27 
+2479 Block: 540110021002028 1 
+2480 Block: 540110021002030 0 
+2481 Block: 540110021003014 9 
+2482 Block: 540110021003015 21 
+2483 Block: 540110021003016 0 
+2484 Block: 540110021003017 0 
+2485 Block: 540110021003021 0 
+2486 Block: 540110021003032 0 
+2487 Block: 540110021003033 5 
+2488 Block: 540110021003035 17 
+2489 Block: 540110101023000 57 
+2490 Block: 540110101023001 19 
+2491 Block: 540110101023002 265 
+2492 Block: 540110101023006 0 
+2493 Block: 540110101024005 234 
+2494 Block: 540110101024006 12 
+2495 Block: 540110101024008 4 
+2496 Block: 540110101024009 0 
+2497 Block: 540110101024013 0 
+2498 Block: 540110101024014 91 
+2499 Block: 540110101024015 0 
+2500 Block: 540110101024017 94 
+2501 Block: 540110101024018 0 
+2502 Block: 540110101024019 5 
+2503 Block: 540110101024020 310 
+2504 Block: 540110101024021 2 
+2505 Block: 540110101024022 0 
+
+Ch. 3] REDISTRICTING 2133 
+2506 Block: 540110101024023 0 
+2507 Block: 540110101024024 0 
+2508 Block: 540110101024025 2 
+2509 Block: 540110101025037 0 
+2510 VTD 35 Subtotal 1,305 
+2511 VTD: 36 1,863 
+2512 VTD: 37 1,225 
+2513 VTD: 38 944 
+2514 VTD: 39 1,714 
+2515 VTD:4 1,117 
+2516 VTD: 40 920 
+2517 VTD: 41 2,740 
+2518 VTD: 43 
+2519 Block: 540110102012006 12 
+2520 Block: 540110102012007 677 
+2521 Block: 540110102012008 0 
+2522 Block: 540110102012009 66 
+2523 Block: 540110102012010 0 
+2524 Block: 540110102012011 0 
+2525 Block: 540110102012012 0 
+2526 Block: 540110102012013 6 
+2527 Block: 540110102012014 0 
+2528 Block: 540110102022004 48 
+2529 Block: 540110102022005 2 
+2530 Block: 540110102022006 4 
+2531 Block: 540110102022007 6 
+2532 Block: 540110102022008 1 
+2533 Block: 540110102022009 0 
+2534 Block: 540110102022010 99 
+2535 Block: 540110102022011 278 
+2536 Block: 540110102022012 63 
+
+2134 REDISTRICTING [Ch. 3 
+2537 Block: 540110102022013 0 
+2538 Block: 540110102022020 0 
+2539 Block: 540110102022021 0 
+2540 Block: 540110102022022 0 
+2541 Block: 540110102022038 0 
+2542 VTD 43 Subtotal 1,262 
+2543 VTD: 46 
+2544 Block: 540110102022014 0 
+2545 Block: 540110102022016 2 
+2546 VTD 46 Subtotal 2 
+2547 VTD: 47 
+2548 Block: 540110102022028 20 
+2549 Block: 540110102022029 8 
+2550 Block: 540110102022039 7 
+2551 VTD 4 7 Subtotal 35 
+2552 VTD: 48 800 
+2553 VTD: 49 
+2554 Block: 540110101021039 5 
+2555 VTD 49 Subtotal 5 
+2556 VTD:5 764 
+2557 VTD:6 
+2558 Block: 540110012002004 23 
+2559 Block: 540110012002005 5 
+2560 Block: 540110012002010 41 
+2561 Block: 540110012002011 41 
+2562 Block: 540110012002012 31 
+2563 Block: 540110012002018 30 
+2564 Block: 540110012002019 34 
+2565 Block: 540110012002020 43 
+2566 Block: 540110012002025 19 
+2567 Block: 540110012002026 20 
+
+Ch. 3) REDISTRICTING 2135 
+2568 Block: 540110012003000 0 
+2569 Block: 540110012003001 33 
+2570 Block: 540110012003002 65 
+2571 Block: 540110012003003 32 
+2572 Block: 540110012003004 21 
+2573 Block: 540110012003005 54 
+2574 Block: 540110012003006 0 
+2575 Block: 540110012003007 14 
+2576 Block: 540110012003008 38 
+2577 Block: 540110012003009 41 
+2578 Block: 540110012003010 42 
+2579 Block: 540110012003011 44 
+2580 Block: 540110012003012 55 
+2581 Block: 540110012003013 34 
+2582 Block: 540110012003014 35 
+2583 Block: 540110012003015 53 
+2584 Block: 540110012003016 47 
+2585 Block: 540110012003017 25 
+2586 Block: 540110012003018 24 
+2587 Block: 540110012003019 43 
+2588 Block: 540110012003020 13 
+2589 Block: 540110012003021 15 
+2590 Block:540110012003022 36 
+2591 Block: 540110012003023 25 
+2592 Block: 540110012003024 18 
+2593 Block: 540110012003025 11 
+2594 Block: 540110012003026 35 
+2595 Block: 540110012003027 18 
+2596 Block: 540110012003028 12 
+2597 Block: 540110012003029 11 
+2598 Block: 540110012003030 17 
+
+2136 REDISTRICTING [Ch. 3 
+2599 Block: 540110012003031 35 
+2600 Block: 540110012003032 35 
+2601 Block: 540110012003033 28 
+2602 Block: 540110012003034 4 
+2603 Block: 540110012003035 21 
+2604 Block: 540110012003036 50 
+2605 Block: 540110021002003 6 
+2606 VTD 6 Subtotal 1,377 
+2607 VTD: 6W 
+2608 Block: 540110021001040 0 
+2609 Block: 540110021001041 5 
+2610 Block: 540110021001043 0 
+2611 Block: 540110021001052 0 
+2612 Block: 540110021001053 0 
+2613 Block: 540110021002004 89 
+2614 Block: 540110021002036 13 
+2615 Block: 540110021003034 0 
+2616 Block: 540110101024004 0 
+2617 Block: 540110101024007 0 
+2618 Block: 540110101024010 21 
+2619 Block: 540110101024011 49 
+2620 Block: 540110101024012 0 
+2621 VTD 6W Subtotal 177 
+2622 VTD: 9 1,837 
+2623 Cabell WV County Subtotal 29,650 
+2624 Wayne WV County 
+2625 VTD: 56 1,579 
+2626 VTD: 59 1,136 
+2627 VTD: 60 1,134 
+2628 VTD: 61 926 
+2629 VTD: 63 785 
+
+Ch. 3] REDISTRICTING 2137 
+2630 Wayne WV County Subtotal 5,560 
+2631 District 17 Subtotal 35,210 
+2632 District 18 
+2633 Cabell WV County 
+2634 VTD: 42 1,648 
+2635 VTD: 43 
+2636 Block: 540110102011035 0 
+2637 Block: 540110102022000 0 
+2638 Block: 540110102022001 0 
+2639 VTD 43 Subtotal 0 
+2640 VTD: 44 967 
+2641 VTD: 45 1,460 
+2642 VTD: 46 
+2643 Block: 540110102022015 0 
+2644 Block: 540110102022017 6 
+2645 Block: 540110102022018 0 
+2646 Block: 540110102022019 0 
+2647 Block: 540110104002004 5 
+2648 Block: 540110104002005 27 
+2649 Block: 540110104002006 12 
+2650 Block: 540110104002007 5 
+2651 Block: 540110104002008 14 
+2652 Block: 540110104002009 25 
+2653 Block: 540110104002010 13 
+2654 Block: 540110104002011 4 
+2655 Block: 540110104002012 20 
+2656 Block: 540110104002013 24 
+2657 Block: 540110104002014 10 
+2658 Block: 540110104002015 23 
+2659 Block: 540110104002016 9 
+2660 Block: 540110104002017 12 
+
+2138 REDISTRICTING [Ch. 3 
+2661 Block: 540110104002018 19 
+2662 Block: 540110104002019 9 
+2663 Block: 540110104002020 45 
+2664 Block: 540110104002021 17 
+2665 Block: 540110104002022 5 
+2666 Block: 540110104002023 25 
+2667 Block: 540110104002024 23 
+2668 Block: 540110104002025 22 
+2669 Block: 540110104002026 9 
+2670 Block: 540110104002027 16 
+2671 Block: 540110104002028 22 
+2672 Block: 540110104002029 22 
+2673 Block: 540110104002030 5 
+2674 Block: 540110104002031 38 
+2675 Block: 540110104002032 23 
+2676 Block: 540110104002033 41 
+2677 Block: 540110104002034 21 
+2678 Block: 540110104002035 14 
+2679 Block: 540110104002036 10 
+2680 Block: 540110104002037 14 
+2681 Block: 540110104002038 14 
+2682 Block: 540110104002039 13 
+2683 Block: 540110104003004 130 
+2684 Block: 540110104003006 22 
+2685 Block: 540110104003007 270 
+2686 Block: 540110104003008 16 
+2687 Block: 540110104003009 25 
+2688 Block: 540110104003010 80 
+2689 Block: 540110104003011 12 
+2690 Block: 540110104003012 280 
+2691 Block: 540110104003013 38 
+
+Ch. 3] REDISTRICTING 2139 
+2692 Block: 540110104003014 1 
+2693 Block: 540110104003015 14 
+2694 Block: 540110104003016 120 
+2695 Block: 540110104003017 0 
+2696 Block: 540110104003018 43 
+2697 Block: 540110104003019 63 
+2698 Block: 540110104003020 0 
+2699 Block: 540110104003021 0 
+2700 Block: 540110104003026 0 
+2701 Block: 540110104003028 0 
+2702 Block: 540110104003032 0 
+2703 Block: 540110104003033 3 
+2704 Block: 540110104003034 82 
+2705 VTD 46 Subtotal 1,835 
+2706 VTD: 47 
+2707 Block: 540110101021006 0 
+2708 Block: 540110102022023 0 
+2709 Block: 540110102022024 148 
+2710 Block: 540110102022025 47 
+2711 Block: 540110102022026 21 
+2712 Block: 540110102022027 43 
+2713 Block: 540110102022030 62 
+2714 Block: 540110102022031 45 
+2715 Block: 540110102022032 80 
+2716 Block: 540110102022033 125 
+2717 Block: 540110102022034 162 
+2718 Block: 540110102022035 37 
+2719 Block: 540110102022036 68 
+2720 Block: 540110102022037 0 
+2721 Block: 540110102022040 66 
+2722 Block: 540110102022041 40 
+
+2140 REDISTRICTING [Ch. 3 
+2723 Block: 540110102022042 36 
+2724 VTD 47 Subtotal 980 
+2725 VTD: 49 
+2726 Block: 540110101021000 0 
+2727 Block: 540110101021001 174 
+2728 Block: 540110101021002 49 
+2729 Block: 540110101021003 0 
+2730 Block: 540110101021009 15 
+2731 Block: 540110101021023 297 
+2732 Block: 540110101021024 29 
+2733 Block: 540110101021025 27 
+2734 Block: 540110101021026 0 
+2735 Block: 540110101021027 9 
+2736 Block: 540110101021028 0 
+2737 Block: 540110101021029 8 
+2738 Block: 540110101021030 85 
+2739 Block: 540110101021031 0 
+2740 Block: 540110101021032 65 
+2741 Block: 540110101021033 2 
+2742 Block: 540110101021034 0 
+2743 Block: 540110101021035 18 
+2744 Block: 540110101021036 5 
+2745 Block: 540110101021037 4 
+2746 Block: 540110101021038 62 
+2747 Block: 540110101021040 0 
+2748 Block: 540110101021041 9 
+2749 Block: 540110101021042 11 
+2750 Block: 540110101021043 20 
+2751 Block: 540110101021044 5 
+2752 Block: 540110101021045 4 
+2753 Block: 540110101021047 11 
+
+Ch. 3] REDISTRICTING 2141 
+2754 Block: 540110105001014 59 
+2755 Block: 540110105001015 13 
+2756 Block: 540110105001016 3 
+2757 Block: 540110105001017 41 
+2758 Block: 540110105001018 3 
+2759 Block: 540110105001019 24 
+2760 Block: 540110105001023 70 
+2761 Block: 540110105001029 30 
+2762 Block: 540110105001030 0 
+2763 Block: 540110105002009 0 
+2764 Block: 540110105002010 0 
+2765 Block: 540110105002011 16 
+2766 Block: 540110105002012 117 
+2767 Block: 540110105002013 31 
+2768 Block: 540110105002014 61 
+2769 Block: 540110105002015 10 
+2770 Block: 540110105002016 0 
+2771 Block: 540110105002017 153 
+2772 Block: 540110105002018 2 
+2773 Block: 540110105002019 0 
+2774 Block: 540110105002020 13 
+2775 Block: 540110105002021 51 
+2776 Block: 540110105002022 126 
+2777 Block: 540110105002023 0 
+2778 Block: 540110105002024 16 
+2779 Block: 540110105002025 21 
+2780 Block: 540110105002026 16 
+2781 Block: 540110105002034 0 
+2782 Block: 540110105002035 2 
+2783 Block: 540110105002036 123 
+2784 Block: 540110105002037 22 
+
+2142 REDISTRICTING [Ch. 3 
+2785 Block: 540110105002038 13 
+2786 Block: 540110105002039 6 
+2787 Block: 540110105002040 0 
+2788 Block: 540110105002041 15 
+2789 Block: 540110105002042 22 
+2790 Block: 540110105002043 75 
+2791 Block: 540110105002044 3 
+2792 Block: 540110105002098 7 
+2793 VTD 49 Subtotal 2,073 
+2794 VTD: 50 2,801 
+2795 VTD: 51 1,437 
+2796 VTD: 52 
+2797 Block: 540110104003000 370 
+2798 Block: 540110104003001 0 
+2799 Block: 540110104003023 11 
+2800 Block: 540110104003024 0 
+2801 Block: 540110104003025 0 
+2802 Block: 540110104003027 0 
+2803 Block: 540110104004013 0 
+2804 Block: 540110104004014 0 
+2805 Block: 540110104004015 0 
+2806 Block: 540110104004019 0 
+2807 Block: 540110104004020 64 
+2808 Block: 540110104004027 0 
+2809 Block: 540110104004028 15 
+2810 Block: 540110104004029 6 
+2811 Block: 540110104004034 6 
+2812 Block: 540110104004035 22 
+2813 Block: 540110104004065 43 
+2814 Block: 540110104004072 28 
+2815 Block: 540110104004075 101 
+
+Ch. 3] REDISTRICTING 2143 
+2816 Block: 540110104004076 0 
+2817 Block: 540110104004077 13 
+2818 Block: 540110104004078 0 
+2819 Block: 540110104004079 54 
+2820 Block: 540110104004080 37 
+2821 Block: 540110104004081 0 
+2822 Block: 540110104004082 0 
+2823 Block: 540110104004083 121 
+2824 Block: 540110104004084 40 
+2825 Block: 540110104004085 12 
+2826 Block: 540110104004086 14 
+2827 Block: 540110104004087 0 
+2828 Block: 540110104004088 0 
+2829 Block: 540110104004089 0 
+2830 Block: 540110104005000 14 
+2831 Block: 540110104005001 0 
+2832 Block: 540110104005002 0 
+2833 Block: 540110104005003 0 
+2834 Block: 540110104005004 0 
+2835 Block: 540110104005005 0 
+2836 Block: 540110104005006 4 
+2837 Block: 540110104005007 179 
+2838 Block: 540110104005008 18 
+2839 Block: 540110104005012 202 
+2840 Block: 540110104005013 5 
+2841 Block: 540110104005017 25 
+2842 Block: 540110104005020 0 
+2843 VTD 52 Subtotal 1,404 
+2844 VTD: 53 
+2845 Block: 540110103003014 0 
+2846 VTD 53 Subtotal 0 
+
+2144 REDISTRICTING [Ch. 3 
+2847 VTD: 60 3,003 
+2848 Cabell WV County Subtotal 17,608 
+2849 District 18 Subtotal 17,608 
+2850 District 19 
+2851 Wayne WV County 
+2852 VTD: 1 1,659 
+2853 VTD: 11 724 
+2854 VTD: 12 755 
+2855 VTD: 13 1,355 
+2856 VTD: 14 1,805 
+2857 VTD: 16 651 
+2858 VTD: 17 1,136 
+2859 VTD: 18 1,046 
+2860 VTD: 19 1,749 
+2861 VTD: 20 1,086 
+2862 VTD: 21 775 
+2863 VTD: 22 933 
+2864 VTD: 3 1,412 
+2865 VTD: 30 822 
+2866 VTD: 31 1,269 
+2867 VTD: 34 798 
+2868 VTD: 36 1,117 
+2869 VTD: 37 1,111 
+2870 VTD: 38 192 
+2871 VTD: 41 1,066 
+2872 VTD: 42 650 
+2873 VTD: 45 1,070 
+2874 VTD: 48 1,466 
+2875 VTD: 49 1,834 
+2876 VTD: 5 1,486 
+2877 VTD: 50 1,555 
+
+Ch. 3] REDISTRICTING 2145 
+2878 VTD: 51 1,083 
+2879 VTD: 52 693 
+2880 VTD: 53 1,287 
+2881 VTD: 54 888 
+2882 VTD: 57 1,209 
+2883 VTD:6 705 
+2884 VTD: 62 1,534 
+2885 Wayne WV County Subtotal 36,921 
+2886 District 19 Subtotal 36,921 
+2887 District 20 
+2888 Logan WV County 
+2889 VTD: 43 1,223 
+2890 VTD: 45 
+2891 Block: 540459567002023 5 
+2892 Block: 540459567002024 0 
+2893 Block: 540459567002025 320 
+2894 Block: 540459567002027 8 
+2895 Block: 540459567002028 2 
+2896 Block: 540459567002029 
+2897 Block: 540459567002030 18 
+2898 Block: 540459567002031 8 
+2899 Block: 540459567002032 0 
+2900 Block: 540459567002033 0 
+2901 Block: 540459567002035 0 
+2902 Block: 540459567002036 0 
+2903 Block: 540459567002037 0 
+2904 Block: 540459567002040 0 
+2905 Block: 540459567003000 67 
+2906 Block: 540459567003001 4 
+2907 Block: 540459567003002 23 
+2908 Block: 540459567003003 98 
+
+2146 REDISTRICTING [Ch. 3 
+2909 Block: 540459567003004 106 
+2910 Block: 540459567003005 13 
+2911 Block: 540459567003006 5 
+2912 Block: 540459567003007 3 
+2913 Block: 540459567003008 17 
+2914 Block: 540459567003009 8 
+2915 Block: 540459567003010 35 
+2916 Block: 540459567003011 0 
+2917 Block: 540459567003012 37 
+2918 Block: 540459567003013 33 
+2919 Block: 540459567003014 0 
+2920 Block: 540459567003015 1 
+2921 Block: 540459567003016 19 
+2922 Block: 540459567003017 0 
+2923 Block: 540459567003018 2 
+2924 Block: 540459567003019 1 
+2925 Block: 540459567003020 39 
+2926 Block: 540459567003021 0 
+2927 Block: 540459567003022 0 
+2928 Block: 540459567003027 0 
+2929 Block: 540459567003028 0 
+2930 Block: 540459567003044 0 
+2931 Block: 540459567003049 13 
+2932 Block: 540459567004012 42 
+2933 Block: 540459567005037 6 
+2934 Block: 540459567005040 6 
+2935 Block: 540459567005041 0 
+2936 Block: 540459567005043 20 
+2937 Block: 540459567005044 1 
+2938 VTD 45 Subtotal 961 
+2939 VTD: 49 
+
+Ch. 3] REDISTRICTING 2147 
+2940 Block: 540459567001037 0 
+2941 Block: 540459567001038 0 
+2942 Block: 540459567001039 0 
+2943 Block: 540459567001040 0 
+2944 Block: 540459567001041 0 
+2945 Block: 540459567001042 0 
+2946 Block: 540459567001043 0 
+2947 Block: 540459567001044 0 
+2948 Block: 540459567001045 0 
+2949 Block: 540459567001046 0 
+2950 Block: 540459567001047 0 
+2951 Block: 540459567001048 0 
+2952 Block: 540459567001049 0 
+2953 Block: 540459567001050 0 
+2954 Block: 540459567001051 0 
+2955 Block: 540459567001052 0 
+2956 Block: 540459567001053 0 
+2957 Block: 540459567001054 0 
+2958 Block: 540459567001055 0 
+2959 Block: 540459567001056 0 
+2960 Block: 540459567001057 0 
+2961 Block: 540459567001058 0 
+2962 Block: 540459567001059 0 
+2963 Block: 540459567001060 0 
+2964 Block: 540459567003029 0 
+2965 Block: 540459567003030 0 
+2966 Block: 540459567003031 0 
+2967 Block: 540459567003032 0 
+2968 Block: 540459567003033 0 
+2969 Block: 540459567003034 0 
+2970 Block:540459567003035 0 
+
+2148 REDISTRICTING [Ch. 3 
+2971 Block: 540459567003048 11 
+2972 VTD 49 Subtotal 11 
+2973 VTD: 54 
+2974 Block: 540459562001104 0 
+2975 Block: 540459562001155 0 
+2976 Block: 540459567002016 0 
+2977 Block: 540459567002017 0 
+2978 Block: 540459567002034 0 
+2979 VTD 54 Subtotal 0 
+2980 Logan WV County Subtotal 2,195 
+2981 Mingo WV County 
+2982 VTD: 1 523 
+2983 VTD: 22 1,126 
+2984 VTD: 23 820 
+2985 VTD: 26 700 
+2986 VTD: 27 579 
+2987 VTD: 28 1,599 
+2988 VTD: 3 193 
+2989 VTD: 41 1,074 
+2990 VTD: 43 (5405943) 991 
+2991 VTD: 44 1,075 
+2992 VTD: 45 989 
+2993 VTD: 46 1,394 
+2994 VTD: 47 323 
+2995 VTD: 48 1,565 
+2996 VTD: 5 22 
+2997 VTD: 6 622 
+2998 VTD:7 462 
+2999 VTD: 9 1,369 
+3000 Mingo WV County Subtotal 15,426 
+3001 District 20 Subtotal 17,621 
+
+Ch. 3] REDISTRICTING 2149 
+3002 District 21 
+3003 McDowell WV County 
+3004 VTD: 104 1,434 
+3005 VTD: 105 
+3006 Block: 540479538001048 0 
+3007 Block: 540479539001084 0 
+3008 Block: 540479539001088 0 
+3009 Block: 540479539003005 0 
+3010 Block: 540479539003006 0 
+3011 VTD 105 Subtotal 0 
+3012 VTD: 107 515 
+3013 VTD:111 904 
+3014 VTD: 112 397 
+3015 VTD: 113 667 
+3016 VTD: 114 345 
+3017 McDowell WV County Subtotal 4,262 
+3018 Mingo WV County 
+3019 VTD: 30 995 
+3020 VTD: 50 493 
+3021 VTD: 51 146 
+3022 VTD: 54 255 
+3023 VTD: 55 2,548 
+3024 VTD: 56 469 
+3025 VTD: 57 643 
+3026 VTD: 59 970 
+3027 VTD: 72 578 
+3028 VTD: 73 1,052 
+3029 VTD: 74 1,470 
+3030 VTD: 75 775 
+3031 VTD: 76 450 
+3032 VTD: 77 569 
+
+2150 REDISTRICTING [Ch. 3 
+3033 Mingo WV County Subtotal 11,413 
+3034 Wyoming WV County 
+3035 VTD: 20 
+3036 Block: 541090029012038 15 
+3037 Block: 541090029012039 74 
+3038 Block: 541090029012040 0 
+3039 Block: 541090029012042 0 
+3040 Block: 541090029012043 0 
+3041 Block: 541090029012044 0 
+3042 Block: 541090029012045 0 
+3043 Block: 541090029012047 9 
+3044 Block: 541090029012048 0 
+3045 Block: 541090029012049 6 
+3046 Block: 541090029012083 0 
+3047 Block: 541090029012084 0 
+3048 Block: 541090029012085 0 
+3049 Block: 541090029012086 4 
+3050 Block: 541090029012088 9 
+3051 Block: 541090029012089 0 
+3052 Block: 541090029012090 1 
+3053 Block: 541090029012091 0 
+3054 Block: 541090029012092 0 
+3055 Block: 541090029012093 0 
+3056 Block: 541090029012094 175 
+3057 Block: 541090029012095 3 
+3058 Block: 541090029012096 0 
+3059 Block: 541090029012097 0 
+3060 Block: 541090029012098 0 
+3061 Block: 541090029012099 2 
+3062 Block: 541090029012100 0 
+3063 Block: 541090029012101 18 
+
+Ch. 3] REDISTRICTING 2151 
+3064 Block: 541090029012102 112 
+3065 Block: 541090029012104 0 
+3066 Block: 541090029012116 0 
+3067 Block: 541090029012117 7 
+3068 Block: 541090029012118 2 
+3069 Block: 541090029012119 2 
+3070 Block: 541090029012120 22 
+3071 Block: 541090029012121 0 
+3072 Block: 541090029012124 12 
+3073 Block: 541090029012125 2 
+3074 Block: 541090029012126 16 
+3075 Block: 541090029012127 0 
+3076 Block: 541090029012137 0 
+3077 Block: 541090029012138 0 
+3078 Block: 541090029012139 3 
+3079 Block: 541090029012140 0 
+3080 Block: 541090029012141 0 
+3081 Block: 541090029012144 0 
+3082 Block: 541090029012145 4 
+3083 Block: 541090029022058 121 
+3084 Block: 541090029022059 0 
+3085 Block: 541090029022060 0 
+3086 Block: 541090029022062 0 
+3087 Block: 541090029022065 4 
+3088 Block: 541090029022066 0 
+3089 Block: 541090029022067 169 
+3090 Block: 541090029022068 0 
+3091 Block: 541090029022069 0 
+3092 Block: 541090030001134 0 
+3093 Block: 541090030001143 0 
+3094 Block: 541090030001144 4 
+
+2152 REDISTRICTING [Ch. 3 
+3095 Block: 541090030001145 17 
+3096 Block: 541090030001146 2 
+3097 Block: 541090030001147 0 
+3098 Block: 541090030001148 0 
+3099 Block: 541090030001149 14 
+3100 Block: 541090030001150 0 
+3101 Block: 541090030001151 0 
+3102 Block: 541090030001152 0 
+3103 Block: 541090030001153 0 
+3104 Block: 541090030001154 0 
+3105 Block: 541090030001155 0 
+3106 Block: 541090030001156 0 
+3107 Block: 541090030001157 0 
+3108 Block: 541090030001158 0 
+3109 Block: 541090030001159 19 
+3110 Block: 541090030001160 13 
+3111 Block: 541090030001162 0 
+3112 VTD 20 Subtotal 861 
+3113 VTD: 21 549 
+3114 VTD: 22 119 
+3115 VTD: 23 461 
+3116 VTD: 24 1,604 
+3117 Wyoming WV County Subtotal 3,594 
+3118 District 21 Subtotal 19,269 
+3119 District 22 
+3120 Boone WV County 
+3121 VTD: 1 520 
+3122 VTD: 11 378 
+3123 VTD: 17 (5400517) 847 
+3124 VTD: 18 307 
+3125 VTD: 53 820 
+
+Ch. 3] REDISTRICTING 2153 
+3126 Boone WV County Subtotal 2,872 
+3127 Lincoln WV County 
+3128 VTD: 10 526 
+3129 VTD: 12 458 
+3130 VTD: 13 964 
+3131 VTD: 14 544 
+3132 VTD: 15 660 
+3133 VTD: 16 733 
+3134 VTD: 17 922 
+3135 VTD: 20 273 
+3136 VTD: 21 1,045 
+3137 VTD: 22 221 
+3138 VTD: 23 810 
+3139 VTD: 24 1,309 
+3140 VTD: 25 
+3141 Block: 540439556001011 3 
+3142 Block: 540439556001012 393 
+3143 Block: 540439556001014 0 
+3144 Block: 540439556001015 12 
+3145 Block: 540439556001016 22 
+3146 Block: 540439556001017 6 
+3147 Block:540439556001018 1 
+3148 Block: 540439556001019 3 
+3149 Block:540439556001020 26 
+3150 Block: 540439556001021 0 
+3151 Block:540439556001022 11 
+3152 Block: 540439556001023 0 
+3153 Block: 540439556001024 15 
+3154 Block: 540439556001025 53 
+3155 Block: 540439556001035 2 
+3156 Block: 540439556001036 37 
+
+2154 REDISTRICTING [Ch. 3 
+3157 Block: 540439556001037 0 
+3158 Block: 540439556001041 26 
+3159 Block: 540439556001055 17 
+3160 Block: 540439556001056 3 
+3161 Block: 540439556001057 2 
+3162 Block: 540439556001059 5 
+3163 Block: 540439556001060 0 
+3164 Block: 540439556001061 0 
+3165 Block: 540439556001063 11 
+3166 Block: 540439556002003 83 
+3167 Block: 540439556002004 59 
+3168 Block: 540439556002005 5 
+3169 Block: 540439556002006 2 
+3170 Block: 540439556002007 40 
+3171 Block: 540439556002008 0 
+3172 Block: 540439556002009 7 
+3173 Block: 540439556002011 20 
+3174 Block: 540439556002012 0 
+3175 Block: 540439556002014 4 
+3176 Block: 540439556002015 0 
+3177 Block: 540439556002016 7 
+3178 Block: 540439556002092 12 
+3179 Block: 540439556002093 0 
+3180 Block: 540439556002094 0 
+3181 Block: 540439556002095 35 
+3182 VTD 25 Subtotal 922 
+3183 VTD: 26 733 
+3184 VTD: 28 1,389 
+3185 VTD: 29 569 
+3186 VTD: 31 1,967 
+3187 VTD: 32 632 
+
+Ch. 3] REDISTRICTING 2155 
+3188 VTD: 33 568 
+3189 VTD: 7 (540437) 898 
+3190 VTD: 8 1,207 
+3191 VTD: 9 621 
+3192 Lincoln WV County Subtotal 17,971 
+3193 Logan WV County 
+3194 VTD: 2 2,401 
+3195 VTD: 5 
+3196 Block: 540459561013000 0 
+3197 Block: 540459561013014 0 
+3198 Block: 540459561013015 0 
+3199 Block: 540459561013017 0 
+3200 Block: 540459561015000 0 
+3201 Block: 540459561015001 0 
+3202 Block: 540459561015002 0 
+3203 Block: 540459561015003 0 
+3204 Block: 540459561015004 4 
+3205 Block: 540459561015005 0 
+3206 Block: 540459561015006 7 
+3207 Block: 540459561015007 36 
+3208 Block: 540459561015008 2 
+3209 Block: 540459561015009 22 
+3210 Block: 540459561015010 0 
+3211 Block: 540459561015012 0 
+3212 Block: 540459561015041 0 
+3213 Block: 540459561015042 0 
+3214 Block: 540459561015043 22 
+3215 Block: 540459561015044 6 
+3216 Block: 540459561015045 6 
+3217 Block: 540459561015046 0 
+3218 Block: 540459561015056 10 
+
+2156 REDISTRICTING [Ch. 3 
+3219 Block: 540459561021005 0 
+3220 Block: 540459561021007 52 
+3221 Block: 540459561021008 19 
+3222 Block: 540459561021009 0 
+3223 Block: 540459561021010 0 
+3224 Block: 540459561021011 2 
+3225 Block: 540459561021012 0 
+3226 Block: 540459561021020 0 
+3227 Block: 540459561021021 5 
+3228 Block: 540459561021022 63 
+3229 Block: 540459561021023 4 
+3230 Block: 540459561021024 0 
+3231 Block: 540459561021025 19 
+3232 Block: 540459561021026 17 
+3233 Block: 540459561021027 0 
+3234 Block: 540459561021028 0 
+3235 Block: 540459561021029 0 
+3236 Block: 540459561021030 5 
+3237 Block: 540459561022001 53 
+3238 Block: 540459561022002 56 
+3239 Block: 540459561022003 6 
+3240 Block: 540459561022004 0 
+3241 Block: 540459561022005 10 
+3242 Block: 540459561022006 6 
+3243 Block: 540459561022007 95 
+3244 Block: 540459561022008 0 
+3245 Block: 540459561022009 16 
+3246 Block: 540459561022010 10 
+3247 Block: 540459561022011 10 
+3248 Block: 540459561022012 0 
+3249 Block: 540459561022013 0 
+
+Ch. 3] REDISTRICTING 2157 
+3250 Block: 540459561022025 8 
+3251 Block: 540459561022026 0 
+3252 Block: 540459561022030 0 
+3253 Block: 540459561023000 258 
+3254 Block: 540459561023001 4 
+3255 Block: 540459561023002 3 
+3256 Block: 540459561023003 0 
+3257 Block: 540459561023004 8 
+3258 Block: 540459561023005 3 
+3259 Block: 540459561023006 12 
+3260 Block: 540459561023007 0 
+3261 Block: 540459561023008 0 
+3262 Block: 540459561023009 0 
+3263 Block: 540459561023010 0 
+3264 Block: 540459561023011 17 
+3265 Block: 540459561023012 3 
+3266 Block: 540459561023013 18 
+3267 Block: 540459561023014 14 
+3268 Block: 540459561023015 49 
+3269 Block: 540459561023016 3 
+3270 Block: 540459561023017 20 
+3271 Block: 540459561023018 25 
+3272 Block: 540459561023019 6 
+3273 Block: 540459561023020 12 
+3274 Block: 540459561023021 0 
+3275 Block: 540459561023022 0 
+3276 Block: 540459561023023 47 
+3277 Block: 540459561023024 0 
+3278 Block: 540459561023025 0 
+3279 Block: 540459561023026 9 
+3280 Block: 540459561023027 0 
+
+2158 REDISTRICTING [Ch. 3 
+3281 Block: 540459561023028 0 
+3282 Block: 540459561023029 14 
+3283 Block: 540459561023030 0 
+3284 Block: 540459561023031 0 
+3285 Block: 540459561023036 0 
+3286 Block: 540459561023042 0 
+3287 Block: 540459561023054 0 
+3288 Block: 540459561023055 80 
+3289 Block: 540459561023056 11 
+3290 Block: 540459561023057 0 
+3291 Block: 540459561023059 62 
+3292 Block: 540459561023060 2 
+3293 Block: 540459561023061 17 
+3294 Block: 540459561023062 38 
+3295 Block: 540459561023063 38 
+3296 Block: 540459561023064 0 
+3297 Block: 540459561023065 0 
+3298 Block: 540459561023066 0 
+3299 Block: 540459561023067 0 
+3300 Block: 540459561023068 0 
+3301 Block: 540459561023069 0 
+3302 Block: 540459561023070 0 
+3303 Block: 540459561023071 0 
+3304 Block: 540459561023072 3 
+3305 Block: 540459561023073 0 
+3306 Block: 540459561023074 0 
+3307 Block: 540459561023091 121 
+3308 Block: 540459561023092 0 
+3309 Block: 540459561023093 3 
+3310 Block: 540459561023094 3 
+3311 Block: 540459561023095 17 
+
+Ch. 3] REDISTRICTING 2159 
+3312 Block: 540459561023096 12 
+3313 Block: 540459561023097 0 
+3314 Block: 540459561023102 5 
+3315 VTD 5 Subtotal 1,508 
+3316 VTD: 55 
+3317 Block: 540459561011003 0 
+3318 Block: 540459561011008 0 
+3319 VTD 55 Subtotal 0 
+3320 VTD: 7 
+3321 Block: 540459561013022 0 
+3322 Block: 540459561013023 0 
+3323 Block: 540459561022014 0 
+3324 Block: 540459561022015 0 
+3325 Block: 540459561022016 88 
+3326 Block: 540459561022017 5 
+3327 Block: 540459561022018 3 
+3328 Block: 540459561022019 0 
+3329 Block: 540459561022020 8 
+3330 Block: 540459561022021 30 
+3331 Block: 540459561022022 30 
+3332 Block: 540459561022023 3 
+3333 Block: 540459561022024 2 
+3334 Block: 540459561022027 0 
+3335 Block: 540459561022028 84 
+3336 Block: 540459561022029 5 
+3337 Block: 540459561022031 9 
+3338 Block: 540459561022038 38 
+3339 Block: 540459561022039 4 
+3340 Block: 540459561022040 0 
+3341 Block: 540459561022041 6 
+3342 Block: 540459561022042 24 
+
+2160 REDISTRICTING [Ch. 3 
+3343 Block: 540459561022043 26 
+3344 Block: 540459561022044 15 
+3345 Block: 540459561022045 2 
+3346 Block: 540459561022046 0 
+3347 Block: 540459561022047 35 
+3348 Block: 540459561022048 10 
+3349 Block: 540459561022049 19 
+3350 Block: 540459561022050 5 
+3351 Block: 540459561022051 0 
+3352 Block: 540459561022056 6 
+3353 Block: 540459561022057 1 
+3354 Block: 540459561022058 2 
+3355 Block: 540459561022059 11 
+3356 Block: 540459561022061 13 
+3357 VTD 7 Subtotal 484 
+3358 Logan WV County Subtotal 4,393 
+3359 Putnam WV County 
+3360 VTD: 10 (5407910) 1,864 
+3361 VTD: 13 (5407913) 1,161 
+3362 VTD: 6 2,981 
+3363 VTD: 7 1,154 
+3364 VTD: 8 (540798) 1,536 
+3365 VTD: 9 (540799) 1,317 
+3366 Putnam WV County Subtotal 10,013 
+3367 District 22 Subtotal 35,249 
+3368 District 23 
+3369 Boone WV County 
+3370 VTD: 12 990 
+3371 VTD: 13 969 
+3372 VTD: 14 1,200 
+3373 VTD: 15 1,260 
+
+Ch. 3] REDISTRICTING 2161 
+3374 VTD: 16 446 
+3375 VTD: 19 710 
+3376 VTD: 22 999 
+3377 VTD: 23 834 
+3378 VTD: 25 1,153 
+3379 VTD: 30 1,111 
+3380 VTD: 31 592 
+3381 VTD: 32 772 
+3382 VTD: 33 562 
+3383 VTD: 35 323 
+3384 VTD: 36 481 
+3385 VTD: 38 414 
+3386 VTD: 40 398 
+3387 VTD: 41 473 
+3388 VTD: 45 1,018 
+3389 VTD: 46 636 
+3390 VTD: 47 236 
+3391 VTD: 48 211 
+3392 VTD: 49 481 
+3393 VTD: 50 309 
+3394 VTD: 51 414 
+3395 VTD: 52 
+3396 Block: 540059587001056 0 
+3397 Block: 540059587001057 265 
+3398 Block: 540059587001058 0 
+3399 Block: 540059587001059 7 
+3400 Block: 540059587001060 0 
+3401 Block: 540059587001061 17 
+3402 Block: 540059587001062 0 
+3403 Block: 540059587001063 7 
+3404 Block: 540059587001064 0 
+
+2162 REDISTRICTING [Ch. 3 
+3405 Block: 540059587001065 12 
+3406 Block: 540059587001066 0 
+3407 Block: 540059587001067 10 
+3408 Block: 540059587001068 6 
+3409 Block: 540059587001070 0 
+3410 Block: 540059587001071 0 
+3411 Block: 540059587001072 7 
+3412 Block: 540059587001073 0 
+3413 Block: 540059587001074 23 
+3414 Block: 540059587001075 0 
+3415 Block: 540059587001076 0 
+3416 Block: 540059587001077 0 
+3417 Block: 540059587001078 4 
+3418 Block: 540059587001079 4 
+3419 Block: 540059587001080 4 
+3420 Block: 540059587001081 13 
+3421 Block: 540059587001082 11 
+3422 Block: 540059587001083 2 
+3423 Block: 540059587001084 2 
+3424 Block: 540059587001085 10 
+3425 Block: 540059587001086 10 
+3426 Block: 540059587001087 15 
+3427 Block: 540059587001088 0 
+3428 Block: 540059587001090 0 
+3429 Block: 540059587001233 0 
+3430 Block: 540059587001236 9 
+3431 Block: 540059587001256 3 
+3432 Block: 540059587001257 0 
+3433 Block: 540059587001258 0 
+3434 Block: 540059587001259 0 
+3435 Block: 540059587001260 0 
+
+Ch. 3] REDISTRICTING 2163 
+3436 Block: 540059587001261 0 
+3437 Block: 540059587001262 0 
+3438 Block: 540059587001263 0 
+3439 Block: 540059587001264 0 
+3440 Block: 540059587001265 0 
+3441 Block: 540059587001266 0 
+3442 Block: 540059587001267 0 
+3443 Block: 540059587001268 0 
+3444 Block: 540059587001269 0 
+3445 Block: 540059587001270 0 
+3446 Block: 540059587001287 0 
+3447 Block: 540059587001288 0 
+3448 Block: 540059587001289 0 
+3449 Block: 540059587001290 0 
+3450 Block: 540059587001291 0 
+3451 Block: 540059587001294 0 
+3452 Block: 540059587001295 0 
+3453 Block: 540059587001296 0 
+3454 Block: 540059587001297 0 
+3455 Block: 540059587001298 0 
+3456 Block: 540059587001299 0 
+3457 Block: 540059587001300 0 
+3458 Block: 540059587001317 0 
+3459 Block: 540059587001324 19 
+3460 Block: 540059587001327 0 
+3461 VTD 52 Subtotal 460 
+3462 VTD: 53 421 
+3463 Boone WV County Subtotal 17,873 
+3464 District 23 Subtotal 17,873 
+3465 District 24 
+3466 Boone WV County 
+
+2164 REDISTRICTING [Ch. 3 
+3467 VTD:2 915 
+3468 VTD:4 444 
+3469 VTD: 5 482 
+3470 VTD: 52 
+3471 Block: 540059587001286 0 
+3472 Block: 540059587001292 0 
+3473 Block: 540059587001293 0 
+3474 Block: 540059587001303 0 
+3475 Block: 540059587001305 0 
+3476 Block: 540059587001306 0 
+3477 Block: 540059587001307 0 
+3478 Block: 540059587001310 0 
+3479 VTD 52 Subtotal 0 
+3480 VTD: 59 634 
+3481 VTD: 7 1,409 
+3482 Boone WV County Subtotal 3,884 
+3483 Logan WV County 
+3484 VTD: 1 1,455 
+3485 VTD: 10 602 
+3486 VTD: 11 608 
+3487 VTD: 13 598 
+3488 VTD: 14 338 
+3489 VTD: 15 1,665 
+3490 VTD: 20 1,702 
+3491 VTD: 21 952 
+3492 VTD: 22 696 
+3493 VTD: 25 1,237 
+3494 VTD: 26 759 
+3495 VTD: 27 1,761 
+3496 VTD: 28 326 
+3497 VTD: 31 475 
+
+Ch. 3] REDISTRICTING 2165 
+3498 VTD: 36 892 
+3499 VTD: 37 799 
+3500 VTD: 39 916 
+3501 VTD: 4 (540454) 1,960 
+3502 VTD: 40 682 
+3503 VTD: 41 660 
+3504 VTD: 45 
+3505 Block: 540459567002026 56 
+3506 Block: 540459567005035 377 
+3507 Block: 540459567005036 16 
+3508 Block: 540459567005038 12 
+3509 Block: 540459567005039 13 
+3510 Block: 540459567005042 20 
+3511 Block: 540459567005045 8 
+3512 Block: 540459567005046 0 
+3513 VTD 45 Subtotal 502 
+3514 VTD: 46 856 
+3515 VTD: 47 626 
+3516 VTD: 49 
+3517 Block: 540459566002002 0 
+3518 Block: 540459566002003 0 
+3519 Block: 540459566002004 0 
+3520 Block: 540459566002005 94 
+3521 Block: 540459566002006 3 
+3522 Block: 540459566002007 22 
+3523 Block: 540459566002008 40 
+3524 Block: 540459566002009 7 
+3525 Block: 540459566002010 0 
+3526 Block: 540459566002011 0 
+3527 Block: 540459566002012 12 
+3528 Block: 540459566002013 173 
+
+2166 REDISTRICTING [Ch. 3 
+3529 Block: 540459566002014 6 
+3530 Block: 540459566002015 0 
+3531 Block: 540459566002016 17 
+3532 Block: 540459566002017 0 
+3533 Block: 540459566002018 9 
+3534 Block: 540459566002019 118 
+3535 Block: 540459566002020 0 
+3536 Block: 540459566002021 0 
+3537 Block: 540459566002022 0 
+3538 Block: 540459566002023 13 
+3539 Block: 540459566002024 0 
+3540 Block: 540459566002025 3 
+3541 Block: 540459566002026 0 
+3542 Block: 540459566002027 0 
+3543 Block: 540459566002028 0 
+3544 Block: 540459566002029 41 
+3545 Block: 540459566002030 0 
+3546 Block: 540459566002031 16 
+3547 Block: 540459566002032 45 
+3548 Block: 540459566002033 28 
+3549 Block: 540459566002034 0 
+3550 Block: 540459566002035 0 
+3551 Block: 540459566002036 0 
+3552 Block: 540459566002037 1 
+3553 Block: 540459566002038 9 
+3554 Block: 540459566002039 27 
+3555 Block: 540459566002040 0 
+3556 Block: 540459566002041 0 
+3557 Block: 540459566002042 9 
+3558 Block: 540459566002071 32 
+3559 Block: 540459566002072 9 
+
+Ch. 3] REDISTRICTING 2167 
+3560 Block: 540459566002073 78 
+3561 Block: 540459566002074 0 
+3562 Block: 540459566002078 0 
+3563 Block: 540459566002079 25 
+3564 Block: 540459566002117 10 
+3565 Block: 540459567001000 0 
+3566 Block: 540459567001001 0 
+3567 Block: 540459567001002 18 
+3568 Block: 540459567001003 0 
+3569 Block: 540459567001004 0 
+3570 Block: 540459567001005 50 
+3571 Block: 540459567001033 32 
+3572 Block: 540459567001034 0 
+3573 Block: 540459567001035 0 
+3574 Block: 540459567001036 0 
+3575 Block: 540459567003023 20 
+3576 Block: 540459567003024 0 
+3577 Block: 540459567003025 0 
+3578 Block: 540459567003026 0 
+3579 Block: 540459567003036 57 
+3580 Block: 540459567003037 0 
+3581 Block: 540459567003038 54 
+3582 Block: 540459567003039 0 
+3583 Block: 540459567003040 2 
+3584 Block: 540459567003041 0 
+3585 Block: 540459567003042 0 
+3586 Block: 540459567003043 0 
+3587 Block: 540459567003045 7 
+3588 Block: 540459567003046 0 
+3589 Block: 540459567003047 0 
+3590 Block: 540459567004013 0 
+
+2168 REDISTRICTING [Ch. 3 
+3591 Block: 540459567004014 0 
+3592 Block: 540459567004045 88 
+3593 Block: 540459567004046 17 
+3594 Block: 540459567004047 8 
+3595 Block: 540459567004048 2 
+3596 Block: 540459567004049 9 
+3597 Block: 540459567004050 0 
+3598 Block: 540459567004051 0 
+3599 Block: 540459567004054 15 
+3600 Block: 540459567004055 0 
+3601 Block: 540459567004056 0 
+3602 Block: 540459567004057 12 
+3603 Block: 540459567004058 40 
+3604 Block: 540459567004062 24 
+3605 Block: 540459567004063 21 
+3606 Block: 540459567004070 11 
+3607 VTD 49 Subtotal 1,334 
+3608 VTD:5 
+3609 Block: 540459561021004 65 
+3610 Block: 540459561021006 74 
+3611 Block: 540459561021019 16 
+3612 VTD 5 Subtotal 155 
+3613 VTD: 50 1,009 
+3614 VTD: 53 1,267 
+3615 VTD: 54 
+3616 Block: 540459562001015 0 
+3617 Block: 540459562001016 47 
+3618 Block: 540459562001017 142 
+3619 Block: 540459562001018 0 
+3620 Block: 540459562001020 6 
+3621 Block: 540459562001021 8 
+
+Ch. 3] REDISTRICTING 2169 
+3622 Block: 540459562001022 8 
+3623 Block: 540459562001047 0 
+3624 Block: 540459562001048 0 
+3625 Block: 540459562001058 0 
+3626 Block: 540459562001059 0 
+3627 Block: 540459562001060 0 
+3628 Block: 540459562001105 0 
+3629 Block: 540459562001106 0 
+3630 Block: 540459562001107 1 
+3631 Block: 540459562001108 0 
+3632 Block: 540459562001109 0 
+3633 Block: 540459562001111 3 
+3634 Block: 540459562001112 5 
+3635 Block: 540459562001113 29 
+3636 Block: 540459562001114 24 
+3637 Block: 540459562001115 77 
+3638 Block: 540459562001116 17 
+3639 Block: 540459562001117 28 
+3640 Block: 540459562001118 11 
+3641 Block: 540459562001119 21 
+3642 Block: 540459562001121 0 
+3643 Block: 540459562001122 34 
+3644 Block: 540459562001135 7 
+3645 Block: 540459562001136 2 
+3646 Block: 540459562001137 9 
+3647 Block: 540459562001151 4 
+3648 Block: 540459567002000 0 
+3649 Block: 540459567002001 4 
+3650 Block: 540459567002002 85 
+3651 Block: 540459567002003 12 
+3652 Block: 540459567002004 13 
+
+2170 REDISTRICTING [Ch. 3 
+3653 Block: 540459567002005 18 
+3654 Block: 540459567002006 0 
+3655 Block: 540459567002007 13 
+3656 Block: 540459567002008 0 
+3657 Block: 540459567002009 2 
+3658 Block: 540459567002010 10 
+3659 Block: 540459567002011 6 
+3660 Block: 540459567002012 0 
+3661 Block: 540459567002013 0 
+3662 Block: 540459567002014 0 
+3663 Block: 540459567002015 0 
+3664 Block: 540459567005028 0 
+3665 Block: 540459567005029 185 
+3666 Block: 540459567005030 24 
+3667 Block: 540459567005031 12 
+3668 Block: 540459567005032 0 
+3669 Block: 540459567005047 0 
+3670 Block: 540459567005048 0 
+3671 VTD 54 Subtotal 867 
+3672 VTD: 55 
+3673 Block: 540459561011025 0 
+3674 Block: 540459561011036 0 
+3675 Block: 540459561011037 0 
+3676 Block: 540459561011038 0 
+3677 Block: 540459561011039 0 
+3678 Block: 540459561011041 0 
+3679 Block: 540459561011042 0 
+3680 Block: 540459561011043 0 
+3681 Block: 540459561011044 0 
+3682 Block: 540459561011045 0 
+3683 Block: 540459561011046 28 
+
+Ch. 3] REDISTRICTING 2171 
+3684 Block: 540459561011047 3 
+3685 Block: 540459562001023 99 
+3686 Block: 540459562001024 0 
+3687 Block: 540459562001025 0 
+3688 Block: 540459562001026 0 
+3689 Block: 540459562002009 0 
+3690 Block: 540459562002014 125 
+3691 Block: 540459562002015 0 
+3692 Block: 540459562002016 0 
+3693 Block: 540459562002017 0 
+3694 Block: 540459562002018 0 
+3695 Block: 540459562002019 0 
+3696 Block: 540459562002020 0 
+3697 Block: 540459562002088 0 
+3698 Block: 540459562002089 0 
+3699 Block: 540459562002090 0 
+3700 Block: 540459562002091 0 
+3701 Block: 540459562002092 96 
+3702 Block: 540459562002093 17 
+3703 Block: 540459562002094 0 
+3704 Block: 540459562002095 11 
+3705 Block: 540459562002096 0 
+3706 Block: 540459562002097 0 
+3707 Block: 540459562002098 17 
+3708 Block: 540459562002099 0 
+3709 Block: 540459562002100 0 
+3710 Block: 540459562002101 0 
+3711 Block: 540459562002102 9 
+3712 Block: 540459562002103 26 
+3713 Block: 540459562002104 18 
+3714 Block: 540459562002105 22 
+
+2172 REDISTRICTING [Ch. 3 
+3715 Block: 540459562002106 0 
+3716 Block: 540459562002107 0 
+3717 Block: 540459562002108 0 
+3718 Block: 540459562002109 0 
+3719 Block: 540459562002110 31 
+3720 Block: 540459562002111 18 
+3721 Block: 540459562002112 0 
+3722 Block: 540459562002113 11 
+3723 Block: 540459562002114 11 
+3724 Block: 540459562002115 0 
+3725 Block: 540459562002116 0 
+3726 Block: 540459562002117 0 
+3727 Block: 540459562002118 0 
+3728 Block: 540459562002119 7 
+3729 Block: 540459562002120 48 
+3730 Block: 540459562002121 13 
+3731 Block: 540459562002122 11 
+3732 Block: 540459562002123 52 
+3733 Block: 540459562002124 13 
+3734 Block: 540459562002125 0 
+3735 Block: 540459562002126 0 
+3736 Block: 540459562002127 2 
+3737 Block: 540459562002128 1 
+3738 Block: 540459562002137 0 
+3739 VTD 55 Subtotal 689 
+3740 VTD: 56 486 
+3741 VTD:6 1,218 
+3742 VTD:7 
+3743 Block: 540459561022032 188 
+3744 Block: 540459561022033 3 
+3745 Block: 540459561022034 0 
+
+Ch. 3] REDISTRICTING 2173 
+3746 Block: 540459561022035 6 
+3747 Block: 540459561022036 0 
+3748 Block: 540459561022037 0 
+3749 Block: 540459561022052 0 
+3750 Block: 540459561022053 0 
+3751 Block: 540459561022054 0 
+3752 Block: 540459561022055 0 
+3753 Block: 540459561022060 7 
+3754 Block: 540459561022062 7 
+3755 Block: 540459561022063 4 
+3756 Block: 540459568003023 532 
+3757 Block: 540459568003024 48 
+3758 Block: 540459568003025 7 
+3759 Block: 540459568003026 10 
+3760 Block: 540459568003027 2 
+3761 Block: 540459568003028 79 
+3762 Block: 540459568003029 9 
+3763 Block: 540459568003030 0 
+3764 Block: 540459568003031 0 
+3765 Block: 540459568003032 0 
+3766 Block: 540459568003033 39 
+3767 Block: 540459568003034 27 
+3768 Block: 540459568003035 0 
+3769 Block: 540459568003036 5 
+3770 Block: 540459568003037 3 
+3771 Block: 540459568003038 31 
+3772 Block: 540459568003039 10 
+3773 Block: 540459568003048 0 
+3774 Block: 540459568003052 18 
+3775 Block: 540459568003053 0 
+3776 VTD 7 Subtotal 1,035 
+
+2174 REDISTRICTING [Ch. 3 
+3777 VTD: 8 1,028 
+3778 Logan WV County Subtotal 30,155 
+3779 Wyoming WV County 
+3780 VTD: 29 1,134 
+3781 VTD: 32 
+3782 Block: 541090029012008 0 
+3783 Block: 541090029012012 10 
+3784 Block: 541090029012016 58 
+3785 Block: 541090029012050 0 
+3786 Block: 541090029012064 0 
+3787 Block: 541090029012146 9 
+3788 VTD 32 Subtotal 77 
+3789 Wyoming WV County Subtotal 1,211 
+3790 District 24 Subtotal 35,250 
+3791 District 25 
+3792 McDowell WV County 
+3793 VTD: 105 
+3794 Block: 540479538001058 0 
+3795 Block: 540479538001073 17 
+3796 Block: 540479538001074 27 
+3797 Block: 540479538001101 4 
+3798 Block: 540479538001102 20 
+3799 Block: 540479538001103 0 
+3800 Block: 540479538001104 0 
+3801 Block: 540479538001105 0 
+3802 Block: 540479538001134 7 
+3803 Block: 540479538001135 0 
+3804 Block: 540479538001141 0 
+3805 Block: 540479538001145 0 
+3806 Block: 540479538001146 33 
+3807 Block: 540479545041022 0 
+
+Ch. 3] REDISTRICTING 2175 
+3808 Block: 540479545041023 40 
+3809 Block: 540479545041024 0 
+3810 Block: 540479545041025 0 
+3811 Block: 540479545041026 2 
+3812 Block: 540479545041028 8 
+3813 Block: 540479545041029 0 
+3814 Block: 540479545041056 54 
+3815 VTD 105 Subtotal 212 
+3816 VTD: 109 108 
+3817 VTD: 20 499 
+3818 VTD: 21 381 
+3819 VTD: 23 821 
+3820 McDowell WV County Subtotal 2,021 
+3821 Mercer WV County 
+3822 VTD: 49 298 
+3823 VTD: 52 458 
+3824 VTD: 54 1,337 
+3825 Mercer WV County Subtotal 2,093 
+3826 Wyoming WV County 
+3827 VTD: 1 1,134 
+3828 VTD: 10 567 
+3829 VTD: 12 416 
+3830 VTD:13 517 
+3831 VTD: 14 583 
+3832 VTD: 15 444 
+3833 VTD: 16 758 
+3834 VTD: 17 497 
+3835 VTD: 18 376 
+3836 VTD: 19 457 
+3837 VTD: 2 687 
+3838 VTD: 20 
+
+2176 REDISTRICTING [Ch. 3 
+3839 Block: 541090029012035 26 
+3840 Block: 541090029012046 0 
+3841 Block: 541090029012065 0 
+3842 Block: 541090029012066 4 
+3843 Block: 541090029012067 0 
+3844 Block: 541090029012068 0 
+3845 Block: 541090029012070 0 
+3846 Block: 541090029012071 3 
+3847 Block: 541090029012072 0 
+3848 Block: 541090029012073 0 
+3849 Block: 541090029012074 12 
+3850 Block: 541090029012075 60 
+3851 Block: 541090029012076 7 
+3852 Block: 541090029012077 0 
+3853 Block: 541090029012078 35 
+3854 Block: 541090029012079 37 
+3855 Block: 541090029012080 0 
+3856 Block: 541090029012081 25 
+3857 Block: 541090029012087 15 
+3858 Block: 541090029022003 0 
+3859 Block: 541090029022007 2 
+3860 Block: 541090029022009 6 
+3861 Block: 541090029022047 0 
+3862 Block: 541090029022048 0 
+3863 Block: 541090029022053 4 
+3864 Block: 541090029022054 8 
+3865 Block: 541090029022063 0 
+3866 Block: 541090029022064 0 
+3867 BJock: 541090029022070 64 
+3868 Block: 541090029022071 0 
+3869 Block: 541090029022072 113 
+
+Ch. 3] REDISTRICTING 2177 
+3870 Block: 541090029022073 20 
+3871 Block: 541090029022074 108 
+3872 Block: 541090029022075 5 
+3873 Block: 541090029022078 4 
+3874 Block: 541090029022079 5 
+3875 Block: 541090029022145 0 
+3876 VTD 20 Subtotal 563 
+3877 VTD: 26 957 
+3878 VTD: 32 
+3879 Block: 541090029012000 273 
+3880 Block: 541090029012001 0 
+3881 Block: 541090029012002 2 
+3882 Block: 541090029012003 0 
+3883 Block: 541090029012004 0 
+3884 Block: 541090029012005 0 
+3885 Block: 541090029012007 0 
+3886 Block: 541090029012009 3 
+3887 Block: 541090029012010 0 
+3888 Block: 541090029012011 0 
+3889 Block: 541090029012013 0 
+3890 Block: 541090029012014 0 
+3891 Block: 541090029012015 0 
+3892 Block: 541090029012017 2 
+3893 Block: 541090029012051 122 
+3894 Block: 541090029012052 34 
+3895 Block: 541090029012053 17 
+3896 Block: 541090029012054 0 
+3897 Block: 541090029012055 11 
+3898 Block: 541090029012056 15 
+3899 Block: 541090029012057 15 
+3900 Block: 541090029012058 17 
+
+2178 REDISTRICTING [Ch. 3 
+3901 Block: 541090029012059 35 
+3902 Block: 541090029012061 7 
+3903 Block: 541090029012062 7 
+3904 Block: 541090029012063 3 
+3905 Block: 541090029012069 0 
+3906 Block: 541090029012082 0 
+3907 Block: 541090029012109 49 
+3908 Block: 541090029012110 3 
+3909 Block: 541090029012111 0 
+3910 Block: 541090029012131 15 
+3911 Block: 541090029012132 9 
+3912 Block: 541090029012133 33 
+3913 Block: 541090029012134 21 
+3914 Block: 541090029012136 36 
+3915 Block: 541090029021053 0 
+3916 Block: 541090029021054 0 
+3917 Block: 541090029021055 0 
+3918 Block: 541090029021056 57 
+3919 Block: 541090029021057 32 
+3920 Block: 541090029021058 10 
+3921 Block: 541090029021059 7 
+3922 Block: 541090029021060 13 
+3923 Block: 541090029021061 25 
+3924 Block: 541090029021062 24 
+3925 Block: 541090029021063 9 
+3926 Block: 541090029021064 14 
+3927 Block: 541090029022002 4 
+3928 Block: 541090029022004 0 
+3929 Block: 541090029022005 12 
+3930 Block: 541090029022008 0 
+3931 Block: 541090029022010 34 
+
+Ch. 3] REDISTRICTING 2179 
+3932 Block: 541090029022011 2 
+3933 Block: 541090029022012 4 
+3934 Block: 541090029022013 8 
+3935 Block: 541090029022014 1 
+3936 Block: 541090029022015 0 
+3937 Block: 541090029022016 2 
+3938 Block: 541090029022080 12 
+3939 VTD 32 Subtotal 999 
+3940 VTD: 33 705 
+3941 VTD: 34 289 
+3942 VTD: 37 672 
+3943 VTD: 38 314 
+3944 VTD: 39 356 
+3945 VTD:4 264 
+3946 VTD: 43 947 
+3947 VTD: 44 741 
+3948 VTD: 6 730 
+3949 VTD: 7 423 
+3950 VTD: 9 579 
+3951 Wyoming WV County Subtotal 14,975 
+3952 District 25 Subtotal 19,089 
+3953 District 26 
+3954 McDowell WV County 
+3955 VTD: I 351 
+3956 VTD: 100 896 
+3957 VTD: 102 473 
+3958 VTD: 103 301 
+3959 VTD: 105 
+3960 Block: 540479538001049 0 
+3961 Block: 540479538001050 0 
+3962 Block: 540479538001051 0 
+
+2180 REDISTRICTING [Ch. 3 
+3963 Block: 540479538001069 0 
+3964 Block: 540479538001070 0 
+3965 Block: 540479538001071 2 
+3966 Block: 540479538001072 0 
+3967 Block: 540479538001098 0 
+3968 Block: 540479538001099 45 
+3969 Block: 540479538001100 0 
+3970 Block: 540479539003019 12 
+3971 Block: 540479539003020 2 
+3972 Block: 540479539003021 0 
+3973 Block: 540479539003022 0 
+3974 Block: 540479539003023 0 
+3975 Block: 540479539003025 0 
+3976 Block: 540479539003026 0 
+3977 Block: 540479539003027 0 
+3978 Block: 540479539003070 0 
+3979 Block: 540479539003071 0 
+3980 Block: 540479539003072 0 
+3981 Block: 540479539003073 0 
+3982 Block: 540479539003086 0 
+3983 Block: 540479539003087 75 
+3984 Block: 540479539003088 3 
+3985 Block: 540479539003089 0 
+3986 Block: 540479539003090 1 
+3987 Block: 540479539003091 0 
+3988 Block: 540479539003092 26 
+3989 Block: 540479539003093 1 
+3990 Block: 540479539003094 0 
+3991 Block: 540479539003095 0 
+3992 Block: 540479539003096 0 
+3993 Block: 540479539003097 0 
+
+Ch. 3] REDISTRlCTlNG 2181 
+3994 Block: 540479539003104 35 
+3995 Block: 540479539003105 0 
+3996 Block: 540479539003106 0 
+3997 Block: 540479539003107 0 
+3998 Block: 540479539003108 0 
+3999 Block: 540479539003113 0 
+4000 Block: 540479539003114 0 
+4001 Block: 540479539003116 6 
+4002 Block: 540479539003117 4 
+4003 Block: 540479539003118 3 
+4004 Block: 540479539003119 0 
+4005 Block: 540479539003120 0 
+4006 Block: 540479539003121 0 
+4007 Block: 540479539003122 23 
+4008 Block: 540479545041021 0 
+4009 Block: 540479545041027 0 
+4010 Block: 540479545041042 0 
+4011 Block: 540479545041043 65 
+4012 Block: 540479545041044 0 
+4013 Block: 540479545041045 0 
+4014 Block: 540479545041046 0 
+4015 Block: 540479545041047 0 
+4016 Block: 540479545041048 0 
+4017 Block: 540479545041049 0 
+4018 Block: 540479545041050 0 
+4019 Block: 540479545041051 108 
+4020 Block: 540479545041052 17 
+4021 Block: 540479545041053 0 
+4022 Block: 540479545041054 0 
+4023 Block: 540479545041055 1 
+4024 Block: 540479545041057 12 
+
+2182 REDISTRICTING [Ch. 3 
+4025 Block: 540479545041058 0 
+4026 Block: 540479545041059 0 
+4027 Block: 540479545041066 0 
+4028 Block:540479545041067 0 
+4029 Block: 540479545041068 12 
+4030 Block: 540479545041069 0 
+4031 Block: 540479545041070 0 
+4032 Block: 540479545041071 0 
+4033 Block: 540479545041072 0 
+4034 Block: 540479545041073 0 
+4035 Block: 540479545041074 0 
+4036 Block: 540479545041078 0 
+4037 Block: 540479545041079 0 
+4038 Block: 540479545041080 0 
+4039 Block: 540479545041081 0 
+4040 Block: 540479545041082 0 
+4041 Block: 540479545041083 0 
+4042 Block: 540479545041091 0 
+4043 Block: 540479545041092 0 
+4044 Block: 540479545041093 0 
+4045 Block: 540479545041094 7 
+4046 Block: 540479545041095 0 
+4047 Block: 540479545041096 9 
+4048 Block: 540479545041097 0 
+4049 Block: 540479545041098 0 
+4050 Block: 540479545041099 0 
+4051 Block: 540479545041100 0 
+4052 Block: 540479545041101 2 
+4053 Block: 540479545041103 0 
+4054 Block: 540479545041104 0 
+4055 Block: 540479545041105 0 
+
+Ch. 3] REDISTRICTING 2183 
+4056 Block: 540479545041106 0 
+4057 Block: 540479545041107 0 
+4058 Block: 540479545041108 0 
+4059 Block: 540479545041109 0 
+4060 Block: 540479545041110 0 
+4061 Block: 540479545041111 48 
+4062 Block: 540479545041112 9 
+4063 Block: 540479545041113 6 
+4064 Block: 540479545041114 0 
+4065 Block: 540479545041115 0 
+4066 Block: 540479545041116 0 
+4067 Block: 540479545041117 0 
+4068 Block: 540479545041118 0 
+4069 Block: 540479545041119 0 
+4070 Block: 540479545041120 0 
+4071 Block: 540479545041121 0 
+4072 Block: 540479545041122 0 
+4073 Block: 540479545041123 0 
+4074 Block: 540479545041126 0 
+4075 Block: 540479545041127 0 
+4076 Block: 540479545041128 0 
+4077 Block: 540479545041129 14 
+4078 Block: 540479545041130 0 
+4079 Block: 540479545041131 0 
+4080 Block: 540479545041132 18 
+4081 Block: 540479545041135 0 
+4082 Block: 540479545041136 0 
+4083 Block: 540479545041137 0 
+4084 Block: 540479545041138 0 
+4085 Block: 540479545042006 55 
+4086 Block: 540479545042007 0 
+
+2184 REDISTRICTING [Ch. 3 
+4087 Block: 540479545042008 0 
+4088 Block: 540479545042009 3 
+4089 Block: 540479545042010 19 
+4090 Block: 540479545042011 0 
+4091 Block: 540479545042012 0 
+4092 Block: 540479545042014 8 
+4093 Block: 540479545042015 7 
+4094 Block: 540479545042016 0 
+4095 Block: 540479545042017 0 
+4096 Block: 540479545042018 0 
+4097 Block: 540479545042019 6 
+4098 Block: 540479545042020 77 
+4099 Block: 540479545042021 8 
+4100 Block: 540479545042022 18 
+4101 Block: 540479545042023 1 
+4102 Block: 540479545042024 29 
+4103 Block: 540479545042025 0 
+4104 Block: 540479545042026 0 
+4105 Block: 540479545042027 19 
+4106 Block: 540479545042028 5 
+4107 Block: 540479545042029 0 
+4108 Block: 540479545042030 12 
+4109 Block: 540479545042031 0 
+4110 Block: 540479545042032 103 
+4111 Block: 540479545042033 0 
+4112 Block: 540479545042034 0 
+4113 Block: 540479545042035 15 
+4114 Block: 540479545042036 45 
+4115 Block: 540479545042037 0 
+4116 Block: 540479545042038 10 
+4117 Block: 540479545042044 18 
+
+Ch. 3] REDISTRICTING 2185 
+4118 Block: 540479545042046 0 
+4119 Block: 540479545042047 0 
+4120 Block: 540479545042048 19 
+4121 Block: 540479545042049 0 
+4122 Block: 540479545042052 15 
+4123 Block: 540479545042053 0 
+4124 Block: 540479545042054 0 
+4125 Block: 540479545042055 0 
+4126 Block: 540479545042061 0 
+4127 Block: 540479545042062 0 
+4128 Block: 540479545042071 14 
+4129 Block: 540479545042072 4 
+4130 Block: 540479545042073 0 
+4131 Block: 540479545042074 0 
+4132 VTD 105 Subtotal 1,076 
+4133 VTD: 106 302 
+4134 VTD: 11 506 
+4135 VTD: 116 382 
+4136 VTD: 14 288 
+4137 VTD: 17 291 
+4138 VTD: 26 545 
+4139 VTD: 28 1,738 
+4140 VTD: 32 337 
+4141 VTD: 34 811 
+4142 VTD: 40 729 
+4143 VTD: 50 360 
+4144 VTD: 58 171 
+4145 VTD:6 436 
+4146 VTD: 60 679 
+4147 VTD: 63 281 
+4148 VTD: 66 180 
+
+2186 REDISTRICTING [Ch. 3 
+4149 VTD: 72 566 
+4150 VTD: 73 512 
+4151 VTD: 76 196 
+4152 VTD: 78 436 
+4153 VTD: 81 113 
+4154 VTD: 84 920 
+4155 VTD: 85 66 
+4156 VTD: 86 306 
+4157 VTD: 87 649 
+4158 VTD: 91 499 
+4159 VTD: 93 296 
+4160 VTD: 98 138 
+4161 McDowell WV County Subtotal 15,830 
+4162 Mercer WV County 
+4163 VTD:2 
+4164 Block: 540550017002013 73 
+4165 Block: 540550017002014 134 
+4166 Block: 540550017002015 0 
+4167 Block: 540550017002016 9 
+4168 Block: 540550017002017 0 
+4169 Block: 540550017002027 0 
+4170 Block: 540550017002028 66 
+4171 Block: 540550017002029 0 
+4172 Block: 540550017002030 0 
+4173 Block: 540550017002031 0 
+4174 Block: 540550017002032 181 
+4175 Block: 540550017002033 19 
+4176 Block: 540550017002034 50 
+4177 Block: 540550017002035 36 
+4178 Block: 540550017002036 0 
+4179 Block: 540550017002039 0 
+
+Ch. 3] REDISTRICTING 2187 
+4180 Block: 540550017002040 20 
+4181 Block: 540550017002052 68 
+4182 Block: 540550017002053 47 
+4183 Block: 540550017002054 2 
+4184 Block: 540550017002055 0 
+4185 Block: 540550017002056 6 
+4186 Block: 540550017002057 0 
+4187 Block: 540550017002058 48 
+4188 Block: 540550017002059 0 
+4189 Block: 540550017002060 0 
+4190 Block: 540550017002061 0 
+4191 Block: 540550017002062 9 
+4192 Block: 540550017002063 27 
+4193 Block: 540550017002064 17 
+4194 Block: 540550017002065 12 
+4195 Block: 540550017002073 23 
+4196 Block: 540550017002074 21 
+4197 Block: 540550017002075 2 
+4198 Block: 540550017002076 40 
+4199 Block: 540550017002081 4 
+4200 Block: 540550017002101 0 
+4201 Block: 540550017003042 16 
+4202 Block: 540550017003043 0 
+4203 Block: 540550017003044 0 
+4204 Block: 540550017003045 0 
+4205 Block: 540550017003046 0 
+4206 Block: 540550017003049 0 
+4207 Block: 540550017003050 0 
+4208 Block: 540550017003051 0 
+4209 Block: 540550017003052 0 
+4210 VTD 2 Subtotal 930 
+
+2188 REDISTRICTING [Ch. 3 
+4211 VTD: 60 (5405560) 477 
+4212 VTD: 61 224 
+4213 VTD: 66 
+4214 Block: 540550016002041 9 
+4215 Block: 540550016002042 1 
+4216 Block: 540550016002043 0 
+4217 Block: 540550016002044 0 
+4218 Block: 540550016002045 0 
+4219 Block: 540550016002050 0 
+4220 Block: 540550016002059 5 
+4221 Block: 540550016002060 4 
+4222 Block: 540550016002061 3 
+4223 Block: 540550016002062 6 
+4224 Block: 540550016002063 0 
+4225 Block: 540550016002064 0 
+4226 Block: 540550016002065 0 
+4227 Block: 540550016002068 6 
+4228 Block: 540550016002069 21 
+4229 Block: 540550016002070 14 
+4230 Block: 540550016002071 0 
+4231 Block: 540550016002072 19 
+4232 Block: 540550016002073 2 
+4233 Block: 540550016002074 7 
+4234 Block: 540550016002075 0 
+4235 Block: 540550016002076 7 
+4236 Block: 540550016002077 0 
+4237 Block: 540550016002080 6 
+4238 Block: 540550016002081 9 
+4239 Block: 540550016002082 0 
+4240 Block: 540550016002083 0 
+4241 Block: 540550016002084 9 
+
+Ch. 3] REDISTRICTING 2189 
+4242 Block: 540550016002085 50 
+4243 Block: 540550016002086 2 
+4244 Block: 540550016002087 12 
+4245 Block: 540550016002088 4 
+4246 Block: 540550016002089 0 
+4247 Block: 540550016002090 0 
+4248 Block: 540550016002094 4 
+4249 Block: 540550016002095 5 
+4250 Block: 540550016002102 6 
+4251 Block: 540550016002106 0 
+4252 Block: 540550016002107 22 
+4253 Block: 540550017001040 4 
+4254 Block: 540550017002006 6 
+4255 Block: 540550017002007 0 
+4256 Block: 540550017002008 0 
+4257 Block: 540550017002009 0 
+4258 Block: 540550017002010 0 
+4259 Block: 540550017002011 0 
+4260 Block: 540550017002066 2 
+4261 Block:540550017002067 50 
+4262 Block: 540550017002068 0 
+4263 Block: 540550017002069 0 
+4264 Block: 540550017002070 0 
+4265 Block: 540550017002071 26 
+4266 Block: 540550017002072 0 
+4267 Block: 540550017002077 0 
+4268 Block: 540550017002078 0 
+4269 Block: 540550017002079 0 
+4270 Block: 540550017002080 0 
+4271 Block: 540550017002082 0 
+4272 Block: 540550017002083 0 
+
+2190 REDISTRICTING [Ch. 3 
+4273 Block: 540550017002084 5 
+4274 Block: 540550017002085 8 
+4275 Block: 540550017002086 12 
+4276 Block: 540550017002087 0 
+4277 Block: 540550017002088 0 
+4278 Block: 540550017002089 19 
+4279 Block: 540550017002090 1 
+4280 Block: 540550017002091 0 
+4281 Block: 540550017002092 61 
+4282 Block: 540550017002093 11 
+4283 Block: 540550017002094 0 
+4284 Block: 540550017002095 39 
+4285 Block: 540550017002096 6 
+4286 Block: 540550017002097 25 
+4287 Block: 540550017002098 6 
+4288 Block: 540550017002099 10 
+4289 Block: 540550017002100 0 
+4290 VTD 66 Subtotal 524 
+4291 VTD: 67 428 
+4292 VTD: 68 211 
+4293 Mercer WV County Subtotal 2,794 
+4294 District 26 Subtotal 18,624 
+4295 District 27 
+4296 Mercer WV County 
+4297 VTD: 1 914 
+4298 VTD: 14 730 
+4299 VTD: 15 1,436 
+4300 VTD:2 
+4301 Block: 540550017002018 115 
+4302 Block: 540550017002019 0 
+4303 Block: 540550017002020 12 
+
+Ch. 3] REDISTRICTING 2191 
+4304 Block: 540550017002021 7 
+4305 Block: 540550017003029 13 
+4306 Block: 540550017003035 0 
+4307 Block: 540550017003036 0 
+4308 Block: 540550017003037 0 
+4309 Block: 540550017003038 2 
+4310 Block: 540550017003039 0 
+4311 Block: 540550017003040 0 
+4312 Block: 540550017003041 0 
+4313 Block: 540550017003047 0 
+4314 Block: 540550017003048 0 
+4315 VTD 2 Subtotal 149 
+4316 VTD: 20 1,062 
+4317 VTD: 27 435 
+4318 VTD: 28 1,145 
+4319 VTD: 3 1,556 
+4320 VTD: 30 411 
+4321 VTD: 31 756 
+4322 VTD: 32 508 
+4323 VTD: 33 467 
+4324 VTD: 34 946 
+4325 VTD: 36 994 
+4326 VTD: 37 637 
+4327 VTD: 38 902 
+4328 VTD:4 985 
+4329 VTD: 42 929 
+4330 VTD: 44 1,267 
+4331 VTD: 46 109 
+4332 VTD: 47 811 
+4333 VTD: 48 191 
+4334 VTD: 5 1,065 
+
+2192 REDISTRICTING [Ch. 3 
+4335 VTD: 53 1,423 
+4336 VTD: 55 652 
+4337 VTD: 56 1,107 
+4338 VTD: 57 1,737 
+4339 VTD: 58 801 
+4340 VTD: 59 524 
+4341 VTD: 62 1,873 
+4342 VTD: 64 921 
+4343 VTD: 65 2,350 
+4344 VTD: 66 
+4345 Block: 540550017001033 50 
+4346 Block: 540550017001034 3 
+4347 Block: 540550017001036 0 
+4348 Block: 540550017001037 79 
+4349 Block: 540550017001041 0 
+4350 Block: 540550017001042 3 
+4351 Block: 540550017001043 6 
+4352 Block: 540550017002000 173 
+4353 Block: 540550017002001 25 
+4354 Block: 540550017002002 70 
+4355 Block: 540550017002003 13 
+4356 Block: 540550017002004 71 
+4357 Block: 540550017002005 6 
+4358 Block: 540550017002012 1 
+4359 Block: 540550017002022 8 
+4360 Block: 540550017002023 39 
+4361 Block: 540550017002024 66 
+4362 Block: 540550017002025 2 
+4363 Block: 540550017002026 51 
+4364 VTD 66 Subtotal 666 
+4365 VTD: 69 1,560 
+
+Ch. 3] REDISTRICTING 2193 
+4366 VTD: 71 2,051 
+4367 VTD: 72 1,983 
+4368 VTD: 73 2,796 
+4369 VTD: 74 924 
+4370 VTD: 77 823 
+4371 VTD: 78 623 
+4372 VTD: 79 1,369 
+4373 VTD: 80 2,849 
+4374 VTD: 81 1,152 
+4375 VTD: 82 753 
+4376 VTD: 83 355 
+4377 VTD: 84 1,240 
+4378 VTD: 85 436 
+4379 VTD: 86 938 
+4380 VTD: 87 1,122 
+4381 VTD: 88 2,694 
+4382 VTD: 89 941 
+4383 VTD: 95 632 
+4384 VTD: 96 437 
+4385 VTD: 98 1,240 
+4386 Mercer WV County Subtotal 57,377 
+4387 Raleigh WV County 
+4388 VTD: 49 
+4389 Block: 540810009004000 229 
+4390 Block: 540810009004001 10 
+4391 Block: 540810009004002 2 
+4392 Block: 540810009004003 0 
+4393 Block: 540810009004004 19 
+4394 Block: 540810009004005 40 
+4395 Block: 540810009004006 18 
+4396 Block: 540810009004007 0 
+
+2194 REDISTRICTING [Ch. 3 
+4397 Block: 540810009004008 8 
+4398 Block: 540810009004009 0 
+4399 Block: 540810009004010 92 
+4400 Block: 540810009004011 0 
+4401 Block: 540810009004012 7 
+4402 Block: 540810009004013 0 
+4403 Block: 540810009004014 0 
+4404 Block: 540810009004015 31 
+4405 Block: 540810009004016 7 
+4406 Block: 540810009004017 6 
+4407 Block: 540810009004018 6 
+4408 Block: 540810009004019 3 
+4409 Block: 540810009004020 14 
+4410 Block: 540810009004021 0 
+4411 Block: 540810009004022 3 
+4412 Block: 540810009004025 3 
+4413 Block: 540810009004026 11 
+4414 Block: 540810009004043 13 
+4415 Block: 540810009004044 82 
+4416 Block: 540810009004046 0 
+4417 Block: 540810009004059 165 
+4418 Block: 540810009004060 0 
+4419 Block: 540810009004061 0 
+4420 Block: 540810009004062 1 
+4421 Block: 540810009004063 2 
+4422 Block: 540810009004064 0 
+4423 Block: 540810009004078 0 
+4424 Block: 540810009004079 9 
+4425 Block: 540810009004080 56 
+4426 Block: 540810009004082 0 
+4427 Block: 540810009004083 3 
+
+Ch. 3] REDISTRICTING 2195 
+4428 Block: 540810009004084 0 
+4429 Block: 540810009004093 0 
+4430 Block: 540810009004094 0 
+4431 Block: 540810009004095 0 
+4432 VTD 49 Subtotal 840 
+4433 Raleigh WV County Subtotal 840 
+4434 District 27 Subtotal 58,217 
+4435 District 28 
+4436 Monroe WV County 
+4437 VTD: 1 
+4438 Block: 540639502001116 59 
+4439 Block: 540639502001117 0 
+4440 Block: 540639502001118 1 
+4441 Block: 540639502001120 0 
+4442 Block: 540639502001121 l 
+4443 Block: 540639502004033 0 
+4444 Block: 540639502004036 24 
+4445 Block: 540639502004037 0 
+4446 Block: 540639502004038 0 
+4447 Block: 540639502004039 0 
+4448 Block: 540639502004040 0 
+4449 Block: 540639502004041 0 
+4450 Block: 540639502004042 0 
+4451 Block: 540639502004102 0 
+4452 Block: 540639502004103 0 
+4453 VTD 1 Subtotal 85 
+4454 VTD: 12 (5406312) 625 
+4455 VTD: 13 (5406313) 930 
+4456 VTD: 16 926 
+4457 VTD: 18 355 
+4458 VTD: 19 185 
+
+2196 REDISTRICTING [Ch. 3 
+4459 VTD: 22 (5406322) 1,229 
+4460 VTD: 23 (5406323) 777 
+4461 VTD: 29 653 
+4462 VTD: 3 170 
+4463 VTD: 30 1,708 
+4464 VTD: 31 717 
+4465 VTD: 32 988 
+4466 VTD: 33 1,254 
+4467 VTD: 34 465 
+4468 VTD: 5 93 
+4469 Monroe WV County Subtotal 11,160 
+4470 Raleigh WV County 
+4471 VTD: 20 
+4472 Block: 540810003002011 0 
+4473 Block: 540810003002019 0 
+4474 Block: 540810003002020 0 
+4475 Block: 540810003002027 0 
+4476 Block: 540810003002028 0 
+4477 Block: 540810003002091 0 
+4478 Block: 540810003002092 0 
+4479 Block: 540810003002093 0 
+4480 Block: 540810015003012 5 
+4481 Block: 540810015003013 72 
+4482 Block: 540810015003014 126 
+4483 Block: 540810015003015 25 
+4484 Block: 540810015003016 159 
+4485 Block: 540810015003022 0 
+4486 Block:540810015003084 0 
+4487 VTD 20 Subtotal 387 
+4488 VTD: 70 
+4489 Block: 540810003002000 0 
+
+Ch. 3] REDISTRICTING 2197 
+4490 Block: 540810003002002 0 
+4491 Block: 540810003002014 4 
+4492 Block: 540810003002015 0 
+4493 Block: 540810003002016 0 
+4494 Block: 540810003002017 0 
+4495 Block: 540810003002018 27 
+4496 Block: 540810003002094 0 
+4497 Block: 540810003002095 0 
+4498 Block: 540810003002125 0 
+4499 Block: 540810015003078 0 
+4500 VTD 70 Subtotal 31 
+4501 VTD: 71 
+4502 Block: 540810003001000 0 
+4503 Block: 540810003001007 0 
+4504 Block: 540810003001008 0 
+4505 Block: 540810003001009 0 
+4506 Block: 540810003002001 0 
+4507 Block: 540810003002003 0 
+4508 Block: 540810003002004 0 
+4509 Block: 540810003002005 0 
+4510 Block: 540810003002007 0 
+4511 Block: 540810003002008 0 
+4512 Block: 540810003002009 0 
+4513 Block: 540810003002010 0 
+4514 Block: 540810003002012 0 
+4515 Block: 540810003002013 0 
+4516 Block: 540810003002029 0 
+4517 Block: 540810003002030 18 
+4518 Block: 540810003002031 0 
+4519 Block: 540810003002032 0 
+4520 Block: 540810003002033 0 
+
+2198 REDISTRICTING [Ch. 3 
+4521 Block: 540810003002034 0 
+4522 Block: 540810003002035 0 
+4523 Block: 540810003002036 0 
+4524 Block: 540810003002037 0 
+4525 Block: 540810003002038 0 
+4526 Block: 540810003002039 15 
+4527 Block: 540810003002079 0 
+4528 Block: 540810003002080 0 
+4529 Block: 540810003002088 1 
+4530 Block: 540810003002090 0 
+4531 Block: 540810003002096 0 
+4532 Block: 540810003002097 0 
+4533 Block: 540810003002099 0 
+4534 Block: 540810003002100 0 
+4535 Block: 540810003002101 0 
+4536 Block: 540810003002108 13 
+4537 Block: 540810003002109 0 
+4538 Block: 540810003002113 25 
+4539 Block: 540810003002114 2 
+4540 Block: 540810003002115 18 
+4541 Block: 540810003002123 0 
+4542 Block: 540810003002124 0 
+4543 Block: 540810003002126 0 
+4544 Block: 540810003002127 0 
+4545 VTD 71 Subtotal 92 
+4546 VTD: 72 
+4547 Block: 540810003002006 0 
+4548 Block: 540810003002105 0 
+4549 Block: 540810003002106 0 
+4550 Block: 540810003002107 8 
+4551 Block: 540810003002110 44 
+
+Ch. 3] REDISTRICTING 2199 
+4552 Block: 540810003002111 140 
+4553 Block: 540810003002112 104 
+4554 Block: 540810003002122 82 
+4555 Block: 540810008023048 0 
+4556 Block: 540810008023049 0 
+4557 Block: 540810008023059 58 
+4558 Block: 540810008023068 0 
+4559 Block: 540810008023069 0 
+4560 Block: 540810008023072 0 
+4561 Block: 540810008023073 0 
+4562 Block: 540810008023087 0 
+4563 Block: 540810008023099 4 
+4564 Block: 540810008041000 43 
+4565 Block: 540810008041001 2 
+4566 Block: 540810008041002 0 
+4567 Block: 540810008041003 0 
+4568 Block: 540810008041004 0 
+4569 Block: 540810008041005 9 
+4570 Block: 540810008041006 7 
+4571 Block: 540810008041007 24 
+4572 Block: 540810008041026 2 
+4573 Block: 540810008041027 0 
+4574 Block: 540810008041028 12 
+4575 Block: 540810008041029 20 
+4576 Block: 540810008041030 0 
+4577 Block: 540810008041031 17 
+4578 Block: 540810008041032 0 
+4579 Block: 540810008041033 0 
+4580 Block: 540810008041034 23 
+4581 Block: 540810008041035 25 
+4582 Block: 540810008041036 19 
+
+2200 REDISTRICTING [Ch. 3 
+4583 Block: 540810008041037 1 
+4584 Block: 540810008041038 30 
+4585 Block: 540810008041039 0 
+4586 Block: 540810008041040 10 
+4587 Block: 540810008041043 11 
+4588 Block: 540810008041044 0 
+4589 Block: 540810008041047 5 
+4590 Block: 540810008041048 9 
+4591 Block: 540810008041049 3 
+4592 Block: 540810008041050 17 
+4593 Block: 540810008041051 0 
+4594 Block: 540810008041052 0 
+4595 Block: 540810008041054 16 
+4596 Block: 540810008041055 17 
+4597 Block: 540810008042012 20 
+4598 Block: 540810008042013 3 
+4599 Block: 540810008042022 18 
+4600 Block: 540810008042023 0 
+4601 VTD 72 Subtotal 803 
+4602 VTD: 73 4,506 
+4603 VTD: 74 1,146 
+4604 VTD: 75 
+4605 Block: 540810008041053 0 
+4606 Block: 540810008042000 381 
+4607 Block: 540810008042001 0 
+4608 Block: 540810008042002 15 
+4609 Block: 540810008042003 7 
+4610 Block: 540810008042004 0 
+4611 Block: 540810008042005 19 
+4612 Block: 540810008042006 5 
+4613 Block: 540810008042007 175 
+
+Ch. 3] REDISTRICTING 2201 
+4614 Block: 540810008042008 0 
+4615 Block: 540810008042009 21 
+4616 Block: 540810008042010 11 
+4617 Block: 540810008042011 36 
+4618 Block: 540810008042014 23 
+4619 Block: 540810008042015 19 
+4620 Block: 540810008042016 88 
+4621 Block: 540810008042017 16 
+4622 Block:540810008042018 168 
+4623 Block: 540810008042019 14 
+4624 Block: 540810008042020 0 
+4625 Block: 540810008042033 4 
+4626 Block: 540810008042049 14 
+4627 Block: 540810008043000 0 
+4628 Block: 540810008043001 851 
+4629 Block: 540810008043002 11 
+4630 Block: 540810008043003 0 
+4631 Block: 540810008043004 0 
+4632 Block: 540810008043005 0 
+4633 Block: 540810008043006 0 
+4634 Block: 540810008043007 15 
+4635 Block: 540810008043008 18 
+4636 Block: 540810008043009 2 
+4637 Block: 540810008043010 27 
+4638 Block: 540810008043011 5 
+4639 Block: 540810008043012 0 
+4640 Block: 540810008043013 0 
+4641 Block: 540810008043014 0 
+4642 Block: 540810008043015 9 
+4643 Block: 540810008043016 2 
+4644 Block: 540810008043017 3 
+
+2202 REDISTRICTING [Ch. 3 
+4645 Block: 540810008044000 3 
+4646 Block: 540810008044001 15 
+4647 Block: 540810008044002 62 
+4648 Block: 540810008044006 3 
+4649 Block: 540810008044007 6 
+4650 Block: 540810008044008 10 
+4651 Block: 540810008044015 0 
+4652 Block: 540810008044019 20 
+4653 Block: 540810008044020 0 
+4654 Block: 540810008044021 0 
+4655 VTD 75 Subtotal 2,078 
+4656 VTD: 76 3,151 
+4657 VTD: 77 1,542 
+4658 VTD: 80 717 
+4659 VTD: 81 291 
+4660 VTD: 85 
+4661 Block: 540810008022000 0 
+4662 Block: 540810008022001 18 
+4663 Block: 540810008022002 240 
+4664 Block: 540810008022003 0 
+4665 Block: 540810008022004 0 
+4666 Block: 540810008022005 0 
+4667 Block: 540810008022006 3 
+4668 Block: 540810008022007 7 
+4669 Block: 540810008022008 0 
+4670 Block: 540810008022009 0 
+4671 Block: 540810008022010 0 
+4672 Block: 540810008022011 0 
+4673 Block: 540810008022012 88 
+4674 Block: 540810008022013 4 
+4675 Block: 540810008022014 0 
+
+Ch. 3) REDISTRICTING 2203 
+4676 Block: 540810008022015 0 
+4677 Block: 540810008022016 0 
+4678 Block: 540810008022017 0 
+4679 Block: 540810008022018 0 
+4680 Block: 540810008022019 253 
+4681 Block: 540810008022020 0 
+4682 Block: 540810008022021 44 
+4683 Block: 540810008022022 72 
+4684 Block: 540810008022023 0 
+4685 Block: 540810008022025 160 
+4686 Block: 540810008022026 0 
+4687 Block: 540810008022027 0 
+4688 Block: 540810008022028 0 
+4689 Block: 540810008022029 0 
+4690 Block: 540810008022030 169 
+4691 Block: 540810008022031 2 
+4692 Block: 540810008022032 40 
+4693 Block: 540810008022033 38 
+4694 Block: 540810008022034 0 
+4695 Block: 540810008022035 2 
+4696 Block: 540810008022036 8 
+4697 Block: 540810008022037 0 
+4698 Block: 540810008022038 19 
+4699 Block: 540810008022039 67 
+4700 Block: 540810008022040 5 
+4701 Block: 540810008022041 7 
+4702 Block: 540810008022042 0 
+4703 Block: 540810008022043 0 
+4704 Block: 540810008022044 0 
+4705 VTD 85 Subtotal 1,246 
+4706 Raleigh WV County Subtotal 15,990 
+
+2204 REDISTRICTING [Ch. 3 
+4707 Summers WV County 
+4708 VTD: 1 980 
+4709 VTD: 11 1,059 
+4710 VTD: 12 793 
+4711 VTD: 13 624 
+4712 VTD: 15 910 
+4713 VTD: 17 503 
+4714 VTD: 22 833 
+4715 VTD: 23 964 
+4716 VTD: 26 700 
+4717 VTD: 27 1,244 
+4718 VTD: 30 
+4719 Block: 540890005001098 0 
+4720 Block: 540890006001050 25 
+4721 Block: 540890006001051 0 
+4722 Block: 540890006001052 0 
+4723 Block: 540890006001053 0 
+4724 Block: 540890006001057 0 
+4725 Block: 540890006001058 0 
+4726 Block: 540890006001064 16 
+4727 Block: 540890006001070 38 
+4728 Block: 540890006001071 6 
+4729 Block: 540890006001072 0 
+4730 Block: 540890006001073 4 
+4731 Block: 540890006001074 0 
+4732 Block: 540890006001075 0 
+4733 Block: 540890006001076 0 
+4734 Block: 540890006001077 0 
+4735 Block: 540890006001079 4 
+4736 Block: 540890006001080 2 
+4737 Block: 540890006001081 0 
+
+Ch. 3] REDISTRICTING 2205 
+4738 Block: 540890006001082 0 
+4739 Block: 540890006001083 6 
+4740 Block: 540890006001084 10 
+4741 Block: 540890006001085 3 
+4742 Block: 540890006001086 21 
+4743 Block: 540890006001087 0 
+4744 Block: 540890006001088 0 
+4745 Block: 540890006001089 0 
+4746 Block: 540890006001090 2 
+4747 Block: 540890006001091 6 
+4748 Block: 540890006001092 0 
+4749 Block: 540890006001093 0 
+4750 Block: 540890006001094 0 
+4751 Block: 540890006001095 2 
+4752 Block: 540890006001097 31 
+4753 Block: 540890006001098 27 
+4754 Block: 540890006001099 16 
+4755 Block: 540890006001100 0 
+4756 Block: 540890006001101 0 
+4757 Block: 540890006001102 0 
+4758 Block: 540890006001103 0 
+4759 Block: 540890006001104 0 
+4760 Block: 540890006001105 0 
+4761 Block: 540890006001106 0 
+4762 Block: 540890006001107 0 
+4763 Block: 540890006001108 12 
+4764 Block: 540890006001109 0 
+4765 Block: 540890006001110 0 
+4766 Block: 540890006001111 0 
+4767 Block: 540890006002181 0 
+4768 Block: 540890006002182 0 
+
+2206 REDISTRICTING [Ch. 3 
+4769 Block: 540890006002183 0 
+4770 Block: 540890006002184 0 
+4771 Block: 540890006002185 0 
+4772 Block: 540890006002186 0 
+4773 Block: 540890006002187 0 
+4774 Block: 540890006002188 4 
+4775 Block: 540890006002189 2 
+4776 Block: 540890006002190 0 
+4777 Block: 540890006002191 5 
+4778 Block: 540890006002192 0 
+4779 Block: 540890006002193 6 
+4780 Block: 540890006002194 1 
+4781 Block: 540890006002195 0 
+4782 Block: 540890006002196 33 
+4783 Block: 540890006002197 20 
+4784 Block: 540890006002198 0 
+4785 Block: 540890006002199 2 
+4786 Block: 540890006002200 7 
+4787 Block: 540890006002201 0 
+4788 Block: 540890006002202 4 
+4789 Block: 540890006002203 82 
+4790 Block: 540890006002204 0 
+4791 Block: 540890006002205 0 
+4792 Block: 540890006002206 1 
+4793 Block: 540890006002207 0 
+4794 Block: 540890006002208 50 
+4795 Block: 540890006002209 33 
+4796 Block: 540890006002210 5 
+4797 Block: 540890006002211 0 
+4798 Block: 540890006002212 0 
+4799 Block: 540890006002213 0 
+
+Ch. 3] REDISTRICTING 2207 
+4800 Block: 540890006002214 0 
+4801 Block: 540890006002215 0 
+4802 Block: 540890006002216 10 
+4803 Block: 540890006002217 0 
+4804 Block: 540890006002218 0 
+4805 Block: 540890006002219 5 
+4806 Block: 540890006002220 0 
+4807 Block: 540890006002221 2 
+4808 Block: 540890006002222 4 
+4809 Block: 540890006002223 2 
+4810 Block: 540890006002224 0 
+4811 Block: 540890006002225 0 
+4812 Block: 540890006002226 3 
+4813 Block: 540890006002227 0 
+4814 Block: 540890006002228 9 
+4815 Block: 540890006002229 0 
+4816 Block: 540890006002230 0 
+4817 Block: 540890006002258 0 
+4818 Block: 540890006002274 7 
+4819 Block: 540890006002275 0 
+4820 Block: 540890006003000 0 
+4821 Block: 540890006003001 0 
+4822 Block: 540890006003002 29 
+4823 Block: 540890006003003 0 
+4824 Block: 540890006003004 0 
+4825 Block: 540890006003005 0 
+4826 Block: 540890006003006 8 
+4827 Block: 540890006003007 27 
+4828 Block: 540890006003008 0 
+4829 Block: 540890006003009 0 
+4830 Block: 540890006003010 0 
+
+2208 REDISTRICTING [Ch. 3 
+4831 Block: 540890006003011 0 
+4832 Block: 540890006003012 0 
+4833 Block: 540890006003013 0 
+4834 Block: 540890006003014 0 
+4835 Block: 540890006003015 39 
+4836 Block: 540890006003016 0 
+4837 Block: 540890006003017 218 
+4838 Block: 540890006003018 13 
+4839 Block: 540890006003020 3 
+4840 Block: 540890006003021 0 
+4841 Block: 540890006003022 0 
+4842 Block: 540890006003023 3 
+4843 Block: 540890006003024 0 
+4844 Block: 540890006003025 0 
+4845 Block: 540890006003026 0 
+4846 Block: 540890006003027 0 
+4847 Block: 540890006003028 4 
+4848 Block: 540890006003029 3 
+4849 Block: 540890006003030 0 
+4850 Block: 540890006003031 0 
+4851 Block: 540890006003032 0 
+4852 Block: 540890006003034 0 
+4853 Block: 540890006003035 0 
+4854 Block: 540890006003036 23 
+4855 Block: 540890006003037 0 
+4856 Block: 540890006003038 28 
+4857 Block: 540890006003039 0 
+4858 Block: 540890006003040 0 
+4859 Block: 540890006003041 50 
+4860 Block: 540890006003042 0 
+4861 Block: 540890006003043 2 
+
+Ch. 3] REDISTRICTING 2209 
+4862 Block: 540890006003044 0 
+4863 Block: 540890006003045 0 
+4864 Block: 540890006003046 0 
+4865 Block: 540890006003047 0 
+4866 Block: 540890006003048 1 
+4867 Block: 540890006003049 10 
+4868 Block: 540890006003050 0 
+4869 Block: 540890006003051 0 
+4870 Block: 540890006003093 0 
+4871 Block: 540890006003094 0 
+4872 Block: 540890006003098 0 
+4873 Block: 540890006003099 0 
+4874 Block: 540890006003100 0 
+4875 Block: 540890006003114 0 
+4876 Block: 540890006003162 0 
+4877 Block: 540890006003165 0 
+4878 Block: 540890006003166 0 
+4879 Block: 540890006003167 0 
+4880 Block: 540890006003168 0 
+4881 Block: 540890006003169 0 
+4882 Block: 540890006005000 10 
+4883 Block: 540890006005026 0 
+4884 Block: 540890006005029 0 
+4885 Block: 540890006005031 0 
+4886 Block: 540890006005033 0 
+4887 Block: 540890006005093 0 
+4888 Block: 540890006005094 85 
+4889 Block: 540890006005095 24 
+4890 Block: 540890006005096 3 
+4891 Block: 540890006005097 15 
+4892 Block: 540890006005098 2 
+
+2210 REDISTRICTING [Ch. 3 
+4893 Block: 540890006005099 6 
+4894 Block: 540890006005100 0 
+4895 Block: 540890006005101 141 
+4896 Block: 540890006005102 0 
+4897 Block: 540890006005103 4 
+4898 Block: 540890006005104 11 
+4899 Block: 540890006005105 0 
+4900 Block: 540890006005106 32 
+4901 Block: 540890006005107 23 
+4902 Block: 540890006005108 21 
+4903 Block: 540890006005109 0 
+4904 Block: 540890006005112 0 
+4905 Block: 540890006005115 6 
+4906 Block: 540890006005116 5 
+4907 VTD 30 Subtotal 1,377 
+4908 VTD:4 1,080 
+4909 VTD: 7 401 
+4910 VTD: 9 291 
+4911 Summers WV County Subtotal 11,759 
+4912 District 28 Subtotal 38,909 
+4913 District 29 
+4914 Raleigh WV County 
+4915 VTD: 17 782 
+4916 VTD: 21 1,395 
+4917 VTD: 23 348 
+4918 VTD: 25 173 
+4919 VTD: 27 1,303 
+4920 VTD: 30 1,125 
+4921 VTD: 31 
+4922 Block: 540810007002001 0 
+4923 Block: 540810007002006 328 
+
+Ch. 3] REDISTRICTING 2211 
+4924 Block: 540810007002008 21 
+4925 Block: 540810007002011 23 
+4926 Block: 540810010011000 92 
+4927 Block: 540810010011001 23 
+4928 Block: 540810010011002 37 
+4929 Block: 540810010011081 0 
+4930 Block: 540810010013004 30 
+4931 Block: 540810010013005 216 
+4932 Block: 540810010013006 20 
+4933 Block: 540810010013014 29 
+4934 Block: 540810010013015 0 
+4935 VTD 31 Subtotal 819 
+4936 VTD: 33 1,478 
+4937 VTD: 34 1,555 
+4938 VTD: 35 1,395 
+4939 VTD: 36 1,417 
+4940 VTD: 37 722 
+4941 VTD: 38 2,054 
+4942 VTD: 40 474 
+4943 VTD: 41 549 
+4944 VTD: 48 323 
+4945 VTD: 49 
+4946 Block: 540810009003047 0 
+4947 Block: 540810009003048 0 
+4948 Block: 540810009003049 73 
+4949 Block: 540810009003050 14 
+4950 Block: 540810009003051 0 
+4951 Block: 540810009003052 0 
+4952 Block: 540810009003053 7 
+4953 Block: 540810009003060 0 
+4954 Block: 540810009003064 2 
+
+2212 REDISTRICTING [Ch. 3 
+4955 Block: 540810009003065 0 
+4956 Block: 540810009003066 0 
+4957 Block: 540810009003067 1 
+4958 Block: 540810009003087 72 
+4959 Block: 540810009003088 0 
+4960 Block: 540810009003089 0 
+4961 Block: 540810009003090 24 
+4962 Block: 540810009003091 18 
+4963 Block: 540810009003092 0 
+4964 Block: 540810009003093 0 
+4965 Block: 540810009003101 8 
+4966 Block: 540810009003103 0 
+4967 Block: 540810009004023 21 
+4968 Block: 540810009004024 0 
+4969 Block: 540810009004027 18 
+4970 Block: 540810009004028 0 
+4971 Block: 540810009004029 0 
+4972 Block: 540810009004030 0 
+4973 Block: 540810009004031 11 
+4974 Block: 540810009004032 0 
+4975 Block: 540810009004033 0 
+4976 Block: 540810009004034 0 
+4977 Block: 540810009004035 0 
+4978 Block: 540810009004036 0 
+4979 Block: 540810009004037 62 
+4980 Block: 540810009004038 45 
+4981 Block: 540810009004039 0 
+4982 Block: 540810009004040 0 
+4983 Block: 540810009004041 21 
+4984 Block: 540810009004042 0 
+4985 Block: 540810009004045 4 
+
+Ch. 3] REDISTRICTING 2213 
+4986 Block: 540810009004047 12 
+4987 Block: 540810009004048 0 
+4988 Block: 540810009004049 10 
+4989 Block: 540810009004050 3 
+4990 Block: 540810009004051 8 
+4991 Block: 540810009004052 38 
+4992 Block: 540810009004053 50 
+4993 Block: 540810009004054 66 
+4994 Block: 540810009004055 27 
+4995 Block: 540810009004056 9 
+4996 Block: 540810009004057 12 
+4997 Block: 540810009004058 0 
+4998 Block: 540810009004065 2 
+4999 Block: 540810009004066 0 
+5000 Block: 540810009004067 0 
+5001 Block: 540810009004068 0 
+5002 Block: 540810009004069 0 
+5003 Block: 540810009004070 0 
+5004 Block: 540810009004071 0 
+5005 Block: 540810009004072 0 
+5006 Block: 540810009004073 0 
+5007 Block: 540810009004074 0 
+5008 Block: 540810009004075 0 
+5009 Block: 540810009004076 0 
+5010 Block: 540810009004077 0 
+5011 Block: 540810009004081 0 
+5012 Block: 540810009004085 3 
+5013 Block: 540810009004086 0 
+5014 Block: 540810009004087 0 
+5015 Block: 540810009004088 0 
+5016 Block: 540810009004089 0 
+
+2214 REDISTRICTING [Ch. 3 
+5017 Block: 540810009004090 0 
+5018 Block: 540810009004091 0 
+5019 Block: 540810009004092 0 
+5020 Block: 540810009004096 5 
+5021 Block: 540810009004097 0 
+5022 Block: 540810009004098 0 
+5023 Block: 540810009004099 0 
+5024 Block: 540810009004100 0 
+5025 Block: 540810009004101 0 
+5026 Block: 540810009004102 34 
+5027 Block: 540810009004103 0 
+5028 VTD 49 Subtotal 680 
+5029 VTD: 71 
+5030 Block: 540810002001018 0 
+5031 Block: 540810002001027 0 
+5032 Block: 540810002003001 62 
+5033 Block: 540810002003004 0 
+5034 Block: 540810002003007 0 
+5035 Block: 540810002003014 18 
+5036 Block: 540810002003015 7 
+5037 Block: 540810002003016 13 
+5038 Block: 540810002003017 9 
+5039 Block: 540810002003018 0 
+5040 Block: 540810002003019 0 
+5041 Block: 540810002003020 0 
+5042 Block: 540810002003045 0 
+5043 Block: 540810003001010 16 
+5044 Block: 540810003001011 0 
+5045 Block: 540810003001012 18 
+5046 Block: 540810003001013 0 
+5047 Block: 540810003001014 15 
+
+Ch. 3] REDISTRICTING 2215 
+5048 Block: 540810003001015 0 
+5049 Block: 540810003001016 14 
+5050 Block: 540810003001017 9 
+5051 Block: 540810003001018 129 
+5052 Block: 540810003001019 11 
+5053 Block: 540810003001020 0 
+5054 Block: 540810003001021 0 
+5055 Block: 540810003001022 0 
+5056 Block: 540810003001023 0 
+5057 Block: 540810003001024 6 
+5058 Block: 540810003001025 0 
+5059 Block: 540810003001027 4 
+5060 Block: 540810003001028 28 
+5061 Block: 540810003001029 0 
+5062 Block: 540810003001030 0 
+5063 Block: 540810003001031 0 
+5064 Block: 540810003001032 0 
+5065 Block: 540810003001033 0 
+5066 Block: 540810003001034 0 
+5067 Block: 540810003001035 130 
+5068 Block: 540810003001036 7 
+5069 Block:540810003001037 0 
+5070 Block: 540810003001038 8 
+5071 Block: 540810003001039 2 
+5072 Block: 540810003001040 0 
+5073 Block: 540810003001041 8 
+5074 Block: 540810003001042 2 
+5075 Block: 540810003001044 0 
+5076 Block: 540810003001045 0 
+5077 Block: 540810003001046 0 
+5078 Block: 540810003001047 0 
+
+2216 REDISTRICTING [Ch. 3 
+5079 Block: 540810003001048 0 
+5080 Block: 540810003001049 0 
+5081 Block: 540810003002116 0 
+5082 Block: 540810003002117 0 
+5083 Block: 540810003002118 7 
+5084 Block: 540810003002119 0 
+5085 Block: 540810003002120 8 
+5086 Block: 540810003002121 0 
+5087 Block: 540810007001090 31 
+5088 Block: 540810007001091 0 
+5089 Block: 540810007001092 0 
+5090 Block: 540810007001114 158 
+5091 Block: 540810007001115 22 
+5092 Block: 540810007001116 0 
+5093 Block: 540810007001117 12 
+5094 Block: 540810007001118 8 
+5095 Block: 540810007001119 0 
+5096 Block: 540810007001120 0 
+5097 Block: 540810007001121 0 
+5098 Block: 540810007001122 0 
+5099 Block: 540810007001125 0 
+5100 Block: 540810007001127 0 
+5101 Block: 540810008041008 9 
+5102 Block: 540810008041009 0 
+5103 Block: 540810008041010 0 
+5104 Block: 540810008041011 97 
+5105 Block: 540810008041012 4 
+5106 Block: 540810008041013 2 
+5107 Block: 540810008041014 0 
+5108 Block: 540810008041015 3 
+5109 Block: 540810008041016 16 
+
+Ch. 3] REDISTRICTING 2217 
+5110 Block: 540810008041017 32 
+5111 Block: 540810008041018 0 
+5112 Block: 540810008041019 422 
+5113 Block: 540810008041020 29 
+5114 Block: 540810008041021 20 
+5115 Block: 540810008041022 3 
+5116 Block: 540810008041046 0 
+5117 Block: 540810008042039 5 
+5118 Block: 540810008042040 0 
+5119 Block: 540810008042045 0 
+5120 Block: 540810008042046 0 
+5121 Block: 540810008042047 2 
+5122 Block: 540810008042048 0 
+5123 Block: 540810009003000 74 
+5124 Block: 540810009003001 0 
+5125 Block: 540810009003002 0 
+5126 Block: 540810010012052 0 
+5127 Block: 540810010012053 0 
+5128 Block: 540810010012054 0 
+5129 Block: 540810010012055 0 
+5130 Block: 540810010012062 0 
+5131 Block: 540810010012063 0 
+5132 Block: 540810010012065 0 
+5133 Block: 540810010012066 0 
+5134 Block: 540810010021000 0 
+5135 Block: 540810010021001 24 
+5136 Block: 540810010021002 0 
+5137 Block: 540810010021003 0 
+5138 Block: 540810010021004 0 
+5139 Block: 540810010021005 0 
+5140 Block: 540810010021006 0 
+
+2218 REDISTRICTING [Ch. 3 
+5141 Block: 540810010021007 0 
+5142 Block: 540810010021008 0 
+5143 Block: 540810010021009 0 
+5144 Block: 540810010021010 0 
+5145 Block: 540810010021038 0 
+5146 VTD 71 Subtotal 1,504 
+5147 VTD: 72 
+5148 Block: 540810008041023 1 
+5149 Block: 540810008041024 148 
+5150 Block: 540810008041025 0 
+5151 Block: 540810008041041 89 
+5152 Block: 540810008041042 8 
+5153 Block: 540810008041045 0 
+5154 Block: 540810008042021 110 
+5155 Block: 540810008042024 0 
+5156 Block: 540810008042025 0 
+5157 Block: 540810008042026 9 
+5158 Block: 540810008042027 167 
+5159 Block: 540810008042028 29 
+5160 Block: 540810008042030 286 
+5161 Block: 540810008042031 11 
+5162 Block: 540810008042038 0 
+5163 Block: 540810008042041 6 
+5164 Block: 540810008042042 56 
+5165 VTD 72 Subtotal 920 
+5166 VTD: 75 
+5167 Block: 540810008042029 22 
+5168 VTD 75 Subtotal 22 
+5169 VTD: 85 
+5170 Block: 540810009003021 6 
+5171 Block: 540810009003022 0 
+
+Ch. 3] REDISTRICTING 2219 
+5172 Block: 540810009003023 3 
+5173 Block: 540810009003024 0 
+5174 Block: 540810009003033 62 
+5175 Block: 540810009003035 0 
+5176 Block: 540810009003036 0 
+5177 Block: 540810009003038 80 
+5178 Block: 540810009003039 0 
+5179 Block: 540810009003040 2 
+5180 Block: 540810009003041 9 
+5181 Block: 540810009003042 3 
+5182 Block: 540810009003043 218 
+5183 Block: 540810009003044 16 
+5184 Block: 540810009003045 16 
+5185 Block: 540810009003046 0 
+5186 VTD 85 Subtotal 415 
+5187 Raleigh WV County Subtotal 19,453 
+5188 District 29 Subtotal 19,453 
+5189 District 30 
+5190 Raleigh WV County 
+5191 VTD: l 1,010 
+5192 VTD: 10 1,087 
+5193 VTD: 11 1,155 
+5194 VTD: 12 1,197 
+5195 VTD: 15 1,264 
+5196 VTD: 18 874 
+5197 VTD: 19 1,352 
+5198 VTD: 2 1,550 
+5199 VTD: 20 
+5200 Block: 540810002004001 80 
+5201 Block: 540810002004002 30 
+5202 Block: 540810002004012 12 
+
+2220 REDISTRICTING [Ch. 3 
+5203 Block: 540810003002021 0 
+5204 Block: 540810003002022 0 
+5205 Block: 540810003003000 0 
+5206 Block: 540810003003001 30 
+5207 Block: 540810003003002 5 
+5208 Block: 540810003003003 24 
+5209 Block: 540810003003004 0 
+5210 Block: 540810003003005 0 
+5211 Block: 540810003003006 37 
+5212 Block: 540810003003007 20 
+5213 Block: 540810003003008 30 
+5214 Block: 540810003003009 16 
+5215 Block: 540810003003010 204 
+5216 Block: 540810003003011 0 
+5217 Block: 540810003003012 14 
+5218 Block: 540810003003013 47 
+5219 Block: 540810003003016 23 
+5220 Block: 540810003003017 13 
+5221 Block: 540810003003018 38 
+5222 Block: 540810003003019 23 
+5223 Block: 540810003003022 37 
+5224 Block: 540810003003023 27 
+5225 Block: 540810003003024 14 
+5226 Block: 540810003003025 41 
+5227 Block: 540810003003026 28 
+5228 Block: 540810003003027 17 
+5229 Block: 540810003003028 8 
+5230 Block: 540810003003029 17 
+5231 Block: 540810003003030 31 
+5232 Block: 540810003003031 14 
+5233 Block: 540810003003039 6 
+
+Ch. 3] REDISTRICTING 2221 
+5234 Block: 540810004002000 90 
+5235 Block: 540810004002005 0 
+5236 Block: 540810004002006 127 
+5237 Block: 540810004002007 0 
+5238 Block: 540810004002008 0 
+5239 Block: 540810004002009 0 
+5240 Block: 540810004002012 0 
+5241 Block: 540810004002069 0 
+5242 Block: 540810004002074 0 
+5243 Block: 540810004002076 3 
+5244 Block: 540810004002077 12 
+5245 Block: 540810004002078 0 
+5246 Block: 540810015003017 238 
+5247 Block: 540810015003018 98 
+5248 Block: 540810015003019 6 
+5249 Block: 540810015003020 20 
+5250 Block: 540810015003021 0 
+5251 Block: 540810015003023 0 
+5252 Block: 540810015003085 0 
+5253 Block: 540810015003086 0 
+5254 VTD 20 Subtotal 1,480 
+5255 VTD: 3 610 
+5256 VTD: 31 
+5257 Block: 540810006003005 1 
+5258 Block: 540810006003033 0 
+5259 Block: 540810006003042 7 
+5260 Block: 540810006003043 20 
+5261 Block: 540810006003048 17 
+5262 Block: 540810006003049 28 
+5263 Block: 540810006003050 0 
+5264 Block: 540810006003053 5 
+
+2222 REDISTRICTING [Ch. 3 
+5265 Block: 540810006003054 12 
+5266 Block: 540810006003055 4 
+5267 Block: 540810010013001 0 
+5268 Block: 540810010013002 0 
+5269 Block: 540810010013003 187 
+5270 Block: 540810010013011 6 
+5271 Block: 540810010013012 220 
+5272 Block: 540810010013013 0 
+5273 Block: 540810010013016 0 
+5274 Block: 540810010013017 32 
+5275 Block: 540810010013018 2 
+5276 Block: 540810013001028 0 
+5277 Block: 540810013001029 0 
+5278 Block: 540810013003051 0 
+5279 Block: 540810013003059 0 
+5280 VTD 31 Subtotal 541 
+5281 VTD: 44 
+5282 Block: 540810010013007 230 
+5283 VTD 44 Subtotal 230 
+5284 VTD: 5 
+5285 Block: 540810005001009 114 
+5286 Block: 540810005001010 80 
+5287 Block: 540810005001011 31 
+5288 Block: 540810005001015 214 
+5289 Block: 540810005001016 22 
+5290 Block: 540810005001017 86 
+5291 Block: 540810005001018 18 
+5292 Block: 540810005001019 29 
+5293 Block: 540810005001021 44 
+5294 Block: 540810005001022 0 
+5295 Block: 540810005002008 3 
+
+Ch. 3] REDISTRICTING 2223 
+5296 Block: 540810005002009 30 
+5297 Block: 540810005002012 36 
+5298 Block: 540810005002016 81 
+5299 Block: 540810005002018 5 
+5300 Block: 540810005002019 0 
+5301 Block: 540810005002026 0 
+5302 Block: 540810005002027 0 
+5303 Block: 540810005002028 0 
+5304 Block: 540810005002029 0 
+5305 Block: 540810005002031 0 
+5306 Block: 540810005002036 84 
+5307 Block: 540810005002043 5 
+5308 Block: 540810005002076 0 
+5309 Block: 540810005002085 0 
+5310 Block: 540810014002070 0 
+5311 Block: 540810014002071 0 
+5312 Block: 540810014002078 0 
+5313 VTD 5 Subtotal 882 
+5314 VTD: 50 237 
+5315 VTD: 51 2,159 
+5316 VTD: 53 
+5317 Block: 540810005002006 102 
+5318 Block: 540810005002007 28 
+5319 Block: 540810005002010 0 
+5320 Block: 540810005002011 6 
+5321 Block: 540810005002020 0 
+5322 Block: 540810005002021 8 
+5323 Block: 540810005002022 0 
+5324 Block: 540810005002023 12 
+5325 Block: 540810005002024 17 
+5326 Block: 540810005002084 23 
+
+2224 REDISTRICTING [Ch. 3 
+5327 Block: 540810014002055 0 
+5328 Block: 540810014002057 6 
+5329 Block: 540810014002058 28 
+5330 Block: 540810014002059 0 
+5331 Block: 540810014002060 0 
+5332 Block: 540810014002063 5 
+5333 VTD 53 Subtotal 235 
+5334 VTD: 5A 
+5335 Block: 540810004002067 0 
+5336 Block: 540810005003007 0 
+5337 Block: 540810005003010 7 
+5338 Block: 540810005003013 0 
+5339 Block: 540810005003014 0 
+5340 Block: 540810005003015 0 
+5341 Block: 540810005003016 0 
+5342 Block: 540810005003019 6 
+5343 Block: 540810005003020 4 
+5344 Block: 540810005003021 16 
+5345 Block: 540810005003030 28 
+5346 Block: 540810005003031 1 
+5347 Block: 540810005003034 0 
+5348 Block: 540810005003037 1 
+5349 Block: 540810005003038 0 
+5350 Block: 540810005003039 0 
+5351 Block: 540810005003043 0 
+5352 Block: 540810005003044 0 
+5353 Block: 540810005003047 0 
+5354 Block: 540810005003048 0 
+5355 Block: 540810005003049 0 
+5356 Block: 540810005003059 0 
+5357 Block: 540810014002061 76 
+
+Ch. 3] REDISTRICTING 2225 
+5358 Block: 540810014002062 0 
+5359 Block: 540810014002064 0 
+5360 Block: 540810014002065 117 
+5361 Block: 540810014002066 0 
+5362 Block: 540810014002067 4 
+5363 Block: 540810014002069 4 
+5364 Block: 540810014002072 0 
+5365 Block: 540810014002073 0 
+5366 Block: 540810014002074 0 
+5367 Block: 540810014002075 0 
+5368 Block: 540810014002076 0 
+5369 Block: 540810014002077 0 
+5370 Block: 540810014002080 0 
+5371 Block: 540810015001032 0 
+5372 Block: 540810015001035 0 
+5373 Block: 540810015001036 0 
+5374 Block: 540810015003003 0 
+5375 Block: 540810015003034 0 
+5376 Block: 540810015003035 0 
+5377 Block: 540810015003036 0 
+5378 Block: 540810015003037 0 
+5379 Block: 540810015003039 2 
+5380 Block: 540810015003040 0 
+5381 Block: 540810015003041 0 
+5382 Block: 540810015003042 0 
+5383 Block: 540810015003043 0 
+5384 Block: 540810015003044 0 
+5385 Block: 540810015003046 0 
+5386 Block: 540810015003047 0 
+5387 Block: 540810015003048 0 
+5388 Block: 540810015003049 0 
+
+2226 REDISTRICTING [Ch. 3 
+5389 Block: 540810015003057 0 
+5390 Block: 540810015003058 0 
+5391 Block: 540810015003059 0 
+5392 Block: 540810015003065 0 
+5393 Block: 540810015003069 0 
+5394 Block: 540810015003070 0 
+5395 Block: 540810015003087 0 
+5396 Block: 540810015003088 0 
+5397 VTD SA Subtotal 266 
+5398 VTD: 6 1,315 
+5399 VTD: 7 1,328 
+5400 VTD: 71 
+5401 Block: 540810003002023 7 
+5402 Block: 540810003002025 40 
+5403 Block: 540810003002026 24 
+5404 Block: 540810003002042 0 
+5405 VTD 71 Subtotal 71 
+5406 VTD: 8 604 
+5407 Raleigh WV County Subtotal 19,447 
+5408 District 30 Subtotal 19,447 
+5409 District 31 
+5410 Raleigh WV County 
+5411 VTD: 31 
+5412 Block: 540810010013008 54 
+5413 Block: 540810010013009 84 
+5414 Block: 540810010013010 16 
+5415 VTD 31 Subtotal 154 
+5416 VTD: 32 1,379 
+5417 VTD: 44 
+5418 Block: 540810010011010 79 
+5419 Block: 540810010011011 7 
+
+Ch. 3] REDISTRICTING 2227 
+5420 Block: 540810010011018 102 
+5421 Block: 540810010011019 90 
+5422 Block: 540810010011020 0 
+5423 Block: 540810011004027 0 
+5424 Block: 540810011004028 0 
+5425 Block: 540810011004029 0 
+5426 Block: 540810011004030 0 
+5427 Block: 540810011004031 0 
+5428 Block: 540810011004032 0 
+5429 Block: 540810011004033 0 
+5430 Block: 540810011004034 0 
+5431 Block: 540810011004035 0 
+5432 Block: 540810011004059 0 
+5433 Block: 540810011004060 0 
+5434 Block: 540810011004061 0 
+5435 Block: 540810013001017 53 
+5436 Block: 540810013001018 0 
+5437 Block: 540810013001030 104 
+5438 Block: 540810013001031 13 
+5439 Block: 540810013001032 12 
+5440 Block: 540810013001033 42 
+5441 Block: 540810013001034 45 
+5442 Block: 540810013002037 6 
+5443 Block: 540810013002038 0 
+5444 Block: 540810013002039 20 
+5445 Block: 540810013002040 37 
+5446 Block: 540810013002041 0 
+5447 Block: 540810013002042 0 
+5448 Block: 540810013002043 0 
+5449 Block: 540810013002044 64 
+5450 Block: 540810013002045 0 
+
+2228 REDISTRICTING [Ch. 3 
+5451 Block: 540810013002046 57 
+5452 Block: 540810013002047 9 
+5453 Block: 540810013002048 12 
+5454 Block: 540810013002049 0 
+5455 Block: 540810013002050 21 
+5456 Block: 540810013002051 9 
+5457 Block: 540810013002052 0 
+5458 Block: 540810013002053 24 
+5459 Block: 540810013002054 8 
+5460 Block: 540810013002055 0 
+5461 Block: 540810013002056 13 
+5462 Block: 540810013002057 31 
+5463 Block: 540810013002058 52 
+5464 Block: 540810013002059 6 
+5465 Block: 540810013002060 3 
+5466 Block: 540810013002061 8 
+5467 Block: 540810013002062 153 
+5468 Block: 540810013002063 0 
+5469 Block: 540810013002064 0 
+5470 Block: 540810013002065 8 
+5471 Block: 540810013002066 16 
+5472 Block: 540810013002067 10 
+5473 Block: 540810013002068 46 
+5474 Block: 540810013002069 11 
+5475 Block: 540810013002070 0 
+5476 Block: 540810013002071 0 
+5477 Block: 540810013002072 0 
+5478 Block: 540810013002073 0 
+5479 Block: 540810013002074 14 
+5480 Block: 540810013002075 39 
+5481 Block: 540810013002076 131 
+
+Ch. 3] REDISTRICTING 2229 
+5482 Block: 540810013002077 39 
+5483 Block: 540810013002078 5 
+5484 Block: 540810013002079 0 
+5485 Block: 540810013002080 3 
+5486 Block: 540810013002082 14 
+5487 Block: 540810013002083 12 
+5488 Block: 540810013002084 12 
+5489 Block: 540810013002086 0 
+5490 Block: 540810013002087 0 
+5491 Block: 540810013002088 0 
+5492 Block: 540810013002089 31 
+5493 Block: 540810013002090 0 
+5494 Block: 540810013002091 0 
+5495 Block: 540810013002092 0 
+5496 Block: 540810013002093 0 
+5497 Block: 540810013002094 0 
+5498 Block: 540810013002095 0 
+5499 Block: 540810013002098 0 
+5500 Block: 540810013002099 0 
+5501 Block: 540810013002100 0 
+5502 Block: 540810013002101 0 
+5503 Block: 540810013002102 4 
+5504 Block: 540810013002103 58 
+5505 Block: 540810013002104 0 
+5506 Block: 540810013002105 0 
+5507 Block: 540810013002106 0 
+5508 VTD 44 Subtotal 1,533 
+5509 VTD: 45 (5408145) 2,065 
+5510 VTD: 46 1,040 
+5511 VTD: 47 1,029 
+5512 VTD: 5 
+
+2230 REDISTRICTING [Ch. 3 
+5513 Block: 540810005001004 0 
+5514 Block: 540810005001005 0 
+5515 Block: 540810005001006 40 
+5516 Block: 540810005001007 0 
+5517 Block: 540810005001025 0 
+5518 VTD 5 Subtotal 40 
+5519 VTD: 53 
+5520 Block: 540810005001000 0 
+5521 Block: 540810005001001 5 
+5522 Block: 540810005001002 45 
+5523 Block: 540810005001003 0 
+5524 Block: 540810005001008 25 
+5525 Block: 540810005002000 114 
+5526 Block: 540810005002001 0 
+5527 Block: 540810005002002 5 
+5528 Block: 540810005002003 202 
+5529 Block: 540810005002004 17 
+5530 Block: 540810005002005 9 
+5531 Block: 540810005002013 0 
+5532 Block: 540810005002014 0 
+5533 Block: 540810005002015 0 
+5534 Block: 540810005002025 7 
+5535 Block: 540810014002050 281 
+5536 Block: 540810014002051 97 
+5537 Block: 540810014002052 48 
+5538 Block: 540810014002053 20 
+5539 Block: 540810014002056 13 
+5540 Block: 540810014004010 0 
+5541 Block: 540810014004023 12 
+5542 Block: 540810014004024 77 
+5543 Block: 540810014004025 124 
+
+Ch. 3] REDISTRICTING 2231 
+5544 Block: 540810014004026 0 
+5545 Block: 540810014004027 129 
+5546 Block: 540810014004029 0 
+5547 Block: 540810014004031 0 
+5548 Block: 540810014004032 2 
+5549 VTD 53 Subtotal 1,232 
+5550 VTD: 56 2,037 
+5551 VTD: 60 1,962 
+5552 VTD: 61 428 
+5553 VTD: 62 679 
+5554 VTD: 63 350 
+5555 VTD: 64 869 
+5556 VTD: 65 496 
+5557 VTD: 66 142 
+5558 Raleigh WV County Subtotal 15,435 
+5559 Wyoming WV County 
+5560 VTD: 27 905 
+5561 VTD: 28 1,534 
+5562 VTD: 31 824 
+5563 VTD: 45 753 
+5564 Wyoming WV County Subtotal 4,016 
+5565 District 31 Subtotal 19,451 
+5566 District 32 
+5567 Clay WV County 
+5568 VTD: 29 742 
+5569 VTD: 30 663 
+5570 Clay WV County Subtotal 1,405 
+5571 Fayette WV County 46,039 
+5572 Kanawha WV County 
+5573 VTD: 103 
+5574 Block: 540390118003038 0 
+
+2232 REDISTRICTING [Ch. 3 
+5575 Block: 540390118003089 0 
+5576 Block: 540390118003093 0 
+5577 Block: 540390118003094 0 
+5578 Block: 540390118003095 0 
+5579 Block: 540390118003096 3 
+5580 Block: 540390118003097 0 
+5581 Block: 540390118003098 0 
+5582 Block: 540390118003102 0 
+5583 Block: 540390118003103 0 
+5584 Block: 540390118003104 0 
+5585 Block: 540390118003105 2 
+5586 Block: 540390118003106 0 
+5587 Block: 540390118003111 0 
+5588 VTD 103 Subtotal 5 
+5589 VTD: 131 
+5590 Block: 540390121003059 27 
+5591 Block: 540390121003070 23 
+5592 Block: 540390121003071 28 
+5593 Block: 540390121003072 8 
+5594 Block: 540390121003078 0 
+5595 Block: 540390121003079 157 
+5596 Block: 540390121003080 19 
+5597 Block: 540390121003081 41 
+5598 Block: 540390121003082 12 
+5599 Block: 540390121003083 0 
+5600 Block: 540390121003084 42 
+5601 Block: 540390121003085 17 
+5602 Block: 540390121003086 12 
+5603 Block: 540390121003087 9 
+5604 Block: 540390121003088 2 
+5605 Block: 540390121003089 2 
+
+Ch. 3] REDISTRICTING 2233 
+5606 Block: 540390121003090 0 
+5607 Block: 540390121003091 0 
+5608 Block: 540390121003092 26 
+5609 Block: 540390121003093 0 
+5610 Block: 540390121003094 0 
+5611 Block: 540390121003095 22 
+5612 Block: 540390121003096 0 
+5613 Block: 540390121003097 9 
+5614 Block: 540390121003098 0 
+5615 Block: 540390121003099 0 
+5616 Block: 540390121003100 0 
+5617 Block: 540390121003101 12 
+5618 Block: 540390121003102 2 
+5619 Block: 540390121003103 0 
+5620 Block: 540390121003104 28 
+5621 Block: 540390121003105 12 
+5622 Block: 540390121003106 8 
+5623 Block: 540390121003107 21 
+5624 Block: 540390121003108 13 
+5625 Block: 540390121003109 17 
+5626 Block: 540390121003110 36 
+5627 Block: 540390121003111 52 
+5628 Block: 540390121003112 0 
+5629 Block: 540390121003114 1 
+5630 Block: 540390121003115 0 
+5631 Block: 540390121003116 8 
+5632 VTD 131 Subtotal 666 
+5633 Kanawha WV County Subtotal 671 
+5634 Nicholas WV County 
+5635 VTD: 23 655 
+5636 VTD: 25 618 
+
+2234 REDISTRICTING [Ch. 3 
+5637 VTD: 27 504 
+5638 Nicholas WV County Subtotal 1,777 
+5639 Raleigh WV County 
+5640 VTD: 20 
+5641 Block: 540810015003004 0 
+5642 Block: 540810015003028 0 
+5643 Block: 540810015003029 0 
+5644 Block: 540810015003031 2 
+5645 Block: 540810015003064 0 
+5646 Block: 540810015003066 0 
+5647 Block: 540810015003067 0 
+5648 Block: 540810015003068 0 
+5649 Block: 540810015b03077 0 
+5650 VTD 20 Subtotal 2 
+5651 VTD: 52 1,759 
+5652 VTD: 53 
+5653 Block: 540810014001046 6 
+5654 Block: 540810014001047 0 
+5655 Block: 540810014001049 58 
+5656 Block: 540810014002047 148 
+5657 Block: 540810014002048 2 
+5658 Block: 540810014002049 19 
+5659 Block: 540810014002054 33 
+5660 Block: 540810014004005 0 
+5661 Block: 540810014004006 0 
+5662 Block: 540810014004007 174 
+5663 Block: 540810014004008 0 
+5664 Block: 540810014004009 56 
+5665 Block: 540810014004011 5 
+5666 Block: 540810014004012 7 
+5667 Block: 540810014004013 0 
+
+Ch. 3] REDISTRICTING 2235 
+5668 Block: 540810014004014 
+5669 Block: 540810014004015 0 
+5670 Block: 540810014004016 0 
+5671 Block: 540810014004017 0 
+5672 Block: 540810014004018 0 
+5673 Block: 540810014004019 0 
+5674 Block: 540810014004020 0 
+5675 Block: 540810014004021 63 
+5676 Block: 540810014004022 144 
+5677 Block: 540810014004030 0 
+5678 Block: 540810014004033 0 
+5679 VTD 53 Subtotal 716 
+5680 VTD: 54 1,438 
+5681 VTD: 55 677 
+5682 VTD: 57 1,736 
+5683 VTD: 5A 
+5684 Block: 540810015003032 0 
+5685 Block: 540810015003033 116 
+5686 Block: 540810015003061 128 
+5687 Block: 540810015003062 0 
+5688 VTD 5A Subtotal 244 
+5689 VTD: 70 
+5690 Block: 540810015002000 0 
+5691 Block: 540810015002001 536 
+5692 Block: 540810015002002 108 
+5693 Block: 540810015002003 0 
+5694 Block: 540810015002004 0 
+5695 Block: 540810015002006 16 
+5696 Block: 540810015002007 51 
+5697 Block: 540810015002013 0 
+5698 Block: 540810015002014 0 
+
+2236 REDISTRICTING [Ch. 3 
+5699 Block: 540810015002015 0 
+5700 Block: 540810015003002 2 
+5701 Block: 540810015003006 12 
+5702 Block: 540810015003007 73 
+5703 Block: 540810015003009 123 
+5704 Block: 540810015003010 67 
+5705 Block: 540810015003011 2 
+5706 Block: 540810015003024 49 
+5707 Block: 540810015003025 2 
+5708 Block: 540810015003026 32 
+5709 Block: 540810015003027 20 
+5710 Block: 540810015003080 29 
+5711 VTD 70 Subtotal 1,122 
+5712 Raleigh WV County Subtotal 7,694 
+5713 District 32 Subtotal 57,586 
+5714 District 33 
+5715 Calhoun WV County 7,627 
+5716 Clay WV County 
+5717 VTD: 1 (540151) 375 
+5718 VTD: 12 (5401512) 491 
+5719 VTD: 15 448 
+5720 VTD: 16 842 
+5721 VTD: 17 1,147 
+5722 VTD: 24 (5401524) 731 
+5723 VTD: 25 945 
+5724 VTD: 33 965 
+5725 VTD: 36 952 
+5726 VTD: 37 611 
+5727 VTD:4 474 
+5728 Clay WV County Subtotal 7,981 
+5729 Gilmer WV County 
+
+Ch. 3] REDISTRICTING 2237 
+5730 VTD: 1 771 
+5731 VTD: 12 526 
+5732 VTD: 13 342 
+5733 VTD: 17 
+5734 Block: 540219677004029 17 
+5735 Block: 540219677004030 14 
+5736 Block: 540219677004031 59 
+5737 Block: 540219677004033 0 
+5738 VTD 17 Subtotal 90 
+5739 VTD: 24 776 
+5740 VTD: 27 504 
+5741 VTD: 31 338 
+5742 VTD:6 423 
+5743 Gilmer WV County Subtotal 3,770 
+5744 District 33 Subtotal 19,378 
+5745 District 34 
+5746 Braxton WV County 14,523 
+5747 Gilmer WV County 
+5748 VTD: 16 606 
+5749 VTD: 17 
+5750 Block: 540219677004023 3 
+5751 Block: 540219677004024 59 
+5752 Block: 540219677004025 0 
+5753 Block: 540219677004026 0 
+5754 Block: 540219677004027 4 
+5755 Block: 540219677004028 0 
+5756 Block: 540219677004034 0 
+5757 Block: 540219677004035 28 
+5758 Block: 540219677004036 0 
+5759 Block: 540219677004037 0 
+5760 Block: 540219677004038 4 
+
+2238 REDISTRJCTING [Ch. 3 
+5761 Block: 540219677004039 0 
+5762 Block: 540219677004040 0 
+5763 Block: 540219677004041 59 
+5764 Block: 540219677004042 0 
+5765 Block: 540219677004043 0 
+5766 Block: 540219677004044 0 
+5767 Block: 540219677004045 0 
+5768 Block: 540219677004046 2 
+5769 Block: 540219677004047 1 
+5770 Block: 540219677004048 0 
+5771 Block: 540219677004055 5 
+5772 Block: 540219677004056 0 
+5773 Block: 540219677004057 0 
+5774 Block: 540219677004058 0 
+5775 Block: 540219677004059 0 
+5776 Block: 540219677004060 10 
+5777 Block: 540219677004061 0 
+5778 Block: 540219677004062 20 
+5779 Block: 540219677004063 2 
+5780 Block: 540219677004064 0 
+5781 Block: 540219677004065 3 
+5782 Block: 540219677004066 0 
+5783 Block: 540219677004067 0 
+5784 Block: 540219677004068 2 
+5785 Block: 540219677004069 7 
+5786 Block: 540219677004070 0 
+5787 Block: 540219677004071 0 
+5788 Block: 540219677004072 0 
+5789 Block: 540219677004073 0 
+5790 Block: 540219677004074 3 
+5791 Block: 540219677004075 12 
+
+Ch. 3] REDISTRICTING 2239 
+5792 Block: 540219677004076 35 
+5793 Block: 540219677004077 0 
+5794 Block:540219677004078 0 
+5795 Block: 540219677004079 2 
+5796 Block: 540219677004080 9 
+5797 Block: 540219677004081 15 
+5798 Block: 540219677004082 19 
+5799 Block: 540219677004083 0 
+5800 Block: 540219677004084 4 
+5801 Block: 540219677004085 7 
+5802 Block: 540219677004086 0 
+5803 Block: 540219677004087 0 
+5804 Block: 540219677004088 0 
+5805 Block: 540219677004089 0 
+5806 Block: 540219677004090 2 
+5807 Block: 540219677004091 0 
+5808 Block: 540219677004093 0 
+5809 Block: 540219677004094 0 
+5810 Block: 540219677004095 0 
+5811 Block: 540219677004096 0 
+5812 Block: 540219677004097 0 
+5813 Block: 540219677004099 0 
+5814 Block: 540219677004101 0 
+5815 Block: 540219677004102 0 
+5816 Block: 540219677004103 20 
+5817 Block: 540219677004104 0 
+5818 Block: 540219677004105 0 
+5819 Block: 540219677004106 11 
+5820 Block: 540219677004107 0 
+5821 Block: 540219677004108 0 
+5822 Block: 540219677004109 0 
+
+2240 REDISTRICTING [Ch. 3 
+5823 Block: 540219677004110 15 
+5824 Block: 540219677004111 0 
+5825 Block: 540219677004112 36 
+5826 Block: 540219677004113 8 
+5827 Block: 540219677004114 0 
+5828 Block: 540219677004115 7 
+5829 Block: 540219677004116 4 
+5830 Block: 540219677004117 0 
+5831 Block: 540219677004118 3 
+5832 Block: 540219677004119 11 
+5833 Block: 540219677004120 1 
+5834 Block: 540219677004121 0 
+5835 Block: 540219677005000 1 
+5836 Block: 540219677005001 0 
+5837 Block: 540219677005002 0 
+5838 Block: 540219677005003 0 
+5839 Block: 540219677005004 2 
+5840 Block: 540219677005005 0 
+5841 Block: 540219677005017 33 
+5842 Block: 540219677005018 4 
+5843 Block: 540219677005019 17 
+5844 Block: 540219677005020 4 
+5845 Block: 540219677005021 0 
+5846 Block: 540219677005022 0 
+5847 Block: 540219677005023 0 
+5848 Block: 540219677005024 0 
+5849 Block: 540219677005025 26 
+5850 Block: 540219677005026 6 
+5851 Block: 540219677005027 0 
+5852 Block: 540219677005028 0 
+5853 Block: 540219677005029 0 
+
+Ch. 3] REDISTRICTING 2241 
+5854 Block: 540219677005030 3 
+5855 Block: 540219677005031 3 
+5856 Block: 540219677005032 11 
+5857 Block: 540219677005033 43 
+5858 Block: 540219677005034 0 
+5859 Block: 540219677005035 0 
+5860 Block: 540219677005063 3 
+5861 VTD 1 7 Subtotal 589 
+5862 VTD: 18 371 
+5863 VTD: 20 2,861 
+5864 VTD: 5 496 
+5865 Gilmer WV County Subtotal 4,923 
+5866 District 34 Subtotal 19,446 
+5867 District 35 
+5868 Kanawha WV County 
+5869 VTD: 160 1,408 
+5870 VTD: 208 878 
+5871 VTD: 209 
+5872 Block: 540390019013006 23 
+5873 Block: 540390019013007 17 
+5874 Block: 540390019021016 72 
+5875 Block: 540390019021018 0 
+5876 Block: 540390019021020 0 
+5877 Block: 540390019021021 2 
+5878 Block: 540390019021022 0 
+5879 Block: 540390019021026 0 
+5880 VTD 209 Subtotal 114 
+5881 VTD: 213 727 
+5882 VTD: 217 718 
+5883 VTD: 223 1,664 
+5884 VTD: 224 430 
+
+2242 REDISTRICTING [Ch. 3 
+5885 VTD: 226 544 
+5886 VTD: 227 927 
+5887 VTD: 228 548 
+5888 VTD: 233 1,546 
+5889 VTD: 234 997 
+5890 VTD: 238 1,216 
+5891 VTD: 239 1,012 
+5892 VTD: 240 1,387 
+5893 VTD: 241 1,246 
+5894 VTD: 244 868 
+5895 VTD: 246 782 
+5896 VTD: 247 768 
+5897 VTD: 250 97 
+5898 VTD: 253 1,299 
+5899 VTD: 254 1,220 
+5900 VTD: 258 1,338 
+5901 VTD: 260 1,280 
+5902 VTD: 275 
+5903 Block: 540390019012012 4 
+5904 VTD 275 Subtotal 4 
+5905 VTD: 276 479 
+5906 VTD: 277 
+5907 Block: 540390019011000 357 
+5908 Block: 540390019011002 68 
+5909 Block: 540390019011004 43 
+5910 Block: 540390019011006 0 
+5911 Block: 540390019011008 122 
+5912 Block: 540390019011010 12 
+5913 Block: 540390019011011 0 
+5914 Block: 540390019011015 0 
+5915 Block: 540390019012008 31 
+
+Ch. 3] REDISTRICTING 2243 
+5916 Block: 540390019012009 2 
+5917 Block: 540390019012010 30 
+5918 Block: 540390019012011 0 
+5919 Block: 540390019012013 0 
+5920 Block: 540390019013015 131 
+5921 Block: 540390019013016 3 
+5922 Block: 540390019013017 56 
+5923 Block: 540390019013018 0 
+5924 Block: 540390019013019 0 
+5925 Block: 540390019013020 0 
+5926 Block: 540390019013024 6 
+5927 Block: 540390128004076 4 
+5928 Block: 540390128004077 11 
+5929 Block: 540390128004080 13 
+5930 Block: 540390128004100 0 
+5931 Block: 540390128004101 0 
+5932 Block: 540390128004102 0 
+5933 Block: 540390128004103 0 
+5934 Block: 540390128004104 0 
+5935 Block: 540390128004105 0 
+5936 Block: 540390128004106 3 
+5937 Block: 540390128004107 3 
+5938 Block: 540390128004108 1 
+5939 Block: 540390128004109 0 
+5940 Block: 540390128004110 9 
+5941 Block: 540390128004111 18 
+5942 Block: 540390128004112 4 
+5943 Block: 540390128004113 0 
+5944 Block: 540390128004114 3 
+5945 Block: 540390128004115 0 
+5946 Block: 540390128004116 0 
+
+2244 REDISTRICTING [Ch. 3 
+5947 Block: 540390128004117 0 
+5948 Block: 540390128004118 0 
+5949 Block: 540390128004119 10 
+5950 Block: 540390128004120 0 
+5951 Block: 540390128004121 7 
+5952 Block: 540390128004122 0 
+5953 Block: 540390128004125 0 
+5954 Block: 540390130003080 0 
+5955 Block: 540390130003081 0 
+5956 Block: 540390130003087 0 
+5957 Block: 540390130003144 0 
+5958 VTD 277 Subtotal 947 
+5959 VTD: 278 1,012 
+5960 VTD: 279 685 
+5961 VTD: 281 896 
+5962 VTD: 282 512 
+5963 VTD: 283 588 
+5964 VTD: 284 397 
+5965 VTD: 285 232 
+5966 VTD: 286 2,475 
+5967 VTD: 287 546 
+5968 VTD: 288 846 
+5969 VTD: 289 1,166 
+5970 VTD: 290 1,009 
+5971 VTD: 291 552 
+5972 VTD: 292 688 
+5973 VTD: 293 1,099 
+5974 VTD: 294 892 
+5975 VTD: 295 697 
+5976 VTD: 296 1,732 
+5977 VTD: 302 2,059 
+
+Ch. 3] REDISTRICTING 2245 
+5978 VTD: 304 993 
+5979 VTD: 305 1,969 
+5980 VTD: 307 2,386 
+5981 VTD: 308 786 
+5982 VTD: 309 1,115 
+5983 VTD: 310 1,587 
+5984 VTD: 311 631 
+5985 VTD: 317 1,285 
+5986 VTD: 321 1,222 
+5987 VTD: 326 1,362 
+5988 VTD: 329 569 
+5989 VTD: 332 625 
+5990 VTD: 333 1,273 
+5991 VTD: 337 1,232 
+5992 VTD: 340 1,055 
+5993 VTD: 347 1,270 
+5994 VTD: 351 952 
+5995 VTD: 352 722 
+5996 VTD: 353 940 
+5997 VTD: 354 826 
+5998 VTD: 355 1,044 
+5999 VTD: 357 1,886 
+6000 VTD: 366 1,138 
+6001 VTD: 375 204 
+6002 VTD: 376 469 
+6003 VTD: 378 562 
+6004 Kanawha WV County Subtotal 70,630 
+6005 District 35 Subtotal 70,630 
+6006 District 36 
+6007 Kanawha WV County 
+6008 VTD: 103 
+
+2246 REDISTRICTING [Ch. 3 
+6009 Block: 540390118001113 0 
+6010 Block: 540390118001117 0 
+6011 Block: 540390118001122 3 
+6012 Block: 540390118001123 0 
+6013 Block: 540390118001127 0 
+6014 Block: 540390118001129 0 
+6015 Block: 540390118001130 0 
+6016 Block: 540390118001134 0 
+6017 Block: 540390118001135 0 
+6018 Block: 540390118001136 10 
+6019 Block: 540390118001137 41 
+6020 Block: 540390118001138 0 
+6021 Block: 540390118001140 0 
+6022 Block: 540390118001141 0 
+6023 Block: 540390118001143 0 
+6024 Block: 540390118001146 0 
+6025 Block: 540390118001147 0 
+6026 Block: 540390118001148 0 
+6027 Block: 540390118001149 0 
+6028 Block: 540390118001150 6 
+6029 Block: 540390118001152 0 
+6030 Block: 540390118001153 0 
+6031 Block: 540390118001154 59 
+6032 Block: 540390118001155 8 
+6033 Block: 540390118001156 9 
+6034 Block: 540390118001157 35 
+6035 Block: 540390118001158 4 
+6036 Block: 540390118001159 4 
+6037 Block: 540390118001161 0 
+6038 Block: 540390118001162 4 
+6039 Block: 540390118001163 4 
+
+Ch. 3] REDISTRICTING 2247 
+6040 Block: 540390118001164 0 
+6041 Block: 540390118001186 0 
+6042 Block: 540390118001187 172 
+6043 Block: 540390118001188 7 
+6044 Block: 540390118001189 12 
+6045 Block: 540390118001190 24 
+6046 Block: 540390118001191 6 
+6047 Block: 540390118001192 0 
+6048 Block: 540390118001204 32 
+6049 Block: 540390118001205 10 
+6050 Block: 540390118001206 0 
+6051 Block: 540390118001207 0 
+6052 Block: 540390118001212 1 
+6053 Block: 540390118001213 0 
+6054 Block: 540390118001217 0 
+6055 Block: 540390118001218 0 
+6056 Block: 540390118001219 1 
+6057 Block: 540390118002123 0 
+6058 Block: 540390118002128 0 
+6059 Block: 540390118002146 0 
+6060 Block: 540390118002147 0 
+6061 Block: 540390118003002 0 
+6062 Block: 540390118003004 0 
+6063 Block: 540390118003005 0 
+6064 Block: 540390118003006 0 
+6065 Block: 540390118003007 4 
+6066 Block: 540390118003008 0 
+6067 Block: 540390118003009 0 
+6068 Block: 540390118003010 0 
+6069 Block: 540390118003011 0 
+6070 Block: 540390118003012 0 
+
+2248 REDISTRICTING [Ch. 3 
+6071 Block: 540390118003013 0 
+6072 Block: 540390118003014 0 
+6073 Block: 540390118003015 0 
+6074 Block: 540390118003016 0 
+6075 Block: 540390118003017 0 
+6076 Block: 540390118003018 0 
+6077 Block: 540390118003019 53 
+6078 Block: 540390118003020 2 
+6079 Block: 540390118003021 0 
+6080 Block: 540390118003022 0 
+6081 Block: 540390118003023 99 
+6082 Block: 540390118003024 0 
+6083 Block: 540390118003025 0 
+6084 Block: 540390118003026 0 
+6085 Block: 540390118003027 9 
+6086 Block: 540390118003028 0 
+6087 Block: 540390118003029 0 
+6088 Block:540390118003030 0 
+6089 Block: 540390118003031 38 
+6090 Block: 540390118003032 0 
+6091 Block: 540390118003033 0 
+6092 Block: 540390118003034 7 
+6093 Block: 540390118003035 0 
+6094 Block: 540390118003036 0 
+6095 Block: 540390118003037 0 
+6096 Block: 540390118003039 0 
+6097 Block: 540390118003040 0 
+6098 Block: 540390118003041 0 
+6099 Block: 540390118003042 0 
+6100 Block: 540390118003043 12 
+6101 Block: 540390118003044 1 
+
+Ch. 3] REDISTRICTING 2249 
+6102 Block: 540390118003045 0 
+6103 Block: 540390118003046 0 
+6104 Block: 540390118003047 24 
+6105 Block: 540390118003048 0 
+6106 Block: 540390118003049 37 
+6107 Block: 540390118003050 0 
+6108 Block: 540390118003051 0 
+6109 Block: 540390118003052 0 
+6110 Block: 540390118003053 0 
+6111 Block: 540390118003054 0 
+6112 Block: 540390118003055 16 
+6113 Block: 540390118003056 26 
+6114 Block: 540390118003057 0 
+6115 Block: 540390118003058 0 
+6116 Block: 540390118003059 0 
+6117 Block: 540390118003060 0 
+6118 Block: 540390118003061 4 
+6119 Block: 540390118003062 0 
+6120 Block: 540390118003063 0 
+6121 Block: 540390118003064 28 
+6122 Block: 540390118003065 0 
+6123 Block: 540390118003068 0 
+6124 Block: 540390118003069 5 
+6125 Block: 540390118003070 70 
+6126 Block: 540390118003071 0 
+6127 Block: 540390118003072 0 
+6128 Block: 540390118003073 0 
+6129 Block: 540390118003074 0 
+6130 Block: 540390118003075 0 
+6131 Block: 540390118003076 0 
+6132 Block: 540390118003077 0 
+
+2250 REDISTRICTING [Ch. 3 
+6133 Block: 540390118003078 0 
+6134 Block: 540390118003079 0 
+6135 Block: 540390118003080 0 
+6136 Block: 540390118003081 0 
+6137 Block: 540390118003082 2 
+6138 Block: 540390118003083 0 
+6139 Block: 540390118003084 0 
+6140 Block: 540390118003085 1 
+6141 Block: 540390118003086 0 
+6142 Block: 540390118003087 0 
+6143 Block: 540390118003088 0 
+6144 Block: 540390118003090 0 
+6145 Block: 540390118003091 0 
+6146 Block: 540390118003092 0 
+6147 Block: 540390118003099 0 
+6148 Block: 540390118003100 0 
+6149 Block: 540390118003101 0 
+6150 Block: 540390118003107 14 
+6151 Block: 540390118003108 21 
+6152 Block: 540390118003109 0 
+6153 Block: 540390118003110 0 
+6154 Block: 540390118003112 4 
+6155 Block: 540390118003113 0 
+6156 Block: 540390118003114 0 
+6157 Block: 540390118005000 12 
+6158 Block: 540390118005001 7 
+6159 Block: 540390118005002 28 
+6160 Block: 540390118005003 0 
+6161 Block: 540390118005004 2 
+6162 Block: 540390118005005 0 
+6163 Block: 540390118005006 0 
+
+Ch. 3] REDISTRICTING 2251 
+6164 Block: 540390118005007 0 
+6165 Block: 540390118005008 15 
+6166 Block: 540390118005009 0 
+6167 Block: 540390118005010 0 
+6168 Block: 540390118005011 0 
+6169 Block: 540390118005012 2 
+6170 Block: 540390118005013 0 
+6171 Block: 540390118005014 7 
+6172 Block: 540390118005015 15 
+6173 Block: 540390118005016 0 
+6174 Block: 540390118005017 5 
+6175 Block: 540390118005018 0 
+6176 Block: 540390118005019 0 
+6177 Block: 540390118005020 0 
+6178 Block: 540390118005021 0 
+6179 Block: 540390118005022 0 
+6180 Block: 540390118005035 0 
+6181 Block: 540390118005060 0 
+6182 Block: 540390118006004 0 
+6183 Block: 540390118006006 0 
+6184 Block: 540390118006038 0 
+6185 Block: 540390121003016 0 
+6186 Block: 540390121003019 0 
+6187 Block: 540390121003020 0 
+6188 Block: 540390121003022 0 
+6189 Block: 540390121003068 0 
+6190 Block: 540390121003069 0 
+6191 Block: 540390121003073 0 
+6192 Block: 540390121003074 0 
+6193 Block: 540390121003075 0 
+6194 Block: 540390121003076 0 
+
+2252 REDISTRICTING [Ch. 3 
+6195 Block: 540390121003077 0 
+6196 VTD 103 Subtotal 1,022 
+6197 VTD: 105 905 
+6198 VTD: 106 997 
+6199 VTD: 108 769 
+6200 VTD: 110 1,839 
+6201 VTD: 111 609 
+6202 VTD: 112 597 
+6203 VTD: 113 663 
+6204 VTD: 114 798 
+6205 VTD: 115 1,223 
+6206 VTD: 116 578 
+6207 VTD: 117 831 
+6208 VTD: 118 
+6209 Block: 540390113011013 0 
+6210 Block: 540390113011023 0 
+6211 Block: 540390113011042 3 
+6212 Block: 540390113011043 0 
+6213 Block: 540390113011044 0 
+6214 Block: 540390113011050 24 
+6215 Block: 540390113011051 0 
+6216 Block: 540390113011052 0 
+6217 Block: 540390113011053 49 
+6218 Block: 540390113011054 7 
+6219 Block: 540390113011058 36 
+6220 Block: 540390113011064 3 
+6221 Block: 540390113011065 4 
+6222 Block: 540390113011066 6 
+6223 Block: 540390113011067 0 
+6224 Block: 540390113011068 0 
+6225 Block: 540390113011069 0 
+
+Ch. 3] REDISTRICTING 2253 
+6226 Block: 540390113011070 0 
+6227 Block: 540390113011071 55 
+6228 Block: 540390113011072 2 
+6229 Block: 540390113011073 7 
+6230 Block: 540390113011074 0 
+6231 Block: 540390113011075 49 
+6232 Block: 540390113011076 4 
+6233 Block: 540390113011077 2 
+6234 Block: 540390113011078 16 
+6235 Block: 540390113011079 0 
+6236 Block: 540390113011080 0 
+6237 Block: 540390113011081 0 
+6238 Block: 540390113011082 0 
+6239 Block: 540390113011083 0 
+6240 Block: 540390113011084 0 
+6241 Block: 540390113011085 0 
+6242 Block: 540390113011086 2 
+6243 Block: 540390113011087 0 
+6244 Block: 540390113011088 2 
+6245 Block: 540390113011099 6 
+6246 Block: 540390113011104 0 
+6247 Block: 540390113011112 21 
+6248 Block: 540390113011113 202 
+6249 Block: 540390113011114 1 
+6250 Block: 540390113011116 0 
+6251 Block: 540390113011117 0 
+6252 Block: 540390113011119 0 
+6253 Block: 540390113011120 65 
+6254 Block: 540390113011121 0 
+6255 Block: 540390113011122 0 
+6256 Block: 540390114012004 1 
+
+2254 REDISTRICTING [Ch. 3 
+6257 Block: 540390114012005 10 
+6258 Block: 540390114022062 12 
+6259 Block: 540390114022063 16 
+6260 Block: 540390114022066 41 
+6261 Block: 540390114022067 0 
+6262 Block: 540390114022070 0 
+6263 Block: 540390114022072 0 
+6264 Block: 540390118002011 0 
+6265 Block: 540390118002012 0 
+6266 Block: 540390118002013 0 
+6267 Block: 540390118002014 0 
+6268 Block: 540390118002015 0 
+6269 Block: 540390118002016 0 
+6270 Block: 540390118002017 105 
+6271 Block: 540390118002018 2 
+6272 Block: 540390118002019 0 
+6273 Block: 540390118002020 0 
+6274 Block: 540390118002021 0 
+6275 Block: 540390118002022 50 
+6276 Block: 540390118002023 0 
+6277 Block: 540390118002024 0 
+6278 Block: 540390118002025 44 
+6279 Block: 540390118002026 0 
+6280 Block: 540390118002027 17 
+6281 Block: 540390118002028 0 
+6282 Block: 540390118002029 63 
+6283 Block: 540390118002030 0 
+6284 Block: 540390118002031 5 
+6285 Block: 540390118002032 0 
+6286 Block: 540390118002033 3 
+6287 Block: 540390118002034 0 
+
+Ch. 3] REDISTRICTING 2255 
+6288 Block: 540390118002035 0 
+6289 Block: 540390118002036 11 
+6290 Block: 540390118002037 0 
+6291 Block: 540390118002038 38 
+6292 Block: 540390118002039 3 
+6293 Block: 540390118002040 0 
+6294 Block: 540390118002041 0 
+6295 Block: 540390118002044 0 
+6296 Block: 540390118002045 0 
+6297 Block: 540390118002046 0 
+6298 Block: 540390118002047 0 
+6299 Block: 540390118002048 0 
+6300 Block: 540390118002049 0 
+6301 Block: 540390118002050 0 
+6302 Block: 540390118002051 0 
+6303 Block: 540390118002052 0 
+6304 Block: 540390118002097 0 
+6305 Block: 540390118002098 0 
+6306 Block: 540390118002120 0 
+6307 Block: 540390118002121 0 
+6308 Block: 540390118002152 0 
+6309 Block: 540390118002153 0 
+6310 VTD 118 Subtotal 987 
+6311 VTD: 119 1,254 
+6312 VTD: 120 1,487 
+6313 VTD: 123 834 
+6314 VTD: 131 
+6315 Block: 540390121003058 57 
+6316 Block: 540390121003060 0 
+6317 Block: 540390121003061 0 
+6318 Block: 540390121003062 7 
+
+2256 REDISTRICTING [Ch. 3 
+6319 Block: 540390121003063 0 
+6320 Block: 540390121003064 0 
+6321 Block: 540390121003113 6 
+6322 Block: 540390121003117 3 
+6323 Block: 540390121003118 4 
+6324 Block: 540390121003119 0 
+6325 Block: 540390121003127 0 
+6326 Block: 540390121003128 0 
+6327 VTD 131 Subtotal 77 
+6328 VTD: 133 409 
+6329 VTD: 134 602 
+6330 VTD:136 1,217 
+6331 VTD:138 959 
+6332 VTD: 140 498 
+6333 VTD: 142 490 
+6334 VTD: 145 1,091 
+6335 VTD: 147 1,389 
+6336 VTD: 148 704 
+6337 VTD: 149 613 
+6338 VTD: 150 510 
+6339 VTD: 151 431 
+6340 VTD: 152 312 
+6341 VTD: 153 622 
+6342 VTD: 154 569 
+6343 VTD: 158 903 
+6344 VTD: 161 1,219 
+6345 VTD: 163 1,149 
+6346 VTD: 164 1,268 
+6347 VTD: 165 1,100 
+6348 VTD: 166 704 
+6349 VTD: 175 760 
+
+Ch. 3] REDISTRICTING 2257 
+6350 VTD: 177 878 
+6351 VTD: 202 2,564 
+6352 VTD: 205 2,033 
+6353 VTD: 209 
+6354 Block: 540390018002021 0 
+6355 Block: 540390018002024 0 
+6356 Block: 540390018002026 64 
+6357 Block: 540390018002028 8 
+6358 Block: 540390018002031 0 
+6359 Block: 540390018002033 0 
+6360 Block: 540390018002034 0 
+6361 Block: 540390018002038 3 
+6362 Block: 540390018002039 2 
+6363 Block: 540390018002040 2 
+6364 Block: 540390018002046 0 
+6365 Block: 540390018002052 0 
+6366 Block: 540390018003021 0 
+6367 Block: 540390018003026 2 
+6368 Block: 540390018003027 0 
+6369 Block: 540390018003028 0 
+6370 Block: 540390018003029 0 
+6371 Block: 540390018003031 0 
+6372 Block: 540390018003032 17 
+6373 Block: 540390018003034 0 
+6374 Block: 540390018003036 0 
+6375 Block: 540390018003039 0 
+6376 Block: 540390018003040 0 
+6377 Block: 540390018003041 67 
+6378 Block: 540390018003047 0 
+6379 Block: 540390019021017 6 
+6380 Block: 540390019021019 5 
+
+2258 REDISTRICTING [Ch. 3 
+6381 Block: 540390019021031 7 
+6382 Block: 540390019021032 0 
+6383 Block: 540390019021033 138 
+6384 Block: 540390019021034 2 
+6385 Block: 540390019021035 0 
+6386 Block: 540390019021036 0 
+6387 Block: 540390019021037 2 
+6388 Block: 540390019021038 176 
+6389 Block: 540390019021039 3 
+6390 Block: 540390019021040 7 
+6391 Block: 540390019022039 27 
+6392 Block: 540390019022041 6 
+6393 Block: 540390123002076 0 
+6394 Block: 540390123002077 0 
+6395 Block: 540390123002078 0 
+6396 Block: 540390123002079 0 
+6397 Block: 540390123002080 0 
+6398 Block: 540390123002081 0 
+6399 Block: 540390123002082 0 
+6400 Block: 540390123002083 0 
+6401 Block: 540390123002084 0 
+6402 Block: 540390123002085 0 
+6403 Block: 540390123002086 0 
+6404 Block: 540390123002087 0 
+6405 Block: 540390123002088 0 
+6406 Block: 540390123002089 0 
+6407 Block: 540390123002090 0 
+6408 Block: 540390123003000 32 
+6409 Block: 540390123003004 0 
+6410 Block: 540390123003005 0 
+6411 Block: 540390123003006 0 
+
+Ch. 3] REDISTRICTING 2259 
+6412 Block: 540390123003011 5 
+6413 Block: 540390123003012 148 
+6414 Block: 540390123003013 0 
+6415 Block: 540390123003016 2 
+6416 Block: 540390123003018 30 
+6417 Block: 540390123003019 0 
+6418 Block: 540390123003021 7 
+6419 Block: 540390123003022 0 
+6420 Block: 540390123003023 3 
+6421 Block: 540390123003026 0 
+6422 Block: 540390123003027 215 
+6423 Block: 540390123003028 2 
+6424 Block: 540390123003029 0 
+6425 Block: 540390123003030 10 
+6426 Block: 540390123003031 0 
+6427 Block: 540390123003032 0 
+6428 Block: 540390123003033 18 
+6429 Block: 540390123003122 0 
+6430 Block: 540390123003123 0 
+6431 Block: 540390123003124 0 
+6432 Block: 540390123003139 0 
+6433 Block: 540390123003140 1 
+6434 Block: 540390123003147 0 
+6435 Block: 540390123003152 0 
+6436 Block: 540390123004088 0 
+6437 Block: 540390123004098 0 
+6438 Block: 540390123004099 0 
+6439 Block: 540390123004100 0 
+6440 Block: 540390123004101 0 
+6441 Block: 540390123004102 0 
+6442 Block: 540390123004103 0 
+
+2260 REDISTRICTING [Ch. 3 
+6443 Block: 540390123004114 0 
+6444 VTD 209 Subtotal 1,017 
+6445 VTD: 275 
+6446 Block: 540390019011001 40 
+6447 Block: 540390019011003 0 
+6448 Block: 540390019011005 3 
+6449 Block: 540390019011007 0 
+6450 Block: 540390019011009 13 
+6451 Block: 540390019011012 25 
+6452 Block: 540390019011016 20 
+6453 Block: 540390019011017 70 
+6454 Block: 540390019011019 6 
+6455 Block: 540390019011020 8 
+6456 Block: 540390019011021 58 
+6457 Block: 540390019011022 0 
+6458 Block: 540390019011023 28 
+6459 Block: 540390019013012 2 
+6460 Block: 540390019013021 41 
+6461 Block: 540390019013022 79 
+6462 Block: 540390019013025 0 
+6463 Block: 540390019013026 30 
+6464 Block: 540390019013029 16 
+6465 Block: 540390019013030 6 
+6466 Block: 540390019013031 51 
+6467 VTD 275 Subtotal 496 
+6468 VTD: 277 
+6469 Block: 540390019011013 174 
+6470 Block: 540390019011014 0 
+6471 Block: 540390019011018 81 
+6472 Block: 540390123003046 2 
+6473 Block: 540390123003055 0 
+
+Ch. 3] REDISTRICTING 2261 
+6474 Block: 540390123003056 472 
+6475 Block: 540390123003058 0 
+6476 Block: 540390123003059 4 
+6477 Block: 540390123003061 0 
+6478 Block: 540390123003062 0 
+6479 Block: 540390123003066 0 
+6480 Block: 540390123003067 0 
+6481 Block: 540390123003068 0 
+6482 Block: 540390123003070 0 
+6483 Block: 540390123003071 84 
+6484 Block: 540390123003074 0 
+6485 Block: 540390123003076 0 
+6486 Block: 540390123003077 0 
+6487 Block: 540390123003078 0 
+6488 Block: 540390123003081 0 
+6489 Block: 540390123003082 0 
+6490 Block: 540390123003086 0 
+6491 Block: 540390123003089 0 
+6492 Block: 540390123003105 0 
+6493 Block: 540390123004005 5 
+6494 Block: 540390130003062 0 
+6495 Block: 540390130003063 0 
+6496 Block: 540390130003064 0 
+6497 Block: 540390130003065 0 
+6498 Block: 540390130003066 0 
+6499 Block: 540390130003068 0 
+6500 Block: 540390130003069 0 
+6501 Block: 540390130003073 0 
+6502 Block: 540390130003079 0 
+6503 Block: 540390130003082 3 
+6504 Block: 540390130003083 2 
+
+2262 REDISTRICTING [Ch. 3 
+6505 Block: 540390130003084 0 
+6506 Block: 540390130003085 0 
+6507 Block: 540390130003091 7 
+6508 Block: 540390130003092 0 
+6509 Block: 540390130003102 0 
+6510 Block: 540390130003103 0 
+6511 Block: 540390130003104 0 
+6512 Block: 540390130003105 0 
+6513 Block: 540390130003106 0 
+6514 Block: 540390130003107 1 
+6515 VTD 277 Subtotal 835 
+6516 VTD: 280 1,722 
+6517 VTD: 379 1,534 
+6518 VTD: 401 899 
+6519 VTD: 403 1,154 
+6520 VTD: 408 1,441 
+6521 VTD: 410 530 
+6522 VTD: 414 785 
+6523 VTD: 415 1,429 
+6524 VTD: 416 938 
+6525 VTD: 417 821 
+6526 VTD: 435 841 
+6527 Kanawha WV County Subtotal 52,906 
+6528 District 36 Subtotal 52,906 
+6529 District 37 
+6530 Kanawha WV County 
+6531 VTD: 167 791 
+6532 VTD: 168 893 
+6533 VTD: 169 1,467 
+6534 VTD: 170 715 
+6535 VTD: 172 688 
+
+Ch. 3] REDISTRICTING 2263 
+6536 VTD: 174 1,315 
+6537 VTD: 178 1,364 
+6538 VTD: 179 1,096 
+6539 VTD: 297 1,370 
+6540 VTD: 298 1,165 
+6541 VTD: 402 671 
+6542 VTD: 404 1,114 
+6543 VTD: 406 1,209 
+6544 VTD: 407 1,013 
+6545 VTD: 411 1,324 
+6546 VTD: 412 I ,144 
+6547 VTD: 413 578 
+6548 Kanawha WV County Subtotal 17,917 
+6549 District 37 Subtotal 17,917 
+6550 District 38 
+6551 Kanawha WV County 
+6552 VTD: 349 405 
+6553 VTD: 350 I ,000 
+6554 VTD: 358 
+6555 Block: 540390107022000 35 
+6556 Block: 540390107022001 0 
+6557 Block: 540390107022002 0 
+6558 Block: 540390107022003 0 
+6559 Block: 540390107022007 3 
+6560 Block: 540390107022008 17 
+6561 Block: 540390107022032 7 
+6562 Block: 540390107022033 11 
+6563 Block: 540390107023037 0 
+6564 Block: 540390108012098 0 
+6565 Block: 540390108012099 12 
+6566 Block: 540390108012100 0 
+
+2264 REDISTRICTING [Ch. 3 
+6567 Block: 540390108012102 0 
+6568 Block: 540390108012103 0 
+6569 Block: 540390108012104 0 
+6570 Block: 540390108012105 5 
+6571 Block: 540390108012106 0 
+6572 Block: 540390108015047 245 
+6573 Block: 540390108015048 0 
+6574 Block: 540390108015052 0 
+6575 Block: 540390108015054 7 
+6576 Block: 540390108015056 0 
+6577 Block: 540390108015057 0 
+6578 Block: 540390108015058 0 
+6579 Block: 540390108015059 0 
+6580 Block: 540390108015060 5 
+6581 Block: 540390108015061 5 
+6582 VTD 358 Subtotal 352 
+6583 VTD: 359 1,005 
+6584 VTD: 360 1,508 
+6585 VTD: 361 2,045 
+6586 VTD: 362 2,187 
+6587 VTD: 364 641 
+6588 VTD: 368 1,140 
+6589 VTD: 371 1,770 
+6590 Kanawha WV County Subtotal 12,053 
+6591 Putnam WV County 
+6592 VTD: 22 981 
+6593 VTD: 26 
+6594 Block: 540790204001037 5 
+6595 VTD 26 Subtotal 5 
+6596 VTD: 27 2,602 
+6597 VTD: 28 2,372 
+
+Ch. 3] REDISTRICTING 2265 
+6598 VTD: 47 1,139 
+6599 VTD: 48 286 
+6600 Putnam WV County Subtotal 7,385 
+6601 District 3 8 Subtotal 19,438 
+6602 District 39 
+6603 Kanawha WV County 
+6604 VTD: 358 
+6605 Block: 540390108012015 2 
+6606 Block: 540390108012022 103 
+6607 Block: 540390108012023 0 
+6608 Block: 540390108012024 190 
+6609 Block: 540390108012025 9 
+6610 Block: 540390108012030 2 
+6611 Block: 540390108012031 0 
+6612 Block: 540390108012032 0 
+6613 Block: 540390108012033 0 
+6614 Block:540390108012036 108 
+6615 Block: 540390108012037 4 
+6616 Block: 540390108012038 3 
+6617 Block: 540390108012039 13 
+6618 Block: 540390108012040 0 
+6619 Block:540390108012041 0 
+6620 Block: 540390108012042 4 
+6621 Block: 540390108012043 11 
+6622 Block: 540390108012044 0 
+6623 Block: 540390108012045 1 
+6624 Block: 540390108012046 0 
+6625 Block: 540390108012047 6 
+6626 Block:540390108012048 0 
+6627 Block: 540390108012049 0 
+6628 Block: 540390108012050 9 
+
+2266 REDISTRICTING [Ch. 3 
+6629 Block: 540390108012051 17 
+6630 Block: 540390108012052 3 
+6631 Block: 540390108012053 63 
+6632 Block: 540390108012054 0 
+6633 Block: 540390108012056 2 
+6634 Block: 540390108012057 2 
+6635 Block: 540390108012063 1 
+6636 Block: 540390108012064 0 
+6637 Block: 540390108012068 0 
+6638 Block: 540390108012069 9 
+6639 Block: 540390108012070 0 
+6640 Block: 540390108012071 194 
+6641 Block: 540390108012072 18 
+6642 Block: 540390108012073 0 
+6643 Block: 540390108012074 7 
+6644 Block: 540390108012075 0 
+6645 Block: 540390108012076 26 
+6646 Block: 540390108012077 10 
+6647 Block: 540390108012078 2 
+6648 Block: 540390108012079 2 
+6649 Block: 540390108012080 2 
+6650 Block: 540390108012081 0 
+6651 Block: 540390108012082 0 
+6652 Block: 540390108012084 9 
+6653 Block: 540390108012085 0 
+6654 Block: 540390108012086 0 
+6655 Block: 540390108012087 17 
+6656 Block: 540390108012088 6 
+6657 Block: 540390108012089 0 
+6658 Block: 540390108012090 0 
+6659 Block: 540390108012091 0 
+
+Ch. 3] REDISTRICTING 2267 
+6660 Block: 540390108012092 0 
+6661 Block: 540390108012093 4 
+6662 Block: 540390108012094 0 
+6663 Block: 540390108012095 23 
+6664 Block: 540390108012096 25 
+6665 Block: 540390108012097 10 
+6666 Block: 540390108012101 0 
+6667 Block: 540390108015000 26 
+6668 Block: 540390108015001 10 
+6669 Block: 540390108015002 0 
+6670 Block: 540390108015003 0 
+6671 Block: 540390108015017 89 
+6672 Block: 540390108015018 0 
+6673 Block: 540390108015019 0 
+6674 Block: 540390108015020 8 
+6675 Block: 540390108015021 0 
+6676 Block: 540390108015040 0 
+6677 Block: 540390108015046 0 
+6678 Block: 540390108015049 0 
+6679 Block: 540390108015050 0 
+6680 Block: 540390108015051 6 
+6681 Block: 540390108015053 1 
+6682 Block: 540390108015055 0 
+6683 Block: 540390108015062 4 
+6684 Block: 540390108015063 0 
+6685 Block: 540390108015064 5 
+6686 Block: 540390108015065 0 
+6687 Block: 540390108015066 0 
+6688 Block: 540390108015067 2 
+6689 Block: 540390108015068 0 
+6690 Block: 540390108015073 0 
+
+2268 REDISTRICTING [Ch. 3 
+6691 VTD 358 Subtotal 1,068 
+6692 VTD: 365 1,368 
+6693 VTD: 370 2,208 
+6694 VTD: 373 267 
+6695 VTD: 374 1,831 
+6696 VTD: 423 
+6697 Block: 540390111001044 3 
+6698 VTD 423 Subtotal 3 
+6699 VTD: 424 
+6700 Block: 540390108022036 0 
+6701 Block: 540390109002000 27 
+6702 Block: 540390109002001 169 
+6703 Block: 540390109002003 5 
+6704 Block: 540390109002004 7 
+6705 Block: 540390109002005 4 
+6706 Block: 540390109002009 0 
+6707 Block: 540390109002011 0 
+6708 Block: 540390109002059 2 
+6709 VTD 424 Subtotal 214 
+6710 VTD: 426 858 
+6711 VTD: 427 1,579 
+6712 VTD: 428 1,891 
+6713 VTD: 429 2,502 
+6714 VTD: 431 1,256 
+6715 VTD: 432 1,973 
+6716 VTD: 433 890 
+6717 VTD: 434 
+6718 Block: 540390108011052 75 
+6719 Block: 540390108011053 0 
+6720 Block: 540390108011054 9 
+6721 Block: 540390108011055 4 
+
+Ch. 3] REDISTRICTING 2269 
+6722 Block: 540390108011056 0 
+6723 Block: 540390108011057 4 
+6724 Block: 540390108011058 0 
+6725 Block: 540390108011064 0 
+6726 Block: 540390108011066 46 
+6727 Block: 540390108011067 22 
+6728 Block: 540390108011068 18 
+6729 Block: 540390108011071 0 
+6730 Block: 540390108011074 4 
+6731 Block: 540390108011076 0 
+6732 Block: 540390108011093 0 
+6733 Block: 540390108011094 0 
+6734 Block: 540390108011095 8 
+6735 Block: 540390108011097 3 
+6736 Block: 540390108011098 9 
+6737 Block: 540390108011099 0 
+6738 Block: 540390108011101 20 
+6739 Block: 540390108011102 5 
+6740 Block: 540390108011103 2 
+6741 Block: 540390108011104 0 
+6742 Block: 540390108011105 6 
+6743 Block: 540390108011106 0 
+6744 Block: 540390108011108 0 
+6745 Block: 540390108011119 3 
+6746 Block: 540390108011124 3 
+6747 Block: 540390108021000 0 
+6748 Block: 540390108021001 9 
+6749 Block: 540390108021002 0 
+6750 Block: 540390108021003 0 
+6751 Block: 540390108021004 0 
+6752 Block: 540390108021005 0 
+
+2270 REDISTRICTING [Ch. 3 
+6753 Block: 540390108021006 1 
+6754 Block: 540390108021007 11 
+6755 Block: 540390108021008 0 
+6756 Block: 540390108021009 0 
+6757 Block: 540390108021010 60 
+6758 Block: 540390108021011 0 
+6759 Block: 540390108021012 13 
+6760 Block: 540390108021013 10 
+6761 Block: 540390108021014 9 
+6762 Block: 540390108021015 0 
+6763 Block: 540390108021016 0 
+6764 Block: 540390108021017 2 
+6765 Block: 540390108021018 19 
+6766 Block: 540390108021019 75 
+6767 Block: 540390108021020 0 
+6768 Block: 540390108021021 2 
+6769 Block: 540390108021022 0 
+6770 Block: 540390108021023 0 
+6771 Block: 540390108021024 5 
+6772 Block: 540390108021025 0 
+6773 Block: 540390108021026 4 
+6774 Block: 540390108021027 0 
+6775 Block: 540390108021028 94 
+6776 Block: 540390108021029 4 
+6777 Block: 540390108021030 2 
+6778 Block: 540390108021031 2 
+6779 Block: 540390108021032 2 
+6780 Block: 540390108021033 0 
+6781 Block: 540390108021034 0 
+6782 Block: 540390108021035 6 
+6783 Block: 540390108021036 0 
+
+Ch. 3] REDISTRICTING 2271 
+6784 Block: 540390108021037 5 
+6785 Block: 540390108021038 0 
+6786 Block: 540390108021039 0 
+6787 Block: 540390108021040 0 
+6788 Block: 540390108021041 0 
+6789 Block: 540390108021042 0 
+6790 Block: 540390108021043 0 
+6791 Block: 540390108021044 2 
+6792 Block: 540390108021045 0 
+6793 Block: 540390108021046 19 
+6794 Block: 540390108021047 0 
+6795 Block: 540390108021050 3 
+6796 Block: 540390108021051 1 
+6797 Block: 540390108021052 0 
+6798 Block: 540390108021053 0 
+6799 Block: 540390108021060 0 
+6800 Block: 540390108021061 0 
+6801 Block: 540390108021062 0 
+6802 Block: 540390108021067 0 
+6803 Block: 540390108021069 0 
+6804 Block: 540390108021070 0 
+6805 Block: 540390108021071 50 
+6806 Block: 540390108021077 9 
+6807 Block: 540390108021078 2 
+6808 Block: 540390108021079 1 
+6809 Block: 540390108021080 0 
+6810 Block: 540390108021081 0 
+6811 Block: 540390108021082 29 
+6812 Block: 540390108021083 0 
+6813 Block: 540390108021084 2 
+6814 Block: 540390108021085 5 
+
+2272 REDISTRICTING [Ch. 3 
+6815 Block: 540390108021090 9 
+6816 Block: 540390108021091 15 
+6817 Block: 540390108021092 0 
+6818 Block: 540390108021093 0 
+6819 Block: 540390108021094 0 
+6820 Block: 540390108021095 41 
+6821 Block: 540390108021096 0 
+6822 Block: 540390108021097 0 
+6823 Block: 540390108021098 0 
+6824 Block: 540390108021103 1 
+6825 Block: 540390108021106 0 
+6826 Block: 540390108021107 12 
+6827 Block: 540390108021108 2 
+6828 Block: 540390108021109 0 
+6829 Block: 540390108021110 0 
+6830 Block: 540390108021111 2 
+6831 Block: 540390108021112 0 
+6832 Block: 540390108021113 0 
+6833 Block: 540390108021114 0 
+6834 Block: 540390108021118 0 
+6835 Block: 540390108021123 5 
+6836 Block: 540390108021124 0 
+6837 Block: 540390108021125 0 
+6838 Block: 540390108021163 0 
+6839 Block: 540390108021164 42 
+6840 Block: 540390108021176 0 
+6841 Block: 540390108021177 0 
+6842 Block: 540390108021182 0 
+6843 Block: 540390108021183 1 
+6844 Block: 540390108021184 0 
+6845 Block: 540390108021185 0 
+
+Ch. 3) REDISTRICTING 2273 
+6846 Block: 540390108021187 0 
+6847 Block: 540390108021188 0 
+6848 Block: 540390108021193 47 
+6849 Block: 540390108021194 0 
+6850 Block: 540390108021198 0 
+6851 Block: 540390108021199 0 
+6852 Block: 540390108021200 0 
+6853 Block: 540390108021201 0 
+6854 Block: 540390108021202 31 
+6855 Block: 540390108021203 16 
+6856 Block: 540390108021204 3 
+6857 Block: 540390108021205 0 
+6858 Block: 540390108021206 0 
+6859 Block: 540390108021207 10 
+6860 Block: 540390108021208 4 
+6861 Block: 540390108021209 0 
+6862 Block: 540390108021210 2 
+6863 Block: 540390108021211 69 
+6864 Block: 540390108021212 0 
+6865 Block: 540390108021213 4 
+6866 Block: 540390108021214 0 
+6867 Block: 540390108021215 0 
+6868 Block: 540390108021216 0 
+6869 Block: 540390108021217 0 
+6870 Block: 540390108021218 0 
+6871 Block: 540390108021219 0 
+6872 Block: 540390108021220 0 
+6873 Block: 540390108021221 0 
+6874 Block: 540390108021222 91 
+6875 Block: 540390108021223 0 
+6876 Block: 540390108021224 0 
+
+2274 REDISTRICTING [Ch. 3 
+6877 Block: 540390108021225 0 
+6878 Block: 540390108021226 0 
+6879 Block: 540390108021227 4 
+6880 Block: 540390108021228 0 
+6881 Block: 540390108021229 0 
+6882 Block: 540390108021230 0 
+6883 Block: 540390108021231 9 
+6884 Block: 540390108021232 0 
+6885 Block: 540390108021233 0 
+6886 Block: 540390108021234 33 
+6887 Block: 540390108021236 0 
+6888 Block: 540390108021237 0 
+6889 Block: 540390108021239 0 
+6890 Block: 540390108021240 3 
+6891 Block: 540390108021241 0 
+6892 Block: 540390108021242 0 
+6893 Block: 540390108021243 20 
+6894 Block: 540390108021244 0 
+6895 Block: 540390108021245 0 
+6896 Block: 540390108021246 0 
+6897 Block: 540390108021247 0 
+6898 Block: 540390108021248 27 
+6899 Block: 540390108021249 0 
+6900 Block: 540390108021250 0 
+6901 Block: 540390108021251 0 
+6902 Block: 540390108021252 3 
+6903 Block: 540390108021254 0 
+6904 Block: 540390108021255 1 
+6905 Block: 540390108021259 2 
+6906 Block: 540390108021260 0 
+6907 Block: 540390108021261 5 
+
+Ch. 3] REDISTRICTING 2275 
+6908 Block: 540390108021262 0 
+6909 Block: 540390108021263 1 
+6910 Block: 540390111001021 0 
+6911 Block: 540390111001023 31 
+6912 Block: 540390111001024 0 
+6913 Block: 540390111001025 0 
+6914 Block: 540390111001026 0 
+6915 Block: 540390111001027 0 
+6916 Block: 540390111001028 5 
+6917 Block: 540390111001029 0 
+6918 Block: 540390111001030 0 
+6919 Block: 540390111001031 0 
+6920 Block: 540390111001032 0 
+6921 Block: 540390111001033 0 
+6922 Block: 540390111001034 4 
+6923 Block: 540390111001035 0 
+6924 Block: 540390111001036 0 
+6925 Block: 540390111001037 0 
+6926 Block: 540390111001038 0 
+6927 Block: 540390111001039 6 
+6928 Block: 540390111001040 4 
+6929 Block: 540390111001041 0 
+6930 Block: 540390111001141 0 
+6931 Block: 540390111001142 0 
+6932 Block: 540390111001143 3 
+6933 Block: 540390111001152 0 
+6934 Block: 540390111001153 0 
+6935 VTD 434 Subtotal 1,267 
+6936 VTD: 436 
+6937 Block: 540390011001011 0 
+6938 Block: 540390011002000 24 
+
+2276 REDISTRICTING [Ch. 3 
+6939 Block: 540390011002001 0 
+6940 Block: 540390011002002 15 
+6941 Block: 540390011002012 8 
+6942 Block: 540390011002025 10 
+6943 Block: 540390011002026 22 
+6944 Block: 540390011002027 3 
+6945 Block: 540390011002028 11 
+6946 Block: 540390011002069 0 
+6947 Block: 540390113012056 0 
+6948 Block: 540390113012087 0 
+6949 Block: 540390113012090 0 
+6950 Block: 540390113012092 105 
+6951 Block: 540390113012093 0 
+6952 Block: 540390113012094 0 
+6953 Block: 540390113012095 0 
+6954 Block: 540390113012096 0 
+6955 Block: 540390113012097 0 
+6956 Block: 540390113012099 0 
+6957 Block: 540390113012100 0 
+6958 Block: 540390113012102 0 
+6959 Block: 540390113012103 0 
+6960 Block: 540390113012104 0 
+6961 Block: 540390113012105 0 
+6962 Block: 540390113012106 0 
+6963 Block: 540390113012107 0 
+6964 Block: 540390113012108 0 
+6965 Block: 540390113012109 0 
+6966 Block: 540390113012110 0 
+6967 Block: 540390113012111 11 
+6968 Block: 540390113012113 39 
+6969 Block: 540390113012114 0 
+
+Ch. 3] REDISTRICTING 2277 
+6970 Block: 540390113012115 0 
+6971 Block: 540390113012116 0 
+6972 Block: 540390113012117 0 
+6973 Block: 540390113012118 0 
+6974 Block: 540390113012119 0 
+6975 Block: 540390113012120 0 
+6976 Block: 540390113012122 0 
+6977 Block: 540390113012123 0 
+6978 Block: 540390113012125 8 
+6979 Block: 540390113012126 0 
+6980 Block: 540390113012127 0 
+6981 Block: 540390113012128 0 
+6982 Block: 540390113012129 0 
+6983 Block: 540390113012152 0 
+6984 VTD 436 Subtotal 256 
+6985 Kanawha WV County Subtotal 19,431 
+6986 District 39 Subtotal 19,431 
+6987 District 40 
+6988 Kanawha WV County 
+6989 VTD:118 
+6990 Block: 540390113011100 0 
+6991 Block: 540390113011102 0 
+6992 VTD 118 Subtotal 0 
+6993 VTD: 418 1,194 
+6994 VTD: 419 1,686 
+6995 VTD: 420 845 
+6996 VTD: 421 653 
+6997 VTD: 422 825 
+6998 VTD: 423 
+6999 Block: 540390111001000 37 
+7000 Block: 540390111001001 0 
+
+2278 REDISTRICTING [Ch. 3 
+7001 Block: 540390111001002 7 
+7002 Block: 540390111001003 5 
+7003 Block: 540390111001004 0 
+7004 Block: 540390111001005 140 
+7005 Block: 540390111001006 13 
+7006 Block: 540390111001007 2 
+7007 Block: 540390111001008 11 
+7008 Block: 540390111001009 2 
+7009 Block: 540390111001010 10 
+7010 Block: 540390111001011 0 
+7011 Block: 540390111001013 0 
+7012 Block: 540390111001014 0 
+7013 Block: 540390111001015 0 
+7014 Block: 540390111001016 2 
+7015 Block: 540390111001017 1 
+7016 Block: 540390111001018 0 
+7017 Block: 540390111001022 0 
+7018 Block: 540390111001042 417 
+7019 Block: 540390111001043 0 
+7020 Block: 540390111001045 0 
+7021 Block: 540390111001046 0 
+7022 Block: 540390111001047 11 
+7023 Block: 540390111001048 0 
+7024 Block: 540390111001049 2 
+7025 Block: 540390111001050 3 
+7026 Block: 540390111001051 0 
+7027 Block: 540390111001052 0 
+7028 Block: 540390111001053 0 
+7029 Block: 540390111001054 2 
+7030 Block: 540390111001055 0 
+7031 Block: 540390111001056 0 
+
+Ch. 3] REDISTRICTING 2279 
+7032 Block: 540390111001057 3 
+7033 Block: 540390111001058 0 
+7034 Block: 540390111001059 49 
+7035 Block: 540390111001060 21 
+7036 Block: 540390111001061 1 
+7037 Block: 540390111001062 0 
+7038 Block: 540390111001063 0 
+7039 Block: 540390111001064 0 
+7040 Block: 540390111001065 0 
+7041 Block: 540390111001066 5 
+7042 Block: 540390111001067 0 
+7043 Block: 540390111001068 2 
+7044 Block: 540390111001069 0 
+7045 Block: 540390111001070 4 
+7046 Block: 540390111001071 3 
+7047 Block: 540390111001072 0 
+7048 Block: 540390111001073 0 
+7049 Block: 540390111001074 0 
+7050 Block: 540390111001075 16 
+7051 Block: 540390111001076 3 
+7052 Block: 540390111001077 0 
+7053 Block: 540390111001078 0 
+7054 Block: 540390111001079 7 
+7055 Block: 540390111001080 0 
+7056 Block: 540390111001081 0 
+7057 Block: 540390111001082 0 
+7058 Block: 540390111001083 2 
+7059 Block: 540390111001084 20 
+7060 Block: 540390111001086 3 
+7061 Block: 540390111001087 0 
+7062 Block: 540390111001088 8 
+
+2280 REDISTRICTING [Ch. 3 
+7063 Block: 540390111001089 2 
+7064 Block: 540390111001090 0 
+7065 Block: 540390111001091 2 
+7066 Block: 540390111001092 13 
+7067 Block: 540390111001093 203 
+7068 Block: 540390111001094 0 
+7069 Block: 540390111001095 0 
+7070 Block: 540390111001096 3 
+7071 Block: 540390111001097 2 
+7072 Block: 540390111001098 11 
+7073 Block: 540390111001099 10 
+7074 Block: 540390111001100 176 
+7075 Block: 540390111001101 4 
+7076 Block: 540390111001102 0 
+7077 Block: 540390111001103 0 
+7078 Block: 540390111001104 0 
+7079 Block: 540390111001105 11 
+7080 Block: 540390111001106 5 
+7081 Block: 540390111001107 7 
+7082 Block: 540390111001108 0 
+7083 Block: 540390111001109 0 
+7084 Block: 540390111001110 0 
+7085 Block: 540390111001111 4 
+7086 Block: 540390111001112 0 
+7087 Block: 540390111001113 7 
+7088 Block: 540390111001114 0 
+7089 Block: 540390111001115 147 
+7090 Block: 540390111001116 21 
+7091 Block: 540390111001117 0 
+7092 Block: 540390111001118 0 
+7093 Block: 540390111001119 0 
+
+Ch. 3] REDISTRICTING 2281 
+7094 Block: 540390111001120 0 
+7095 Block: 540390111001121 0 
+7096 Block: 540390111001122 0 
+7097 Block: 540390111001123 0 
+7098 Block: 540390111001124 0 
+7099 Block: 540390111001125 4 
+7100 Block: 540390111001126 0 
+7101 Block: 540390111001127 11 
+7102 Block: 540390111001128 2 
+7103 Block: 540390111001129 0 
+7104 Block: 540390111001130 0 
+7105 Block: 540390111001131 0 
+7106 Block: 540390111001132 0 
+7107 Block: 540390111001133 48 
+7108 Block: 540390111001134 10 
+7109 Block: 540390111001135 17 
+7110 Block: 540390111001136 0 
+7111 Block: 540390111001137 0 
+7112 Block: 540390111001138 0 
+7113 Block: 540390111001139 17 
+7114 Block: 540390111001140 0 
+7115 Block: 540390111001144 0 
+7116 Block: 540390111001145 0 
+7117 Block: 540390111001146 0 
+7118 Block: 540390111001149 0 
+7119 Block: 540390111001150 0 
+7120 Block: 540390111001151 5 
+7121 Block: 540390111001154 0 
+7122 Block: 540390111001155 0 
+7123 Block: 540390111001156 0 
+7124 Block: 540390111001157 0 
+
+2282 REDISTRICTING [Ch. 3 
+7125 Block: 540390111001158 0 
+7126 Block: 540390111002000 85 
+7127 Block: 540390111002001 0 
+7128 Block: 540390111002002 0 
+7129 Block: 540390111002003 0 
+7130 Block: 540390111002004 4 
+7131 Block: 540390111002005 1 
+7132 Block: 540390111002006 0 
+7133 Block: 540390111002007 0 
+7134 Block: 540390111002008 14 
+7135 Block: 540390111002009 0 
+7136 Block: 540390111002010 0 
+7137 Block: 540390111002011 0 
+7138 Block: 540390111002012 0 
+7139 Block: 540390111002013 0 
+7140 Block: 540390111002015 0 
+7141 Block: 540390111002016 5 
+7142 Block: 540390111002017 0 
+7143 Block: 540390111002018 0 
+7144 Block: 540390111002019 0 
+7145 Block: 540390111002020 1 
+7146 Block: 540390111002021 0 
+7147 Block: 540390111002023 0 
+7148 Block: 540390111002024 8 
+7149 Block: 540390111002025 0 
+7150 Block: 540390111002026 0 
+7151 Block: 540390111002027 2 
+7152 Block: 540390111002028 1 
+7153 Block: 540390111002029 1 
+7154 Block: 540390111002030 1 
+7155 Block: 540390111002031 0 
+
+Ch. 3] REDISTRICTING 2283 
+7156 Block: 540390111002032 0 
+7157 Block: 540390111002034 9 
+7158 Block: 540390111002039 7 
+7159 Block: 540390111002061 10 
+7160 Block: 540390111002062 0 
+7161 Block: 540390111002063 0 
+7162 Block: 540390111002064 0 
+7163 Block: 540390111002065 10 
+7164 Block: 540390111002066 0 
+7165 Block: 540390111002067 0 
+7166 Block: 540390111002068 0 
+7167 Block: 540390111002069 0 
+7168 Block: 540390111002070 0 
+7169 Block: 540390111002071 8 
+7170 Block: 540390111002077 0 
+7171 Block: 540390111002078 0 
+7172 Block: 540390111002079 0 
+7173 Block: 540390111002090 0 
+7174 Block: 540390111002091 0 
+7175 Block: 540390111002092 0 
+7176 Block: 540390111002093 0 
+7177 Block: 540390111002094 0 
+7178 Block: 540390111002095 0 
+7179 Block: 540390111002097 0 
+7180 Block: 540390111002098 0 
+7181 Block: 540390111002099 8 
+7182 Block: 540390112001020 4 
+7183 Block: 540390112001024 1 
+7184 Block: 540390112001027 1 
+7185 Block: 540390112001032 2 
+7186 Block: 540390112001033 0 
+
+2284 REDISTRICTING [Ch. 3 
+7187 Block: 540390112001034 12 
+7188 Block: 540390112001035 10 
+7189 Block: 540390112001036 11 
+7190 Block: 540390112001037 4 
+7191 Block: 540390112001038 86 
+7192 Block: 540390112001039 3 
+7193 VTD 423 Subtotal 1,863 
+7194 VTD: 424 
+7195 Block: 540390109002010 9 
+7196 Block: 540390109002054 0 
+7197 Block: 540390109002066 8 
+7198 Block: 540390109002067 5 
+7199 Block: 540390110001001 115 
+7200 Block: 540390110001002 1 
+7201 Block: 540390110001003 0 
+7202 Block: 540390110001004 13 
+7203 Block: 540390110001005 4 
+7204 Block: 540390110001007 0 
+7205 Block: 540390110001008 13 
+7206 Block: 540390110001009 37 
+7207 Block: 540390110001010 7 
+7208 Block: 540390110001011 0 
+7209 Block: 540390110001012 20 
+7210 Block: 540390110001013 27 
+7211 Block: 540390110001014 63 
+7212 Block: 540390110001015 13 
+7213 Block: 540390110001016 0 
+7214 Block: 540390110001017 7 
+7215 Block: 540390110001018 241 
+7216 Block: 540390110001019 0 
+7217 Block: 540390110001020 14 
+
+Ch. 3] REDISTRICTING 2285 
+7218 Block: 540390110001021 14 
+7219 Block: 540390110001022 0 
+7220 Block: 540390110001023 2 
+7221 Block: 540390110001024 0 
+7222 Block: 540390110001025 17 
+7223 Block: 540390110001026 10 
+7224 Block: 540390110001027 2 
+7225 Block: 540390110001028 2 
+7226 Block: 540390110001029 13 
+7227 Block: 540390110001030 11 
+7228 Block: 540390110001031 0 
+7229 Block: 540390110001032 3 
+7230 Block: 540390110001033 8 
+7231 Block: 540390110001034 21 
+7232 Block: 540390110001035 1 
+7233 Block: 540390110001036 4 
+7234 Block: 540390110001037 0 
+7235 Block: 540390110001038 0 
+7236 Block: 540390110001039 0 
+7237 Block: 540390110001040 22 
+7238 Block: 540390110001041 0 
+7239 Block: 540390110001042 0 
+7240 Block: 540390110001043 0 
+7241 Block: 540390110001044 0 
+7242 Block: 540390110001045 0 
+7243 Block: 540390110001046 0 
+7244 Block: 540390110001047 0 
+7245 Block: 540390110001048 0 
+7246 Block: 540390110001049 0 
+7247 Block: 540390110001050 0 
+7248 Block: 540390110001051 0 
+
+2286 REDISTRICTING [Ch. 3 
+7249 Block: 540390110001052 12 
+7250 Block: 540390110001053 13 
+7251 Block: 540390110001054 31 
+7252 Block: 540390110001055 16 
+7253 Block: 540390110001056 2 
+7254 Block: 540390110001057 15 
+7255 Block: 540390110001058 0 
+7256 Block: 540390110001059 0 
+7257 Block: 540390110001060 0 
+7258 Block: 540390110001061 0 
+7259 Block: 540390110001062 0 
+7260 Block: 540390110001063 0 
+7261 Block: 540390110001064 0 
+7262 Block: 540390111002014 3 
+7263 Block: 540390111002022 0 
+7264 Block: 540390111002033 0 
+7265 Block: 540390111002035 21 
+7266 Block: 540390111002036 0 
+7267 Block: 540390111002037 286 
+7268 Block: 540390111002038 0 
+7269 Block: 540390111002040 2 
+7270 Block: 540390111002041 0 
+7271 Block: 540390111002042 0 
+7272 Block: 540390111002043 0 
+7273 Block: 540390111002044 5 
+7274 Block: 540390111002045 0 
+7275 Block: 540390111002046 3 
+7276 Block: 540390111002047 0 
+7277 Block: 540390111002048 0 
+7278 Block: 540390111002049 0 
+7279 Block: 540390111002050 5 
+
+Ch. 3] REDISTRICTING 2287 
+7280 Block: 540390111002051 0 
+7281 Block: 540390111002052 0 
+7282 Block: 540390111002053 0 
+7283 Block: 540390111002054 0 
+7284 Block: 540390111002055 0 
+7285 Block: 540390111002056 2 
+7286 Block: 540390111002057 4 
+7287 Block: 540390111002058 2 
+7288 Block: 540390111002059 0 
+7289 Block: 540390111002060 3 
+7290 Block: 540390111002072 0 
+7291 Block: 540390111002073 0 
+7292 Block: 540390111002074 0 
+7293 Block: 540390111002075 0 
+7294 Block: 540390111002076 0 
+7295 Block: 540390111002080 0 
+7296 Block: 540390111002081 0 
+7297 Block: 540390111002082 353 
+7298 Block: 540390111002083 5 
+7299 Block: 540390111002084 0 
+7300 Block: 540390111002085 0 
+7301 Block: 540390111002086 0 
+7302 Block: 540390111002087 0 
+7303 Block: 540390111002088 8 
+7304 Block: 540390111002089 3 
+7305 Block: 540390111002096 6 
+7306 VTD 424 Subtotal 1,527 
+7307 VTD: 425 1,011 
+7308 VTD: 434 
+7309 Block: 540390111001012 4 
+7310 Block: 540390111001019 0 
+
+2288 REDISTRICTING [Ch. 3 
+7311 Block: 540390111001020 64 
+7312 Block: 540390111001085 0 
+7313 VTD 434 Subtotal 68 
+7314 VTD: 436 
+7315 Block: 540390110004031 0 
+7316 Block: 540390110004068 0 
+7317 Block: 540390110004079 0 
+7318 Block: 540390113011045 0 
+7319 Block: 540390113011046 0 
+7320 Block: 540390113011047 0 
+7321 Block: 540390113011048 0 
+7322 Block: 540390113011055 0 
+7323 Block: 540390113011056 1 
+7324 Block: 540390113011057 0 
+7325 Block: 540390113012000 53 
+7326 Block: 540390113012001 3 
+7327 Block: 540390113012002 0 
+7328 Block: 540390113012003 0 
+7329 Block: 540390113012004 0 
+7330 Block: 540390113012005 3 
+7331 Block: 540390113012006 0 
+7332 Block: 540390113012007 0 
+7333 Block: 540390113012008 0 
+7334 Block: 540390113012009 5 
+7335 Block: 540390113012010 211 
+7336 Block: 540390113012011 4 
+7337 Block: 540390113012012 4 
+7338 Block: 540390113012013 0 
+7339 Block: 540390113012014 0 
+7340 Block: 540390113012015 0 
+7341 Block: 540390113012016 10 
+
+Ch. 3] REDISTRICTING 2289 
+7342 Block: 540390113012017 13 
+7343 Block: 540390113012018 0 
+7344 Block: 540390113012019 0 
+7345 Block: 540390113012020 2 
+7346 Block: 540390113012021 120 
+7347 Block: 540390113012022 1 
+7348 Block: 540390113012023 0 
+7349 Block: 540390113012024 0 
+7350 Block: 540390113012025 0 
+7351 Block: 540390113012026 0 
+7352 Block: 540390113012027 6 
+7353 Block: 540390113012028 11 
+7354 Block: 540390113012029 0 
+7355 Block: 540390113012030 34 
+7356 Block: 540390113012031 236 
+7357 Block: 540390113012032 0 
+7358 Block: 540390113012033 28 
+7359 Block: 540390113012034 77 
+7360 Block: 540390113012035 5 
+7361 Block: 540390113012036 89 
+7362 Block: 540390113012037 0 
+7363 Block: 540390113012038 2 
+7364 Block: 540390113012039 0 
+7365 Block: 540390113012040 0 
+7366 Block: 540390113012041 126 
+7367 Block: 540390113012042 0 
+7368 Block: 540390113012043 0 
+7369 Block: 540390113012044 0 
+7370 Block: 540390113012045 5 
+7371 Block: 540390113012046 0 
+7372 Block: 540390113012047 0 
+
+2290 REDISTRICTING [Ch. 3 
+7373 Block: 540390113012048 0 
+7374 Block: 540390113012049 0 
+7375 Block: 540390113012050 0 
+7376 Block: 540390113012051 0 
+7377 Block: 540390113012052 0 
+7378 Block: 540390113012053 0 
+7379 Block: 540390113012054 0 
+7380 Block: 540390113012055 0 
+7381 Block: 540390113012057 0 
+7382 Block: 540390113012058 0 
+7383 Block: 540390113012059 0 
+7384 Block: 540390113012060 0 
+7385 Block: 540390113012061 0 
+7386 Block: 540390113012062 2 
+7387 Block: 540390113012063 209 
+7388 Block: 540390113012064 1 
+7389 Block: 540390113012065 0 
+7390 Block: 540390113012066 1 
+7391 Block: 540390113012067 9 
+7392 Block: 540390113012068 0 
+7393 Block: 540390113012069 12 
+7394 Block: 540390113012070 0 
+7395 Block: 540390113012071 12 
+7396 Block: 540390113012072 27 
+7397 Block: 540390113012073 22 
+7398 Block: 540390113012074 0 
+7399 Block: 540390113012075 201 
+7400 Block: 540390113012076 0 
+7401 Block: 540390113012077 0 
+7402 Block: 540390113012078 0 
+7403 Block: 540390113012079 19 
+
+Ch. 3] REDISTRICTING 2291 
+7404 Block: 540390113012080 0 
+7405 Block: 540390113012081 0 
+7406 Block: 540390113012082 67 
+7407 Block: 540390113012083 0 
+7408 Block: 540390113012084 0 
+7409 Block: 540390113012085 68 
+7410 Block: 540390113012086 7 
+7411 Block: 540390113012088 0 
+7412 Block: 540390113012089 0 
+7413 Block: 540390113012091 0 
+7414 Block: 540390113012098 10 
+7415 Block: 540390113012130 7 
+7416 Block: 540390113012131 0 
+7417 Block: 540390113012132 4 
+7418 Block: 540390113012139 0 
+7419 Block: 540390113012153 0 
+7420 Block: 540390113024005 89 
+7421 Block: 540390113024006 27 
+7422 Block: 540390113024007 33 
+7423 Block: 540390113024008 0 
+7424 Block: 540390113024009 0 
+7425 Block: 540390113024011 3 
+7426 Block: 540390113024012 0 
+7427 Block: 540390113024013 0 
+7428 Block: 540390113024014 16 
+7429 Block: 540390113024015 0 
+7430 Block: 540390113024016 24 
+7431 Block: 540390113024017 0 
+7432 Block: 540390113024018 28 
+7433 Block: 540390113024019 11 
+7434 Block: 540390113024020 0 
+
+2292 REDTSTRICTING [Ch. 3 
+7435 Block: 540390113024045 12 
+7436 Block: 540390113024046 11 
+7437 Block: 540390113024047 4 
+7438 Block: 540390113024048 0 
+7439 Block: 540390113024049 0 
+7440 Block: 540390113024050 0 
+7441 Block: 540390113024051 3 
+7442 Block: 540390113024052 0 
+7443 VTD 436 Subtotal 1,988 
+7444 VTD: 437 1,800 
+7445 VTD: 438 1,702 
+7446 VTD: 439 1,703 
+7447 VTD: 440 1,363 
+7448 VTD: 441 1,227 
+7449 Kanawha WV County Subtotal 19,455 
+7450 District 40 Subtotal 19,455 
+7451 District 41 
+7452 Greenbrier WV County 
+7453 VTD: 54 298 
+7454 VTD: 56 821 
+7455 Greenbrier WV County 1,119 
+7456 Nicholas WV County 
+7457 VTD: 13 637 
+7458 VTD: 14 1,244 
+7459 VTD: 15 925 
+7460 VTD: 16 1,386 
+7461 VTD: 18 1,651 
+7462 VTD: 19 767 
+7463 VTD: 20 1,295 
+7464 VTD: 21 1,644 
+7465 VTD: 28 1,576 
+
+Ch. 3] REDISTRICTING 2293 
+7466 VTD: 29 1,129 
+7467 VTD: 30 1,026 
+7468 VTD: 31 601 
+7469 VTD: 32 620 
+7470 VTD: 33 1,821 
+7471 VTD: 35 1,357 
+7472 Nicholas WV County Subtotal 17,679 
+7473 District 41 Subtotal 18,798 
+7474 District 42 
+7475 Greenbrier WV County 
+7476 VTD: 1 1,075 
+7477 VTD: 10 604 
+7478 VTD: 11 804 
+7479 VTD: 14 894 
+7480 VTD: 21 1,431 
+7481 VTD: 23 1,795 
+7482 VTD: 24 1,163 
+7483 VTD: 27 966 
+7484 VTD: 29 1,063 
+7485 VTD: 31 1,255 
+7486 VTD: 34 942 
+7487 VTD: 37 1,218 
+7488 VTD: 41 1,640 
+7489 VTD: 42 513 
+7490 VTD: 43 1,872 
+7491 VTD: 45 835 
+7492 VTD: 46 1,840 
+7493 VTD: 47 857 
+7494 VTD: 48 963 
+7495 VTD: 50 261 
+7496 VTD: 51 412 
+
+2294 REDISTRICTING [Ch. 3 
+7497 VTD: 52 404 
+7498 VTD: 61 1,555 
+7499 VTD: 63 705 
+7500 VTD: 64 1,123 
+7501 VTD: 65 758 
+7502 VTD: 7 (540257) 882 
+7503 VTD: 72 933 
+7504 VTD: 73 576 
+7505 VTD: 74 695 
+7506 VTD: 75 1,917 
+7507 VTD: 78 304 
+7508 VTD: 79 1,011 
+7509 VTD: 8 (540258) 1,095 
+7510 Greenbrier WV County Subtotal 34,361 
+7511 Monroe WV County 
+7512 VTD: 1 
+7513 Block: 540639502001000 38 
+7514 Block: 540639502001001 0 
+7515 Block: 540639502001002 12 
+7516 Block: 540639502001003 0 
+7517 Block: 540639502001004 10 
+7518 Block: 540639502001005 6 
+7519 Block: 540639502001006 0 
+7520 Block: 540639502001007 3 
+7521 Block: 540639502001008 2 
+7522 Block: 540639502001009 17 
+7523 Block: 540639502001010 0 
+7524 Block: 540639502001011 0 
+7525 Block: 540639502001012 14 
+7526 Block: 540639502001013 0 
+7527 Block: 540639502001014 0 
+
+Ch. 3] REDISTRICTING 2295 
+7528 Block: 540639502001015 0 
+7529 Block: 540639502001016 0 
+7530 Block: 540639502001017 0 
+7531 Block: 540639502001018 0 
+7532 Block: 540639502001019 0 
+7533 Block: 540639502001020 21 
+7534 Block: 540639502001021 0 
+7535 Block: 540639502001022 6 
+7536 Block: 540639502001023 4 
+7537 Block: 540639502001024 62 
+7538 Block: 540639502001025 0 
+7539 Block: 540639502001026 2 
+7540 Block: 540639502001027 75 
+7541 Block: 540639502001028 0 
+7542 Block: 540639502001029 8 
+7543 Block: 540639502001030 9 
+7544 Block: 540639502001031 5 
+7545 Block: 540639502001032 0 
+7546 Block: 540639502001033 10 
+7547 Block: 540639502001034 99 
+7548 Block: 540639502001035 6 
+7549 Block: 540639502001036 0 
+7550 Block: 540639502001037 0 
+7551 Block: 540639502001038 0 
+7552 Block: 540639502001039 0 
+7553 Block: 540639502001040 58 
+7554 Block: 540639502001041 0 
+7555 Block: 540639502001042 0 
+7556 Block: 540639502001043 25 
+7557 Block: 540639502001044 32 
+7558 Block: 540639502001045 6 
+
+2296 REDISTRICTING [Ch. 3 
+7559 Block: 540639502001046 11 
+7560 Block: 540639502001047 0 
+7561 Block: 540639502001048 6 
+7562 Block: 540639502001049 2 
+7563 Block: 540639502001050 3 
+7564 Block: 540639502001051 0 
+7565 Block: 540639502001052 0 
+7566 Block: 540639502001053 12 
+7567 Block: 540639502001054 0 
+7568 Block: 540639502001055 4 
+7569 Block: 540639502001056 0 
+7570 Block: 540639502001057 0 
+7571 Block: 540639502001058 0 
+7572 Block: 540639502001059 0 
+7573 Block: 540639502001060 0 
+7574 Block: 540639502001061 0 
+7575 Block: 540639502001062 0 
+7576 Block: 540639502001063 0 
+7577 Block: 540639502001064 24 
+7578 Block: 540639502001065 1 
+7579 Block: 540639502001066 0 
+7580 Block: 540639502001067 3 
+7581 Block: 540639502001068 0 
+7582 Block: 540639502001069 0 
+7583 Block: 540639502001070 0 
+7584 Block: 540639502001071 0 
+7585 Block: 540639502001072 0 
+7586 Block: 540639502001073 0 
+7587 Block: 540639502001074 0 
+7588 Block: 540639502001075 0 
+7589 Block: 540639502001076 0 
+
+Ch. 3] REDISTRICTING 2297 
+7590 Block: 540639502001077 0 
+7591 Block: 540639502001080 3 
+7592 Block: 540639502001081 1 
+7593 Block: 540639502001082 2 
+7594 Block: 540639502001083 0 
+7595 Block: 540639502001084 0 
+7596 Block: 540639502001085 58 
+7597 Block: 540639502001086 2 
+7598 Block: 540639502001087 2 
+7599 Block: 540639502001088 0 
+7600 Block: 540639502001089 2 
+7601 Block: 540639502001097 0 
+7602 Block: 540639502001110 2 
+7603 Block: 540639502001111 79 
+7604 Block: 540639502001112 0 
+7605 Block: 540639502001113 0 
+7606 Block: 540639502001114 0 
+7607 Block: 540639502001115 0 
+7608 Block: 540639502001119 0 
+7609 Block: 540639502001122 2 
+7610 Block: 540639502001123 0 
+7611 Block: 540639502001124 0 
+7612 Block: 540639502001132 0 
+7613 Block: 540639502001134 0 
+7614 Block: 540639502001135 0 
+7615 Block: 540639502001155 0 
+7616 VTD 1 Subtotal 749 
+7617 VTD: 7 806 
+7618 VTD: 8 787 
+7619 Monroe WV County Subtotal 2,342 
+7620 Summers WV County 
+
+2298 REDISTRICTING [Ch. 3 
+7621 VTD: 30 
+7622 Block: 540890006002009 22 
+7623 Block: 540890006002036 0 
+7624 Block: 540890006002037 0 
+7625 Block: 540890006002038 0 
+7626 Block: 540890006002039 0 
+7627 Block: 540890006002040 0 
+7628 Block: 540890006002044 0 
+7629 Block: 540890006002045 0 
+7630 Block: 540890006002047 0 
+7631 Block: 540890006002048 0 
+7632 Block: 540890006002049 0 
+7633 Block: 540890006002051 0 
+7634 Block: 540890006002052 0 
+7635 Block: 540890006002053 4 
+7636 Block: 540890006002054 0 
+7637 Block: 540890006002055 0 
+7638 Block: 540890006002056 0 
+7639 Block: 540890006002057 0 
+7640 Block: 540890006002058 0 
+7641 Block: 540890006002059 1,144 
+7642 Block: 540890006002060 0 
+7643 Block: 540890006002061 0 
+7644 Block: 540890006002062 0 
+7645 Block: 540890006002063 0 
+7646 Block: 540890006002064 0 
+7647 Block: 540890006002067 0 
+7648 Block: 540890006002068 0 
+7649 Block: 540890006002069 0 
+7650 Block: 540890006002070 0 
+7651 Block: 540890006002071 0 
+
+Ch. 3] REDISTRICTING 2299 
+7652 Block: 540890006002072 0 
+7653 Block: 540890006002073 0 
+7654 Block: 540890006002077 0 
+7655 Block: 540890006002113 0 
+7656 Block: 540890006002114 0 
+7657 Block: 540890006002115 0 
+7658 Block: 540890006002116 2 
+7659 Block: 540890006002117 7 
+7660 Block: 540890006002118 0 
+7661 Block: 540890006002127 4 
+7662 Block: 540890006002130 4 
+7663 Block: 540890006002131 0 
+7664 Block: 540890006002132 0 
+7665 Block: 540890006002133 0 
+7666 Block: 540890006002134 2 
+7667 Block: 540890006002169 0 
+7668 Block: 540890006002170 0 
+7669 Block: 540890006002171 I 
+7670 Block: 540890006002172 6 
+7671 Block: 540890006002173 0 
+7672 Block: 540890006002174 2 
+7673 Block: 540890006002175 0 
+7674 Block: 540890006002176 0 
+7675 Block: 540890006002177 7 
+7676 Block: 540890006002179 0 
+7677 Block: 540890006002180 0 
+7678 Block: 540890006002236 0 
+7679 Block: 540890006002237 0 
+7680 Block: 540890006002238 0 
+7681 Block: 540890006002239 0 
+7682 Block: 540890006002271 0 
+
+2300 REDISTRICTING [Ch. 3 
+7683 Block: 540890006002272 0 
+7684 Block: 540890006002273 0 
+7685 Block: 540890006002278 0 
+7686 Block: 540890006002279 0 
+7687 VTD 30 Subtotal 1,205 
+7688 VTD: 32 963 
+7689 Summers WV County Subtotal 2,168 
+7690 District 42 Subtotal 38,871 
+7691 District 43 
+7692 Pocahontas WV County 8,719 
+7693 Randolph WV County 
+7694 VTD: 150 2,625 
+7695 VTD: 155 1,837 
+7696 VTD: 160 914 
+7697 VTD: 165 1,547 
+7698 VTD: 170 1,113 
+7699 VTD: 180 870 
+7700 VTD: 185 851 
+7701 VTD: 190 263 
+7702 VTD: 200 1,091 
+7703 VTD: 205 5,557 
+7704 VTD: 215 789 
+7705 VTD: 225 1,536 
+7706 VTD: 23 1,489 
+7707 VTD: 24 595 
+7708 VTD: 25 915 
+7709 VTD: 27 911 
+7710 VTD: 28 960 
+7711 VTD: 28A 281 
+7712 VTD: 30 992 
+7713 VTD: 31 891 
+
+Ch. 3] REDISTRICTING 2301 
+7714 VTD: 75 308 
+7715 VTD: 80 1,049 
+7716 VTD: 85 1,716 
+7717 Randolph WV County Subtotal 29,100 
+7718 District 43 Subtotal 37,819 
+7719 District 44 
+7720 Nicholas WV County 
+7721 VTD: 1 1,166 
+7722 VTD: 17 1,104 
+7723 VTD:2 1,210 
+7724 VTD: 3 544 
+7725 VTD: 5 828 
+7726 VTD: 7 (540677) 789 
+7727 VTD: 8 672 
+7728 VTD:9 464 
+7729 Nicholas WV County Subtotal 6,777 
+7730 Randolph WV County 
+7731 VTD: 220 305 
+7732 Randolph WV County Subtotal 305 
+7733 Upshur WV County 
+7734 VTD:4 921 
+7735 VTD: 47 1,677 
+7736 VTD:7 299 
+7737 Upshur WV County Subtotal 2,897 
+7738 Webster WV County 9,154 
+7739 District 44 Subtotal 19,133 
+7740 District 45 
+7741 Upshur WV County 
+7742 VTD: 12 815 
+7743 VTD: 13 691 
+7744 VTD: 14 885 
+
+2302 REDISTRICTING [Ch. 3 
+7745 VTD: 15 1,540 
+7746 VTD: 19 975 
+7747 VTD: 20 1,365 
+7748 VTD: 25 826 
+7749 VTD: 27 1,885 
+7750 VTD: 33 1,498 
+7751 VTD: 35 595 
+7752 VTD: 37 1,991 
+7753 VTD: 38 919 
+7754 VTD: 39 1,313 
+7755 VTD: 44 1,271 
+7756 VTD: 6 1,102 
+7757 VTD: 8 651 
+7758 VTD: 9 1,010 
+7759 Upshur WV County Subtotal 19,332 
+7760 District 45 Subtotal 19,332 
+7761 District 46 
+7762 Lewis WV County 16,372 
+7763 Upshur WV County 
+7764 VTD: 16 845 
+7765 VTD: 18 1,180 
+7766 Upshur WV County Subtotal 2,025 
+7767 District 46 Subtotal 18,397 
+7768 District 47 
+7769 Barbour WV County 16,589 
+7770 Tucker WV County 
+7771 VTD: 10 222 
+7772 VTD: 3 849 
+7773 VTD:4 642 
+7774 VTD: 5 976 
+7775 Tucker WV County Subtotal 2,689 
+
+Ch. 3] REDISTRICTING 2303 
+7776 District 4 7 Subtotal 19,278 
+7777 District 48 
+7778 Harrison WV County 69,099 
+7779 Taylor WV County 
+7780 VTD: 1 
+7781 Block: 540919647001029 6 
+7782 Block: 540919647002000 12 
+7783 Block: 540919647002001 126 
+7784 Block: 540919647002002 1 
+7785 Block: 540919647002003 0 
+7786 Block: 540919647002004 0 
+7787 Block: 540919647002005 37 
+7788 Block: 540919647002006 64 
+7789 Block: 540919647002007 0 
+7790 Block: 540919647002008 25 
+7791 Block: 540919647002009 3 
+7792 Block: 540919647002010 0 
+7793 Block: 540919647002011 6 
+7794 Block: 540919647002012 277 
+7795 Block: 540919647002013 12 
+7796 Block: 540919647002014 20 
+7797 Block: 540919647002015 0 
+7798 Block: 540919647002016 3 
+7799 Block: 540919647002017 48 
+7800 Block: 540919647002018 103 
+7801 Block: 540919647002019 48 
+7802 Block: 540919647002020 0 
+7803 Block: 540919647002022 43 
+7804 Block: 540919647004000 64 
+7805 Block: 540919647004001 87 
+7806 Block: 540919647004002 11 
+
+2304 REDISTRICTING [Ch. 3 
+7807 Block: 540919647004003 6 
+7808 Block: 540919647004004 0 
+7809 Block: 540919647004005 0 
+7810 Block: 540919647004006 66 
+7811 Block: 540919647004007 0 
+7812 Block: 540919647004008 12 
+7813 Block: 540919647004009 60 
+7814 Block: 540919647004010 14 
+7815 Block: 540919647004011 3 
+7816 Block: 540919647004012 73 
+7817 Block: 540919647004013 0 
+7818 Block: 540919647004014 35 
+7819 Block: 540919647004015 20 
+7820 Block: 540919647004016 12 
+7821 Block: 540919647004017 3 
+7822 Block: 540919647004019 0 
+7823 Block: 540919647004020 0 
+7824 Block: 540919647004021 13 
+7825 Block: 540919647004028 0 
+7826 Block: 540919647004030 0 
+7827 Block: 540919647004031 8 
+7828 Block: 540919647004043 4 
+7829 VTD l Subtotal 1,325 
+7830 Taylor WV County Subtotal 1,325 
+7831 District 48 Subtotal 70,424 
+7832 District 49 
+7833 Marion WV County 
+7834 VTD:115 
+7835 Block: 540490210003027 6 
+7836 Block: 540490210003029 7 
+7837 Block: 540490210003030 0 
+
+Ch. 3] REDISTRICTING 2305 
+7838 VTD 115 Subtotal 13 
+7839 VTD: 125 
+7840 Block: 540490210002005 0 
+7841 Block: 540490210002006 20 
+7842 Block: 540490210002007 25 
+7843 Block: 540490210002008 2 
+7844 Block: 540490210002039 53 
+7845 Block: 540490210002040 0 
+7846 Block: 540490210002041 14 
+7847 Block: 540490210002042 6 
+7848 Block: 540490210002043 146 
+7849 Block: 540490210003000 67 
+7850 Block: 540490210003001 0 
+7851 Block: 540490210003002 0 
+7852 Block: 540490210003003 0 
+7853 Block: 540490210003004 0 
+7854 Block: 540490210003005 4 
+7855 Block: 540490210003006 1 
+7856 Block: 540490210003007 102 
+7857 Block: 540490210003008 0 
+7858 Block: 540490210003009 42 
+7859 Block: 540490210003010 0 
+7860 Block: 540490210003011 0 
+7861 Block: 540490210003012 7 
+7862 Block: 540490210003013 3 
+7863 Block: 540490210003014 89 
+7864 Block: 540490210003015 0 
+7865 Block: 540490210003016 7 
+7866 Block: 540490210003017 8 
+7867 Block: 540490210003018 9 
+7868 Block: 540490210003019 0 
+
+2306 REDISTRICTING [Ch. 3 
+7869 Block: 540490210003020 0 
+7870 Block: 540490210003021 35 
+7871 Block: 540490210003022 52 
+7872 Block: 540490210003023 0 
+7873 Block: 540490210003024 0 
+7874 Block: 540490210003025 0 
+7875 Block: 540490210003026 132 
+7876 Block: 540490210003028 36 
+7877 Block: 540490210003032 8 
+7878 Block: 540490210003037 0 
+7879 Block: 540490210003046 19 
+7880 Block: 540490210003047 0 
+7881 Block: 540490210003057 38 
+7882 Block: 540490210003060 0 
+7883 Block: 540490210003061 10 
+7884 Block: 540490210003062 0 
+7885 Block: 540490210003063 I 
+7886 Block: 540490210003064 28 
+7887 Block: 540490210003065 0 
+7888 Block: 540490210003066 3 
+7889 Block: 540490210003067 0 
+7890 Block: 540490210003068 27 
+7891 Block: 540490210003069 2 
+7892 Block: 540490210003070 29 
+7893 Block: 540490210003071 0 
+7894 Block: 540490210003072 0 
+7895 Block: 540490210003074 0 
+7896 Block: 540490210003075 0 
+7897 Block: 540490210003076 0 
+7898 VTD 125 Subtotal 1,025 
+7899 Marion WV County Subtotal 1,038 
+
+Ch. 3] REDISTRICTING 2307 
+7900 Monongalia WV County 
+7901 VTD: 62 2,021 
+7902 Monongalia WV County Subtotal 2,021 
+7903 Taylor WV County 
+7904 VTD: 1 
+7905 Block: 540919647001026 33 
+7906 Block: 540919647001027 0 
+7907 Block: 540919647001028 13 
+7908 Block: 540919647001030 105 
+7909 Block: 540919647001031 0 
+7910 Block: 540919647001032 40 
+7911 Block: 540919647001033 0 
+7912 Block: 540919647001034 4 
+7913 Block: 540919647001035 39 
+7914 Block: 540919647001036 0 
+7915 Block: 540919647001038 0 
+7916 Block: 540919647001049 0 
+7917 Block: 540919647001050 30 
+7918 Block: 540919647001051 0 
+7919 Block: 540919647002023 0 
+7920 Block: 540919647002024 3 
+7921 Block: 540919647003017 5 
+7922 Block: 540919647003019 3 
+7923 Block: 540919647003020 12 
+7924 Block: 540919647004018 61 
+7925 Block: 540919647004022 13 
+7926 Block: 540919647004023 71 
+7927 Block: 540919647004024 0 
+7928 Block: 540919647004025 3 
+7929 Block: 540919647004026 1 
+7930 Block: 540919647004027 2 
+
+2308 REDISTRICTING [Ch. 3 
+7931 Block: 540919647004029 44 
+7932 Block: 540919647004032 174 
+7933 Block: 540919647004033 0 
+7934 Block: 540919647004034 0 
+7935 Block: 540919647004035 0 
+7936 Block: 540919647004036 81 
+7937 Block: 540919647004037 0 
+7938 Block: 540919647004038 34 
+7939 Block: 540919647004039 3 
+7940 Block: 540919647004040 0 
+7941 Block: 540919647004041 110 
+7942 Block: 540919647004042 0 
+7943 Block: 540919647004044 0 
+7944 Block: 540919647004045 0 
+7945 Block: 540919647004046 0 
+7946 Block: 540919647004047 5 
+7947 VTD 1 Subtotal 889 
+7948 VTD: 10 1,411 
+7949 VTD: 11 266 
+7950 VTD: 12 956 
+7951 VTD: 14 1,079 
+7952 VTD: 17 1,084 
+7953 VTD: 19 1,201 
+7954 VTD:2 1,202 
+7955 VTD: 23 570 
+7956 VTD: 25 726 
+7957 VTD: 26 502 
+7958 VTD: 29 314 
+7959 VTD: 3 1,108 
+7960 VTD: 31 1,051 
+7961 VTD: 36 1,278 
+
+Ch. 3] REDISTRICTING 2309 
+7962 VTD:4 968 
+7963 VTD:6 427 
+7964 VTD:9 538 
+7965 Taylor WV County Subtotal 15,570 
+7966 District 49 Subtotal 18,629 
+7967 District 50 
+7968 Marion WV County 
+7969 VTD: 1 800 
+7970 VTD:100 538 
+7971 VTD: 101 629 
+7972 VTD: 102 571 
+7973 VTD: 104 611 
+7974 VTD: 111 999 
+7975 VTD: 112 1,001 
+7976 VTD: 113 855 
+7977 VTD: 114 675 
+7978 VTD: 115 
+7979 Block: 540490210003031 93 
+7980 Block: 540490210003033 0 
+7981 Block: 540490210003034 10 
+7982 Block: 540490210003035 3 
+7983 Block: 540490210003036 4 
+7984 Block: 540490210003038 25 
+7985 Block: 540490210003039 0 
+7986 Block: 540490210003040 0 
+7987 Block: 540490210003041 1 
+7988 Block: 540490210003045 0 
+7989 Block: 540490210003048 12 
+7990 Block: 540490210003049 46 
+7991 Block: 540490210003050 0 
+7992 Block: 540490210003051 0 
+
+2310 REDISTRICTING [Ch. 3 
+7993 Block: 540490210003052 2 
+7994 Block: 540490210003053 12 
+7995 Block: 540490210003054 7 
+7996 Block: 540490210003055 0 
+7997 Block: 540490210003056 0 
+7998 Block: 540490210003058 0 
+7999 Block: 540490210003059 8 
+8000 Block: 540490210004012 4 
+8001 Block: 540490210004013 50 
+8002 Block: 540490210004014 0 
+8003 Block: 540490210004015 11 
+8004 Block: 540490210004016 1 
+8005 Block: 540490210004017 2 
+8006 Block: 540490210004019 100 
+8007 Block: 540490210004020 6 
+8008 Block: 540490210004022 8 
+8009 Block: 540490210004023 6 
+8010 Block: 540490210004024 19 
+8011 Block: 540490210004025 70 
+8012 Block: 540490210004026 59 
+8013 Block: 540490210004027 85 
+8014 Block: 540490210004028 0 
+8015 Block: 540490210004029 12 
+8016 Block: 540490210004030 229 
+8017 Block: 540490210004031 60 
+8018 Block: 540490210004032 28 
+8019 Block: 540490210004033 3 
+8020 Block: 540490210004034 0 
+8021 Block: 540490210004035 0 
+8022 Block: 540490210004036 0 
+8023 Block: 540490210004037 0 
+
+Ch. 3] REDISTRICTING 2311 
+8024 Block: 540490210004038 0 
+8025 Block: 540490210004039 64 
+8026 Block: 540490210004040 0 
+8027 Block: 540490210004041 0 
+8028 Block: 540490210004042 6 
+8029 Block: 540490210004043 0 
+8030 Block: 540490210004044 0 
+8031 Block: 540490210004045 0 
+8032 Block: 540490210004046 0 
+8033 Block: 540490210005016 11 
+8034 Block: 540490210005017 157 
+8035 Block: 540490210005018 0 
+8036 Block: 540490210005019 0 
+8037 Block: 540490210005021 0 
+8038 Block: 540490210005022 5 
+8039 Block: 540490210005023 118 
+8040 Block: 540490210005024 0 
+8041 Block: 540490210005025 28 
+8042 Block: 540490210005026 16 
+8043 Block: 540490210005027 0 
+8044 Block: 540490210005049 0 
+8045 Block: 540490210005051 0 
+8046 Block: 540490210005052 0 
+8047 Block: 540490210005053 0 
+8048 Block: 540490210005054 0 
+8049 Block: 540490210005055 0 
+8050 Block: 540490210005056 39 
+8051 Block: 540490210005057 0 
+8052 Block: 540490210005058 1 
+8053 Block: 540490210005059 0 
+8054 Block: 540490210005060 0 
+
+2312 REDISTRICTING [Ch. 3 
+8055 Block: 540490210005061 0 
+8056 Block: 540490210005062 0 
+8057 Block: 540490210005063 0 
+8058 Block: 540490210005064 0 
+8059 Block: 540490210005065 0 
+8060 Block: 540490210005067 0 
+8061 Block: 540490210005071 0 
+8062 Block: 540490210005072 0 
+8063 VTD 115 Subtotal 1,421 
+8064 VTD:116 801 
+8065 VTD: 117 774 
+8066 VTD: 118 11 
+8067 VTD:119 651 
+8068 VTD: 120 1,118 
+8069 VTD: 121 423 
+8070 VTD: 122 975 
+8071 VTD: 123 772 
+8072 VTD: 124 856 
+8073 VTD: 125 
+8074 Block: 540490210003042 21 
+8075 Block: 540490210003043 0 
+8076 Block: 540490210003044 4 
+8077 Block: 540490210003073 6 
+8078 VTD 125 Subtotal 31 
+8079 VTD:13 839 
+8080 VTD: 16 920 
+8081 VTD: 18 1,523 
+8082 VTD:2 1, l 03 
+8083 VTD: 20 1,405 
+8084 VTD: 27 659 
+8085 VTD: 28 937 
+
+Ch. 3] REDISTRICTING 2313 
+8086 VTD: 29 562 
+8087 VTD: 30 625 
+8088 VTD: 31 1,092 
+8089 VTD: 32 550 
+8090 VTD: 33 607 
+8091 VTD: 34 616 
+8092 VTD: 35 745 
+8093 VTD: 36 428 
+8094 VTD: 38 1,316 
+8095 VTD: 39 936 
+8096 VTD: 40 562 
+8097 VTD: 41 690 
+8098 VTD: 42 1,291 
+8099 VTD: 43 677 
+8100 VTD: 44 451 
+8101 VTD: 45 1,002 
+8102 VTD: 47 527 
+8103 VTD: 48 548 
+8104 VTD:5 915 
+8105 VTD: 50 1,042 
+8106 VTD: 51 427 
+8107 VTD: 52 611 
+8108 VTD: 53 904 
+8109 VTD: 55 651 
+8110 VTD: 56 734 
+8111 VTD: 57 566 
+8112 VTD: 58 447 
+8113 VTD: 59 745 
+8114 VTD:6 665 
+8115 VTD: 61 748 
+8116 VTD: 62 370 
+
+2314 REDISTRICTING [Ch. 3 
+8117 VTD: 66 684 
+8118 VTD: 67 474 
+8119 VTD: 68 370 
+8120 VTD: 69 535 
+8121 VTD:7 692 
+8122 VTD: 70 650 
+8123 VTD: 72 823 
+8124 VTD: 74 715 
+8125 VTD: 78 582 
+8126 VTD: 82 786 
+8127 VTD: 83 476 
+8128 VTD: 86 613 
+8129 VTD: 87 407 
+8130 VTD: 88 678 
+8131 VTD: 89 784 
+8132 VTD: 90 387 
+8133 VTD: 92 564 
+8134 VTD: 96 713 
+8135 VTD: 98 499 
+8136 Marion WV County Subtotal 55,380 
+8137 District 50 Subtotal 55,380 
+8138 District 51 
+8139 Monongalia WV County 
+8140 VTD: 1 700 
+8141 VTD: 10 917 
+8142 VTD: 12 2,540 
+8143 VTD: 13 1,882 
+8144 VTD: 14 838 
+8145 VTD: 15 398 
+8146 VTD: 16 858 
+8147 VTD: 17 1,393 
+
+Ch. 3] REDISTRICTING 2315 
+8148 VTD: 18 2,403 
+8149 VTD:2 897 
+8150 VTD: 20 1,163 
+8151 VTD: 21 2,394 
+8152 VTD: 22 1,879 
+8153 VTD: 23 661 
+8154 VTD: 24 830 
+8155 VTD: 25 1,170 
+8156 VTD: 26 460 
+8157 VTD: 27 415 
+8158 VTD: 28 415 
+8159 VTD: 29 707 
+8160 VTD:3 705 
+8161 VTD: 30 405 
+8162 VTD: 31 1,202 
+8163 VTD: 32 1,821 
+8164 VTD: 33 1,212 
+8165 VTD: 34 1,973 
+8166 VTD: 35 1,796 
+8167 VTD: 36A 461 
+8168 VTD: 36B 493 
+8169 VTD: 37 1,181 
+8170 VTD: 38 3,167 
+8171 VTD: 39 1,266 
+8172 VTD:4 747 
+8173 VTD: 41 316 
+8174 VTD: 44 1,267 
+8175 VTD: 46 394 
+8176 VTD: 47 1,164 
+8177 VTD: 48 525 
+8178 VTD: 49 215 
+
+2316 REDISTRICTING [Ch. 3 
+8179 VTD: 5 661 
+8180 VTD: 51 593 
+8181 VTD: 52 697 
+8182 VTD: 53 501 
+8183 VTD: 54 840 
+8184 VTD: 55 727 
+8185 VTD: 56 166 
+8186 VTD: 58 485 
+8187 VTD: 59 1,543 
+8188 VTD: 6 514 
+8189 VTD: 60 1,567 
+8190 VTD: 61 2,170 
+8191 VTD: 63 766 
+8192 VTD: 64 714 
+8193 VTD: 67 1,076 
+8194 VTD: 68 1,220 
+8195 VTD: 69 699 
+8196 VTD: 7 733 
+8197 VTD: 70 786 
+8198 VTD:71 907 
+8199 VTD: 72 541 
+8200 VTD: 73 951 
+8201 VTD: 74 781 
+8202 VTD: 75 301 
+8203 VTD: 76 542 
+8204 VTD: 77 3,998 
+8205 VTD: 78 681 
+8206 VTD: 79 2,907 
+8207 VTD: 8 1,378 
+8208 VTD: 80 1,886 
+8209 VTD: 81 1,107 
+
+Ch. 3] REDISTRICTING 2317 
+8210 VTD: 82 441 
+8211 VTD: 83 2,619 
+8212 VTD: 84 2,174 
+8213 VTD: 85 1,436 
+8214 VTD: 86 1,687 
+8215 VTD: 87 3,184 
+8216 VTD: 88 2,418 
+8217 VTD: 9 260 
+8218 VTD: 90 475 
+8219 VTD: 91 1,904 
+8220 VTD: 92 869 
+8221 Monongalia WV County Subtotal 93,135 
+8222 District 51 Subtotal 93,135 
+8223 District 52 
+8224 Preston WV County 
+8225 VTD: 1 1,187 
+8226 VTD: 10 1,147 
+8227 VTD: 12 1,173 
+8228 VTD: 13 1,651 
+8229 VTD: 14 787 
+8230 VTD: 15 1,399 
+8231 VTD: 16 418 
+8232 VTD:2 1,486 
+8233 VTD: 25 
+8234 Block: 540779643001076 0 
+8235 Block: 540779643004070 11 
+8236 Block: 540779643004071 6 
+8237 Block: 540779643004072 0 
+8238 Block: 540779643004073 2 
+8239 Block: 540779643004074 62 
+8240 Block: 540779643004075 4 
+
+2318 REDISTRICTING [Ch. 3 
+8241 Block: 540779643004076 0 
+8242 Block: 540779643004077 1 
+8243 Block: 540779644004000 0 
+8244 Block: 540779644004001 0 
+8245 Block: 540779644004002 0 
+8246 Block: 540779644004003 0 
+8247 Block: 540779644004004 0 
+8248 Block: 540779644004005 4 
+8249 Block: 540779644004006 0 
+8250 Block: 540779644004007 0 
+8251 Block: 540779644004008 15 
+8252 Block: 540779644004009 57 
+8253 Block: 540779644004010 0 
+8254 Block: 540779644004011 2 
+8255 Block: 540779644004012 17 
+8256 Block: 540779644004013 36 
+8257 Block: 540779644004014 1 
+8258 Block: 540779644004015 15 
+8259 Block: 540779644004016 0 
+8260 Block: 540779644004017 9 
+8261 Block: 540779644004018 0 
+8262 Block: 540779644004019 0 
+8263 Block: 540779644004020 0 
+8264 Block: 540779644004021 16 
+8265 Block: 540779644004022 26 
+8266 Block: 540779644004023 0 
+8267 Block: 540779644004024 0 
+8268 Block: 540779644004025 5 
+8269 Block: 540779644004026 5 
+8270 Block: 540779644004027 0 
+8271 Block: 540779644004028 1 
+
+Ch. 3] REDISTRICTING 2319 
+8272 Block: 540779644004029 1 
+8273 Block: 540779644004030 3 
+8274 Block: 540779644004031 15 
+8275 Block: 540779644004032 0 
+8276 Block: 540779644004033 6 
+8277 Block: 540779644004034 0 
+8278 Block: 540779644004035 0 
+8279 Block: 540779644004036 0 
+8280 Block: 540779644004037 6 
+8281 Block: 540779644004038 54 
+8282 Block: 540779644004039 9 
+8283 Block: 540779644004040 6 
+8284 Block: 540779644004041 0 
+8285 Block: 540779644004042 8 
+8286 Block: 540779644004043 0 
+8287 Block: 540779644004044 0 
+8288 Block: 540779644004045 0 
+8289 Block: 540779644004046 0 
+8290 Block: 540779644004047 0 
+8291 Block: 540779644004048 0 
+8292 Block: 540779644004049 0 
+8293 Block: 540779644004050 11 
+8294 Block: 540779644004051 4 
+8295 Block: 540779644004052 5 
+8296 Block: 540779644004053 20 
+8297 Block: 540779644004054 11 
+8298 Block: 540779644004055 19 
+8299 Block: 540779644004072 23 
+8300 Block: 540779644004073 7 
+8301 Block: 540779644004074 11 
+8302 Block: 540779644004075 13 
+
+2320 REDISTRICTING [Ch. 3 
+8303 Block: 540779644004078 0 
+8304 Block: 540779644004079 0 
+8305 Block: 540779644004080 83 
+8306 Block: 540779644004081 39 
+8307 Block: 540779644004082 7 
+8308 Block: 540779644004083 19 
+8309 Block: 540779644004085 25 
+8310 Block: 540779644004089 31 
+8311 Block: 540779644004090 0 
+8312 Block: 540779644004094 4 
+8313 Block: 540779645002000 5 
+8314 Block: 540779645002001 14 
+8315 Block: 540779645002002 0 
+8316 Block: 540779645002003 32 
+8317 Block: 540779645002006 0 
+8318 Block: 540779645002010 76 
+8319 Block: 540779645002012 17 
+8320 Block: 540779645002013 0 
+8321 Block: 540779645002014 4 
+8322 Block: 540779645002015 0 
+8323 Block: 540779645002017 0 
+8324 Block: 540779645002018 5 
+8325 Block: 540779645002019 46 
+8326 Block: 540779645002052 0 
+8327 VTD 25 Subtotal 934 
+8328 VTD: 26 
+8329 Block: 540779645002028 4 
+8330 VTD 26 Subtotal 4 
+8331 VTD:3 3,392 
+8332 VTD:4 1,516 
+8333 VTD: 5 894 
+
+Ch. 3] REDISTRICTING 2321 
+8334 VTD: 7 1,048 
+8335 VTD: 8 1,493 
+8336 VTD:9 546 
+8337 Preston WV County Subtotal 19,075 
+8338 District 52 Subtotal 19,075 
+8339 District 53 
+8340 Preston WV County 
+8341 VTD: 11 791 
+8342 VTD: 1 lA 275 
+8343 VTD: 17 959 
+8344 VTD: 18 1,714 
+8345 VTD: 19 553 
+8346 VTD: 20 752 
+8347 VTD: 21 1,039 
+8348 VTD: 22 692 
+8349 VTD: 23 510 
+8350 VTD: 24 992 
+8351 VTD: 25 
+8352 Block: 540779645002011 0 
+8353 Block: 540779645002016 3 
+8354 VTD 25 Subtotal 3 
+8355 VTD: 26 
+8356 Block: 540779644001058 0 
+8357 Block: 540779644001059 5 
+8358 Block: 540779644001073 0 
+8359 Block: 540779644004064 0 
+8360 Block: 540779644004065 5 
+8361 Block: 540779644004066 24 
+8362 Block: 540779644004067 11 
+8363 Block: 540779644004068 85 
+8364 Block: 540779644004069 4 
+
+2322 REDISTRICTING [Ch. 3 
+8365 Block: 540779644004076 0 
+8366 Block: 540779644004077 15 
+8367 Block: 540779644004084 0 
+8368 Block: 540779644004086 2 
+8369 Block: 540779644004087 0 
+8370 Block: 540779644004088 0 
+8371 Block: 540779644004091 0 
+8372 Block: 540779644004092 7 
+8373 Block: 540779644004093 30 
+8374 Block: 540779644004095 0 
+8375 Block: 540779645002004 83 
+8376 Block: 540779645002005 0 
+8377 Block: 540779645002007 46 
+8378 Block: 540779645002008 0 
+8379 Block: 540779645002009 11 
+8380 Block: 540779645002020 49 
+8381 Block: 540779645002021 0 
+8382 Block: 540779645002022 3 
+8383 Block: 540779645002023 170 
+8384 Block: 540779645002024 0 
+8385 Block: 540779645002025 0 
+8386 Block: 540779645002026 0 
+8387 Block: 540779645002027 27 
+8388 Block: 540779645002029 59 
+8389 Block: 540779645002030 0 
+8390 Block: 540779645002031 23 
+8391 Block: 540779645002032 34 
+8392 Block: 540779645002033 1 
+8393 Block: 540779645002034 0 
+8394 Block: 540779645002035 105 
+8395 Block: 540779645002036 7 
+
+Ch. 3] REDISTRICTING 2323 
+8396 Block: 540779645002037 0 
+8397 Block: 540779645002043 10 
+8398 Block: 540779645002044 0 
+8399 Block: 540779645002045 1 
+8400 Block: 540779645002046 2 
+8401 Block: 540779645002047 0 
+8402 Block: 540779645002048 0 
+8403 Block: 540779645002049 3 
+8404 Block: 540779645002050 0 
+8405 Block: 540779645003000 36 
+8406 Block: 540779645003001 0 
+8407 Block: 540779645003002 6 
+8408 Block: 540779645003003 14 
+8409 Block: 540779645003185 2 
+8410 VTD 26 Subtotal 880 
+8411 VTD: 27 662 
+8412 VTD: 28 479 
+8413 VTD: 29 421 
+8414 VTD: 30 642 
+8415 VTD: 31 528 
+8416 VTD: 32 770 
+8417 VTD: 33 540 
+8418 VTD:6 1,243 
+8419 Preston WV County Subtotal 14,445 
+8420 Tucker WV County 
+8421 VTD: 1 90 
+8422 VTD: 12 784 
+8423 VTD: 14 279 
+8424 VTD: 15 551 
+8425 VTD: 16 836 
+8426 VTD:2 1,196 
+
+2324 REDISTRICTING [Ch. 3 
+8427 VTD: 24 (5409324) 716 
+8428 Tucker WV County Subtotal 4,452 
+8429 District 53 Subtotal 18,897 
+8430 District 54 
+8431 Grant WV County 11,937 
+8432 Mineral WV County 
+8433 VTD: 1 
+8434 Block: 540570104002095 61 
+8435 Block: 540570104002096 12 
+8436 Block: 540570104002097 1 
+8437 Block: 540570104002099 2 
+8438 Block: 540570104002100 0 
+8439 Block: 540570104002132 0 
+8440 Block: 540570104002133 0 
+8441 VTD 1 Subtotal 76 
+8442 VTD: 26 
+8443 Block: 540570105003026 0 
+8444 Block: 540570105003058 266 
+8445 Block: 540570105003060 0 
+8446 Block: 540570105003061 0 
+8447 Block: 540570105003062 32 
+8448 Block: 540570105003063 4 
+8449 Block: 540570105003064 1 
+8450 Block: 540570105003065 3 
+8451 Block: 540570105003066 2 
+8452 Block: 540570105003067 0 
+8453 VTD 26 Subtotal 308 
+8454 VTD: 27 
+8455 Block: 540570105003068 24 
+8456 Block: 540570105003069 86 
+8457 Block: 540570105003070 0 
+
+Ch. 3] REDISTRICTING 2325 
+8458 Block: 540570105003071 14 
+8459 Block: 540570105003072 0 
+8460 Block: 540570105003073 15 
+8461 Block: 540570105003074 0 
+8462 Block: 540570105003075 3 
+8463 Block: 540570105003076 43 
+8464 Block: 540570105003077 12 
+8465 Block: 540570105003078 2 
+8466 Block: 540570105003079 0 
+8467 Block: 540570105003080 9 
+8468 Block: 540570105003081 9 
+8469 Block: 540570105003082 30 
+8470 Block: 540570105003083 0 
+8471 Block: 540570105003088 0 
+8472 Block: 540570105003091 3 
+8473 Block: 540570105004000 55 
+8474 Block: 540570105004001 239 
+8475 Block: 540570105004002 32 
+8476 Block: 540570105004003 0 
+8477 Block: 540570105004004 0 
+8478 Block: 540570105004005 70 
+8479 Block: 540570105004007 4 
+8480 Block: 540570105004008 0 
+8481 Block: 540570105004009 8 
+8482 Block: 540570105004010 5 
+8483 Block: 540570105004011 0 
+8484 Block: 540570105004012 1 
+8485 Block: 540570105004013 13 
+8486 Block: 540570105004014 0 
+8487 Block: 540570105004016 0 
+8488 Block: 540570105004017 0 
+
+2326 REDISTRICTING [Ch. 3 
+8489 Block: 540570105004018 0 
+8490 Block: 540570105004019 0 
+8491 Block: 540570105004020 0 
+8492 Block: 540570105004021 0 
+8493 Block: 540570105004022 0 
+8494 Block: 540570105004023 0 
+8495 Block: 540570105004024 54 
+8496 Block: 540570105004025 15 
+8497 Block: 540570105004026 152 
+8498 Block: 540570105004027 8 
+8499 Block: 540570105004028 0 
+8500 Block: 540570105004029 8 
+8501 Block: 540570105004030 2 
+8502 Block: 540570105004031 13 
+8503 Block: 540570105004032 11 
+8504 Block: 540570105004033 6 
+8505 Block: 540570105004034 0 
+8506 Block: 540570105004035 0 
+8507 Block: 540570105004036 17 
+8508 Block: 540570105004037 0 
+8509 Block: 540570105004038 43 
+8510 Block: 540570105004039 13 
+8511 Block: 540570105004040 0 
+8512 Block: 540570105004042 0 
+8513 Block: 540570105004045 0 
+8514 Block: 540570105004049 0 
+8515 Block: 540570105004050 0 
+8516 VTD 27 Subtotal 1,019 
+8517 VTD: 28 863 
+8518 VTD: 3 (540573) 177 
+8519 VTD: 30 
+
+Ch. 3) REDISTRICTING 2327 
+8520 Block: 540570107002025 22 
+8521 Block: 540570107002067 0 
+8522 Block: 540570107002075 0 
+8523 Block: 540570107002080 0 
+8524 VTD 30 Subtotal 22 
+8525 VTD: 33 49 
+8526 VTD: 34 1,013 
+8527 VTD: 35 545 
+8528 VTD:6 386 
+8529 VTD: 8 651 
+8530 Mineral WV County Subtotal 5,109 
+8531 Pendleton WV County 
+8532 VTD: 13 233 
+8533 VTD: 14 561 
+8534 VTD: 15 197 
+8535 VTD: 3 796 
+8536 VTD: 8 
+8537 Block: 540719705001000 17 
+8538 Block: 540719705001001 3 
+8539 Block: 540719705001002 0 
+8540 Block: 540719705001003 0 
+8541 Block: 540719705001006 0 
+8542 Block: 540719705001008 0 
+8543 Block: 540719705001010 4 
+8544 Block: 540719705001016 0 
+8545 Block: 540719705001017 0 
+8546 Block: 540719705001018 0 
+8547 Block: 540719705001019 0 
+8548 Block: 540719705001020 0 
+8549 Block: 540719705001021 2 
+8550 Block: 540719705001025 2 
+
+2328 REDISTRICTING [Ch. 3 
+8551 Block: 540719705001026 0 
+8552 Block: 540719705001027 0 
+8553 Block: 540719705001028 0 
+8554 Block: 540719705001029 0 
+8555 Block: 540719705001030 0 
+8556 Block: 540719705001031 0 
+8557 Block: 540719705001032 0 
+8558 Block: 540719705001033 0 
+8559 Block: 540719705001034 0 
+8560 Block: 540719705001035 0 
+8561 Block: 540719705001036 0 
+8562 Block: 540719705001037 100 
+8563 Block: 540719705001038 0 
+8564 Block: 540719705001039 0 
+8565 Block: 540719705001040 0 
+8566 Block: 540719705001041 0 
+8567 Block: 540719705001042 7 
+8568 Block: 540719705001043 0 
+8569 Block: 540719705001044 0 
+8570 Block: 540719705001045 2 
+8571 Block: 540719705001046 0 
+8572 Block: 540719705001047 2 
+8573 Block: 540719705001048 0 
+8574 Block: 540719705001049 0 
+8575 Block: 540719705001050 0 
+8576 Block: 540719705001051 5 
+8577 Block: 540719705001052 15 
+8578 Block: 540719705001053 0 
+8579 Block: 540719705001054 0 
+8580 Block: 540719705001055 0 
+8581 Block: 540719705001056 0 
+
+Ch. 3] REDISTRICTING 2329 
+8582 Block: 540719705001057 0 
+8583 Block: 540719705001058 2 
+8584 Block: 540719705001059 0 
+8585 Block: 540719705001060 2 
+8586 Block: 540719705001061 0 
+8587 Block: 540719705001062 0 
+8588 Block: 540719705001063 0 
+8589 Block: 540719705001064 2 
+8590 Block: 540719705001065 0 
+8591 Block: 540719705001066 8 
+8592 Block: 540719705001067 2 
+8593 Block: 540719705001077 43 
+8594 Block:540719705001078 0 
+8595 Block: 540719705001079 0 
+8596 Block: 540719705001083 0 
+8597 Block: 540719705001084 0 
+8598 Block: 540719705001085 40 
+8599 Block: 540719705001086 0 
+8600 Block: 540719705001087 4 
+8601 Block: 540719705001088 0 
+8602 Block: 540719705001089 0 
+8603 Block: 540719705001090 0 
+8604 Block: 540719705001091 7 
+8605 Block: 540719705001093 0 
+8606 Block: 540719705001094 0 
+8607 Block: 540719705001095 0 
+8608 Block: 540719705001097 0 
+8609 Block: 540719705001099 1 
+8610 Block: 540719705001100 0 
+8611 Block: 540719705001101 0 
+8612 Block: 540719705001102 139 
+
+2330 REDISTRICTING [Ch. 3 
+8613 Block: 540719705001103 14 
+8614 Block: 540719705001104 6 
+8615 Block: 540719705001105 0 
+8616 Block: 540719705001106 2 
+8617 Block: 540719705001107 0 
+8618 Block: 540719705001108 0 
+8619 Block: 540719705001110 0 
+8620 Block: 540719705001111 77 
+8621 Block: 540719705001112 1 
+8622 Block: 540719705001113 3 
+8623 Block: 540719705001114 l 
+8624 Block: 540719705001115 0 
+8625 Block: 540719705001118 0 
+8626 Block: 540719705001119 0 
+8627 Block: 540719705001120 0 
+8628 Block: 540719705001121 0 
+8629 Block: 540719705001122 0 
+8630 Block: 540719705001179 0 
+8631 Block: 540719705001249 0 
+8632 Block: 540719705001315 0 
+8633 Block: 540719705001317 0 
+8634 Block: 540719705001318 0 
+8635 Block: 540719705001324 6 
+8636 Block: 540719705001325 0 
+8637 Block: 540719705001326 0 
+8638 Block: 540719705001327 0 
+8639 Block: 540719705001328 0 
+8640 Block: 540719705001329 0 
+8641 Block: 540719705001333 0 
+8642 VTD 8 Subtotal 519 
+8643 Pendleton WV County Subtotal 2,306 
+
+Ch. 3] REDISTRICTING 2331 
+8644 District 54 Subtotal 19,352 
+8645 District 55 
+8646 Hardy WV County 14,025 
+8647 Pendleton WV County 
+8648 VTD: 1 185 
+8649 VTD: 11 628 
+8650 VTD: 12 761 
+8651 VTD: 2 528 
+8652 VTD: 5 483 
+8653 VTD: 6 1,458 
+8654 VTD: 7 725 
+8655 VTD: 8 
+8656 Block: 540719705001004 0 
+8657 Block: 540719705001005 0 
+8658 Block: 540719705001007 0 
+8659 Block: 540719705001009 0 
+8660 Block: 540719705001011 0 
+8661 Block: 540719705001012 0 
+8662 Block: 540719705001013 0 
+8663 Block: 540719705001014 0 
+8664 Block: 540719705001015 0 
+8665 Block: 540719705001022 53 
+8666 Block: 540719705001023 0 
+8667 Block: 540719705001024 0 
+8668 Block: 540719705001068 0 
+8669 Block: 540719705001069 0 
+8670 Block: 540719705001071 3 
+8671 Block: 540719705001075 9 
+8672 Block: 540719705001076 0 
+8673 Block: 540719705001080 2 
+8674 Block: 540719705001081 7 
+
+2332 REDISTRICTING [Ch. 3 
+8675 Block: 540719705001082 0 
+8676 Block: 540719705001092 0 
+8677 Block: 540719705001096 0 
+8678 Block: 540719705001098 0 
+8679 Block: 540719705001109 6 
+8680 Block: 540719705001116 0 
+8681 Block: 540719705001117 0 
+8682 Block: 540719705001123 0 
+8683 Block: 540719705001124 7 
+8684 Block: 540719705001125 0 
+8685 Block: 540719705001126 1 
+8686 Block: 540719705001127 1 
+8687 Block: 540719705001128 0 
+8688 Block: 540719705001129 0 
+8689 Block: 540719705001130 4 
+8690 Block: 540719705001131 2 
+8691 Block: 540719705001132 1 
+8692 Block: 540719705001135 0 
+8693 Block: 540719705001157 3 
+8694 Block: 540719705001158 0 
+8695 Block: 540719705001159 0 
+8696 Block: 540719705001160 2 
+8697 Block: 540719705001161 0 
+8698 Block: 540719705001162 0 
+8699 Block: 540719705001168 0 
+8700 Block: 540719705001169 2 
+8701 Block: 540719705001170 5 
+8702 Block: 540719705001171 0 
+8703 Block: 540719705001172 0 
+8704 Block: 540719705001173 0 
+8705 Block: 540719705001174 0 
+
+Ch. 3] REDISTRICTING 2333 
+8706 Block: 540719705001175 0 
+8707 Block: 540719705001176 0 
+8708 Block: 540719705001177 0 
+8709 Block: 540719705001178 0 
+8710 Block: 540719705001180 0 
+8711 Block: 540719705001181 0 
+8712 Block: 540719705001182 0 
+8713 Block: 540719705001183 0 
+8714 Block: 540719705001184 0 
+8715 Block: 540719705001185 33 
+8716 Block: 540719705001186 4 
+8717 Block: 540719705001187 0 
+8718 Block: 540719705001188 0 
+8719 Block: 540719705001189 0 
+8720 Block: 540719705001190 0 
+8721 Block: 540719705001191 0 
+8722 Block: 540719705001192 3 
+8723 Block: 540719705001193 0 
+8724 Block: 540719705001194 0 
+8725 Block: 540719705001195 0 
+8726 Block: 540719705001196 3 
+8727 Block: 540719705001197 13 
+8728 Block: 540719705001198 0 
+8729 Block: 540719705001199 26 
+8730 Block: 540719705001200 0 
+8731 Block: 540719705001203 0 
+8732 Block: 540719705001205 0 
+8733 Block: 540719705001209 0 
+8734 Block: 540719705001210 0 
+8735 Block: 540719705001211 0 
+8736 Block: 540719705001212 43 
+
+2334 REDISTRICTING [Ch. 3 
+8737 Block: 540719705001213 0 
+8738 Block: 540719705001220 0 
+8739 Block: 540719705001221 0 
+8740 Block: 540719705001225 5 
+8741 Block: 540719705001228 0 
+8742 Block: 540719705001229 5 
+8743 Block: 540719705001230 0 
+8744 Block: 540719705001231 0 
+8745 Block: 540719705001234 0 
+8746 Block: 540719705001235 0 
+8747 Block: 540719705001236 11 
+8748 Block: 540719705001239 0 
+8749 Block: 540719705001240 0 
+8750 Block: 540719705001241 6 
+8751 Block: 540719705001242 0 
+8752 Block: 540719705001243 0 
+8753 Block: 540719705001244 0 
+8754 Block: 540719705001245 0 
+8755 Block: 540719705001246 0 
+8756 Block: 540719705001295 0 
+8757 Block: 540719705001313 0 
+8758 Block: 540719705001314 0 
+8759 Block: 540719705001319 0 
+8760 Block: 540719705001330 0 
+8761 Block: 540719705001331 0 
+8762 Block: 540719705001332 0 
+8763 VTD 8 Subtotal 260 
+8764 VTD:9 361 
+8765 Pendleton WV County Subtotal 5,389 
+8766 District 55 Subtotal 19,414 
+8767 District 56 
+
+Ch. 3] REDISTRICTING 2335 
+8768 Mineral WV County 
+8769 VTD: l 
+8770 Block: 540570104001067 14 
+8771 Block: 540570104001078 0 
+8772 Block: 540570104001090 0 
+8773 Block: 540570104001091 23 
+8774 Block: 540570104001092 0 
+8775 Block: 540570104001093 0 
+8776 Block: 540570104001094 0 
+8777 Block: 540570104001095 1 
+8778 Block: 540570104001096 1 
+8779 Block: 540570104001097 0 
+8780 Block: 540570104001098 5 
+8781 Block: 540570104001099 1 
+8782 Block: 540570104001100 l 
+8783 Block: 540570104001101 0 
+8784 Block: 540570104001102 0 
+8785 Block: 540570104001103 0 
+8786 Block: 540570104001104 0 
+8787 Block: 540570104001106 0 
+8788 Block: 540570104001107 0 
+8789 Block:540570104001108 17 
+8790 Block: 540570104001109 0 
+8791 Block: 540570104001110 10 
+8792 Block: 540570104001111 0 
+8793 Block: 540570104001112 100 
+8794 Block: 540570104001113 0 
+8795 Block: 540570104001114 0 
+8796 Block: 540570104001116 0 
+8797 Block: 540570104001118 0 
+8798 Block: 540570104001119 0 
+
+2336 REDISTRICTING [Ch. 3 
+8799 Block: 540570104001121 1 
+8800 Block: 540570104001122 2 
+8801 Block: 540570104001123 0 
+8802 Block: 540570104001124 0 
+8803 Block: 540570104001125 4 
+8804 Block: 540570104001126 95 
+8805 Block: 540570104001127 0 
+8806 Block: 540570104001128 3 
+8807 Block: 540570104001129 6 
+8808 Block: 540570104001130 16 
+8809 Block: 540570104001131 0 
+8810 Block: 540570104001132 0 
+8811 Block: 540570104001133 0 
+8812 Block: 540570104001134 0 
+8813 Block: 540570104001143 0 
+8814 Block: 540570104001144 0 
+8815 Block: 540570104001148 0 
+8816 Block: 540570104001159 2 
+8817 Block: 540570104002000 0 
+8818 Block: 540570104002001 100 
+8819 Block: 540570104002002 0 
+8820 Block: 540570104002003 3 
+8821 Block: 540570104002004 0 
+8822 Block: 540570104002005 1 
+8823 Block: 540570104002006 0 
+8824 Block: 540570104002007 0 
+8825 Block: 540570104002008 0 
+8826 Block: 540570104002009 0 
+8827 Block: 540570104002010 4 
+8828 Block: 540570104002011 2 
+8829 Block: 540570104002012 0 
+
+Ch. 3] REDISTRICTING 2337 
+8830 Block: 540570104002013 3 
+8831 Block: 540570104002014 17 
+8832 Block: 540570104002015 0 
+8833 Block: 540570104002016 0 
+8834 Block: 540570104002017 0 
+8835 Block: 540570104002018 58 
+8836 Block: 540570104002019 0 
+8837 Block: 540570104002020 0 
+8838 Block: 540570104002021 0 
+8839 Block: 540570104002022 0 
+8840 Block: 540570104002023 0 
+8841 Block: 540570104002024 1 
+8842 Block: 540570104002025 37 
+8843 Block: 540570104002026 4 
+8844 Block: 540570104002027 34 
+8845 Block: 540570104002028 0 
+8846 Block: 540570104002029 13 
+8847 Block: 540570104002030 0 
+8848 Block: 540570104002031 3 
+8849 Block: 540570104002032 l 
+8850 Block: 540570104002033 2 
+8851 Block: 540570104002034 19 
+8852 Block: 540570104002035 0 
+8853 Block: 540570104002036 0 
+8854 Block: 540570104002037 0 
+8855 Block: 540570104002038 45 
+8856 Block: 540570104002039 0 
+8857 Block: 540570104002040 6 
+8858 Block: 540570104002041 13 
+8859 Block: 540570104002042 17 
+8860 Block: 540570104002043 0 
+
+2338 REDISTRICTING [Ch. 3 
+8861 Block: 540570104002044 3 
+8862 Block: 540570104002045 11 
+8863 Block: 540570104002046 0 
+8864 Block: 540570104002047 0 
+8865 Block: 540570104002048 23 
+8866 Block: 540570104002074 0 
+8867 Block: 540570104002082 3 
+8868 Block: 540570104002083 0 
+8869 Block: 540570104002084 4 
+8870 Block: 540570104002085 24 
+8871 Block: 540570104002086 0 
+8872 Block: 540570104002087 93 
+8873 Block: 540570104002089 0 
+8874 Block: 540570104002090 4 
+8875 Block: 540570104002091 1 
+8876 Block: 540570104002092 0 
+8877 Block: 540570104002093 1 
+8878 Block: 540570104002094 0 
+8879 Block: 540570104002098 0 
+8880 Block: 540570104002101 59 
+8881 Block: 540570104002102 6 
+8882 Block: 540570104002103 15 
+8883 Block: 540570104002104 0 
+8884 Block: 540570104002105 0 
+8885 Block: 540570104002113 6 
+8886 Block: 540570104002114 0 
+8887 Block: 540570104002115 36 
+8888 Block: 540570104002116 5 
+8889 Block: 540570104002117 0 
+8890 Block: 540570104002118 0 
+8891 Block: 540570104002119 0 
+
+Ch. 3] REDISTRICTING 2339 
+8892 Block: 540570104002120 5 
+8893 Block: 540570104002121 2 
+8894 Block: 540570104002122 9 
+8895 Block: 540570104002123 33 
+8896 Block: 540570104002124 4 
+8897 Block: 540570104002125 28 
+8898 Block: 540570104002126 0 
+8899 Block: 540570104002127 0 
+8900 Block: 540570104002128 11 
+8901 Block: 540570104002129 1 
+8902 Block: 540570104002134 8 
+8903 Block: 540570104002135 3 
+8904 Block: 540570104002136 3 
+8905 Block: 540570104002139 0 
+8906 Block: 540570104002142 3 
+8907 VTD 1 Subtotal 1,089 
+8908 VTD: 10 999 
+8909 VTD: 11 811 
+8910 VTD: 12 644 
+8911 VTD: 13 399 
+8912 VTD: 14 276 
+8913 VTD: 15 1,572 
+8914 VTD: 16 585 
+8915 VTD: 17 289 
+8916 VTD: 18 263 
+8917 VTD: 19 828 
+8918 VTD:2 1,084 
+8919 VTD: 20 1,401 
+8920 VTD: 21 506 
+8921 VTD: 22 353 
+8922 VTD: 23 833 
+
+2340 REDISTRICTING [Ch. 3 
+8923 VTD: 24 473 
+8924 VTD: 25 1,403 
+8925 VTD: 26 
+8926 Block: 540570105001001 14 
+8927 Block: 540570105001002 0 
+8928 Block: 540570105001003 0 
+8929 Block: 540570105001004 30 
+8930 Block: 540570105001005 0 
+8931 Block: 540570105001006 0 
+8932 Block: 540570105001007 0 
+8933 Block: 540570105001008 8 
+8934 Block: 540570105001009 22 
+8935 Block: 540570105001010 0 
+8936 Block: 540570105001011 1 
+8937 Block: 540570105001012 15 
+8938 Block: 540570105001013 5 
+8939 Block:540570105001014 3 
+8940 Block: 540570105001015 0 
+8941 Block: 540570105001016 0 
+8942 Block: 540570105001017 4 
+8943 Block: 540570105001018 16 
+8944 Block: 540570105001019 0 
+8945 Block: 540570105001021 1 
+8946 Block: 540570105001048 0 
+8947 Block: 540570105001049 2 
+8948 Block: 540570105001050 0 
+8949 Block: 540570105001051 0 
+8950 Block: 540570105002075 8 
+8951 Block: 540570105003000 0 
+8952 Block: 540570105003001 0 
+8953 Block: 540570105003006 8 
+
+Ch. 3] REDISTRICTING 2341 
+8954 Block: 540570105003007 13 
+8955 Block: 540570105003008 0 
+8956 Block: 540570105003009 15 
+8957 Block: 540570105003010 0 
+8958 Block: 540570105003011 10 
+8959 Block: 540570105003012 47 
+8960 Block: 540570105003013 0 
+8961 Block: 540570105003014 26 
+8962 Block: 540570105003015 71 
+8963 Block: 540570105003016 14 
+8964 Block: 540570105003023 278 
+8965 Block: 540570105003024 9 
+8966 Block: 540570105003025 0 
+8967 Block: 540570105003027 0 
+8968 Block: 540570105003028 4 
+8969 Block: 540570105003029 0 
+8970 Block: 540570105003030 0 
+8971 Block: 540570105003031 1 
+8972 Block: 540570105003032 1 
+8973 Block: 540570105003033 0 
+8974 Block: 540570105003034 17 
+8975 Block: 540570105003035 0 
+8976 Block: 540570105003036 10 
+8977 Block: 540570105003037 8 
+8978 Block: 540570105003038 0 
+8979 Block: 540570105003039 94 
+8980 Block: 540570105003040 0 
+8981 Block: 540570105003041 0 
+8982 Block: 540570105003042 1 
+8983 Block: 540570105003043 0 
+8984 Block: 540570105003044 3 
+
+2342 REDISTRICTING [Ch. 3 
+8985 Block: 540570105003045 46 
+8986 Block: 540570105003046 45 
+8987 Block: 540570105003047 0 
+8988 Block: 540570105003048 9 
+8989 Block: 540570105003049 58 
+8990 Block: 540570105003050 4 
+8991 Block: 540570105003051 2 
+8992 Block: 540570105003052 9 
+8993 Block: 540570105003053 13 
+8994 Block: 540570105003054 9 
+8995 Block: 540570105003055 0 
+8996 Block: 540570105003056 0 
+8997 Block: 540570105003057 0 
+8998 Block: 540570105003059 37 
+8999 Block: 540570105003084 2 
+9000 Block: 540570105003085 13 
+9001 Block: 540570105003086 0 
+9002 Block: 540570105003089 0 
+9003 Block: 540570105003090 0 
+9004 Block: 540570105003092 0 
+9005 Block: 540570106001010 0 
+9006 VTD 26 Subtotal 1,006 
+9007 VTD: 27 
+9008 Block: 540570105004006 6 
+9009 VTD 27 Subtotal 6 
+9010 VTD: 29 876 
+9011 VTD: 30 
+9012 Block: 540570107002022 5 
+9013 Block: 540570107002023 0 
+9014 Block: 540570107002024 8 
+9015 Block: 540570107002076 8 
+
+Ch. 3] REDISTRICTING 2343 
+9016 VTD 30 Subtotal 21 
+9017 VTD: 31 1,480 
+9018 VTD:4 823 
+9019 VTD:5 1,376 
+9020 Mineral WV County Subtotal 19,396 
+9021 District 56 Subtotal 19,396 
+9022 District 57 
+9023 Hampshire WV County 
+9024 VTD: 10 1,088 
+9025 VTD: 11 1,075 
+9026 VTD: 12 1,072 
+9027 VTD: 14 436 
+9028 VTD: 15 1,023 
+9029 VTD: 16 411 
+9030 VTD: 17 1,027 
+9031 VTD: 18 1,486 
+9032 VTD: 19 658 
+9033 VTD: 20 1,001 
+9034 VTD: 22 747 
+9035 VTD: 23 593 
+9036 VTD: 24 746 
+9037 VTD: 25 1,213 
+9038 VTD: 26 550 
+9039 VTD: 28 1,183 
+9040 VTD: 8 
+9041 Block: 540279682001084 44 
+9042 Block: 540279682001085 0 
+9043 Block: 540279682001086 5 
+9044 Block: 540279682001087 1 
+9045 Block: 540279682001089 5 
+9046 Block: 540279682002005 0 
+
+2344 REDISTRICTING [Ch. 3 
+9047 Block: 540279682003043 53 
+9048 Block: 540279682003044 0 
+9049 Block: 540279682003046 0 
+9050 Block: 540279682003069 54 
+9051 Block: 540279682003070 0 
+9052 Block: 540279682003071 1 
+9053 Block: 540279682003073 0 
+9054 Block: 540279682003074 0 
+9055 Block: 540279682003075 0 
+9056 Block: 540279682003076 0 
+9057 Block: 540279682003078 0 
+9058 Block: 540279682003079 75 
+9059 Block: 540279682003080 0 
+9060 Block: 540279682003081 0 
+9061 Block: 540279682003082 0 
+9062 Block: 540279682003083 2 
+9063 Block: 540279682003084 0 
+9064 Block: 540279682003085 0 
+9065 Block: 540279682003086 0 
+9066 Block: 540279682003093 31 
+9067 Block: 540279682003094 3 
+9068 Block: 540279682003095 0 
+9069 Block: 540279682003096 0 
+9070 Block: 540279682003097 18 
+9071 Block: 540279682003098 0 
+9072 Block: 540279682003099 2 
+9073 Block: 540279682003101 0 
+9074 Block: 540279682003110 0 
+9075 Block: 540279682003113 42 
+9076 Block: 540279682003114 6 
+9077 Block: 540279682003118 0 
+
+Ch. 3] REDISTRICTING 2345 
+9078 Block: 540279683003032 0 
+9079 Block: 540279683003033 0 
+9080 Block: 540279683003034 0 
+9081 Block: 540279683003035 0 
+9082 Block: 540279683003036 1 
+9083 Block: 540279683003037 1 
+9084 Block: 540279683003038 0 
+9085 Block: 540279683003039 0 
+9086 Block: 540279683003040 0 
+9087 Block: 540279683003041 0 
+9088 Block: 540279683003042 0 
+9089 Block: 540279683003043 3 
+9090 Block: 540279683003044 0 
+9091 Block: 540279683003045 0 
+9092 Block: 540279683003046 43 
+9093 Block: 540279683003047 0 
+9094 Block: 540279683003048 0 
+9095 Block: 540279683003049 0 
+9096 Block: 540279683003050 2 
+9097 Block: 540279683003051 3 
+9098 Block: 540279683003052 45 
+9099 Block: 540279683003053 7 
+9100 Block: 540279683003054 0 
+9101 Block: 540279683003055 0 
+9102 Block: 540279683003061 0 
+9103 Block: 540279683003063 0 
+9104 Block: 540279683003067 0 
+9105 Block: 540279683003094 5 
+9106 Block: 540279683003095 0 
+9107 Block: 540279683003096 0 
+9108 Block: 540279683003162 1 
+
+2346 REDISTRICTING [Ch. 3 
+9109 Block: 540279683003163 13 
+9110 Block: 540279683003164 2 
+9111 Block: 540279683003165 0 
+9112 Block: 540279683003166 63 
+9113 Block:540279683003167 1 
+9114 Block: 540279683003168 31 
+9115 Block: 540279683003169 9 
+9116 Block: 540279683003170 7 
+9117 Block: 540279683003171 0 
+9118 Block: 540279683003172 0 
+9119 Block: 540279683003173 6 
+9120 Block: 540279683003174 6 
+9121 Block: 540279683003175 2 
+9122 Block: 540279683003176 24 
+9123 Block: 540279683003193 0 
+9124 VTD 8 Subtotal 617 
+9125 VTD: 9 
+9126 Block: 540279682003021 0 
+9127 Block: 540279682003026 0 
+9128 Block: 540279682003032 4 
+9129 Block: 540279682003033 0 
+9130 Block: 540279682003035 0 
+9131 Block: 540279682003045 0 
+9132 Block: 540279682003047 2 
+9133 Block: 540279682003048 2 
+9134 Block: 540279682003049 0 
+9135 Block: 540279682003050 43 
+9136 Block: 540279682003051 0 
+9137 Block: 540279682003052 34 
+9138 Block: 540279682003053 0 
+9139 Block: 540279682003054 0 
+
+Ch. 3] REDISTRICTING 2347 
+9140 Block: 540279682003055 1 
+9141 Block: 540279682003056 4 
+9142 Block: 540279682003057 37 
+9143 Block: 540279682003058 21 
+9144 Block: 540279682003059 12 
+9145 Block: 540279682003060 21 
+9146 Block: 540279682003061 25 
+9147 Block: 540279682003062 0 
+9148 Block: 540279682003063 13 
+9149 Block: 540279682003064 2 
+9150 Block: 540279682003065 0 
+9151 Block: 540279682003066 0 
+9152 Block: 540279682003067 11 
+9153 Block: 540279682003068 0 
+9154 Block: 540279682003072 0 
+9155 Block: 540279682003077 0 
+9156 Block: 540279682003090 0 
+9157 Block: 540279682003091 0 
+9158 Block: 540279682003092 1 
+9159 Block: 540279683001001 0 
+9160 Block: 540279683001004 0 
+9161 Block: 540279683001010 3 
+9162 Block: 540279683001020 22 
+9163 Block: 540279683001021 3 
+9164 Block: 540279683001022 1 
+9165 Block: 540279683001023 0 
+9166 Block: 540279683001024 0 
+9167 Block: 540279683001025 6 
+9168 Block: 540279683001026 0 
+9169 Block: 540279683001027 0 
+9170 Block: 540279683001028 0 
+
+2348 REDISTRICTING [Ch. 3 
+9171 Block: 540279683001030 0 
+9172 Block: 540279683001062 0 
+9173 Block: 540279683001063 0 
+9174 Block: 540279683001064 0 
+9175 Block: 540279683001065 160 
+9176 Block: 540279683001066 0 
+9177 Block: 540279683001067 1 
+9178 Block: 540279683001068 1 
+9179 Block: 540279683001069 3 
+9180 Block: 540279683001070 0 
+9181 Block: 540279683001071 0 
+9182 Block: 540279683001072 13 
+9183 Block: 540279683001074 146 
+9184 Block: 540279683001075 14 
+9185 Block: 540279683001076 4 
+9186 Block: 540279683001077 42 
+9187 Block: 540279683001078 46 
+9188 Block: 540279683001079 0 
+9189 Block: 540279683001080 0 
+9190 Block: 540279683001081 0 
+9191 Block: 540279683001082 2 
+9192 Block: 540279683001083 40 
+9193 Block: 540279683001084 0 
+9194 Block: 540279683001085 2 
+9195 Block: 540279683001086 0 
+9196 Block: 540279683001087 0 
+9197 Block: 540279683001088 0 
+9198 Block: 540279683001107 0 
+9199 Block: 540279683001108 0 
+9200 Block: 540279683001112 9 
+9201 Block: 540279683001113 7 
+
+Ch. 3] REDISTRICTING 2349 
+9202 Block: 540279683001114 14 
+9203 Block: 540279683001115 0 
+9204 Block: 540279683001116 0 
+9205 Block: 540279683001117 0 
+9206 Block: 540279683001118 0 
+9207 Block: 540279683001119 0 
+9208 Block: 540279683002068 14 
+9209 VTD 9 Subtotal 786 
+9210 Hampshire WV County Subtotal 15,712 
+9211 Mineral WV County 
+9212 VTD: 32 943 
+9213 VTD: 7 1,610 
+9214 VTD: 9 1,154 
+9215 Mineral WV County Subtotal 3,707 
+9216 District 57 Subtotal 19,419 
+9217 District 58 
+9218 Hampshire WV County 
+9219 VTD:2 1,121 
+9220 VTD: 21 1,412 
+9221 VTD:4 2,216 
+9222 VTD: 6 1,469 
+9223 VTD: 7 1,591 
+9224 VTD: 8 
+9225 Block: 540279682003106 0 
+9226 VTD 8 Subtotal 0 
+9227 VTD: 9 
+9228 Block: 540279682003000 13 
+9229 Block: 540279682003001 4 
+9230 Block: 540279682003002 0 
+9231 Block: 540279682003003 0 
+9232 Block: 540279682003004 58 
+
+2350 REDISTRICTING [Ch. 3 
+9233 Block: 540279682003005 0 
+9234 Block: 540279682003006 15 
+9235 Block: 540279682003007 0 
+9236 Block:540279682003008 0 
+9237 Block: 540279682003009 9 
+9238 Block: 540279682003010 8 
+9239 Block: 540279682003011 0 
+9240 Block: 540279682003012 2 
+9241 Block: 540279682003013 14 
+9242 Block: 540279682003014 2 
+9243 Block: 540279682003015 0 
+9244 Block: 540279682003016 0 
+9245 Block: 540279682003017 1 
+9246 Block: 540279682003018 105 
+9247 Block: 540279682003019 0 
+9248 Block: 540279682003020 0 
+9249 Block: 540279682003022 0 
+9250 Block: 540279682003023 0 
+9251 Block: 540279682003024 0 
+9252 Block: 540279682003025 5 
+9253 Block: 540279682003027 0 
+9254 Block: 540279682003028 0 
+9255 Block: 540279682003029 0 
+9256 Block: 540279682003030 0 
+9257 Block: 540279682003031 0 
+9258 Block: 540279682003034 0 
+9259 Block: 540279682003036 7 
+9260 Block: 540279682003037 0 
+9261 Block: 540279682003038 14 
+9262 Block: 540279682003039 3 
+9263 Block: 540279682003040 51 
+
+Ch. 3] REDISTRICTING 2351 
+9264 Block: 540279682003041 0 
+9265 Block: 540279682003042 0 
+9266 Block: 540279682003087 46 
+9267 Block: 540279682003088 1 
+9268 Block: 540279682003089 0 
+9269 Block: 540279682003111 0 
+9270 Block: 540279682003112 2 
+9271 Block: 540279682003119 8 
+9272 Block: 540279682003120 1 
+9273 Block: 540279682003121 1 
+9274 Block: 540279683001000 0 
+9275 Block: 540279683001005 19 
+9276 Block: 540279683001006 0 
+9277 Block: 540279683001007 0 
+9278 Block: 540279683001008 0 
+9279 Block: 540279683001009 9 
+9280 Block: 540279683001011 7 
+9281 Block: 540279683001012 0 
+9282 Block: 540279683001013 0 
+9283 Block: 540279683001014 1 
+9284 Block: 540279683001015 0 
+9285 Block: 540279683001016 35 
+9286 Block: 540279683001017 0 
+9287 Block: 540279683001018 0 
+9288 Block: 540279683001019 0 
+9289 Block: 540279683001073 2 
+9290 VTD 9 Subtotal 443 
+9291 Hampshire WV County Subtotal 8,252 
+9292 Morgan WV County 
+9293 VTD: 1 1,863 
+9294 VTD: 13 1,518 
+
+2352 REDISTRICTING [Ch. 3 
+9295 VTD: 18 1,056 
+9296 VTD: 2 (540652) 2,274 
+9297 VTD: 4 (540654) 758 
+9298 VTD:5 698 
+9299 VTD: 6 (540656) 1,035 
+9300 VTD: 7 (540657) 547 
+9301 VTD: 8 1,150 
+9302 Morgan WV County Subtotal 10,899 
+9303 District 5 8 Subtotal 19,151 
+9304 District 59 
+9305 Berkeley WV County 
+9306 VTD: 19 
+9307 Block: 540039711022004 415 
+9308 Block: 540039711022005 55 
+9309 Block: 540039711022006 51 
+9310 Block: 540039711022007 52 
+9311 Block: 540039711022008 58 
+9312 Block: 540039711022009 41 
+9313 Block: 540039711022010 230 
+9314 Block: 540039711022011 17 
+9315 Block: 540039711022037 52 
+9316 Block: 540039711022059 73 
+9317 Block: 540039711022060 0 
+9318 VTD 19 Subtotal 1,044 
+9319 VTD: 39 4,160 
+9320 VTD: 40 
+9321 Block: 540039711022012 0 
+9322 Block: 540039711022013 0 
+9323 Block: 540039711022014 0 
+9324 Block: 540039711022015 0 
+9325 Block: 540039711022016 0 
+
+Ch. 3] REDISTRICTING 2353 
+9326 Block: 540039711022017 0 
+9327 Block: 540039711022018 0 
+9328 Block: 540039711022019 0 
+9329 Block: 540039711022020 0 
+9330 Block: 540039711022021 0 
+9331 Block: 540039711022022 0 
+9332 Block: 540039711022023 0 
+9333 Block: 540039711022024 0 
+9334 Block: 540039711022025 0 
+9335 Block: 540039711022026 0 
+9336 Block: 540039711022027 0 
+9337 Block: 540039711022028 0 
+9338 Block: 540039711022029 0 
+9339 Block: 540039711022030 0 
+9340 Block: 540039711022031 0 
+9341 Block: 540039711022032 0 
+9342 Block: 540039711022033 0 
+9343 Block: 540039711022034 0 
+9344 Block: 540039711022035 0 
+9345 Block: 540039711022036 0 
+9346 Block: 540039711022038 41 
+9347 Block: 540039711022039 0 
+9348 Block: 540039711022040 0 
+9349 Block: 540039711022041 0 
+9350 Block: 540039711022042 0 
+9351 Block: 540039711022043 0 
+9352 Block: 540039711022044 0 
+9353 Block: 540039711022045 0 
+9354 Block: 540039711022046 14 
+9355 Block: 540039711022047 0 
+9356 Block: 540039711022048 0 
+
+2354 REDISTRICTING [Ch. 3 
+9357 Block: 540039711022049 0 
+9358 Block: 540039711022050 0 
+9359 Block: 540039711022051 0 
+9360 Block: 540039711022052 8 
+9361 Block: 540039711022056 0 
+9362 Block: 540039711022061 0 
+9363 Block: 540039711022062 0 
+9364 Block: 540039711022063 0 
+9365 Block: 540039711022064 0 
+9366 Block: 540039711022065 0 
+9367 Block: 540039711022066 0 
+9368 Block: 540039711022067 0 
+9369 Block: 540039711022068 0 
+9370 Block: 540039711022069 0 
+9371 Block: 540039711022070 0 
+9372 Block: 540039711022071 0 
+9373 Block: 540039711022072 0 
+9374 Block: 540039711022073 0 
+9375 Block: 540039711022074 0 
+9376 Block: 540039711022075 0 
+9377 Block: 540039711022076 0 
+9378 Block: 540039711022077 0 
+9379 Block: 540039712011000 1 
+9380 Block: 540039712011001 49 
+9381 Block: 540039712011002 5 
+9382 Block: 540039712011003 12 
+9383 Block: 540039712011004 20 
+9384 Block: 540039712011005 9 
+9385 Block: 540039712011006 70 
+9386 Block: 540039712011007 7 
+9387 Block: 540039712011008 2 
+
+Ch. 3] REDISTRICTING 2355 
+9388 Block: 540039712011009 25 
+9389 Block: 540039712011010 58 
+9390 Block: 540039712011011 89 
+9391 Block: 540039712011012 0 
+9392 Block: 540039712011013 0 
+9393 Block: 540039712011014 31 
+9394 Block: 540039712011015 24 
+9395 Block: 540039712011016 0 
+9396 Block: 540039712011017 105 
+9397 Block: 540039712011018 26 
+9398 Block: 540039712011019 0 
+9399 Block: 540039712011020 0 
+9400 Block: 540039712011024 0 
+9401 Block: 540039712011025 2 
+9402 Block: 540039712011031 0 
+9403 Block: 540039712011032 0 
+9404 Block: 540039712011033 1 
+9405 Block: 540039712011034 0 
+9406 Block: 540039712011035 0 
+9407 Block: 540039712011041 0 
+9408 Block: 540039712011042 0 
+9409 Block: 540039712011043 27 
+9410 Block: 540039712011044 3 
+9411 Block: 540039712011045 1 
+9412 Block: 540039712011046 6 
+9413 Block: 540039712011047 14 
+9414 Block: 540039712011048 4 
+9415 Block: 540039712011049 268 
+9416 Block: 540039712011050 0 
+9417 Block: 540039712011051 38 
+9418 Block: 540039712011052 24 
+
+2356 REDISTRICTING [Ch. 3 
+9419 Block: 540039712011053 52 
+9420 Block: 540039712011054 0 
+9421 Block: 540039712011055 45 
+9422 Block: 540039712011056 37 
+9423 Block: 540039712011057 22 
+9424 Block:540039712011058 9 
+9425 Block: 540039712011059 0 
+9426 Block: 540039712011061 0 
+9427 Block:540039712011062 4 
+9428 Block: 540039712011063 2 
+9429 Block: 540039712011064 61 
+9430 Block: 540039712011065 3 
+9431 Block: 540039712011066 11 
+9432 Block: 540039712011067 0 
+9433 Block: 540039712012000 4 
+9434 Block: 540039712012001 15 
+9435 Block: 540039712012002 0 
+9436 Block: 540039712012007 9 
+9437 Block: 540039712014000 0 
+9438 Block: 540039712014001 33 
+9439 Block: 540039712014002 0 
+9440 Block: 540039712014003 23 
+9441 Block: 540039712014004 0 
+9442 Block: 540039712014005 365 
+9443 Block: 540039712014006 2 
+9444 Block: 540039712014007 6 
+9445 Block: 540039712014009 45 
+9446 Block: 540039712014010 2 
+9447 Block: 540039712014011 243 
+9448 Block: 540039712014013 4 
+9449 Block: 540039712014014 6 
+
+Ch. 3] REDISTRICTING 2357 
+9450 Block: 540039712014015 6 
+9451 Block: 540039712014016 0 
+9452 Block: 540039712014017 118 
+9453 Block: 540039712014021 0 
+9454 Block: 540039712014022 0 
+9455 Block: 540039712014053 0 
+9456 Block: 540039712014064 5 
+9457 Block: 540039712022041 0 
+9458 VTD 40 Subtotal 2,116 
+9459 VTD: 41 
+9460 Block: 540039712023005 301 
+9461 Block: 540039712023007 0 
+9462 Block: 540039712023008 0 
+9463 VTD 41 Subtotal 301 
+9464 VTD: 42 1,455 
+9465 VTD: 44 1,053 
+9466 VTD: 47 
+9467 Block: 540039712023035 0 
+9468 Block: 540039712023042 0 
+9469 Block: 540039712023047 0 
+9470 Block: 540039712023050 0 
+9471 Block: 540039712023051 30 
+9472 Block: 540039712023053 0 
+9473 Block: 540039712023057 7 
+9474 Block: 540039718001007 0 
+9475 Block: 540039718001008 0 
+9476 Block: 540039718001009 0 
+9477 Block: 540039718001010 0 
+9478 Block: 540039718001011 0 
+9479 Block: 540039718001012 0 
+9480 Block: 540039718001013 0 
+
+2358 REDISTRICTING [Ch. 3 
+9481 Block: 540039718001015 0 
+9482 Block: 540039718001016 0 
+9483 Block: 540039718001017 0 
+9484 Block: 540039718001018 0 
+9485 Block: 540039718001020 615 
+9486 Block: 540039718001021 3 
+9487 Block: 540039718001022 8 
+9488 Block: 540039718001023 0 
+9489 Block: 540039718001024 2 
+9490 Block: 540039718001025 6 
+9491 Block: 540039718001026 8 
+9492 Block: 540039718001027 2 
+9493 Block: 540039718001031 4 
+9494 Block: 540039718001032 0 
+9495 Block: 540039718001033 4 
+9496 Block: 540039718001034 0 
+9497 Block: 540039718001035 7 
+9498 Block: 540039718001036 0 
+9499 Block: 540039718001037 0 
+9500 Block: 540039718001084 0 
+9501 Block: 540039718001086 0 
+9502 Block: 540039718002037 2 
+9503 VTD 4 7 Subtotal 698 
+9504 VTD: 48 
+9505 Block: 540039712021000 323 
+9506 Block: 540039712021001 55 
+9507 Block: 540039712021002 163 
+9508 Block: 540039712021003 8 
+9509 Block: 540039712021004 0 
+9510 Block: 540039712021005 5 
+9511 Block: 540039712021006 19 
+
+Ch. 3] REDISTRICTING 2359 
+9512 Block: 540039712021007 4 
+9513 Block: 540039712021008 12 
+9514 Block: 540039712021009 2 
+9515 Block: 540039712021010 4 
+9516 Block: 540039712021011 0 
+9517 Block: 540039712021012 8 
+9518 Block: 540039712021013 9 
+9519 Block: 540039712021014 0 
+9520 Block: 540039712021015 0 
+9521 Block: 540039712021016 8 
+9522 Block: 540039712021017 4 
+9523 Block: 540039712021018 44 
+9524 Block: 540039712021019 35 
+9525 Block: 540039712021020 166 
+9526 Block: 540039712021021 6 
+9527 Block: 540039712021023 0 
+9528 Block: 540039712021024 17 
+9529 Block: 540039712023000 10 
+9530 Block: 540039712023001 43 
+9531 Block: 540039712023002 5 
+9532 Block: 540039712023003 8 
+9533 Block: 540039712023004 6 
+9534 Block: 540039712023010 123 
+9535 Block: 540039712023011 0 
+9536 Block: 540039712023012 17 
+9537 Block: 540039712023021 1 
+9538 Block: 540039712023023 92 
+9539 Block: 540039712023024 11 
+9540 Block: 540039712023025 49 
+9541 Block: 540039712023026 0 
+9542 Block: 540039712023027 66 
+
+2360 REDISTRICTING [Ch. 3 
+9543 Block: 540039712023028 12 
+9544 Block: 540039712023029 27 
+9545 Block: 540039712023030 22 
+9546 Block: 540039712023031 0 
+9547 Block: 540039712023032 239 
+9548 Block: 540039712023033 0 
+9549 Block: 540039712023037 55 
+9550 Block: 540039712023038 2 
+9551 Block: 540039712023039 0 
+9552 Block: 540039712023040 0 
+9553 Block: 540039712023041 20 
+9554 Block: 540039712023043 0 
+9555 Block: 540039712023044 0 
+9556 Block: 540039712023046 0 
+9557 Block: 540039712023048 2 
+9558 Block: 540039712023049 12 
+9559 Block: 540039712023052 0 
+9560 Block: 540039712023056 7 
+9561 Block: 540039712023059 0 
+9562 Block: 540039718001000 0 
+9563 Block: 540039718001001 0 
+9564 Block: 540039718001002 0 
+9565 Block: 540039718001003 0 
+9566 Block: 540039718001004 0 
+9567 Block: 540039718001005 0 
+9568 Block: 540039718001006 0 
+9569 Block: 540039718001014 0 
+9570 Block: 540039718001019 0 
+9571 VTD 48 Subtotal 1,721 
+9572 Berkeley WV County Subtotal 12,548 
+9573 Morgan WV County 
+
+Ch. 3] REDISTRICTING 2361 
+9574 VTD: 21 1,309 
+9575 VTD: 23 2,055 
+9576 VTD: 24 1,919 
+9577 VTD: 25 1,359 
+9578 Morgan WV County Subtotal 6,642 
+9579 District 59 Subtotal 19,190 
+9580 District 60 
+9581 Berkeley WV County 
+9582 VTD: 10 
+9583 Block: 540039713003017 1 
+9584 Block: 540039713003022 15 
+9585 Block: 540039713003028 0 
+9586 VTD 10 Subtotal 16 
+9587 VTD: 15 
+9588 Block: 540039713003013 4 
+9589 Block: 540039716001015 4 
+9590 VTD 15 Subtotal 8 
+9591 VTD: 33 3,047 
+9592 VTD: 36 
+9593 Block: 540039721021000 67 
+9594 Block: 540039721021001 47 
+9595 Block: 540039721021002 25 
+9596 Block: 540039721021003 495 
+9597 Block: 540039721021004 27 
+9598 Block: 540039721021005 0 
+9599 Block: 540039721021006 0 
+9600 Block: 540039721021007 74 
+9601 Block: 540039721021008 3 
+9602 Block: 540039721021009 44 
+9603 Block: 540039721021010 73 
+9604 Block: 540039721021011 180 
+
+2362 REDISTRICTING [Ch. 3 
+9605 Block: 540039721021012 0 
+9606 Block: 540039721023000 0 
+9607 Block: 540039721023003 141 
+9608 Block: 540039721023004 37 
+9609 Block: 540039721023006 2 
+9610 Block: 540039721023007 0 
+9611 Block: 540039721023008 0 
+9612 Block: 540039721023023 8 
+9613 Block: 540039721023026 0 
+9614 Block: 540039721023031 50 
+9615 Block: 540039721023032 0 
+9616 Block: 540039721023035 0 
+9617 Block: 540039721023037 20 
+9618 Block: 540039721023038 24 
+9619 Block: 540039721026016 12 
+9620 VTD 36 Subtotal 1,329 
+9621 VTD: 37 
+9622 Block: 540039721022010 66 
+9623 Block: 540039721022011 4 
+9624 Block: 540039721022016 40 
+9625 Block: 540039721022018 6 
+9626 Block: 540039721022023 6 
+9627 Block: 540039721022033 47 
+9628 Block: 540039721022034 10 
+9629 Block: 540039721022035 24 
+9630 Block: 540039721022036 2 
+9631 Block: 540039721026001 4 
+9632 Block: 540039721026002 0 
+9633 Block: 540039721026003 0 
+9634 Block: 540039721026004 602 
+9635 Block: 540039721026005 24 
+
+Ch. 3] REDISTRICTING 2363 
+9636 Block: 540039721026006 42 
+9637 Block: 540039721026007 30 
+9638 Block: 540039721026008 41 
+9639 Block: 540039721026010 62 
+9640 Block: 540039721026011 51 
+9641 Block: 540039721026012 38 
+9642 Block: 540039721026013 39 
+9643 Block: 540039721026014 53 
+9644 Block: 540039721026015 44 
+9645 Block: 540039721026017 0 
+9646 Block: 540039721026018 26 
+9647 Block: 540039721026019 34 
+9648 Block: 540039721026020 40 
+9649 Block: 540039721026021 33 
+9650 Block: 540039721026022 0 
+9651 Block: 540039721026023 5 
+9652 Block: 540039721026024 95 
+9653 Block: 540039721026025 0 
+9654 Block: 540039721026026 27 
+9655 Block: 540039721026027 44 
+9656 Block: 540039721026028 73 
+9657 Block: 540039721026029 16 
+9658 Block: 540039721026030 62 
+9659 Block: 540039721026031 1 
+9660 Block: 540039721026033 21 
+9661 VTD 3 7 Subtotal 1,712 
+9662 VTD: 38 
+9663 Block: 540039712013016 8 
+9664 Block: 540039712015000 152 
+9665 Block: 540039712015001 5 
+9666 Block: 540039712015002 7 
+
+2364 REDISTRICTING [Ch. 3 
+9667 Block: 540039712015003 130 
+9668 Block: 540039712015004 37 
+9669 Block: 540039712015008 55 
+9670 Block: 540039712015009 38 
+9671 Block: 540039712015010 22 
+9672 Block: 540039712015011 0 
+9673 Block: 540039712015012 216 
+9674 Block: 540039712015013 15 
+9675 Block: 540039712015014 11 
+9676 Block: 540039712015015 384 
+9677 Block: 540039712015019 0 
+9678 Block: 540039712015020 0 
+9679 Block: 540039712015021 38 
+9680 Block: 540039712015022 171 
+9681 Block: 540039712015028 40 
+9682 Block: 540039713003001 12 
+9683 Block: 540039713003002 0 
+9684 Block: 540039713003003 141 
+9685 Block: 540039713003004 0 
+9686 Block: 540039713003005 10 
+9687 Block: 540039713003006 33 
+9688 Block: 540039713003010 280 
+9689 Block: 540039713003011 6 
+9690 Block: 540039713003012 39 
+9691 Block: 540039713003014 32 
+9692 Block: 540039713003019 35 
+9693 Block: 540039713003029 5 
+9694 Block: 540039713003030 55 
+9695 Block: 540039713003050 13 
+9696 Block: 540039713003051 0 
+9697 Block: 540039713003052 132 
+
+Ch. 3] REDISTRICTING 2365 
+9698 Block: 540039713003057 0 
+9699 Block: 540039716002000 0 
+9700 Block: 540039716002001 1 
+9701 Block: 540039716002002 0 
+9702 Block: 540039718001042 0 
+9703 Block: 540039718001057 1 
+9704 Block: 540039718001066 0 
+9705 Block: 540039718001068 0 
+9706 Block: 540039719002013 0 
+9707 VTD 38 Subtotal 2,124 
+9708 VTD: 41 
+9709 Block: 540039712014030 0 
+9710 Block: 540039712021022 0 
+9711 Block: 540039712023006 0 
+9712 Block: 540039712023009 3 
+9713 Block: 540039712023013 5 
+9714 Block: 540039712023014 2 
+9715 Block: 540039712023015 0 
+9716 Block: 540039712023016 0 
+9717 Block: 540039712023017 70 
+9718 Block: 540039712023018 6 
+9719 Block: 540039712023019 2 
+9720 Block: 540039712023020 18 
+9721 Block: 540039712023022 17 
+9722 Block: 540039712023034 0 
+9723 Block: 540039712023045 167 
+9724 Block: 540039712023055 28 
+9725 Block: 540039712023058 0 
+9726 Block: 540039712023060 0 
+9727 Block: 540039712024000 10 
+9728 Block: 540039712024001 16 
+
+2366 REDISTRICTING [Ch. 3 
+9729 Block: 540039712024002 136 
+9730 Block: 540039712024003 736 
+9731 Block: 540039712024004 2 
+9732 Block: 540039712024005 48 
+9733 Block: 540039712024006 0 
+9734 Block: 540039712024007 5 
+9735 Block: 540039712024008 3 
+9736 Block: 540039712024009 99 
+9737 Block: 540039712024010 13 
+9738 Block: 540039712024011 15 
+9739 Block: 540039712024012 2 
+9740 Block: 540039712024013 46 
+9741 Block: 540039712024014 18 
+9742 Block: 540039712024015 10 
+9743 Block: 540039712024016 26 
+9744 Block: 540039712024017 249 
+9745 Block: 540039712024018 20 
+9746 Block: 540039712024019 0 
+9747 Block: 540039712024020 0 
+9748 Block: 540039712024021 76 
+9749 Block: 540039712024022 6 
+9750 Block: 540039712024023 7 
+9751 Block: 540039712024024 147 
+9752 Block: 540039712024025 6 
+9753 Block: 540039712024026 0 
+9754 Block: 540039712024027 126 
+9755 Block: 540039712024028 3 
+9756 Block: 540039712024029 38 
+9757 Block: 540039712024030 0 
+9758 Block: 540039712024031 0 
+9759 Block: 540039712024032 0 
+
+Ch. 3) REDISTRICTING 2367 
+9760 Block: 540039712024033 8 
+9761 Block: 540039712024034 0 
+9762 Block: 540039712024035 2 
+9763 Block: 540039712024036 17 
+9764 Block: 540039712024037 3 
+9765 Block: 540039712024038 2 
+9766 Block: 540039712024039 3 
+9767 Block: 540039712024040 0 
+9768 Block: 540039712024041 0 
+9769 Block: 540039712024042 29 
+9770 Block: 540039712024043 61 
+9771 Block: 540039712024044 0 
+9772 VTD 41 Subtotal 2,306 
+9773 VTD: 43 1,667 
+9774 VTD: 45 2,551 
+9775 VTD: 46 
+9776 Block: 540039712015007 15 
+9777 Block: 540039718001043 0 
+9778 Block: 540039718001044 271 
+9779 Block: 540039718001045 2 
+9780 Block: 540039718001046 3 
+9781 Block: 540039718001047 0 
+9782 Block: 540039718001048 42 
+9783 Block: 540039718001050 228 
+9784 Block: 540039718001051 21 
+9785 Block: 540039718001052 3 
+9786 Block: 540039718001053 0 
+9787 Block: 540039718001054 9 
+9788 Block: 540039718001055 0 
+9789 Block: 540039718001056 85 
+9790 Block: 540039718001060 151 
+
+2368 REDISTRICTING [Ch. 3 
+9791 Block: 540039718001061 0 
+9792 Block: 540039718001062 31 
+9793 Block: 540039718001063 3 
+9794 Block: 540039718001064 58 
+9795 Block: 540039718001072 34 
+9796 Block: 540039718001073 13 
+9797 Block: 540039718001079 20 
+9798 Block: 540039718001089 12 
+9799 Block: 540039718001090 0 
+9800 Block: 540039718001091 2 
+9801 Block: 540039718001092 7 
+9802 Block: 540039718001093 0 
+9803 Block: 540039718003001 29 
+9804 Block: 540039718003002 0 
+9805 Block: 540039718003003 141 
+9806 Block: 540039718003005 38 
+9807 Block: 540039718003007 37 
+9808 Block: 540039718003015 7 
+9809 Block: 540039718003044 14 
+9810 Block: 540039718003045 6 
+9811 Block: 540039718003046 0 
+9812 VTD 46 Subtotal 1,282 
+9813 VTD: 47 
+9814 Block: 540039718002000 354 
+9815 Block: 540039718002001 0 
+9816 Block: 540039718002002 0 
+9817 Block: 540039718002003 13 
+9818 Block: 540039718002005 79 
+9819 Block: 540039718002006 175 
+9820 Block: 540039718002007 25 
+9821 Block: 540039718002008 52 
+
+Ch. 3] REDISTRICTING 2369 
+9822 Block: 540039718002009 0 
+9823 Block: 540039718002010 0 
+9824 Block: 540039718002011 29 
+9825 Block: 540039718002012 141 
+9826 Block: 540039718002013 0 
+9827 Block: 540039718002014 19 
+9828 Block: 540039718002015 0 
+9829 Block: 540039718002017 78 
+9830 Block: 540039718002018 0 
+9831 Block: 540039718002019 358 
+9832 Block: 540039718002020 2 
+9833 Block: 540039718002021 3 
+9834 Block: 540039718002022 4 
+9835 Block: 540039718002023 1 
+9836 Block: 540039718002028 0 
+9837 Block: 540039718002030 0 
+9838 Block: 540039718002034 2 
+9839 Block: 540039718002035 5 
+9840 Block: 540039718002039 0 
+9841 Block: 540039718002045 0 
+9842 Block: 540039718002046 0 
+9843 Block: 540039718004025 0 
+9844 Block: 540039718004026 8 
+9845 Block: 540039718004027 3 
+9846 Block: 540039718004028 0 
+9847 VTD 4 7 Subtotal 1,351 
+9848 VTD: 48 
+9849 Block: 540039712023036 2 
+9850 Block: 540039712023054 23 
+9851 VTD 48 Subtotal 25 
+9852 VTD: 51 1,896 
+
+2370 REDISTRICTING (Ch. 3 
+9853 Berkeley WV County Subtotal 19,314 
+9854 District 60 Subtotal 19,314 
+9855 District 61 
+9856 Berkeley WV County 
+9857 VTD: 1 
+9858 Block: 540039717002002 54 
+9859 Block: 540039717002003 2 
+9860 Block: 540039717002004 13 
+9861 Block:540039717002005 65 
+9862 Block: 540039717002009 9 
+9863 Block: 540039717002014 45 
+9864 Block: 540039717004001 0 
+9865 Block: 540039717004002 127 
+9866 Block: 540039717004003 0 
+9867 Block: 540039717004005 0 
+9868 Block: 540039717004007 0 
+9869 Block: 540039717004008 0 
+9870 Block: 540039717004009 0 
+9871 Block: 540039717004010 0 
+9872 Block: 540039717004011 0 
+9873 Block: 540039717004012 0 
+9874 Block: 540039717004013 0 
+9875 Block: 540039717004023 235 
+9876 Block: 540039717004024 32 
+9877 Block: 540039717004025 8 
+9878 Block: 540039717004026 37 
+9879 Block: 540039717004027 0 
+9880 Block: 540039717004032 50 
+9881 Block: 540039717004036 0 
+9882 Block: 540039717004037 0 
+9883 Block:540039717004038 0 
+
+Ch. 3] REDISTRICTING 2371 
+9884 Block: 540039717004039 0 
+9885 Block: 540039717004040 0 
+9886 Block: 540039717004041 0 
+9887 Block: 540039717004042 1 
+9888 Block: 540039717004043 19 
+9889 Block: 540039717004044 10 
+9890 Block: 540039717004045 33 
+9891 Block: 540039717005004 30 
+9892 Block: 540039717005005 26 
+9893 Block: 540039717005006 36 
+9894 Block: 540039717005007 68 
+9895 Block: 540039717005008 101 
+9896 Block: 540039717005009 34 
+9897 Block: 540039717005010 65 
+9898 Block: 540039717005011 56 
+9899 Block: 540039717005012 23 
+9900 Block: 540039717005013 22 
+9901 Block: 540039717005014 17 
+9902 Block: 540039717005015 22 
+9903 Block: 540039717005016 15 
+9904 Block: 540039717005025 21 
+9905 Block: 540039717006004 22 
+9906 Block: 540039717006005 9 
+9907 Block: 540039717006006 0 
+9908 Block: 540039717006007 26 
+9909 Block: 540039717006008 7 
+9910 Block: 540039717006009 12 
+9911 Block: 540039717006010 30 
+9912 Block: 540039717006011 4 
+9913 Block: 540039717006012 8 
+9914 Block: 540039717006013 18 
+
+2372 REDISTRICTING [Ch. 3 
+9915 Block: 540039717006014 6 
+9916 Block: 540039717006015 22 
+9917 Block: 540039717006016 14 
+9918 Block: 540039717006017 15 
+9919 Block: 540039717006018 10 
+9920 Block: 540039717006019 0 
+9921 Block: 540039717006020 35 
+9922 Block: 540039717006021 42 
+9923 Block: 540039717006022 6 
+9924 Block: 540039717006023 0 
+9925 Block: 540039717006024 8 
+9926 Block: 540039717006034 7 
+9927 Block: 540039717007004 24 
+9928 Block: 540039717007005 11 
+9929 Block: 540039717007006 14 
+9930 Block: 540039717007007 8 
+9931 Block: 540039717007009 22 
+9932 Block: 540039717007010 2 
+9933 Block: 540039717007011 30 
+9934 Block: 540039717007012 34 
+9935 Block: 540039717007013 14 
+9936 Block: 540039717007015 14 
+9937 Block: 540039717007016 23 
+9938 Block: 540039717007017 39 
+9939 Block: 540039717007020 35 
+9940 Block: 540039717007021 16 
+9941 Block: 540039717007022 15 
+9942 Block: 540039717007023 43 
+9943 Block: 540039717007028 0 
+9944 Block: 540039717007029 3 
+9945 Block: 540039717007032 17 
+
+Ch. 3] REDISTRICTING 2373 
+9946 Block: 540039719002022 0 
+9947 VTD 1 Subtotal 1,941 
+9948 VTD: 10 
+9949 Block: 540039713003015 0 
+9950 Block: 540039713003016 748 
+9951 Block: 540039713003018 44 
+9952 Block: 540039713003020 10 
+9953 Block: 540039713003021 0 
+9954 Block: 540039713003023 19 
+9955 Block: 540039713003024 26 
+9956 Block: 540039713003025 207 
+9957 Block: 540039713003026 0 
+9958 Block: 540039713003031 27 
+9959 Block: 540039713003053 0 
+9960 Block: 540039716001031 0 
+9961 Block: 540039716001032 0 
+9962 Block: 540039716002003 0 
+9963 Block: 540039716002004 0 
+9964 Block: 540039716002005 0 
+9965 Block: 540039716002006 0 
+9966 Block: 540039716002007 70 
+9967 Block: 540039716002008 101 
+9968 Block: 540039716002009 213 
+9969 Block: 540039716002010 45 
+9970 Block: 540039716002011 12 
+9971 Block: 540039716002012 7 
+9972 Block: 540039716002015 115 
+9973 Block: 540039716002016 47 
+9974 Block: 540039716002017 29 
+9975 Block: 540039716002018 0 
+9976 Block: 540039716002033 20 
+
+2374 REDISTRICTING [Ch. 3 
+9977 Block: 540039716002034 0 
+9978 Block: 540039716002035 6 
+9979 Block: 540039716002036 0 
+9980 Block: 540039716002037 0 
+9981 Block: 540039716003000 5 
+9982 Block: 540039716003001 11 
+9983 Block: 540039716003002 5 
+9984 VTD 10 Subtotal 1,767 
+9985 VTD: 11 645 
+9986 VTD: 14 925 
+9987 VTD: 15 
+9988 Block: 540039713003032 106 
+9989 Block: 540039713003033 27 
+9990 Block: 540039713003035 12 
+9991 Block: 540039713003036 0 
+9992 Block: 540039713003037 0 
+9993 Block: 540039713003048 0 
+9994 Block: 540039713003049 0 
+9995 Block: 540039713004052 0 
+9996 Block: 540039713004053 0 
+9997 Block: 540039713004057 0 
+9998 Block: 540039713004058 0 
+9999 Block: 540039713004059 0 
+10000 Block: 540039713004060 0 
+10001 Block: 540039716001002 48 
+10002 Block: 540039716001003 6 
+10003 Block: 540039716001010 4 
+10004 Block:540039716001016 0 
+10005 VTD 15 Subtotal 203 
+10006 VTD: 15A 
+10007 Block:540039714002022 4 
+
+Ch. 3] REDISTRICTING 2375 
+10008 Block: 540039714002023 14 
+10009 Block: 540039714005015 0 
+10010 Block: 540039714005016 62 
+10011 Block: 540039714005017 0 
+10012 Block: 540039714005018 52 
+10013 Block: 540039714005019 17 
+10014 Block: 540039714005020 22 
+10015 Block: 540039714005021 133 
+10016 Block: 540039714005023 58 
+10017 Block: 540039714005024 21 
+10018 Block: 540039714005025 57 
+10019 Block: 540039714005026 71 
+10020 Block: 540039714005027 18 
+10021 Block: 540039714005029 54 
+10022 Block: 540039714005030 3 
+10023 Block: 540039715001000 65 
+10024 Block: 540039715001001 0 
+10025 Block: 540039715001002 6 
+10026 Block: 540039715001003 0 
+10027 Block: 540039715001004 0 
+10028 Block: 540039715001009 2 
+10029 Block: 540039715001010 18 
+10030 Block: 540039715001011 2 
+10031 Block: 540039715001012 0 
+10032 VTD 15A Subtotal 679 
+10033 VTD: 16 
+10034 Block: 540039714002014 151 
+10035 Block: 540039714002015 40 
+10036 Block: 540039714002026 102 
+10037 Block: 540039714002027 0 
+10038 Block: 540039714005006 0 
+
+2376 REDISTRICTING [Ch. 3 
+10039 VTD 16 Subtotal 293 
+10040 VTD: 17 
+10041 Block: 540039714005028 34 
+10042 Block: 540039715001006 86 
+10043 Block: 540039715001007 1 
+10044 Block: 540039715001008 11 
+10045 Block: 540039715001015 39 
+10046 Block: 540039715001016 23 
+10047 Block: 540039715001017 5 
+10048 Block: 540039715001018 12 
+10049 Block: 540039715001019 6 
+10050 Block: 540039715001020 31 
+10051 Block: 540039715001021 0 
+10052 Block: 540039715001022 12 
+10053 Block: 540039715001023 0 
+10054 Block: 540039715001024 20 
+10055 Block: 540039715001025 15 
+10056 Block: 540039715001026 7 
+10057 Block: 540039715001027 11 
+10058 Block: 540039715001028 16 
+10059 Block: 540039715001029 3 
+10060 Block: 540039715001030 4 
+10061 Block: 540039715001031 9 
+10062 Block: 540039715001032 13 
+10063 Block: 540039715001033 5 
+10064 Block: 540039715001034 20 
+10065 Block: 540039715001035 12 
+10066 Block: 540039715001036 14 
+10067 Block: 540039715001037 19 
+10068 Block: 540039715001038 25 
+10069 Block: 540039715001039 11 
+
+Ch. 3] REDISTRICTING 2377 
+10070 Block: 540039715001040 5 
+10071 Block:540039715001041 8 
+10072 Block: 540039715001042 16 
+10073 Block: 540039715001043 20 
+10074 Block: 540039715001044 39 
+10075 Block: 540039715001045 0 
+10076 Block: 540039715001046 16 
+10077 Block: 540039715001047 23 
+10078 Block: 540039715001048 4 
+10079 Block: 540039715001049 16 
+10080 Block: 540039715001050 2 
+10081 Block: 540039715001051 17 
+10082 Block: 540039715001052 7 
+10083 Block: 540039715001053 0 
+10084 Block: 540039715001054 29 
+10085 Block: 540039715001055 20 
+10086 Block: 540039715001056 3 
+10087 Block: 540039715001057 45 
+10088 Block: 540039715001058 6 
+10089 Block: 540039715001059 9 
+10090 Block: 540039715001060 44 
+10091 Block: 540039715002000 28 
+10092 Block: 540039715002001 40 
+10093 Block: 540039715002002 41 
+10094 Block: 540039715002003 27 
+10095 Block: 540039715002004 93 
+10096 Block: 540039715002005 16 
+10097 Block: 540039715002006 17 
+10098 Block: 540039715002007 61 
+10099 Block: 540039715002008 75 
+10100 Block: 540039715002009 19 
+
+2378 REDISTRICTING [Ch. 3 
+10101 Block: 540039715002010 13 
+10102 Block: 540039715002012 31 
+10103 Block: 540039715002013 25 
+10104 Block: 540039715002014 12 
+10105 Block: 540039715002016 34 
+10106 Block: 540039715002017 50 
+10107 VTD 17 Subtotal 1,375 
+10108 VTD: 18 
+10109 Block: 540039713003008 0 
+10110 Block: 540039713003038 0 
+10111 Block: 540039713004054 0 
+10112 Block: 540039713004056 0 
+10113 VTD 18 Subtotal 0 
+10114 VTD:2 1,562 
+10115 VTD: 22 
+10116 Block: 540039712015016 0 
+10117 Block: 540039712015017 8 
+10118 Block: 540039712015018 0 
+10119 Block: 540039712015023 26 
+10120 Block: 540039712015024 28 
+10121 Block: 540039712015025 11 
+10122 Block: 540039716003009 0 
+10123 Block: 540039716003010 0 
+10124 Block: 540039717004000 0 
+10125 Block: 540039719002000 0 
+10126 Block: 540039719002001 0 
+10127 Block: 540039719002002 10 
+10128 Block: 540039719002003 15 
+10129 Block: 540039719002004 20 
+10130 Block: 540039719002005 0 
+10131 Block: 540039719002006 0 
+
+Ch. 3] REDISTRICTING 2379 
+10132 Block: 540039719002007 50 
+10133 Block: 540039719002008 444 
+10134 Block: 540039719002009 0 
+10135 Block: 540039719002010 0 
+10136 Block: 540039719002011 17 
+10137 Block: 540039719002012 6 
+10138 Block: 540039719002014 3 
+10139 Block: 540039719002015 326 
+10140 Block: 540039719002016 93 
+10141 Block: 540039719002017 50 
+10142 Block: 540039719002018 118 
+10143 Block: 540039719002019 42 
+10144 Block: 540039719002020 107 
+10145 Block: 540039719002023 35 
+10146 Block: 540039719002024 312 
+10147 Block: 540039719002025 12 
+10148 Block: 540039719002026 18 
+10149 Block: 540039719002028 178 
+10150 Block: 540039719002029 34 
+10151 Block: 540039719002030 22 
+10152 Block: 540039719002031 28 
+10153 Block: 540039719002032 19 
+10154 Block: 540039719002033 33 
+10155 Block: 540039719002034 12 
+10156 Block: 540039719002035 0 
+10157 Block: 540039719002036 11 
+10158 Block: 540039719002037 172 
+10159 Block: 540039719002038 11 
+10160 Block: 540039719002041 19 
+10161 Block: 540039719002042 0 
+10162 Block: 540039719002043 32 
+
+2380 REDISTRICTING [Ch. 3 
+10163 Block: 540039719002044 83 
+10164 Block: 540039719002047 9 
+10165 Block: 540039719002048 1 
+10166 Block: 540039719002049 17 
+10167 Block: 540039719002050 0 
+10168 VTD 22 Subtotal 2,432 
+10169 VTD: 24 
+10170 Block: 540039715004038 0 
+10171 Block: 540039717007002 52 
+10172 Block: 540039717007003 22 
+10173 Block: 540039717007008 20 
+10174 Block: 540039717007024 6 
+10175 Block: 540039717007025 13 
+10176 Block: 540039719005016 0 
+10177 Block: 540039720001005 0 
+10178 Block: 540039720001006 0 
+10179 Block: 540039720001009 1 
+10180 Block: 540039720001013 109 
+10181 Block: 540039720001020 34 
+10182 Block: 540039720001021 43 
+10183 Block: 540039720001022 20 
+10184 Block: 540039720001024 7 
+10185 Block: 540039720001049 2 
+10186 VTD 24 Subtotal 329 
+10187 VTD: 28 
+10188 Block: 540039714003018 5 
+10189 Block: 540039714003019 12 
+10190 Block: 540039715003031 0 
+10191 Block: 540039720001001 0 
+10192 VTD 28 Subtotal 17 
+10193 VTD: 38 
+
+Ch. 3] REDISTRICTING 2381 
+10194 Block: 540039713003027 0 
+10195 VTD 38 Subtotal 0 
+10196 VTD: 46 
+10197 Block: 540039712015026 5 
+10198 Block: 540039712015027 0 
+10199 Block:540039718001049 13 
+10200 Block: 540039718001067 249 
+10201 Block: 540039718001069 7 
+10202 Block: 540039718001070 7 
+10203 Block: 540039718001071 21 
+10204 Block: 540039718001074 23 
+10205 VTD 46 Subtotal 325 
+10206 VTD: 5 
+10207 Block: 540039715003027 24 
+10208 Block: 540039715003028 0 
+10209 Block: 540039715003029 0 
+10210 Block: 540039715003030 0 
+10211 Block: 540039715004000 51 
+10212 Block: 540039715004001 97 
+10213 Block: 540039715004002 28 
+10214 Block: 540039715004003 33 
+10215 Block: 540039715004004 33 
+10216 Block: 540039715004005 11 
+10217 Block: 540039715004006 0 
+10218 Block: 540039715004007 6 
+10219 Block: 540039715004008 23 
+10220 Block: 540039715004009 43 
+10221 Block: 540039715004010 0 
+10222 Block: 540039715004011 65 
+10223 Block: 540039715004012 0 
+10224 Block: 540039715004013 3 
+
+2382 REDISTRICTING [Ch. 3 
+10225 Block: 540039715004014 36 
+10226 Block: 540039715004015 17 
+10227 Block: 540039715004016 75 
+10228 Block: 540039715004017 25 
+10229 Block: 540039715004018 24 
+10230 Block: 540039715004019 94 
+10231 Block: 540039715004020 29 
+10232 Block: 540039715004027 2 
+10233 Block:540039715004028 13 
+10234 Block: 540039715004029 9 
+10235 Block: 540039715004030 6 
+10236 Block: 540039715004031 14 
+10237 Block: 540039715004036 6 
+10238 Block: 540039715004039 10 
+10239 Block:540039717001015 17 
+10240 Block: 540039717001016 8 
+10241 Block: 540039717001018 5 
+10242 Block: 540039717001019 13 
+10243 Block: 540039717001020 40 
+10244 Block: 540039717001021 9 
+10245 Block: 540039717005017 19 
+10246 Block: 540039717005018 37 
+10247 Block:540039717005019 43 
+10248 Block: 540039717005020 30 
+10249 Block: 540039717005021 14 
+10250 Block: 540039717005022 31 
+10251 Block:540039717005023 24 
+10252 Block: 540039717005024 18 
+10253 Block: 540039717006000 19 
+10254 Block: 540039717006001 19 
+10255 Block: 540039717006002 13 
+
+Ch. 3] REDISTRICTING 2383 
+10256 Block: 540039717006003 15 
+10257 Block: 540039717006027 15 
+10258 Block: 540039717006028 21 
+10259 Block: 540039717006029 25 
+10260 Block: 540039717006030 42 
+10261 Block: 540039717006031 51 
+10262 Block: 540039717006032 15 
+10263 Block: 540039717006033 44 
+10264 Block: 540039717007000 3 
+10265 Block: 540039717007001 0 
+10266 Block: 540039720001003 0 
+10267 Block: 540039720001004 166 
+10268 Block: 540039720001007 0 
+10269 Block: 540039720001008 0 
+10270 Block: 540039720001019 0 
+10271 Block: 540039720001023 36 
+10272 Block: 540039720001025 39 
+10273 Block: 540039720001026 0 
+10274 Block: 540039720001034 6 
+10275 Block: 540039720001035 10 
+10276 Block: 540039720001036 35 
+10277 Block: 540039720001046 58 
+10278 Block: 540039720001047 0 
+10279 VTD 5 Subtotal 1,717 
+10280 VTD:6 1,068 
+10281 VTD: 7 I ,221 
+10282 VTD: 8 1,033 
+10283 VTD: 9 940 
+10284 Berkeley WV County 18,472 
+10285 District 61 Subtotal 18,472 
+10286 District 62 
+
+2384 REDISTRICTING [Ch. 3 
+10287 Berkeley WV County 
+10288 VTD: 15 
+10289 Block:540039713004049 0 
+10290 VTD 15 Subtotal 0 
+10291 VTD: 18 
+10292 Block: 540039711023023 2 
+10293 Block: 540039711023025 0 
+10294 Block: 540039713002007 2 
+10295 Block: 540039713002008 20 
+10296 Block: 540039713002009 29 
+10297 Block: 540039713002013 0 
+10298 Block: 540039713002014 73 
+10299 Block: 540039713002015 2 
+10300 Block: 540039713002016 6 
+10301 Block: 540039713002017 16 
+10302 Block: 540039713003000 0 
+10303 Block: 540039713003007 384 
+10304 Block: 540039713003009 68 
+10305 Block: 540039713003039 37 
+10306 Block: 540039713003040 0 
+10307 Block: 540039713003041 0 
+10308 Block: 540039713003042 0 
+10309 Block: 540039713003055 12 
+10310 Block: 540039713003056 0 
+10311 Block: 540039713004002 490 
+10312 Block: 540039713004003 0 
+10313 Block: 540039713004004 0 
+10314 Block: 540039713004005 0 
+10315 Block: 540039713004006 0 
+10316 Block: 540039713004007 0 
+10317 Block: 540039713004008 50 
+
+Ch. 3) REDISTRICTING 2385 
+10318 Block: 540039713004009 0 
+10319 Block: 540039713004010 0 
+10320 Block: 540039713004011 0 
+10321 Block: 540039713004012 0 
+10322 Block: 540039713004013 0 
+10323 Block: 540039713004014 0 
+10324 Block: 540039713004015 0 
+10325 Block: 540039713004016 3 
+10326 Block: 540039713004017 0 
+10327 Block: 540039713004018 0 
+10328 Block: 540039713004019 0 
+10329 Block: 540039713004021 0 
+10330 Block: 540039713004022 0 
+10331 Block: 540039713004023 28 
+10332 Block: 540039713004026 0 
+10333 Block: 540039713004027 373 
+10334 Block: 540039713004028 0 
+10335 Block: 540039713004029 0 
+10336 Block: 540039713004030 0 
+10337 Block: 540039713004031 0 
+10338 Block: 540039713004032 0 
+10339 Block: 540039713004033 0 
+10340 Block: 540039713004034 0 
+10341 Block: 540039713004035 0 
+10342 Block: 540039713004036 24 
+10343 Block: 540039713004037 0 
+10344 Block: 540039713004038 0 
+10345 Block: 540039713004039 551 
+10346 Block: 540039713004040 0 
+10347 Block: 540039713004041 35 
+10348 Block: 540039713004042 0 
+
+2386 REDISTRICTING (Ch. 3 
+10349 Block: 540039713004043 25 
+10350 Block: 540039713004044 0 
+10351 Block:540039713004045 21 
+10352 Block: 540039713004046 82 
+10353 Block: 540039713004047 0 
+10354 Block: 540039713004048 0 
+10355 Block: 540039713004050 0 
+10356 Block: 540039713004051 19 
+10357 Block: 540039713004055 0 
+10358 Block: 540039713004061 0 
+10359 Block:540039713004062 0 
+10360 Block: 540039713004063 0 
+10361 Block:540039713004064 21 
+10362 Block: 540039713004065 63 
+10363 Block: 540039713004066 66 
+10364 Block: 540039713004067 0 
+10365 Block:540039713004068 20 
+10366 Block: 540039713004069 11 
+10367 Block: 540039713004070 52 
+10368 VTD 18 Subtotal 2,585 
+10369 VTD: 19 
+10370 Block: 540039711021000 0 
+10371 Block: 540039711021001 366 
+10372 Block: 540039711021002 10 
+10373 Block: 540039711021003 37 
+10374 Block: 540039711021004 26 
+10375 Block: 540039711021005 8 
+10376 Block: 540039711021006 138 
+10377 Block: 540039711021007 12 
+10378 Block:540039711021008 40 
+10379 Block: 540039711021009 2 
+
+Ch. 3] REDISTRICTING 2387 
+10380 Block:540039711021010 0 
+10381 Block:540039711021011 79 
+10382 Block: 540039711021012 222 
+10383 Block: 540039711021013 0 
+10384 Block:540039711021014 9 
+10385 Block: 540039711021015 44 
+10386 Block: 540039711021016 21 
+10387 Block: 540039711021017 53 
+10388 Block: 540039711021018 46 
+10389 Block: 540039711021019 2 
+10390 Block: 540039711021021 0 
+10391 Block: 540039711021032 199 
+10392 Block: 540039711021037 47 
+10393 Block: 540039711021038 76 
+10394 Block: 540039711021039 5 
+10395 Block: 540039711021043 2 
+10396 Block: 540039711022000 237 
+10397 Block: 540039711022001 62 
+10398 Block: 540039711022002 35 
+10399 Block: 540039711022003 1 
+10400 Block: 540039711022053 25 
+10401 Block: 540039711022054 53 
+10402 Block: 540039711022055 0 
+10403 Block: 540039711022057 8 
+10404 Block: 540039711022058 0 
+10405 VTD 19 Subtotal 1,865 
+10406 VTD: 20 1,658 
+10407 VTD: 21 5,078 
+10408 VTD: 23 3,569 
+10409 VTD: 26 1,891 
+10410 VTD: 40 
+
+2388 REDISTRICTING [Ch. 3 
+10411 Block: 540039712011021 2 
+10412 Block: 540039712011022 132 
+10413 Block: 540039712011023 28 
+10414 Block: 540039712011026 15 
+10415 Block: 540039712011027 28 
+10416 Block: 540039712011028 6 
+10417 Block: 540039712011029 0 
+10418 Block: 540039712011030 0 
+10419 Block: 540039712011036 2 
+10420 Block: 540039712011037 41 
+10421 Block: 540039712011038 10 
+10422 Block: 540039712011039 6 
+10423 Block: 540039712011040 4 
+10424 Block: 540039712011060 4 
+10425 Block: 540039712011068 13 
+10426 Block: 540039712011069 0 
+10427 Block: 540039712012019 8 
+10428 Block: 540039712012020 0 
+10429 Block: 540039712012023 234 
+10430 Block: 540039712012024 0 
+10431 Block: 540039712012026 13 
+10432 Block: 540039712012027 12 
+10433 Block: 540039712012028 0 
+10434 Block: 540039712012029 0 
+10435 Block: 540039712012032 105 
+10436 Block: 540039712012033 77 
+10437 Block: 540039712012034 0 
+10438 Block: 540039712012035 0 
+10439 Block: 540039712012036 18 
+10440 Block: 540039712012038 21 
+10441 Block: 540039712012039 276 
+
+Ch. 3] REDISTRICTING 2389 
+10442 Block: 540039712012040 26 
+10443 Block: 540039712012041 69 
+10444 VTD 40 Subtotal 1,150 
+10445 Berkeley WV County Subtotal 17,796 
+10446 District 62 Subtotal 17,796 
+10447 District 63 
+10448 Berkeley WV County 
+10449 VTD: 15 
+10450 Block: 540039713003043 0 
+10451 Block: 540039716001000 0 
+10452 Block: 540039716001001 0 
+10453 VTD 15 Subtotal 0 
+10454 VTD: 15A 
+10455 Block: 540039714002020 4 
+10456 Block: 540039714002024 3 
+10457 Block: 540039714002025 0 
+10458 Block: 540039714005009 0 
+10459 Block: 540039714005010 0 
+10460 Block: 540039714005022 0 
+10461 Block: 540039715001005 0 
+10462 Block: 540039715001013 0 
+10463 Block: 540039715001014 0 
+10464 VTD 15A Subtotal 7 
+10465 VTD: 16 
+10466 Block: 540039713003044 1 
+10467 Block: 540039713003045 0 
+10468 Block: 540039713003046 0 
+10469 Block: 540039713003047 0 
+10470 Block: 540039713003054 0 
+10471 Block: 540039714002000 232 
+10472 Block: 540039714002001 46 
+
+2390 REDISTRICTING [Ch. 3 
+10473 Block:540039714002002 23 
+10474 Block: 540039714002003 14 
+10475 Block: 540039714002004 0 
+10476 Block: 540039714002005 26 
+10477 Block: 540039714002006 67 
+10478 Block: 540039714002007 24 
+10479 Block: 540039714002008 582 
+10480 Block: 540039714002009 35 
+10481 Block: 540039714002010 63 
+10482 Block: 540039714002011 16 
+10483 Block: 540039714002012 48 
+10484 Block: 540039714002013 44 
+10485 Block: 540039714002016 0 
+10486 Block: 540039714002017 38 
+10487 Block:540039714002018 16 
+10488 Block: 540039714002019 43 
+10489 Block: 540039714002021 0 
+10490 Block: 540039714002028 37 
+10491 Block: 540039714002029 60 
+10492 Block: 540039714005000 296 
+10493 Block: 540039714005001 4 
+10494 Block: 540039714005002 31 
+10495 Block: 540039714005003 96 
+10496 Block: 540039714005004 0 
+10497 Block: 540039714005005 11 
+10498 Block: 540039714005007 0 
+10499 Block: 540039714005008 0 
+10500 Block: 540039714005011 30 
+10501 Block: 540039714005012 279 
+10502 Block: 540039714005013 0 
+10503 Block: 540039714005014 0 
+
+Ch. 3] REDISTR1CTING 2391 
+10504 Block: 540039714005031 10 
+10505 VTD 16 Subtotal 2,172 
+10506 VTD: 17 
+10507 Block: 540039715002018 49 
+10508 Block: 540039715002021 12 
+10509 Block: 540039715002023 0 
+10510 Block: 540039715002024 0 
+10511 Block: 540039715002039 38 
+10512 VTD 17 Subtotal 99 
+10513 VTD: 24 
+10514 Block: 540039715004021 0 
+10515 Block: 540039715004022 68 
+10516 Block: 540039715004023 24 
+10517 Block: 540039715004024 70 
+10518 Block: 540039715004025 69 
+10519 Block: 540039715004026 0 
+10520 Block: 540039715004032 19 
+10521 Block: 540039715004037 5 
+10522 Block: 540039717007026 0 
+10523 Block: 540039717007027 0 
+10524 Block: 540039717007033 0 
+10525 Block: 540039719005005 0 
+10526 Block: 540039720001010 0 
+10527 Block: 540039720001011 227 
+10528 Block: 540039720001012 188 
+10529 Block: 540039720001014 52 
+10530 Block: 540039720001016 0 
+10531 Block: 540039720001017 0 
+10532 Block: 540039720001027 13 
+10533 Block: 540039720001028 89 
+10534 Block: 540039720001029 175 
+
+2392 REDISTRICTING [Ch. 3 
+10535 Block: 540039720001030 83 
+10536 Block: 540039720001031 7 
+10537 Block: 540039720001032 106 
+10538 Block: 540039720001033 0 
+10539 Block: 540039720001038 58 
+10540 Block: 540039720001039 29 
+10541 Block: 540039720001040 23 
+10542 Block: 540039720001041 0 
+10543 Block: 540039720001042 0 
+10544 Block: 540039720001043 0 
+10545 Block: 540039720001044 0 
+10546 Block: 540039720001045 0 
+10547 Block: 540039720001048 0 
+10548 Block: 540039720003000 0 
+10549 Block: 540039720003001 331 
+10550 Block: 540039720003002 33 
+10551 Block: 540039720003003 67 
+10552 Block: 540039720003004 1 
+10553 Block: 540039720003005 37 
+10554 Block: 540039720003006 1 
+10555 Block: 540039720003007 52 
+10556 Block: 540039720003008 9 
+10557 Block: 540039720003009 81 
+10558 Block: 540039720003010 0 
+10559 Block: 540039720003011 45 
+10560 Block: 540039720003012 16 
+10561 Block: 540039720003013 104 
+10562 Block: 540039720003014 5 
+10563 Block: 540039720003015 155 
+10564 Block: 540039720003016 52 
+10565 Block: 540039720003017 53 
+
+Ch. 3] REDISTRICTING 2393 
+10566 Block: 540039720003018 29 
+10567 Block: 540039720003019 90 
+10568 Block: 540039720003020 0 
+10569 Block: 540039720003021 0 
+10570 Block: 540039720003022 27 
+10571 Block: 540039720003023 138 
+10572 Block: 540039720003024 60 
+10573 Block: 540039720003025 19 
+10574 Block: 540039720003026 47 
+10575 Block: 540039720003027 57 
+10576 Block: 540039720003028 28 
+10577 Block: 540039720003029 243 
+10578 Block: 540039720003030 0 
+10579 Block: 540039720003031 12 
+10580 Block: 540039720003032 146 
+10581 Block: 540039720003033 43 
+10582 Block: 540039720003034 9 
+10583 Block: 540039720003041 31 
+10584 Block: 540039720003042 0 
+10585 Block: 540039720003048 2 
+10586 Block: 540039720006000 13 
+10587 Block: 540039720006001 0 
+10588 Block: 540039720006002 0 
+10589 Block: 540039720006003 316 
+10590 Block: 540039720006004 23 
+10591 Block: 540039720006005 24 
+10592 Block: 540039720006006 68 
+10593 Block: 540039720006007 161 
+10594 Block: 540039720006008 0 
+10595 Block: 540039720006009 50 
+10596 Block: 540039720006010 33 
+
+2394 REDISTRJCTING [Ch. 3 
+10597 Block: 540039720006011 1 
+10598 Block: 540039720006012 212 
+10599 Block: 540039720006013 0 
+10600 Block: 540039720006014 11 
+10601 Block: 540039720006015 0 
+10602 Block: 540039720006016 0 
+10603 Block: 540039720006017 130 
+10604 Block: 540039720006018 0 
+10605 Block: 540039720006019 32 
+10606 Block: 540039720006020 0 
+10607 Block: 540039720006021 13 
+10608 Block: 540039720006022 66 
+10609 Block: 540039720006023 0 
+10610 Block: 540039720006024 0 
+10611 Block: 540039720006025 0 
+10612 Block: 540039720006026 78 
+10613 Block: 540039720006027 16 
+10614 Block: 540039720006028 0 
+10615 Block: 540039720006029 0 
+10616 Block: 540039720006030 9 
+10617 Block: 540039720006031 6 
+10618 Block: 540039720006032 33 
+10619 Block: 540039720006033 0 
+10620 Block: 540039720006034 0 
+10621 VTD 24 Subtotal 4,623 
+10622 VTD: 25 1,546 
+10623 VTD: 25A 1,582 
+10624 VTD: 27 2,080 
+10625 VTD: 28 
+10626 Block: 540039713001011 187 
+10627 Block: 540039713001012 0 
+
+Ch. 3] REDISTRICTING 2395 
+10628 Block: 540039713001014 34 
+10629 Block: 540039713001015 0 
+10630 Block: 540039713001016 26 
+10631 Block: 540039713001017 858 
+10632 Block: 540039713001018 13 
+10633 Block: 540039713001019 13 
+10634 Block:540039713001020 0 
+10635 Block: 540039713001021 28 
+10636 Block: 540039713001022 35 
+10637 Block: 540039713001023 67 
+10638 Block: 540039713001024 3 
+10639 Block:540039713001025 7 
+10640 Block: 540039713001026 4 
+10641 Block: 540039713001027 0 
+10642 Block: 540039713001028 12 
+10643 Block:540039713001029 5 
+10644 Block: 540039713001030 40 
+10645 Block: 540039713001031 51 
+10646 Block: 540039713001032 51 
+10647 Block: 540039713001033 11 
+10648 Block: 540039713001034 15 
+10649 Block:540039713001038 30 
+10650 Block: 540039713001039 74 
+10651 Block: 540039713001040 101 
+10652 Block: 540039713001041 10 
+10653 Block: 540039713001042 38 
+10654 Block: 540039713001043 0 
+10655 Block: 540039713001044 18 
+10656 Block: 540039714003000 39 
+10657 Block: 540039714003001 32 
+10658 Block: 540039714003002 17 
+
+2396 REDISTRICTING [Ch. 3 
+10659 Block: 540039714003003 0 
+10660 Block: 540039714003004 43 
+10661 Block: 540039714003005 0 
+10662 Block: 540039714003006 12 
+10663 Block: 540039714003007 0 
+10664 Block: 540039714003008 0 
+10665 Block: 540039714003009 38 
+10666 Block: 540039714003010 0 
+10667 Block: 540039714003011 0 
+10668 Block: 540039714003012 0 
+10669 Block: 540039714003013 1 
+10670 Block: 540039714003014 135 
+10671 Block: 540039714003015 0 
+10672 Block: 540039714003016 0 
+10673 Block: 540039714003017 31 
+10674 Block: 540039714003020 5 
+10675 Block: 540039714003021 7 
+10676 Block: 540039714003022 5 
+10677 Block: 540039714003023 6 
+10678 Block: 540039714003024 0 
+10679 Block: 540039714003025 0 
+10680 Block: 540039714003026 162 
+10681 Block: 540039714003027 2 
+10682 Block: 540039714003028 35 
+10683 Block: 540039714003029 366 
+10684 Block: 540039714003030 23 
+10685 Block: 540039714003031 1,157 
+10686 Block: 540039714003032 0 
+10687 Block: 540039714003033 12 
+10688 Block: 540039714003034 10 
+10689 Block: 540039714003035 0 
+
+Ch. 3] REDISTRICTING 2397 
+10690 Block: 540039714003036 0 
+10691 Block: 540039714003037 0 
+10692 Block: 540039714003038 0 
+10693 Block: 540039714003039 0 
+10694 Block: 540039715002019 10 
+10695 Block: 540039715002020 24 
+10696 Block: 540039715002022 102 
+10697 Block: 540039715002025 0 
+10698 Block: 540039715002026 3 
+10699 Block: 540039715002034 0 
+10700 Block: 540039715002040 7 
+10701 Block: 540039715003032 0 
+10702 Block: 540039720001000 0 
+10703 VTD 28 Subtotal 4,015 
+10704 VTD: 49 1,564 
+10705 VTD: 5 
+10706 Block: 540039715004033 12 
+10707 Block: 540039715004034 0 
+10708 Block: 540039715004035 1 
+10709 Block: 540039720001015 0 
+10710 Block: 540039720001018 0 
+10711 Block: 540039720001037 43 
+10712 VTD 5 Subtotal 56 
+10713 Berkeley WV County Subtotal 17,744 
+10714 District 63 Subtotal 17,744 
+10715 District 64 
+10716 Berkeley WV County 
+10717 VTD: 1 
+10718 Block: 540039717006025 13 
+10719 Block: 540039717006026 9 
+10720 Block: 540039717007018 4 
+
+2398 REDISTRICTING [Ch. 3 
+10721 VTD 1 Subtotal 26 
+10722 VTD: 22 
+10723 Block: 540039717004004 0 
+10724 Block: 540039717004006 0 
+10725 Block: 540039719002021 5 
+10726 Block:540039719002027 14 
+10727 Block: 540039719002039 9 
+10728 Block: 540039719002040 0 
+10729 Block: 540039719002045 0 
+10730 Block: 540039719002051 0 
+10731 Block: 540039719002052 4 
+10732 Block: 540039719003000 0 
+10733 Block: 540039719003001 42 
+10734 Block: 540039719003002 0 
+10735 Block: 540039719005019 39 
+10736 Block: 540039719005021 76 
+10737 Block: 540039719005022 97 
+10738 Block: 540039719005023 57 
+10739 Block: 540039719005024 30 
+10740 Block: 540039719005025 44 
+10741 Block: 540039719005026 40 
+10742 Block: 540039719005027 22 
+10743 Block: 540039719005028 2 
+10744 Block:540039719005031 2 
+10745 Block: 540039719005032 93 
+10746 Block: 540039719005033 0 
+10747 Block: 540039719005034 21 
+10748 Block: 540039719005036 0 
+10749 VTD 22 Subtotal 597 
+10750 VTD: 24 
+10751 Block: 540039717007014 14 
+
+Ch. 3] REDISTRICTING 2399 
+10752 Block:540039717007019 26 
+10753 Block: 540039717007030 26 
+10754 Block: 540039717007031 19 
+10755 Block: 540039719005000 83 
+10756 Block: 540039719005001 0 
+10757 Block:540039719005002 0 
+10758 Block:540039719005003 0 
+10759 Block: 540039719005004 0 
+10760 Block: 540039719005006 0 
+10761 Block: 540039719005007 46 
+10762 Block: 540039719005008 0 
+10763 Block: 540039719005009 0 
+10764 Block: 540039719005010 0 
+10765 Block: 540039719005011 0 
+10766 Block: 540039719005012 0 
+10767 Block: 540039719005013 0 
+10768 Block: 540039719005014 0 
+10769 Block: 540039719005015 0 
+10770 Block: 540039719005017 2 
+10771 Block: 540039719005018 2 
+10772 Block: 540039719005020 0 
+10773 Block: 540039719005029 0 
+10774 Block: 540039719005030 0 
+10775 Block: 540039719005066 5 
+10776 Block: 540039719005067 0 
+10777 VTD 24 Subtotal 223 
+10778 VTD: 29 1,539 
+10779 VTD: 31 4,274 
+10780 VTD: 32 2,117 
+10781 VTD: 34 2,067 
+10782 VTD: 35 2,220 
+
+2400 REDISTRICTING [Ch. 3 
+10783 VTD: 36 
+10784 Block: 540039721012000 175 
+10785 Block: 540039721012001 76 
+10786 Block: 540039721012014 14 
+10787 Block: 540039721012016 303 
+10788 Block: 540039721012017 13 
+10789 Block: 540039721012018 9 
+10790 Block: 540039721012019 0 
+10791 Block: 540039721012020 14 
+10792 Block: 540039721012021 26 
+10793 Block: 540039721012022 12 
+10794 Block: 540039721012023 7 
+10795 Block: 540039721012024 179 
+10796 Block: 540039721012025 13 
+10797 Block: 540039721012028 2 
+10798 Block: 540039721012029 1 
+10799 Block: 540039721012030 42 
+10800 Block: 540039721012032 10 
+10801 Block: 540039721012037 10 
+10802 Block: 540039721012038 2 
+10803 Block: 540039721021013 82 
+10804 Block: 540039721021014 60 
+10805 Block: 540039721021015 86 
+10806 Block: 540039721021016 236 
+10807 Block: 540039721021017 3 
+10808 Block: 540039721021018 14 
+10809 Block: 540039721021019 0 
+10810 Block: 540039721021020 3 
+10811 Block: 540039721021021 0 
+10812 Block: 540039721021022 9 
+10813 Block: 540039721026009 16 
+
+Ch. 3] REDISTRICTING 2401 
+10814 Block: 540039721026037 9 
+10815 Block: 540039721026038 9 
+10816 Block: 540039721026042 253 
+10817 Block: 540039721026043 0 
+10818 Block: 540039721026044 34 
+10819 Block: 540039721026045 2 
+10820 Block: 540039721026046 106 
+10821 Block: 540039721026047 65 
+10822 Block: 540039721026048 6 
+10823 Block: 540039721026049 34 
+10824 Block: 540039721026050 0 
+10825 Block: 540039721026051 0 
+10826 Block: 540039721026052 3 
+10827 Block: 540039721026053 1 
+10828 Block: 540039721026054 21 
+10829 Block: 540039721026055 98 
+10830 Block: 540039721026057 2 
+10831 VTD 36 Subtotal 2,060 
+10832 VTD: 37 
+10833 Block: 540039719004007 0 
+10834 Block: 540039719004010 0 
+10835 Block: 540039721022012 56 
+10836 Block: 540039721022013 0 
+10837 Block: 540039721022014 609 
+10838 Block: 540039721022015 66 
+10839 Block: 540039721022017 86 
+10840 Block: 540039721022019 40 
+10841 Block: 540039721022020 56 
+10842 Block: 540039721022021 110 
+10843 Block: 540039721022022 15 
+10844 Block: 540039721022024 63 
+
+2402 REDISTRICTING [Ch. 3 
+10845 Block: 540039721022025 33 
+10846 Block: 540039721025000 447 
+10847 Block: 540039721025001 11 
+10848 Block: 540039721025002 7 
+10849 Block: 540039721025003 2 
+10850 Block: 540039721025004 13 
+10851 Block: 540039721025005 24 
+10852 Block: 540039721025006 46 
+10853 Block: 540039721025007 3 
+10854 Block: 540039721025008 43 
+10855 Block: 540039721025009 0 
+10856 Block: 540039721025010 0 
+10857 Block: 540039721025011 106 
+10858 Block: 540039721025012 91 
+10859 Block: 540039721025013 54 
+10860 Block, 540039721025014 10 
+10861 Block: 540039721025015 36 
+10862 Block: 540039721025016 0 
+10863 Block: 540039721025017 58 
+10864 Block: 540039721025018 6 
+10865 Block: 540039721026000 0 
+10866 Block: 540039721026032 143 
+10867 Block: 540039721026034 15 
+10868 Block: 540039721026035 0 
+10869 Block: 540039721026036 206 
+10870 Block: 540039721026039 2 
+10871 Block: 540039721026040 2 
+10872 Block: 540039721026041 5 
+10873 Block: 540039721026056 1 
+10874 VTD 37 Subtotal 2,465 
+10875 VTD: 46 
+
+Ch. 3] REDISTRICTING 2403 
+10876 Block: 540039718001075 178 
+10877 Block: 540039718001076 0 
+10878 Block: 540039718001077 0 
+10879 Block: 540039718001078 4 
+10880 Block: 540039718001080 5 
+10881 Block: 540039718001081 6 
+10882 Block: 540039718001082 37 
+10883 Block: 540039718001083 1 
+10884 Block: 540039718001087 115 
+10885 Block: 540039718001088 17 
+10886 VTD 46 Subtotal 363 
+10887 VTD: 50 344 
+10888 Berkeley WV County Subtotal 18,295 
+10889 District 64 Subtotal 18,295 
+10890 District 65 
+10891 Jefferson WV County 
+10892 VTD: 12 
+10893 Block: 540379724021018 69 
+10894 Block: 540379724021019 138 
+10895 Block: 540379724021020 84 
+10896 Block: 540379724021021 96 
+10897 Block: 540379724021022 0 
+10898 Block: 540379724021023 0 
+10899 Block: 540379724021024 0 
+10900 Block: 540379724021029 23 
+10901 Block: 540379724021031 0 
+10902 Block: 540379724021032 0 
+10903 Block: 540379724021033 0 
+10904 Block: 540379724021034 0 
+10905 Block: 540379724021035 0 
+10906 Block: 540379724021036 0 
+
+2404 REDISTRICTING [Ch. 3 
+10907 Block: 540379724021037 0 
+10908 Block: 540379724021038 0 
+10909 Block: 540379724021039 0 
+10910 Block: 540379724021040 0 
+10911 Block: 540379724021041 36 
+10912 Block: 540379724021042 48 
+10913 Block: 540379724021043 0 
+10914 Block: 540379724021048 0 
+10915 Block: 540379724021049 83 
+10916 Block: 540379724021050 107 
+10917 Block: 540379724021051 42 
+10918 Block: 540379724021052 46 
+10919 Block: 540379724021053 2 
+10920 Block: 540379724021054 5 
+10921 Block: 540379724021055 0 
+10922 Block: 540379724021056 67 
+10923 Block: 540379724021057 0 
+10924 Block: 540379724021058 0 
+10925 Block: 540379724021059 0 
+10926 Block: 540379724021060 0 
+10927 Block: 540379724021061 0 
+10928 Block: 540379724021062 0 
+10929 Block: 540379724021068 0 
+10930 Block: 540379724021069 0 
+10931 Block: 540379724021073 0 
+10932 Block: 540379724021075 0 
+10933 Block: 540379724021076 0 
+10934 Block: 540379724021077 0 
+10935 Block: 540379724021078 0 
+10936 Block: 540379724021079 0 
+10937 Block: 540379724021080 0 
+
+Ch. 3] REDISTRICTING 2405 
+10938 Block: 540379724021081 0 
+10939 Block: 540379724021082 0 
+10940 Block: 540379724021083 0 
+10941 Block: 540379724021084 0 
+10942 Block: 540379724021085 0 
+10943 Block: 540379724021086 0 
+10944 Block: 540379724021092 0 
+10945 Block: 540379724021093 0 
+10946 Block: 540379724021094 12 
+10947 Block: 540379725031010 0 
+10948 Block: 540379725031089 53 
+10949 VTD 12 Subtotal 911 
+10950 VTD: 13 
+10951 Block: 540379726011095 0 
+10952 Block: 540379726011096 0 
+10953 Block: 540379726011097 38 
+10954 Block: 540379726011100 4 
+10955 Block: 540379726011101 0 
+10956 Block: 540379726011104 0 
+10957 Block: 540379726022043 220 
+10958 Block: 540379726022044 0 
+10959 Block: 540379726022045 32 
+10960 Block: 540379726022046 2 
+10961 Block: 540379726022047 0 
+10962 Block: 540379726022048 0 
+10963 Block: 540379726022051 4 
+10964 Block: 540379726022052 2 
+10965 Block: 540379726022053 10 
+10966 Block: 540379726022054 0 
+10967 Block: 540379726022055 0 
+10968 Block: 540379726022056 0 
+
+2406 REDISTRICTING [Ch. 3 
+10969 Block: 540379726022057 33 
+10970 Block: 540379726022058 9 
+10971 Block: 540379726022059 16 
+10972 Block: 540379726022060 54 
+10973 Block: 540379726022061 2 
+10974 Block: 540379726022062 0 
+10975 Block: 540379726022063 0 
+10976 Block: 540379726022064 0 
+10977 VTD 13 Subtotal 426 
+10978 VTD: 16 
+10979 Block: 540379725031063 0 
+10980 Block: 540379725031064 0 
+10981 Block: 540379725031066 0 
+10982 Block: 540379725031068 0 
+10983 Block: 540379725031069 0 
+10984 Block: 540379725031070 0 
+10985 Block: 540379725031071 12 
+10986 Block: 540379725031073 137 
+10987 Block: 540379725031085 0 
+10988 Block: 540379725061001 2 
+10989 Block: 540379725061002 5 
+10990 Block: 540379725061003 43 
+10991 Block: 540379725061004 2 
+10992 Block: 540379725061005 166 
+10993 Block: 540379725061006 84 
+10994 Block: 540379725061007 0 
+10995 Block: 540379725061008 0 
+10996 Block: 540379725061009 0 
+10997 Block: 540379725061010 0 
+10998 Block: 540379725061011 0 
+10999 Block: 540379725061012 0 
+
+Ch. 3] REDISTRICTING 2407 
+11000 Block: 540379725061013 0 
+11001 Block: 540379725061015 24 
+11002 Block: 540379725061016 0 
+11003 Block: 540379725061017 0 
+11004 Block: 540379725061018 0 
+11005 Block: 540379725061019 0 
+11006 Block: 540379725061020 0 
+11007 Block: 540379725061054 0 
+11008 Block: 540379725061055 0 
+11009 Block: 540379725061056 0 
+11010 Block: 540379725061057 0 
+11011 Block: 540379725061058 0 
+11012 Block: 540379725061090 6 
+11013 VTD 16 Subtotal 481 
+11014 VTD: 19 
+11015 Block: 540379728001000 0 
+11016 Block: 540379728001001 3 
+11017 Block: 540379728001002 0 
+11018 Block: 540379728001003 10 
+11019 Block: 540379728001004 0 
+11020 Block: 540379728001005 0 
+11021 Block: 540379728001006 0 
+11022 Block: 540379728001007 0 
+11023 Block: 540379728001008 0 
+11024 Block: 540379728001009 0 
+11025 Block: 540379728001017 6 
+11026 Block: 540379728001021 0 
+11027 Block: 540379728001022 0 
+11028 VTD 19 Subtotal 19 
+11029 VTD: 2 1,739 
+11030 VTD: 22 
+
+2408 REDISTRICTING [Ch. 3 
+11031 Block: 540379725011023 7 
+11032 Block: 540379725011024 0 
+11033 Block: 540379725011028 3 
+11034 Block: 540379725011041 14 
+11035 Block: 540379725011042 0 
+11036 Block: 540379725011045 0 
+11037 Block: 540379725011051 3 
+11038 Block: 540379725011052 0 
+11039 Block: 540379725011053 113 
+11040 Block: 540379725011054 0 
+11041 Block: 540379725011055 2 
+11042 Block: 540379725011056 14 
+11043 Block: 540379725011057 23 
+11044 Block: 540379725011058 86 
+11045 Block: 540379725011059 0 
+11046 Block: 540379725011060 38 
+11047 Block: 540379725011061 0 
+11048 Block: 540379725011062 2 
+11049 Block: 540379725011063 0 
+11050 Block: 540379725011064 8 
+11051 Block: 540379725011065 0 
+11052 Block: 540379725011066 15 
+11053 Block: 540379725011067 70 
+11054 Block: 540379725011068 0 
+11055 Block: 540379725011069 2 
+11056 Block: 540379725011070 19 
+11057 Block: 540379725011071 93 
+11058 Block: 540379725011072 0 
+11059 Block: 540379725011073 2 
+11060 Block: 540379725011074 35 
+11061 Block: 540379725011075 0 
+
+Ch. 3) REDISTRICTING 2409 
+11062 Block: 540379725011091 37 
+11063 Block: 540379725011092 62 
+11064 Block: 540379725011093 0 
+11065 Block: 540379725011094 0 
+11066 Block: 540379725011095 47 
+11067 Block: 540379725011096 0 
+11068 Block: 540379725011097 0 
+11069 Block: 540379725011098 0 
+11070 Block: 540379725011099 0 
+11071 Block: 540379725011100 0 
+11072 Block: 540379725011101 0 
+11073 Block: 540379725011102 51 
+11074 Block: 540379725011103 0 
+11075 Block: 540379725011104 0 
+11076 Block: 540379725011105 0 
+11077 Block: 540379725011106 0 
+11078 Block: 540379725011107 66 
+11079 Block: 540379725011108 2 
+11080 Block: 540379725011109 0 
+11081 Block: 540379725011110 55 
+11082 Block: 540379725011111 74 
+11083 Block: 540379725011112 33 
+11084 Block: 540379725011113 59 
+11085 Block: 540379725011114 62 
+11086 Block: 540379725011115 43 
+11087 Block: 540379725011116 0 
+11088 Block: 540379725011117 0 
+11089 Block: 540379725011118 34 
+11090 Block: 540379725011119 0 
+11091 Block: 540379725011120 0 
+11092 Block: 540379728004022 5 
+
+2410 REDISTRICTING [Ch. 3 
+11093 VTD 22 Subtotal 1,179 
+11094 VTD: 23 2,973 
+11095 VTD: 27 
+11096 Block: 540379723001014 0 
+11097 Block: 540379723001018 14 
+11098 Block: 540379723001021 0 
+11099 Block: 540379723001022 0 
+11100 Block: 540379723001023 0 
+11101 Block: 540379723002034 0 
+11102 Block: 540379724021004 12 
+11103 Block: 540379724021005 0 
+11104 Block: 540379724021006 0 
+11105 Block: 540379724021007 1 
+11106 Block: 540379724021014 0 
+11107 Block: 540379724022002 0 
+11108 Block: 540379724022003 0 
+11109 Block: 540379724022006 0 
+11110 Block: 540379724022008 0 
+11111 Block: 540379724022009 0 
+11112 Block: 540379724022010 0 
+11113 Block: 540379724022017 0 
+11114 VTD 27 Subtotal 27 
+11115 VTD: 28 
+11116 Block: 540379724011026 0 
+11117 Block: 540379724011027 52 
+11118 Block: 540379724011028 31 
+11119 Block: 540379724011029 11 
+11120 Block: 540379724011030 14 
+11121 Block: 540379724013006 0 
+11122 Block: 540379724013023 0 
+11123 Block: 540379724021011 0 
+
+Ch. 3] REDISTRICTING 2411 
+11124 Block: 540379724021012 0 
+11125 Block: 540379724021013 0 
+11126 Block: 540379724021025 0 
+11127 Block: 540379724021026 0 
+11128 Block: 540379724021027 0 
+11129 Block: 540379724021028 2 
+11130 Block: 540379724021044 0 
+11131 Block: 540379724021045 9 
+11132 Block: 540379724021046 0 
+11133 Block: 540379724021047 0 
+11134 Block: 540379724021070 40 
+11135 Block: 540379724021071 0 
+11136 Block: 540379724021091 30 
+11137 Block: 540379724022004 0 
+11138 Block: 540379724022005 0 
+11139 Block: 540379724022011 0 
+11140 Block: 540379724022012 0 
+11141 Block: 540379724022013 0 
+11142 Block: 540379724022014 0 
+11143 Block: 540379724022015 0 
+11144 Block: 540379724022016 
+11145 Block: 540379724022018 137 
+11146 Block: 540379724022019 0 
+11147 Block: 540379724022020 0 
+11148 Block: 540379724022021 0 
+11149 Block: 540379724022022 0 
+11150 Block: 540379724022023 36 
+11151 Block: 540379724022024 6 
+11152 Block: 540379724022025 3 
+11153 Block: 540379724022026 0 
+11154 Block: 540379724022027 0 
+
+2412 REDISTRICTING [Ch. 3 
+11155 Block: 540379724022028 0 
+11156 Block: 540379724022029 0 
+11157 Block: 540379724022030 0 
+11158 Block: 540379724022031 6 
+11159 Block: 540379724022032 0 
+11160 Block: 540379724022033 0 
+11161 Block: 540379724022034 0 
+11162 Block: 540379724022035 0 
+11163 Block: 540379724022036 0 
+11164 Block: 540379724022037 0 
+11165 Block: 540379724022038 0 
+11166 Block: 540379724022039 0 
+11167 Block: 540379724022040 19 
+11168 Block: 540379724022041 3 
+11169 Block: 540379724022042 1 
+11170 Block: 540379724022043 0 
+11171 Block: 540379724022044 144 
+11172 Block: 540379724022045 16 
+11173 Block: 540379724022046 2 
+11174 Block: 540379724022047 19 
+11175 Block: 540379724022048 19 
+11176 Block: 540379724022049 18 
+11177 Block: 540379724022050 5 
+11178 Block: 540379724022051 0 
+11179 Block: 540379724022052 0 
+11180 Block: 540379724022053 0 
+11181 Block: 540379724022054 62 
+11182 Block: 540379724022055 108 
+11183 Block: 540379724022056 30 
+11184 Block: 540379724022057 9 
+11185 Block: 540379724022058 27 
+
+----
+Ch. 3] REDISTRICTING 2413 
+11186 Block: 540379724022059 134 
+11187 Block: 540379724022060 0 
+11188 Block: 540379724022062 54 
+11189 Block: 540379724022063 8 
+11190 Block: 540379724022067 0 
+11191 Block: 540379724022070 0 
+11192 Block: 540379724022071 0 
+11193 Block: 540379724022072 0 
+11194 Block: 540379724022073 0 
+11195 Block: 540379724022074 57 
+11196 Block: 540379724022075 97 
+11197 Block: 540379724022076 64 
+11198 Block: 540379724022077 15 
+11199 Block: 540379724022078 0 
+11200 Block: 540379724022079 7 
+11201 Block: 540379724022080 30 
+11202 Block: 540379724022081 23 
+11203 Block: 540379724022082 34 
+11204 Block: 540379724022083 7 
+11205 Block: 540379724022084 0 
+11206 Block: 540379724022085 5 
+11207 Block: 540379724022086 0 
+11208 Block: 540379724022087 43 
+11209 Block: 540379724022088 14 
+11210 Block: 540379724022091 22 
+11211 Block: 540379724022092 15 
+11212 Block: 540379724022093 22 
+11213 Block: 540379724022094 28 
+11214 Block: 540379724022095 25 
+11215 Block: 540379724022096 18 
+11216 Block: 540379724022097 0 
+
+2414 REDISTRICTING [Ch. 3 
+11217 Block: 540379724022098 0 
+11218 Block: 540379724022099 15 
+11219 Block: 540379724022100 0 
+11220 Block: 540379725011000 0 
+11221 Block: 540379725011001 6 
+11222 Block: 540379725011002 0 
+11223 Block: 540379725011003 0 
+11224 Block: 540379725011030 2 
+11225 Block: 540379725011050 0 
+11226 Block: 540379725051035 0 
+11227 Block: 540379725051036 0 
+11228 Block: 540379725051044 0 
+11229 VT D 2 8 Subtotal 1,605 
+11230 VTD: 3 
+11231 Block: 540379725052014 0 
+11232 Block: 540379725052016 0 
+11233 Block: 540379725052018 0 
+11234 Block: 540379725052019 0 
+11235 Block: 540379725053001 0 
+11236 Block: 540379725053002 31 
+11237 Block: 540379725053003 2 
+11238 Block: 540379725053004 14 
+11239 Block: 540379725053005 79 
+11240 Block: 540379725053006 57 
+11241 Block: 540379725053007 13 
+11242 Block: 540379725053008 47 
+11243 Block: 540379725053009 4 
+11244 Block: 540379725053010 16 
+11245 Block: 540379725053011 8 
+11246 Block: 540379725053012 0 
+11247 Block: 540379725053013 46 
+
+Ch. 3] REDISTRICTING 2415 
+11248 Block: 540379725053014 2 
+11249 Block: 540379725053015 0 
+11250 Block: 540379725053016 20 
+11251 Block: 540379725053017 12 
+11252 Block: 540379725053018 18 
+11253 Block: 540379725053019 19 
+11254 Block: 540379725053020 5 
+11255 Block: 540379725053021 17 
+11256 Block: 540379725053022 29 
+11257 Block: 540379725053023 26 
+11258 Block: 540379725053024 41 
+11259 Block: 540379725053025 26 
+11260 Block: 540379725053026 25 
+11261 Block: 540379725053027 30 
+11262 Block: 540379725053028 14 
+11263 Block: 540379725053029 32 
+11264 Block: 540379725053030 34 
+11265 Block: 540379725053031 26 
+11266 Block: 540379725053032 2 
+11267 Block: 540379725053033 4 
+11268 Block: 540379725053035 5 
+11269 Block: 540379725053036 3 
+11270 Block: 540379725053037 7 
+11271 Block: 540379725053041 11 
+11272 Block: 540379725053042 46 
+11273 Block: 540379725053044 0 
+11274 Block: 540379725053048 16 
+11275 Block: 540379725053049 26 
+11276 Block: 540379725053050 22 
+11277 Block: 540379725053051 5 
+11278 Block: 540379725053054 13 
+
+2416 REDISTRICTING [Ch. 3 
+11279 Block: 540379725053055 4 
+11280 Block: 540379725053056 17 
+11281 Block: 540379725053057 1 
+11282 Block: 540379725061014 0 
+11283 Block: 540379725061035 4 
+11284 Block: 540379725061042 142 
+11285 Block: 540379725061043 0 
+11286 Block: 540379725061044 0 
+11287 Block: 540379725061045 4 
+11288 Block: 540379725061046 26 
+11289 Block: 540379725061047 38 
+11290 Block: 540379725061048 17 
+11291 Block: 540379725061049 0 
+11292 Block: 540379725061050 0 
+11293 Block: 540379725061051 0 
+11294 Block: 540379725061052 0 
+11295 Block: 540379725061053 0 
+11296 Block: 540379725061059 98 
+11297 Block: 540379725061060 162 
+11298 Block: 540379725061061 33 
+11299 Block: 540379725061062 0 
+11300 Block: 540379725061063 36 
+11301 Block: 540379725061064 39 
+11302 Block: 540379725061065 145 
+11303 Block: 540379725061067 135 
+11304 Block: 540379725061070 0 
+11305 Block: 540379725061071 3 
+11306 Block: 540379725061072 2 
+11307 Block: 540379725061073 2 
+11308 Block: 540379725061074 4 
+11309 Block: 540379725061076 4 
+
+Ch. 3] REDISTRICTING 2417 
+11310 Block: 540379725061077 74 
+11311 Block: 540379725061078 6 
+11312 Block: 540379725061079 0 
+11313 Block: 540379725061080 0 
+11314 Block: 540379725061081 3 
+11315 Block: 540379725061082 13 
+11316 Block: 540379725061083 0 
+11317 Block: 540379725061084 34 
+11318 Block: 540379725061088 60 
+11319 Block: 540379725061089 32 
+11320 Block: 540379725061091 4 
+11321 Block: 540379725061092 0 
+11322 Block: 540379725061093 0 
+11323 Block: 540379725061094 46 
+11324 Block: 540379725061095 37 
+11)25 Block: 540379725061096 0 
+11326 Block: 540379725061097 54 
+11327 Block: 540379725061098 96 
+11328 Block: 540379725061100 0 
+11329 Block: 540379725061119 0 
+11330 Block: 540379725061136 0 
+11331 Block: 540379725061137 53 
+11332 VTD 3 Subtotal 2,281 
+11333 VTD:4 
+11334 Block: 540379725031000 867 
+11335 Block: 540379725031001 111 
+11336 Block: 540379725031002 60 
+11337 Block: 540379725031003 52 
+11338 Block: 540379725031004 41 
+11339 Block: 540379725031005 60 
+11340 Block: 540379725031006 157 
+
+2418 REDISTRICTING [Ch. 3 
+11341 Block: 540379725031007 41 
+11342 Block: 540379725031008 26 
+11343 Block: 540379725031009 71 
+11344 Block: 540379725031011 134 
+11345 Block: 540379725031012 45 
+11346 Block: 540379725031013 25 
+11347 Block: 540379725031014 55 
+11348 Block: 540379725031015 4 
+11349 Block: 540379725031016 0 
+11350 Block: 540379725031017 0 
+11351 Block: 540379725031018 110 
+11352 Block: 540379725031019 0 
+11353 Block: 540379725031020 3 
+11354 Block: 540379725031021 0 
+11355 Block: 540379725031022 0 
+11356 Block: 540379725031023 0 
+11357 Block: 540379725031024 64 
+11358 Block: 540379725031025 0 
+11359 Block: 540379725031026 135 
+11360 Block: 540379725031027 20 
+11361 Block: 540379725031028 0 
+11362 Block: 540379725031029 0 
+11363 Block: 540379725031030 10 
+11364 Block: 540379725031031 0 
+11365 Block: 540379725031032 0 
+11366 Block: 540379725031033 103 
+11367 Block: 540379725031034 53 
+11368 Block: 540379725031035 35 
+11369 Block: 540379725031036 4 
+11370 Block: 540379725031037 10 
+11371 Block: 540379725031038 9 
+
+Ch. 3] REDISTRICTING 2419 
+11372 Block: 540379725031039 23 
+11373 Block: 540379725031040 12 
+11374 Block: 540379725031041 0 
+11375 Block: 540379725031042 0 
+11376 Block: 540379725031043 90 
+11377 Block: 540379725031044 15 
+11378 Block: 540379725031045 63 
+11379 Block: 540379725031046 0 
+11380 Block: 540379725031047 24 
+11381 Block: 540379725031048 0 
+11382 Block: 540379725031049 0 
+11383 Block: 540379725031050 0 
+11384 Block: 540379725031051 0 
+11385 Block: 540379725031052 0 
+11386 Block: 540379725031053 0 
+11387 Block: 540379725031054 0 
+11388 Block: 540379725031055 0 
+11389 Block: 540379725031056 0 
+11390 Block: 540379725031057 0 
+11391 Block: 540379725031058 0 
+11392 Block: 540379725031059 0 
+11393 Block: 540379725031060 0 
+11394 Block: 540379725031061 0 
+11395 Block: 540379725031062 0 
+11396 Block: 540379725031075 0 
+11397 Block: 540379725031076 0 
+11398 Block: 540379725031077 0 
+11399 Block: 540379725031078 0 
+11400 Block: 540379725031079 0 
+11401 Block: 540379725031080 0 
+11402 Block: 540379725031081 0 
+
+2420 REDISTRICTING [Ch. 3 
+11403 Block: 540379725031082 0 
+11404 Block: 540379725031083 0 
+11405 Block: 540379725031084 0 
+11406 Block: 540379725031086 0 
+11407 Block: 540379725031087 0 
+11408 Block: 540379725031088 0 
+11409 Block: 540379725031090 38 
+11410 Block: 540379725051000 0 
+11411 Block: 540379725051001 0 
+11412 Block: 540379725051002 0 
+11413 Block: 540379725051003 0 
+11414 Block: 540379725051009 0 
+11415 Block: 540379725051010 0 
+11416 Block: 540379725051011 0 
+11417 Block: 540379725051012 0 
+11418 Block: 540379725051013 0 
+11419 Block: 540379725051014 0 
+11420 Block: 540379725051015 0 
+11421 Block: 540379725051016 0 
+11422 Block: 540379725052013 0 
+11423 Block: 540379725052015 0 
+11424 Block: 540379725052017 0 
+11425 Block: 540379725052023 16 
+11426 Block: 540379725052024 6 
+11427 Block: 540379725052025 0 
+11428 Block: 540379725052026 4 
+11429 Block: 540379725052027 4 
+11430 Block: 540379725052028 0 
+11431 Block: 540379725052029 1 
+11432 Block: 540379725052030 2 
+11433 Block: 540379725053000 33 
+
+Ch. 3] REDISTRICTING 2421 
+11434 Block: 540379725053034 38 
+11435 Block: 540379725053038 4 
+11436 Block: 540379725053039 0 
+11437 Block: 540379725053040 0 
+11438 Block: 540379725053043 4 
+11439 Block: 540379725053045 8 
+11440 Block: 540379725053046 5 
+11441 Block: 540379725053047 1 
+11442 Block: 540379725053052 0 
+11443 Block: 540379725053053 4 
+11444 Block: 540379725053058 0 
+11445 Block: 540379725053059 1 
+11446 Block: 540379725053060 4 
+11447 Block: 540379725061021 0 
+11448 Block: 540379725061022 0 
+11449 Block: 540379725061023 13 
+11450 Block: 540379725061024 114 
+11451 Block: 540379725061025 21 
+11452 Block: 540379725061026 67 
+11453 Block: 540379725061027 10 
+11454 Block: 540379725061028 0 
+11455 Block: 540379725061029 1 
+11456 Block: 540379725061030 2 
+11457 Block: 540379725061031 43 
+11458 Block: 540379725061032 98 
+11459 Block: 540379725061033 92 
+11460 Block: 540379725061034 73 
+11461 Block: 540379725061036 0 
+11462 Block: 540379725061037 6 
+11463 Block: 540379725061038 44 
+11464 Block: 540379725061039 15 
+
+2422 REDISTRICTING [Ch. 3 
+11465 Block: 540379725061040 0 
+11466 Block: 540379725061041 40 
+11467 Block: 540379725061066 66 
+11468 Block: 540379725061068 16 
+11469 Block: 540379725061069 7 
+11470 Block: 540379725061075 71 
+11471 Block: 540379725061085 0 
+11472 Block: 540379725061086 0 
+11473 Block: 540379725061087 0 
+11474 Block: 540379725061099 0 
+11475 Block: 540379725061106 0 
+11476 Block: 540379725061107 0 
+11477 Block: 540379725061108 0 
+11478 Block: 540379725061109 0 
+11479 Block: 540379725061110 0 
+11480 Block: 540379725061111 0 
+11481 Block: 540379725061113 0 
+11482 Block: 540379725061135 0 
+11483 Block: 540379725061138 5 
+11484 Block: 540379725061139 0 
+11485 VTD 4 Subtotal 3,509 
+11486 VTD: 6 732 
+11487 VTD: 7 2,379 
+11488 Jefferson WV County Subtotal 18,261 
+11489 District 65 Subtotal 18,261 
+11490 District 66 
+11491 Jefferson WV County 
+11492 VTD: 12 
+11493 Block: 540379722041033 21 
+11494 Block: 540379722041034 18 
+11495 Block: 540379722041035 29 
+
+Ch. 3] REDISTRICTING 2423 
+11496 Block: 540379722041036 19 
+11497 Block: 540379722041037 26 
+11498 Block: 540379722041038 32 
+11499 Block: 540379722041039 20 
+11500 Block: 540379722041041 0 
+11501 Block: 540379722041042 35 
+11502 Block: 540379722041043 24 
+11503 Block: 540379722041044 13 
+11504 Block: 540379722041045 5 
+11505 Block: 540379722041046 13 
+11506 Block: 540379722041047 0 
+11507 Block: 540379722041048 0 
+11508 Block: 540379722041052 2 
+11509 Block: 540379722041053 10 
+11510 Block: 540379722041054 16 
+11511 Block: 540379722041055 5 
+11512 Block: 540379724021002 0 
+11513 Block: 540379724021008 1 
+11514 Block: 540379724021009 96 
+11515 Block: 540379724021010 17 
+11516 Block: 540379724021015 86 
+11517 Block: 540379724021016 42 
+11518 Block: 540379724021017 60 
+11519 Block: 540379724021030 96 
+11520 VTD 12 Subtotal 686 
+11521 VTD: 13 
+11522 Block: 540379726011072 6 
+11523 Block: 540379726011073 9 
+11524 Block: 540379726011074 0 
+11525 Block: 540379726011075 1 
+11526 Block: 540379726011102 80 
+
+2424 REDISTRICTING [Ch. 3 
+11527 Block: 540379726011103 0 
+11528 Block: 540379726011105 0 
+11529 Block: 540379726011106 1 
+11530 Block: 540379726011108 0 
+11531 Block: 540379726011122 0 
+11532 Block: 540379726011126 0 
+11533 VTD 13 Subtotal 97 
+11534 VTD: 16 
+11535 Block: 540379725031065 290 
+11536 Block: 540379725031067 45 
+11537 Block: 540379725031072 2 
+11538 Block: 540379725031074 45 
+11539 Block: 540379725061000 2 
+11540 Block: 540379725061105 23 
+11541 Block: 540379725061120 25 
+11542 Block: 540379726011070 0 
+11543 Block: 540379726011071 0 
+11544 Block: 540379726011107 0 
+11545 Block: 540379726011109 0 
+11546 Block: 540379726011110 0 
+11547 Block: 540379726011111 0 
+11548 Block: 540379726011112 0 
+11549 Block: 540379726011113 5 
+11550 Block: 540379726011114 0 
+11551 Block: 540379726011115 0 
+11552 Block: 540379726011116 30 
+11553 Block: 540379726011117 36 
+11554 Block: 540379726011118 0 
+11555 Block: 540379726011119 10 
+11556 Block: 540379726011120 13 
+11557 Block: 540379726011121 32 
+
+Ch. 3] REDISTRICTING 2425 
+11558 Block: 540379726011123 0 
+11559 Block: 540379727012005 0 
+11560 Block: 540379727012012 0 
+11561 Block: 540379727012013 0 
+11562 VTD 16 Subtotal 558 
+11563 VTD: 19 
+11564 Block: 540379728001010 3 
+11565 Block: 540379728001011 382 
+11566 Block: 540379728001012 31 
+11567 Block: 540379728001013 12 
+11568 Block: 540379728001014 33 
+11569 Block: 540379728001015 0 
+11570 Block: 540379728001016 2 
+11571 Block: 540379728001018 19 
+11572 Block: 540379728001019 2 
+11573 Block: 540379728001023 0 
+11574 Block: 540379728001024 0 
+11575 Block: 540379728001025 0 
+11576 Block: 540379728001026 71 
+11577 Block: 540379728001027 2 
+11578 Block: 540379728001028 37 
+11579 Block: 540379728001029 9 
+11580 Block: 540379728001030 0 
+11581 Block: 540379728001032 88 
+11582 Block: 540379728001034 19 
+11583 Block: 540379728001035 20 
+11584 VTD 19 Subtotal 730 
+11585 VTD: 20 1,143 
+11586 VTD: 21 
+11587 Block: 540379727021000 136 
+11588 Block: 540379727021001 13 
+
+2426 REDISTRICTING [Ch. 3 
+11589 Block: 540379727021002 15 
+11590 Block: 540379727021003 8 
+11591 Block: 540379727021004 18 
+11592 Block: 540379727021005 24 
+11593 Block: 540379727021006 0 
+11594 Block: 540379727021007 6 
+11595 Block: 540379727021008 22 
+11596 Block: 540379727021009 1 
+11597 Block: 540379727021010 9 
+11598 Block: 540379727021011 9 
+11599 Block: 540379727021012 11 
+11600 Block: 540379727021013 6 
+11601 Block: 540379727021014 13 
+11602 Block: 540379727021015 13 
+11603 Block: 540379727021016 9 
+11604 Block: 540379727021017 8 
+11605 Block: 540379727021018 10 
+11606 Block: 540379727021019 9 
+11607 Block: 540379727021020 25 
+11608 Block: 540379727021021 19 
+11609 Block: 540379727021022 26 
+11610 Block: 540379727021023 18 
+11611 Block: 540379727021024 15 
+11612 Block: 540379727021025 5 
+11613 Block: 540379727021026 4 
+11614 Block: 540379727021027 4 
+11615 Block: 540379727021028 5 
+11616 Block: 540379727021029 4 
+11617 Block: 540379727021030 3 
+11618 Block: 540379727021031 17 
+11619 Block: 540379727021032 12 
+
+Ch. 3] REDISTRICTING 2427 
+11620 Block: 540379727021033 30 
+11621 Block: 540379727021034 9 
+11622 Block: 540379727021035 3 
+11623 Block: 540379727021036 15 
+11624 Block: 540379727021037 8 
+11625 Block: 540379727021038 15 
+11626 Block: 540379727021039 16 
+11627 Block: 540379727021040 14 
+11628 Block: 540379727021041 31 
+11629 Block: 540379727021042 26 
+11630 Block: 540379727021043 13 
+11631 Block: 540379727021044 4 
+11632 Block: 540379727021045 22 
+11633 Block: 540379727021046 23 
+11634 Block: 540379727021047 14 
+11635 Block: 540379727021048 18 
+11636 Block: 540379727021049 1 
+11637 Block: 540379727021050 9 
+11638 Block: 540379727021051 78 
+11639 Block: 540379727021052 1 
+11640 Block: 540379727021053 8 
+11641 Block: 540379727021054 1 
+11642 Block: 540379727021055 26 
+11643 Block: 540379727021056 140 
+11644 Block: 540379727021057 0 
+11645 Block: 540379727021058 0 
+11646 Block: 540379727021059 7 
+11647 Block: 540379727021060 2 
+11648 Block: 540379727022000 0 
+11649 Block: 540379727022001 0 
+11650 Block: 540379727022002 162 
+
+2428 REDISTRICTING [Ch. 3 
+11651 Block: 540379727022003 14 
+11652 Block: 540379727022004 20 
+11653 Block: 540379727022005 7 
+11654 Block: 540379727022006 0 
+11655 Block: 540379727022007 38 
+11656 Block: 540379727022008 19 
+11657 Block: 540379727022009 16 
+11658 Block: 540379727022010 7 
+11659 Block: 540379727022011 11 
+11660 Block: 540379727022012 6 
+11661 Block: 540379727022013 9 
+11662 Block: 540379727022014 0 
+11663 Block: 540379727022015 72 
+11664 Block: 540379727022016 10 
+11665 Block: 540379727022017 9 
+11666 Block: 540379727022018 26 
+11667 Block: 540379727022019 0 
+11668 Block: 540379727022020 41 
+11669 Block: 540379727022021 20 
+11670 Block: 540379727022022 46 
+11671 Block: 540379727022023 0 
+11672 Block: 540379727022024 20 
+11673 Block: 540379727022025 12 
+11674 Block: 540379727022026 0 
+11675 Block: 540379727022027 4 
+11676 Block: 540379727022028 7 
+11677 Block: 540379727022029 10 
+11678 Block: 540379727022030 8 
+11679 Block: 540379727022031 23 
+11680 Block: 540379727022032 3 
+11681 Block: 540379727022033 21 
+
+Ch. 3] REDISTRICTING 2429 
+11682 Block: 540379727022034 15 
+11683 Block: 540379727022035 29 
+11684 Block: 540379727022036 143 
+11685 Block: 540379727022037 0 
+11686 Block: 540379727022038 10 
+11687 Block: 540379727022039 24 
+11688 Block: 540379727022040 26 
+11689 Block: 540379727022041 10 
+11690 Block: 540379727022042 0 
+11691 Block: 540379727022043 4 
+11692 Block: 540379727022044 27 
+11693 Block: 540379727022045 0 
+11694 Block: 540379727022046 0 
+11695 Block: 540379727022047 0 
+11696 Block: 540379727022048 141 
+11697 Block: 540379727022049 0 
+11698 Block: 540379727022050 8 
+11699 Block: 540379727022051 12 
+11700 Block: 540379727022052 29 
+11701 Block: 540379727022053 0 
+11702 Block: 540379727022054 4 
+11703 Block: 540379727022055 12 
+11704 Block:540379727022056 17 
+11705 Block: 540379727022057 2 
+11706 Block: 540379727022058 1 
+11707 Block: 540379727023001 394 
+11708 Block: 540379727023002 10 
+11709 Block: 540379727023003 80 
+11710 Block: 540379727023004 32 
+11711 Block: 540379727023005 0 
+11712 Block: 540379727023006 22 
+
+2430 REDISTRICTING [Ch. 3 
+11713 Block: 540379727023007 35 
+11714 Block: 540379727023008 27 
+11715 Block: 540379727023009 32 
+11716 Block: 540379727023010 0 
+11717 Block: 540379727023011 18 
+11718 Block: 540379727023012 48 
+11719 Block: 540379727023013 41 
+11720 Block: 540379727023014 34 
+11721 Block: 540379727023015 22 
+11722 Block: 540379727023016 87 
+11723 Block: 540379727023017 0 
+11724 Block: 540379727023018 51 
+11725 Block: 540379727023019 41 
+11726 Block: 540379727023020 28 
+11727 Block: 540379727023021 249 
+11728 Block: 540379727023022 13 
+11729 Block: 540379727023023 13 
+11730 Block: 540379727023024 11 
+11731 Block: 540379727023025 9 
+11732 Block: 540379727023026 24 
+11733 Block: 540379727023027 7 
+11734 Block: 540379727023028 21 
+11735 Block: 540379727023029 15 
+11736 Block: 540379727023030 2 
+11737 Block: 540379727023031 0 
+11738 Block: 540379727023032 7 
+11739 Block: 540379727023033 13 
+11740 Block: 540379727023034 4 
+11741 Block: 540379727023035 8 
+11742 Block: 540379727023036 6 
+11743 Block: 540379727023037 9 
+
+Ch. 3] REDISTRICTING 2431 
+11744 Block: 540379727023038 14 
+11745 Block: 540379727023039 5 
+11746 Block: 540379727023040 7 
+11747 Block: 540379727023041 8 
+11748 Block: 540379727023042 10 
+11749 Block: 540379727023043 9 
+11750 Block: 540379727023044 15 
+11751 Block: 540379727023045 12 
+11752 Block: 540379727023046 37 
+11753 Block: 540379727023047 6 
+11754 Block: 540379727023048 5 
+11755 Block: 540379727023049 7 
+11756 Block: 540379727023050 7 
+11757 Block: 540379727023051 0 
+11758 Block: 540379727023052 12 
+11759 Block: 540379727023053 3 
+11760 Block: 540379727023054 0 
+11761 Block: 540379727023055 0 
+11762 Block: 540379727023056 4 
+11763 Block: 540379727023057 9 
+11764 Block: 540379727023058 12 
+11765 Block: 540379727023059 45 
+11766 Block: 540379727023060 6 
+11767 Block: 540379727023061 5 
+11768 Block: 540379727023062 4 
+11769 Block: 540379727023063 11 
+11770 Block: 540379727023064 4 
+11771 Block: 540379727023065 9 
+11772 Block: 540379727023066 2 
+11773 Block: 540379727023067 6 
+11774 Block: 540379727023068 0 
+
+2432 REDISTRICTING [Ch. 3 
+11775 Block: 540379727023069 38 
+11776 Block: 540379727023070 20 
+11777 VTD 21 Subtotal 3,931 
+11778 VTD: 22 
+11779 Block: 540379725011022 1 
+11780 Block: 540379725011076 0 
+11781 Block: 540379725011077 0 
+11782 Block: 540379725011078 2 
+11783 Block: 540379725011079 0 
+11784 Block: 540379725011080 5 
+11785 Block: 540379725011081 383 
+11786 Block: 540379728003000 15 
+11787 Block: 540379728003001 4 
+11788 Block: 540379728003002 62 
+11789 Block: 540379728003011 11 
+11790 Block: 540379728003012 7 
+11791 Block: 540379728003013 18 
+11792 Block: 540379728003014 224 
+11793 Block: 540379728003015 72 
+11794 Block: 540379728003016 38 
+11795 Block: 540379728003017 41 
+11796 Block: 540379728003018 20 
+11797 Block: 540379728003019 192 
+11798 Block: 540379728003020 0 
+11799 Block: 540379728003021 0 
+11800 Block: 540379728003022 0 
+11801 Block: 540379728003023 0 
+11802 Block: 540379728003024 0 
+11803 Block: 540379728003025 0 
+11804 Block: 540379728003026 0 
+11805 Block: 540379728003027 0 
+
+Ch. 3] REDISTRICTING 2433 
+11806 Block: 540379728003028 0 
+11807 Block: 540379728003029 0 
+11808 Block: 540379728003030 0 
+11809 Block: 540379728003031 0 
+11810 Block: 540379728003032 0 
+11811 Block: 540379728003033 0 
+11812 Block: 540379728003034 0 
+11813 Block: 540379728003035 0 
+11814 Block: 540379728003036 0 
+11815 Block: 540379728003038 11 
+11816 Block: 540379728003039 45 
+11817 Block: 540379728003040 45 
+11818 Block: 540379728003041 10 
+11819 Block: 540379728003042 0 
+11820 Block: 540379728003043 8 
+11821 Block: 540379728003044 174 
+11822 Block: 540379728003045 21 
+11823 Block: 540379728003046 44 
+11824 Block: 540379728003047 0 
+11825 Block: 540379728003048 2 
+11826 Block: 540379728003049 41 
+11827 Block: 540379728003050 0 
+11828 Block: 540379728003051 5 
+11829 Block: 540379728003052 40 
+11830 Block: 540379728003053 36 
+11831 Block: 540379728003054 0 
+11832 Block: 540379728003055 5 
+11833 Block: 540379728003056 41 
+11834 Block: 540379728003057 30 
+11835 Block: 540379728003058 0 
+11836 Block: 540379728003059 7 
+
+2434 REDISTRICTING [Ch. 3 
+11837 Block: 540379728003060 10 
+11838 Block: 540379728003061 5 
+11839 Block: 540379728004016 151 
+11840 Block: 540379728004017 13 
+11841 Block: 540379728004018 0 
+11842 Block: 540379728004019 89 
+11843 Block: 540379728004020 125 
+11844 Block: 540379728004021 31 
+11845 Block: 540379728004024 39 
+11846 Block: 540379728004025 29 
+11847 Block: 540379728004026 6 
+11848 Block: 540379728004027 1 
+11849 Block: 540379728004028 0 
+11850 Block: 540379728004029 0 
+11851 Block: 540379728004030 0 
+11852 Block: 540379728004031 0 
+11853 Block: 540379728004032 32 
+11854 Block: 540379728004033 38 
+11855 VTD 22 Subtotal 2,229 
+11856 VTD: 25 2,653 
+11857 VTD: 26 2,089 
+11858 VTD: 27 
+11859 Block: 540379722041049 0 
+11860 Block: 540379722041050 24 
+11861 Block: 540379722041051 7 
+11862 Block: 540379723001000 123 
+11863 Block: 540379723001001 80 
+11864 Block: 540379723001002 0 
+11865 Block: 540379723001003 92 
+11866 Block: 540379723001004 0 
+11867 Block: 540379723001005 142 
+
+Ch. 3] REDISTRICTING 2435 
+11868 Block: 540379723001006 30 
+11869 Block: 540379723001007 47 
+11870 Block: 540379723001008 47 
+11871 Block: 540379723001009 0 
+11872 Block: 540379723001010 38 
+11873 Block: 540379723001011 1 
+11874 Block: 540379723001012 110 
+11875 Block: 540379723001013 117 
+11876 Block: 540379723001015 7 
+11877 Block: 540379723001016 0 
+11878 Block: 540379723001017 24 
+11879 Block: 540379723001019 5 
+11880 Block: 540379723001020 21 
+11881 Block: 540379723001024 0 
+11882 Block: 540379723002000 0 
+11883 Block: 540379723002001 168 
+11884 Block: 540379723002002 29 
+11885 Block: 540379723002003 238 
+11886 Block: 540379723002004 2 
+11887 Block: 540379723002009 59 
+11888 Block: 540379723002015 460 
+11889 Block: 540379723002016 3 
+11890 Block: 540379723002017 51 
+11891 Block: 540379723002018 28 
+11892 Block: 540379723002019 37 
+11893 Block: 540379723002020 68 
+11894 Block: 540379723002021 46 
+11895 Block: 540379723002022 15 
+11896 Block: 540379723002023 16 
+11897 Block: 540379723002024 39 
+11898 Block: 540379723002025 31 
+
+2436 REDISTRICTING [Ch. 3 
+11899 Block: 540379723002026 20 
+11900 Block: 540379723002027 26 
+11901 Block: 540379723002028 25 
+11902 Block: 540379723002029 39 
+11903 Block: 540379723002030 20 
+11904 Block: 540379723002031 30 
+11905 Block: 540379723002032 0 
+11906 Block: 540379723002033 48 
+11907 Block: 540379723002035 0 
+11908 Block: 540379723002038 0 
+11909 Block: 540379723002047 31 
+11910 Block: 540379724021003 236 
+11911 Block: 540379724021090 51 
+11912 Block: 540379724022000 36 
+11913 Block: 540379724022001 4 
+11914 Block: 540379724022007 0 
+11915 VTD 27 Subtotal 2,771 
+11916 VTD: 28 
+11917 Block: 540379724022064 53 
+11918 Block: 540379724022065 108 
+11919 Block: 540379724022066 26 
+11920 Block: 540379724022068 13 
+11921 Block: 540379724022069 19 
+11922 VTD 28 Subtotal 219 
+11923 VTD: 3 
+11924 Block: 540379725061101 86 
+11925 Block: 540379725061102 63 
+11926 Block: 540379725061103 34 
+11927 Block: 540379725061104 28 
+11928 VTD 3 Subtotal 211 
+11929 VTD: 31 
+
+Ch. 3] REDISTRICTING 2437 
+11930 Block: 540379722041026 15 
+11931 VTD 31 Subtotal 15 
+11932 VTD:4 
+11933 Block: 540379725061112 6 
+11934 Block: 540379725061114 191 
+11935 Block: 540379725061115 15 
+11936 Block: 540379725061116 1 
+11937 Block: 540379725061117 10 
+11938 Block: 540379725061118 0 
+11939 Block: 540379725061127 49 
+11940 Block: 540379725061134 8 
+11941 VTD 4 Subtotal 280 
+11942 Jefferson WV County Subtotal 17,612 
+11943 District 66 Subtotal 17,612 
+11944 District 67 
+11945 Jefferson WV County 
+11946 VTD: 12 
+11947 Block: 540379722031051 30 
+11948 Block: 540379722031053 6 
+11949 Block: 540379722031054 13 
+11950 Block: 540379722031056 143 
+11951 Block: 540379722031057 0 
+11952 Block: 540379722041032 223 
+11953 Block: 540379722041056 55 
+11954 Block: 540379722041057 87 
+11955 Block: 540379722041058 20 
+11956 Block: 540379724021000 23 
+11957 Block: 540379724021001 0 
+11958 Block: 540379726022006 128 
+11959 Block: 540379726022007 31 
+11960 Block: 540379726022008 0 
+
+2438 REDISTRICTING [Ch. 3 
+11961 Block: 540379726022011 55 
+11962 Block:540379726022012 48 
+11963 Block: 540379726022013 18 
+11964 Block: 540379726022014 3 
+11965 Block: 540379726022015 0 
+11966 Block: 540379726022030 0 
+11967 Block: 540379726022033 150 
+11968 Block: 540379726022049 42 
+11969 Block: 540379726022050 26 
+11970 VTD 12 Subtotal 1,101 
+11971 VTD: 13 
+11972 Block: 540379726011031 16 
+11973 Block: 540379726011063 0 
+11974 Block: 540379726011064 0 
+11975 Block: 540379726011067 60 
+11976 Block: 540379726011068 11 
+11977 Block: 540379726011069 0 
+11978 Block: 540379726011076 0 
+11979 Block: 540379726011077 0 
+11980 Block: 540379726011078 0 
+11981 Block: 540379726011079 0 
+11982 Block: 540379726011080 4 
+11983 Block: 540379726011081 0 
+11984 Block: 540379726011082 50 
+11985 Block: 540379726011083 0 
+11986 Block: 540379726011084 27 
+11987 Block: 540379726011085 10 
+11988 Block: 540379726011086 78 
+11989 Block: 540379726011087 0 
+11990 Block: 540379726011088 0 
+11991 Block: 540379726011089 105 
+
+Ch. 3] REDISTRICTING 2439 
+11992 Block: 540379726011090 0 
+11993 Block:540379726011091 0 
+11994 Block: 540379726011092 16 
+11995 Block: 540379726011093 77 
+11996 Block: 540379726011094 0 
+11997 Block: 540379726011098 0 
+11998 Block: 540379726011099 1 
+11999 Block: 540379726011124 0 
+12000 Block: 540379726021018 108 
+12001 Block: 540379726021019 0 
+12002 Block: 540379726021020 36 
+12003 Block: 540379726021024 0 
+12004 Block: 540379726022003 406 
+12005 Block: 540379726022004 22 
+12006 Block: 540379726022005 49 
+12007 Block: 540379726022009 30 
+12008 Block: 540379726022010 96 
+12009 Block: 540379726022016 566 
+12010 Block: 540379726022017 0 
+12011 Block: 540379726022018 1 
+12012 Block: 540379726022019 3 
+12013 Block: 540379726022020 24 
+12014 Block: 540379726022021 4 
+12015 Block: 540379726022022 32 
+12016 Block: 540379726022023 0 
+12017 Block: 540379726022025 48 
+12018 Block: 540379726022026 0 
+12019 Block: 540379726022028 0 
+12020 Block: 540379726022029 214 
+12021 Block: 540379726022031 3 
+12022 Block: 540379726022032 4 
+
+2440 REDISTRICTING [Ch. 3 
+12023 Block: 540379726022034 0 
+12024 Block: 540379726022035 0 
+12025 Block: 540379726022036 126 
+12026 Block: 540379726022037 0 
+12027 Block: 540379726022042 0 
+12028 Block: 540379726022068 0 
+12029 VTD 13 Subtotal 2,227 
+12030 VTD: 14 284 
+12031 VTD: 15 1,047 
+12032 VTD: 16 
+12033 Block: 540379727011047 35 
+12034 Block: 540379727011048 0 
+12035 Block: 540379727011052 0 
+12036 Block: 540379727012000 52 
+12037 Block: 540379727012001 59 
+12038 Block: 540379727012002 53 
+12039 Block: 540379727012003 3 
+12040 Block: 540379727012004 0 
+12041 Block: 540379727012006 397 
+12042 Block: 540379727012007 0 
+12043 Block: 540379727012008 0 
+12044 Block: 540379727012009 48 
+12045 Block: 540379727012010 3 
+12046 Block: 540379727012011 32 
+12047 Block: 540379727012014 17 
+12048 Block: 540379727012015 4 
+12049 Block: 540379727013029 0 
+12050 Block: 540379727013030 44 
+12051 Block: 540379727013031 15 
+12052 Block: 540379727013037 2 
+12053 Block: 540379727013046 3 
+
+Ch. 3] REDISTRICTING 2441 
+12054 Block: 540379727013047 0 
+12055 VTD 16 Subtotal 767 
+12056 VTD: 17 1,985 
+12057 VTD: 21 
+12058 Block: 540379727023000 84 
+12059 VTD 21 Subtotal 84 
+12060 VTD: 31 
+12061 Block: 540379722031000 0 
+12062 Block: 540379722031001 0 
+12063 Block: 540379722031002 0 
+12064 Block: 540379722031003 15 
+12065 Block: 540379722031005 194 
+12066 Block: 540379722031006 0 
+12067 Block: 540379722031008 0 
+12068 Block: 540379722031011 96 
+12069 Block: 540379722031012 18 
+12070 Block: 540379722031013 202 
+12071 Block: 540379722031014 0 
+12072 Block: 540379722031015 79 
+12073 Block: 540379722031016 13 
+12074 Block: 540379722031017 58 
+12075 Block: 540379722031027 9 
+12076 Block: 540379722031028 0 
+12077 Block: 540379722031029 0 
+12078 Block: 540379722031030 143 
+12079 Block: 540379722031031 0 
+12080 Block: 540379722031032 157 
+12081 Block: 540379722031033 75 
+12082 Block: 540379722031034 4 
+12083 Block: 540379722031044 162 
+12084 Block: 540379722031045 0 
+
+2442 REDISTRICTING [Ch. 3 
+12085 Block: 540379722031046 37 
+12086 Block: 540379722031047 8 
+12087 Block: 540379722031048 0 
+12088 Block: 540379722031049 0 
+12089 Block: 540379722031050 40 
+12090 Block: 540379722031052 0 
+12091 Block: 540379722031055 0 
+12092 Block: 540379722031058 5 
+12093 Block: 540379722031059 2 
+12094 Block: 540379722041011 24 
+12095 Block: 540379722041012 75 
+12096 Block: 540379722041019 93 
+12097 Block: 540379722041020 28 
+12098 Block: 540379722041023 0 
+12099 Block: 540379722041024 7 
+12100 Block: 540379722041025 39 
+12101 Block: 540379722041027 8 
+12102 Block: 540379722041028 4 
+12103 Block: 540379722041029 0 
+12104 Block: 540379722041030 68 
+12105 Block: 540379722041031 12 
+12106 Block: 540379722041040 0 
+12107 Block: 540379722042035 0 
+12108 VTD 31 Subtotal 1,675 
+12109 VTD: 32 1,900 
+12110 VTD: 33 1,210 
+12111 VTD: 34 2,002 
+12112 VTD: 35 3,343 
+12113 Jefferson WV County Subtotal 17,625 
+12114 District 67 Subtotal 17,625 
+12115 State totals 1,852,994 
+
+Ch. 3] 
+12116 
+REDISTRICTING 2443 
+( d) Regardless of the changes m delegate district 
+12117 boundaries made by the provisions of subsection ( c) of this 
+12118 section, the delegates elected at the general election held in 
+12119 the year 2010 continue to hold their offices as members of 
+12120 the House of Delegates for the term, and as representatives of 
+12121 the county or delegate district, for which each was elected. 
+12122 Any appointment made to fill a vacancy in the office of a 
+12123 member of the House of Delegates shall be made for the 
+12124 remainder of the term, and as representative of the county or 
+12125 delegate district, for which the vacating delegate was elected 
+12126 or appointed. 
+
+2444 REDISTRICTING Ch. 3]
