@@ -1,0 +1,71513 @@
+# HB 201: Reapportioning the House of Delegates districts
+
+ENROLLED
+
+H. B. 201
+
+(By Delegates Boggs, Caputo, White, Swartzmiller,
+
+Fragale, Staggers and Reynolds)
+
+[Passed August 21, 2011; in effect from passage.]
+
+AN ACT to amend and reenact §1-2-2 of the Code of West Virginia, 1931, as amended, relating to the apportionment of membership of the House of Delegates ; and defining terms.
+
+Be it enacted by the Legislature of West Virginia:
+
+That §1-2-2 of the Code of West Virginia, 1931, as amended, be amended and reenacted to read as follows:
+
+ARTICLE 2. APPORTIONMENT OF REPRESENTATION.
+
+§1-2-2. Apportionment of membership of House of Delegates.
+
+(a) As used in this section:
+
+(1) “County” means the territory comprising a county of this state as it existed on January 1, 2010, notwithstanding any boundary changes made subsequent thereto;
+
+(2) “Block” and “VTD” (voting district) mean those geographic areas as defined by the Bureau of the Census of the United States Department of Commerce for the taking of the 2010 census of population and described on census maps prepared by the Bureau of the Census. The maps are, at the time of the reenactment of this section in the year 2011, maintained by the Bureau of the Census and filed in Redistricting Office of the Joint Committee on Government and Finance.
+
+(b) The House of Delegates is composed of one hundred members elected from the delegate districts as described in subsection (c) of this section. Each delegate district is entitled to representation as described in this subsection:
+
+(1) District one is entitled to two delegates;
+
+(2) District two is entitled to one delegate;
+
+(3) District three is entitled to two delegates;
+
+(4) District four is entitled to two delegates;
+
+(5) District five is entitled to one delegate;
+
+(6) District six is entitled to one delegate;
+
+(7) District seven is entitled to one delegate;
+
+(8) District eight is entitled to one delegate;
+
+(9) District nine is entitled to one delegate;
+
+(10) District ten is entitled to three delegates;
+
+(11) District eleven is entitled to one delegate;
+
+(12) District twelve is entitled to one delegate;
+
+(13) District thirteen is entitled to two delegates;
+
+(14) District fourteen is entitled to one delegate;
+
+(15) District fifteen is entitled to one delegate;
+
+(16) District sixteen is entitled to three delegates;
+
+(17) District seventeen is entitled to two delegates;
+
+(18) District eighteen is entitled to one delegate;
+
+(19) District nineteen is entitled to two delegates;
+
+(20) District twenty is entitled to one delegate;
+
+(21) District twenty-one is entitled to one delegate;
+
+(22) District twenty-two is entitled to two delegates;
+
+(23) District twenty-three is entitled to one delegate;
+
+(24) District twenty-four is entitled to two delegates;
+
+(25) District twenty-five is entitled to one delegate;
+
+(26) District twenty-six is entitled to one delegate;
+
+(27) District twenty-seven is entitled to three delegates;
+
+(28) District twenty-eight is entitled to two delegates; not more than one delegate may be nominated, elected or appointed who is a resident of any single county within the district;
+
+(29) District twenty-nine is entitled to one delegate;
+
+(30) District thirty is entitled to one delegate;
+
+(31) District thirty-one is entitled to one delegate;
+
+(32) District thirty-two is entitled to three delegates;
+
+(33) District thirty-three is entitled to one delegate;
+
+(34) District thirty-four is entitled to one delegate;
+
+(35) District thirty-five is entitled to four delegates;
+
+(36) District thirty-six is entitled to three delegates;
+
+(37) District thirty-seven is entitled to one delegate;
+
+(38) District thirty-eight is entitled to one delegate;
+
+(39) District thirty-nine is entitled to one delegate;
+
+(40) District forty is entitled to one delegate;
+
+(41) District forty-one is entitled to one delegate;
+
+(42) District forty-two is entitled to two delegates;
+
+(43) District forty-three is entitled to two delegates;
+
+(44) District forty-four is entitled to one delegate;
+
+(45) District forty-five is entitled to one delegate;
+
+(46) District forty-six is entitled to one delegate;
+
+(47) District forty-seven is entitled to one delegate;
+
+(48) District forty-eight is entitled to four delegates;
+
+(49) District forty-nine is entitled to one delegate;
+
+(50) District fifty is entitled to three delegates;
+
+(51) District fifty-one is entitled to five delegates;
+
+(52) District fifty-two is entitled to one delegate;
+
+(53) District fifty-three is entitled to one delegate;
+
+(54) District fifty-four is entitled to one delegate;
+
+(55) District fifty-five is entitled to one delegate;
+
+(56) District fifty-six is entitled to one delegate;
+
+(57) District fifty-seven is entitled to one delegate;
+
+(58) District fifty-eight is entitled to one delegate;
+
+(59) District fifty-nine is entitled to one delegate;
+
+(60) District sixty is entitled to one delegate;
+
+(61) District sixty-one is entitled to one delegate;
+
+(62) District sixty-two is entitled to one delegate;
+
+(63) District sixty-three is entitled to one delegate;
+
+(64) District sixty-four is entitled to one delegate;
+
+(65) District sixty-five is entitled to one delegate;
+
+(66) District sixty-six is entitled to one delegate; and
+
+(67) District sixty-seven is entitled to one delegate.
+
+(c) The delegate districts consist of the following areas:
+
+ | 2010 CENSUS POPULATION
+
+2010 CENSUS POPULATION
+
+District 1 | 
+
+District 1
+
+Brooke WV County | 
+
+Brooke WV County
+
+VTD: 24 | 1,568
+
+VTD: 24
+
+1,568
+
+VTD: 25 | 570
+
+VTD: 25
+
+570
+
+VTD: 26 | 1,020
+
+VTD: 26
+
+1,020
+
+VTD: 32B | 412
+
+VTD: 32B
+
+412
+
+VTD: 33 | 834
+
+VTD: 33
+
+834
+
+VTD: 34 | 1,091
+
+VTD: 34
+
+1,091
+
+VTD: 35A | 663
+
+VTD: 35A
+
+663
+
+VTD: 36 | 768
+
+VTD: 36
+
+768
+
+Brooke WV County Subtotal | 6,926
+
+Brooke WV County Subtotal
+
+6,926
+
+Hancock WV County | 30,676
+
+Hancock WV County
+
+30,676
+
+District 1 Subtotal | 37,602
+
+District 1 Subtotal
+
+37,602
+
+District 2 | 
+
+District 2
+
+Brooke WV County | 
+
+Brooke WV County
+
+VTD: 1 | 608
+
+VTD: 1
+
+608
+
+VTD: 11 | 456
+
+VTD: 11
+
+456
+
+VTD: 13 | 478
+
+VTD: 13
+
+478
+
+VTD: 14 | 1,398
+
+VTD: 14
+
+1,398
+
+VTD: 15 | 1,173
+
+VTD: 15
+
+1,173
+
+VTD: 16 | 618
+
+VTD: 16
+
+618
+
+VTD: 17 | 1,165
+
+VTD: 17
+
+1,165
+
+VTD: 20A | 184
+
+VTD: 20A
+
+184
+
+VTD: 20B | 1,158
+
+VTD: 20B
+
+1,158
+
+VTD: 21A | 429
+
+VTD: 21A
+
+429
+
+VTD: 21B | 1,376
+
+VTD: 21B
+
+1,376
+
+VTD: 23A | 523
+
+VTD: 23A
+
+523
+
+VTD: 23B | 381
+
+VTD: 23B
+
+381
+
+VTD: 23C | 701
+
+VTD: 23C
+
+701
+
+VTD: 23D | 1,150
+
+VTD: 23D
+
+1,150
+
+VTD: 28 | 456
+
+VTD: 28
+
+456
+
+VTD: 31 | 715
+
+VTD: 31
+
+715
+
+VTD: 32A | 1,027
+
+VTD: 32A
+
+1,027
+
+VTD: 35B | 950
+
+VTD: 35B
+
+950
+
+VTD: 4 | 660
+
+VTD: 4
+
+660
+
+VTD: 5 | 583
+
+VTD: 5
+
+583
+
+VTD: 6 | 954
+
+VTD: 6
+
+954
+
+Brooke WV County Subtotal | 17,143
+
+Brooke WV County Subtotal
+
+17,143
+
+Ohio WV County | 
+
+Ohio WV County
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540690020002000 | 0
+
+Block: 540690020002000
+
+0
+
+Block: 540690020002001 | 95
+
+Block: 540690020002001
+
+95
+
+Block: 540690020002002 | 0
+
+Block: 540690020002002
+
+0
+
+Block: 540690020002003 | 0
+
+Block: 540690020002003
+
+0
+
+Block: 540690020002004 | 0
+
+Block: 540690020002004
+
+0
+
+Block: 540690020002005 | 2
+
+Block: 540690020002005
+
+2
+
+Block: 540690020002006 | 3
+
+Block: 540690020002006
+
+3
+
+Block: 540690020002007 | 0
+
+Block: 540690020002007
+
+0
+
+Block: 540690020002009 | 0
+
+Block: 540690020002009
+
+0
+
+Block: 540690020002010 | 0
+
+Block: 540690020002010
+
+0
+
+Block: 540690020002011 | 3
+
+Block: 540690020002011
+
+3
+
+Block: 540690020002014 | 0
+
+Block: 540690020002014
+
+0
+
+Block: 540690020002015 | 8
+
+Block: 540690020002015
+
+8
+
+Block: 540690020002022 | 0
+
+Block: 540690020002022
+
+0
+
+Block: 540690020002079 | 49
+
+Block: 540690020002079
+
+49
+
+Block: 540690020002080 | 10
+
+Block: 540690020002080
+
+10
+
+Block: 540690020002081 | 0
+
+Block: 540690020002081
+
+0
+
+Block: 540690020002085 | 0
+
+Block: 540690020002085
+
+0
+
+Block: 540690020004002 | 8
+
+Block: 540690020004002
+
+8
+
+Block: 540690020004009 | 7
+
+Block: 540690020004009
+
+7
+
+Block: 540690021002017 | 0
+
+Block: 540690021002017
+
+0
+
+Block: 540690021002018 | 44
+
+Block: 540690021002018
+
+44
+
+Block: 540690021002020 | 0
+
+Block: 540690021002020
+
+0
+
+Block: 540690021002021 | 0
+
+Block: 540690021002021
+
+0
+
+Block: 540690021002022 | 0
+
+Block: 540690021002022
+
+0
+
+VTD 12 Subtotal | 229
+
+VTD 12 Subtotal
+
+229
+
+VTD: 158 | 
+
+VTD: 158
+
+Block: 540690020004000 | 6
+
+Block: 540690020004000
+
+6
+
+Block: 540690020004001 | 12
+
+Block: 540690020004001
+
+12
+
+Block: 540690021001019 | 6
+
+Block: 540690021001019
+
+6
+
+Block: 540690021002007 | 0
+
+Block: 540690021002007
+
+0
+
+Block: 540690021002008 | 1
+
+Block: 540690021002008
+
+1
+
+Block: 540690021002009 | 5
+
+Block: 540690021002009
+
+5
+
+Block: 540690021002010 | 9
+
+Block: 540690021002010
+
+9
+
+Block: 540690021002011 | 2
+
+Block: 540690021002011
+
+2
+
+Block: 540690021002012 | 26
+
+Block: 540690021002012
+
+26
+
+Block: 540690021002013 | 31
+
+Block: 540690021002013
+
+31
+
+Block: 540690021002014 | 2
+
+Block: 540690021002014
+
+2
+
+Block: 540690021002015 | 9
+
+Block: 540690021002015
+
+9
+
+Block: 540690021002016 | 0
+
+Block: 540690021002016
+
+0
+
+Block: 540690021002019 | 1
+
+Block: 540690021002019
+
+1
+
+Block: 540690021002023 | 5
+
+Block: 540690021002023
+
+5
+
+Block: 540690021002024 | 0
+
+Block: 540690021002024
+
+0
+
+Block: 540690021002025 | 0
+
+Block: 540690021002025
+
+0
+
+Block: 540690021002026 | 113
+
+Block: 540690021002026
+
+113
+
+Block: 540690021002027 | 0
+
+Block: 540690021002027
+
+0
+
+Block: 540690021002028 | 0
+
+Block: 540690021002028
+
+0
+
+Block: 540690021002029 | 0
+
+Block: 540690021002029
+
+0
+
+Block: 540690021002030 | 273
+
+Block: 540690021002030
+
+273
+
+Block: 540690021002031 | 7
+
+Block: 540690021002031
+
+7
+
+Block: 540690021002032 | 90
+
+Block: 540690021002032
+
+90
+
+Block: 540690021002033 | 44
+
+Block: 540690021002033
+
+44
+
+Block: 540690021002034 | 15
+
+Block: 540690021002034
+
+15
+
+Block: 540690021002035 | 145
+
+Block: 540690021002035
+
+145
+
+Block: 540690021002036 | 192
+
+Block: 540690021002036
+
+192
+
+Block: 540690021002037 | 0
+
+Block: 540690021002037
+
+0
+
+Block: 540690021002038 | 4
+
+Block: 540690021002038
+
+4
+
+Block: 540690021002039 | 0
+
+Block: 540690021002039
+
+0
+
+Block: 540690021002040 | 8
+
+Block: 540690021002040
+
+8
+
+Block: 540690021002041 | 0
+
+Block: 540690021002041
+
+0
+
+Block: 540690021002042 | 0
+
+Block: 540690021002042
+
+0
+
+Block: 540690021002043 | 0
+
+Block: 540690021002043
+
+0
+
+Block: 540690021002044 | 23
+
+Block: 540690021002044
+
+23
+
+Block: 540690021002045 | 488
+
+Block: 540690021002045
+
+488
+
+Block: 540690021002046 | 0
+
+Block: 540690021002046
+
+0
+
+Block: 540690021002047 | 4
+
+Block: 540690021002047
+
+4
+
+Block: 540690021002048 | 14
+
+Block: 540690021002048
+
+14
+
+Block: 540690021002049 | 0
+
+Block: 540690021002049
+
+0
+
+Block: 540690021002050 | 49
+
+Block: 540690021002050
+
+49
+
+Block: 540690021002051 | 0
+
+Block: 540690021002051
+
+0
+
+Block: 540690021002052 | 5
+
+Block: 540690021002052
+
+5
+
+Block: 540690021002053 | 24
+
+Block: 540690021002053
+
+24
+
+Block: 540690021002054 | 11
+
+Block: 540690021002054
+
+11
+
+Block: 540690021002055 | 3
+
+Block: 540690021002055
+
+3
+
+Block: 540690021002056 | 0
+
+Block: 540690021002056
+
+0
+
+Block: 540690021002057 | 200
+
+Block: 540690021002057
+
+200
+
+Block: 540690021002058 | 0
+
+Block: 540690021002058
+
+0
+
+Block: 540690021002059 | 3
+
+Block: 540690021002059
+
+3
+
+Block: 540690021002060 | 43
+
+Block: 540690021002060
+
+43
+
+Block: 540690021002061 | 15
+
+Block: 540690021002061
+
+15
+
+Block: 540690021002062 | 27
+
+Block: 540690021002062
+
+27
+
+Block: 540690021002063 | 0
+
+Block: 540690021002063
+
+0
+
+Block: 540690021002064 | 0
+
+Block: 540690021002064
+
+0
+
+Block: 540690021002071 | 0
+
+Block: 540690021002071
+
+0
+
+Block: 540690021002072 | 2
+
+Block: 540690021002072
+
+2
+
+Block: 540690021002073 | 0
+
+Block: 540690021002073
+
+0
+
+Block: 540690021002074 | 0
+
+Block: 540690021002074
+
+0
+
+Block: 540690021002089 | 0
+
+Block: 540690021002089
+
+0
+
+VTD 158 Subtotal | 1,917
+
+VTD 158 Subtotal
+
+1,917
+
+Ohio WV County Subtotal | 2,146
+
+Ohio WV County Subtotal
+
+2,146
+
+District 2 Subtotal | 19,289
+
+District 2 Subtotal
+
+19,289
+
+District 3 | 
+
+District 3
+
+Ohio WV County | 
+
+Ohio WV County
+
+VTD: 1 | 1,045
+
+VTD: 1
+
+1,045
+
+VTD: 10 | 629
+
+VTD: 10
+
+629
+
+VTD: 100 | 
+
+VTD: 100
+
+Block: 540690006001051 | 0
+
+Block: 540690006001051
+
+0
+
+Block: 540690026001008 | 11
+
+Block: 540690026001008
+
+11
+
+Block: 540690026001017 | 0
+
+Block: 540690026001017
+
+0
+
+Block: 540690026001018 | 0
+
+Block: 540690026001018
+
+0
+
+Block: 540690026001019 | 2
+
+Block: 540690026001019
+
+2
+
+Block: 540690026001046 | 6
+
+Block: 540690026001046
+
+6
+
+Block: 540690026001047 | 16
+
+Block: 540690026001047
+
+16
+
+Block: 540690026001048 | 10
+
+Block: 540690026001048
+
+10
+
+Block: 540690026001050 | 14
+
+Block: 540690026001050
+
+14
+
+Block: 540690026001051 | 14
+
+Block: 540690026001051
+
+14
+
+Block: 540690026001052 | 24
+
+Block: 540690026001052
+
+24
+
+Block: 540690026001053 | 15
+
+Block: 540690026001053
+
+15
+
+Block: 540690026001054 | 0
+
+Block: 540690026001054
+
+0
+
+Block: 540690026001055 | 2
+
+Block: 540690026001055
+
+2
+
+Block: 540690026001056 | 13
+
+Block: 540690026001056
+
+13
+
+Block: 540690026001057 | 5
+
+Block: 540690026001057
+
+5
+
+Block: 540690026001061 | 5
+
+Block: 540690026001061
+
+5
+
+Block: 540690026002021 | 0
+
+Block: 540690026002021
+
+0
+
+Block: 540690026002022 | 0
+
+Block: 540690026002022
+
+0
+
+Block: 540690026002023 | 0
+
+Block: 540690026002023
+
+0
+
+Block: 540690026002024 | 0
+
+Block: 540690026002024
+
+0
+
+Block: 540690026002046 | 0
+
+Block: 540690026002046
+
+0
+
+Block: 540690026002047 | 5
+
+Block: 540690026002047
+
+5
+
+Block: 540690026002052 | 0
+
+Block: 540690026002052
+
+0
+
+Block: 540690026002053 | 24
+
+Block: 540690026002053
+
+24
+
+Block: 540690026002054 | 4
+
+Block: 540690026002054
+
+4
+
+Block: 540690026002055 | 6
+
+Block: 540690026002055
+
+6
+
+Block: 540690026002056 | 10
+
+Block: 540690026002056
+
+10
+
+Block: 540690026002057 | 6
+
+Block: 540690026002057
+
+6
+
+Block: 540690026002058 | 13
+
+Block: 540690026002058
+
+13
+
+Block: 540690026002059 | 0
+
+Block: 540690026002059
+
+0
+
+Block: 540690026002060 | 0
+
+Block: 540690026002060
+
+0
+
+Block: 540690026002068 | 0
+
+Block: 540690026002068
+
+0
+
+Block: 540690026004064 | 0
+
+Block: 540690026004064
+
+0
+
+Block: 540690026004065 | 0
+
+Block: 540690026004065
+
+0
+
+VTD 100 Subtotal | 205
+
+VTD 100 Subtotal
+
+205
+
+VTD: 104 | 1,696
+
+VTD: 104
+
+1,696
+
+VTD: 107 | 1,087
+
+VTD: 107
+
+1,087
+
+VTD: 108 | 1,387
+
+VTD: 108
+
+1,387
+
+VTD: 11 | 1,243
+
+VTD: 11
+
+1,243
+
+VTD: 113 | 600
+
+VTD: 113
+
+600
+
+VTD: 115 | 665
+
+VTD: 115
+
+665
+
+VTD: 116 | 705
+
+VTD: 116
+
+705
+
+VTD: 119 | 624
+
+VTD: 119
+
+624
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540690020004003 | 207
+
+Block: 540690020004003
+
+207
+
+Block: 540690020004004 | 19
+
+Block: 540690020004004
+
+19
+
+Block: 540690020004005 | 1
+
+Block: 540690020004005
+
+1
+
+Block: 540690020004006 | 0
+
+Block: 540690020004006
+
+0
+
+Block: 540690020004007 | 8
+
+Block: 540690020004007
+
+8
+
+Block: 540690020004008 | 159
+
+Block: 540690020004008
+
+159
+
+Block: 540690020004010 | 0
+
+Block: 540690020004010
+
+0
+
+Block: 540690020004011 | 0
+
+Block: 540690020004011
+
+0
+
+Block: 540690020004012 | 2
+
+Block: 540690020004012
+
+2
+
+Block: 540690020004013 | 2
+
+Block: 540690020004013
+
+2
+
+Block: 540690020004014 | 1
+
+Block: 540690020004014
+
+1
+
+Block: 540690020004015 | 0
+
+Block: 540690020004015
+
+0
+
+Block: 540690020004017 | 2
+
+Block: 540690020004017
+
+2
+
+Block: 540690020004022 | 25
+
+Block: 540690020004022
+
+25
+
+VTD 12 Subtotal | 426
+
+VTD 12 Subtotal
+
+426
+
+VTD: 120 | 891
+
+VTD: 120
+
+891
+
+VTD: 122 | 411
+
+VTD: 122
+
+411
+
+VTD: 124 | 772
+
+VTD: 124
+
+772
+
+VTD: 125 | 1,384
+
+VTD: 125
+
+1,384
+
+VTD: 127 | 1,625
+
+VTD: 127
+
+1,625
+
+VTD: 128 | 513
+
+VTD: 128
+
+513
+
+VTD: 129 | 1,025
+
+VTD: 129
+
+1,025
+
+VTD: 13 | 1,035
+
+VTD: 13
+
+1,035
+
+VTD: 130 | 942
+
+VTD: 130
+
+942
+
+VTD: 131 | 837
+
+VTD: 131
+
+837
+
+VTD: 135 | 1,469
+
+VTD: 135
+
+1,469
+
+VTD: 137 | 
+
+VTD: 137
+
+Block: 540690018002005 | 0
+
+Block: 540690018002005
+
+0
+
+Block: 540690018002021 | 0
+
+Block: 540690018002021
+
+0
+
+Block: 540690018002022 | 80
+
+Block: 540690018002022
+
+80
+
+Block: 540690018002023 | 1
+
+Block: 540690018002023
+
+1
+
+Block: 540690018003004 | 8
+
+Block: 540690018003004
+
+8
+
+Block: 540690018003010 | 48
+
+Block: 540690018003010
+
+48
+
+Block: 540690018003014 | 6
+
+Block: 540690018003014
+
+6
+
+Block: 540690018005022 | 67
+
+Block: 540690018005022
+
+67
+
+Block: 540690018005039 | 20
+
+Block: 540690018005039
+
+20
+
+Block: 540690018006012 | 0
+
+Block: 540690018006012
+
+0
+
+Block: 540690018006013 | 4
+
+Block: 540690018006013
+
+4
+
+Block: 540690018006014 | 43
+
+Block: 540690018006014
+
+43
+
+Block: 540690018006015 | 9
+
+Block: 540690018006015
+
+9
+
+Block: 540690018006016 | 56
+
+Block: 540690018006016
+
+56
+
+Block: 540690018006017 | 0
+
+Block: 540690018006017
+
+0
+
+Block: 540690018006018 | 4
+
+Block: 540690018006018
+
+4
+
+Block: 540690018006019 | 0
+
+Block: 540690018006019
+
+0
+
+Block: 540690018006025 | 28
+
+Block: 540690018006025
+
+28
+
+Block: 540690018006026 | 28
+
+Block: 540690018006026
+
+28
+
+Block: 540690018006027 | 0
+
+Block: 540690018006027
+
+0
+
+VTD 137 Subtotal | 402
+
+VTD 137 Subtotal
+
+402
+
+VTD: 14 | 306
+
+VTD: 14
+
+306
+
+VTD: 141 | 617
+
+VTD: 141
+
+617
+
+VTD: 143 | 696
+
+VTD: 143
+
+696
+
+VTD: 146 | 
+
+VTD: 146
+
+Block: 540690018001063 | 0
+
+Block: 540690018001063
+
+0
+
+Block: 540690018001064 | 0
+
+Block: 540690018001064
+
+0
+
+Block: 540690018001068 | 0
+
+Block: 540690018001068
+
+0
+
+Block: 540690018001069 | 0
+
+Block: 540690018001069
+
+0
+
+Block: 540690018001070 | 48
+
+Block: 540690018001070
+
+48
+
+Block: 540690018001071 | 0
+
+Block: 540690018001071
+
+0
+
+Block: 540690018001072 | 2
+
+Block: 540690018001072
+
+2
+
+Block: 540690018001079 | 0
+
+Block: 540690018001079
+
+0
+
+Block: 540690018001080 | 13
+
+Block: 540690018001080
+
+13
+
+Block: 540690018001081 | 0
+
+Block: 540690018001081
+
+0
+
+Block: 540690018001082 | 1
+
+Block: 540690018001082
+
+1
+
+Block: 540690018002000 | 0
+
+Block: 540690018002000
+
+0
+
+Block: 540690022001018 | 108
+
+Block: 540690022001018
+
+108
+
+Block: 540690022001019 | 10
+
+Block: 540690022001019
+
+10
+
+Block: 540690022001020 | 0
+
+Block: 540690022001020
+
+0
+
+Block: 540690022001021 | 66
+
+Block: 540690022001021
+
+66
+
+Block: 540690022001031 | 40
+
+Block: 540690022001031
+
+40
+
+Block: 540690022001032 | 69
+
+Block: 540690022001032
+
+69
+
+Block: 540690022001033 | 2
+
+Block: 540690022001033
+
+2
+
+Block: 540690022001034 | 0
+
+Block: 540690022001034
+
+0
+
+Block: 540690022001035 | 19
+
+Block: 540690022001035
+
+19
+
+Block: 540690022001036 | 46
+
+Block: 540690022001036
+
+46
+
+Block: 540690022001037 | 15
+
+Block: 540690022001037
+
+15
+
+Block: 540690022001038 | 0
+
+Block: 540690022001038
+
+0
+
+Block: 540690022001039 | 0
+
+Block: 540690022001039
+
+0
+
+Block: 540690022001040 | 0
+
+Block: 540690022001040
+
+0
+
+Block: 540690022001041 | 0
+
+Block: 540690022001041
+
+0
+
+Block: 540690022001042 | 41
+
+Block: 540690022001042
+
+41
+
+Block: 540690022001043 | 6
+
+Block: 540690022001043
+
+6
+
+Block: 540690022001044 | 0
+
+Block: 540690022001044
+
+0
+
+Block: 540690022001045 | 36
+
+Block: 540690022001045
+
+36
+
+Block: 540690022001046 | 14
+
+Block: 540690022001046
+
+14
+
+Block: 540690022001047 | 36
+
+Block: 540690022001047
+
+36
+
+Block: 540690022001048 | 2
+
+Block: 540690022001048
+
+2
+
+Block: 540690022001049 | 75
+
+Block: 540690022001049
+
+75
+
+Block: 540690022001050 | 16
+
+Block: 540690022001050
+
+16
+
+Block: 540690022001051 | 2
+
+Block: 540690022001051
+
+2
+
+Block: 540690022001052 | 0
+
+Block: 540690022001052
+
+0
+
+Block: 540690022001053 | 33
+
+Block: 540690022001053
+
+33
+
+Block: 540690022001054 | 9
+
+Block: 540690022001054
+
+9
+
+Block: 540690022001055 | 0
+
+Block: 540690022001055
+
+0
+
+Block: 540690022001056 | 12
+
+Block: 540690022001056
+
+12
+
+Block: 540690022001057 | 26
+
+Block: 540690022001057
+
+26
+
+Block: 540690022001060 | 0
+
+Block: 540690022001060
+
+0
+
+Block: 540690022001061 | 0
+
+Block: 540690022001061
+
+0
+
+Block: 540690022001062 | 67
+
+Block: 540690022001062
+
+67
+
+Block: 540690022001063 | 4
+
+Block: 540690022001063
+
+4
+
+Block: 540690022001064 | 0
+
+Block: 540690022001064
+
+0
+
+Block: 540690022001065 | 0
+
+Block: 540690022001065
+
+0
+
+Block: 540690022001067 | 17
+
+Block: 540690022001067
+
+17
+
+Block: 540690022001068 | 10
+
+Block: 540690022001068
+
+10
+
+Block: 540690022002075 | 0
+
+Block: 540690022002075
+
+0
+
+Block: 540690022002076 | 0
+
+Block: 540690022002076
+
+0
+
+Block: 540690022002077 | 0
+
+Block: 540690022002077
+
+0
+
+VTD 146 Subtotal | 845
+
+VTD 146 Subtotal
+
+845
+
+VTD: 148 | 904
+
+VTD: 148
+
+904
+
+VTD: 158 | 
+
+VTD: 158
+
+Block: 540690021001015 | 91
+
+Block: 540690021001015
+
+91
+
+Block: 540690021001016 | 13
+
+Block: 540690021001016
+
+13
+
+Block: 540690021001017 | 14
+
+Block: 540690021001017
+
+14
+
+Block: 540690021001028 | 0
+
+Block: 540690021001028
+
+0
+
+Block: 540690021001044 | 4
+
+Block: 540690021001044
+
+4
+
+Block: 540690021001045 | 14
+
+Block: 540690021001045
+
+14
+
+Block: 540690021002078 | 110
+
+Block: 540690021002078
+
+110
+
+Block: 540690021002079 | 0
+
+Block: 540690021002079
+
+0
+
+VTD 158 Subtotal | 246
+
+VTD 158 Subtotal
+
+246
+
+VTD: 16 | 1,087
+
+VTD: 16
+
+1,087
+
+VTD: 161 | 2,194
+
+VTD: 161
+
+2,194
+
+VTD: 20 | 981
+
+VTD: 20
+
+981
+
+VTD: 23 | 370
+
+VTD: 23
+
+370
+
+VTD: 24 | 570
+
+VTD: 24
+
+570
+
+VTD: 28 | 210
+
+VTD: 28
+
+210
+
+VTD: 29 | 1,047
+
+VTD: 29
+
+1,047
+
+VTD: 31 | 527
+
+VTD: 31
+
+527
+
+VTD: 36 | 585
+
+VTD: 36
+
+585
+
+VTD: 4 | 1,106
+
+VTD: 4
+
+1,106
+
+VTD: 49 | 587
+
+VTD: 49
+
+587
+
+VTD: 5 | 1,268
+
+VTD: 5
+
+1,268
+
+VTD: 60 | 1,113
+
+VTD: 60
+
+1,113
+
+VTD: 64 | 559
+
+VTD: 64
+
+559
+
+VTD: 69 | 844
+
+VTD: 69
+
+844
+
+VTD: 77 | 602
+
+VTD: 77
+
+602
+
+Ohio WV County Subtotal | 38,882
+
+Ohio WV County Subtotal
+
+38,882
+
+District 3 Subtotal | 38,882
+
+District 3 Subtotal
+
+38,882
+
+District 4 | 
+
+District 4
+
+Marshall WV County | 33,107
+
+Marshall WV County
+
+33,107
+
+Ohio WV County | 
+
+Ohio WV County
+
+VTD: 100 | 
+
+VTD: 100
+
+Block: 540690026001016 | 0
+
+Block: 540690026001016
+
+0
+
+Block: 540690026001058 | 0
+
+Block: 540690026001058
+
+0
+
+Block: 540690026001059 | 0
+
+Block: 540690026001059
+
+0
+
+Block: 540690026001060 | 0
+
+Block: 540690026001060
+
+0
+
+Block: 540690026002061 | 0
+
+Block: 540690026002061
+
+0
+
+Block: 540690026003000 | 5
+
+Block: 540690026003000
+
+5
+
+Block: 540690026003001 | 7
+
+Block: 540690026003001
+
+7
+
+Block: 540690026003002 | 11
+
+Block: 540690026003002
+
+11
+
+Block: 540690026003003 | 22
+
+Block: 540690026003003
+
+22
+
+Block: 540690026003004 | 14
+
+Block: 540690026003004
+
+14
+
+Block: 540690026003005 | 2
+
+Block: 540690026003005
+
+2
+
+Block: 540690026003006 | 23
+
+Block: 540690026003006
+
+23
+
+Block: 540690026003007 | 8
+
+Block: 540690026003007
+
+8
+
+Block: 540690026003008 | 0
+
+Block: 540690026003008
+
+0
+
+Block: 540690026003009 | 0
+
+Block: 540690026003009
+
+0
+
+Block: 540690026003013 | 9
+
+Block: 540690026003013
+
+9
+
+Block: 540690026003014 | 20
+
+Block: 540690026003014
+
+20
+
+Block: 540690026003015 | 0
+
+Block: 540690026003015
+
+0
+
+Block: 540690026003016 | 21
+
+Block: 540690026003016
+
+21
+
+Block: 540690026003017 | 11
+
+Block: 540690026003017
+
+11
+
+Block: 540690026003018 | 1
+
+Block: 540690026003018
+
+1
+
+Block: 540690026003019 | 37
+
+Block: 540690026003019
+
+37
+
+Block: 540690026003020 | 5
+
+Block: 540690026003020
+
+5
+
+Block: 540690026003021 | 10
+
+Block: 540690026003021
+
+10
+
+Block: 540690026003022 | 10
+
+Block: 540690026003022
+
+10
+
+Block: 540690026003023 | 2
+
+Block: 540690026003023
+
+2
+
+Block: 540690026003024 | 17
+
+Block: 540690026003024
+
+17
+
+Block: 540690026003025 | 5
+
+Block: 540690026003025
+
+5
+
+Block: 540690026003026 | 22
+
+Block: 540690026003026
+
+22
+
+Block: 540690026003027 | 20
+
+Block: 540690026003027
+
+20
+
+Block: 540690026003046 | 0
+
+Block: 540690026003046
+
+0
+
+VTD 100 Subtotal | 282
+
+VTD 100 Subtotal
+
+282
+
+VTD: 102 | 210
+
+VTD: 102
+
+210
+
+VTD: 103 | 650
+
+VTD: 103
+
+650
+
+VTD: 137 | 
+
+VTD: 137
+
+Block: 540690018003000 | 91
+
+Block: 540690018003000
+
+91
+
+Block: 540690018003001 | 290
+
+Block: 540690018003001
+
+290
+
+Block: 540690018003002 | 45
+
+Block: 540690018003002
+
+45
+
+Block: 540690018003003 | 17
+
+Block: 540690018003003
+
+17
+
+Block: 540690018003012 | 46
+
+Block: 540690018003012
+
+46
+
+Block: 540690018006000 | 99
+
+Block: 540690018006000
+
+99
+
+Block: 540690018006001 | 5
+
+Block: 540690018006001
+
+5
+
+Block: 540690018006009 | 22
+
+Block: 540690018006009
+
+22
+
+Block: 540690018006010 | 11
+
+Block: 540690018006010
+
+11
+
+Block: 540690018006011 | 0
+
+Block: 540690018006011
+
+0
+
+Block: 540690018006020 | 0
+
+Block: 540690018006020
+
+0
+
+Block: 540690018006021 | 22
+
+Block: 540690018006021
+
+22
+
+Block: 540690018006022 | 21
+
+Block: 540690018006022
+
+21
+
+Block: 540690018006023 | 27
+
+Block: 540690018006023
+
+27
+
+Block: 540690018006024 | 39
+
+Block: 540690018006024
+
+39
+
+VTD 137 Subtotal | 735
+
+VTD 137 Subtotal
+
+735
+
+VTD: 146 | 
+
+VTD: 146
+
+Block: 540690018002001 | 0
+
+Block: 540690018002001
+
+0
+
+Block: 540690018002003 | 0
+
+Block: 540690018002003
+
+0
+
+Block: 540690018002024 | 38
+
+Block: 540690018002024
+
+38
+
+Block: 540690018002025 | 0
+
+Block: 540690018002025
+
+0
+
+Block: 540690018002026 | 5
+
+Block: 540690018002026
+
+5
+
+Block: 540690022002000 | 0
+
+Block: 540690022002000
+
+0
+
+Block: 540690022002001 | 21
+
+Block: 540690022002001
+
+21
+
+Block: 540690022002002 | 30
+
+Block: 540690022002002
+
+30
+
+Block: 540690022002003 | 0
+
+Block: 540690022002003
+
+0
+
+Block: 540690022002004 | 6
+
+Block: 540690022002004
+
+6
+
+Block: 540690022002005 | 0
+
+Block: 540690022002005
+
+0
+
+Block: 540690022002006 | 46
+
+Block: 540690022002006
+
+46
+
+Block: 540690022002007 | 0
+
+Block: 540690022002007
+
+0
+
+Block: 540690022002008 | 15
+
+Block: 540690022002008
+
+15
+
+Block: 540690022002009 | 0
+
+Block: 540690022002009
+
+0
+
+Block: 540690022002010 | 0
+
+Block: 540690022002010
+
+0
+
+Block: 540690022002011 | 7
+
+Block: 540690022002011
+
+7
+
+Block: 540690022002012 | 59
+
+Block: 540690022002012
+
+59
+
+Block: 540690022002013 | 0
+
+Block: 540690022002013
+
+0
+
+Block: 540690022002014 | 0
+
+Block: 540690022002014
+
+0
+
+Block: 540690022002015 | 0
+
+Block: 540690022002015
+
+0
+
+Block: 540690022002016 | 1
+
+Block: 540690022002016
+
+1
+
+Block: 540690022002017 | 0
+
+Block: 540690022002017
+
+0
+
+Block: 540690022002018 | 7
+
+Block: 540690022002018
+
+7
+
+Block: 540690022002019 | 0
+
+Block: 540690022002019
+
+0
+
+Block: 540690022002020 | 0
+
+Block: 540690022002020
+
+0
+
+Block: 540690022002021 | 0
+
+Block: 540690022002021
+
+0
+
+Block: 540690022002022 | 12
+
+Block: 540690022002022
+
+12
+
+Block: 540690022002023 | 0
+
+Block: 540690022002023
+
+0
+
+Block: 540690022002024 | 0
+
+Block: 540690022002024
+
+0
+
+Block: 540690022002025 | 0
+
+Block: 540690022002025
+
+0
+
+Block: 540690022002026 | 239
+
+Block: 540690022002026
+
+239
+
+Block: 540690022002027 | 0
+
+Block: 540690022002027
+
+0
+
+Block: 540690022002028 | 0
+
+Block: 540690022002028
+
+0
+
+Block: 540690022002029 | 18
+
+Block: 540690022002029
+
+18
+
+Block: 540690022002030 | 3
+
+Block: 540690022002030
+
+3
+
+Block: 540690022002031 | 0
+
+Block: 540690022002031
+
+0
+
+Block: 540690022002032 | 0
+
+Block: 540690022002032
+
+0
+
+Block: 540690022002033 | 0
+
+Block: 540690022002033
+
+0
+
+Block: 540690022002034 | 0
+
+Block: 540690022002034
+
+0
+
+Block: 540690022002035 | 4
+
+Block: 540690022002035
+
+4
+
+Block: 540690022002036 | 0
+
+Block: 540690022002036
+
+0
+
+Block: 540690022002037 | 45
+
+Block: 540690022002037
+
+45
+
+Block: 540690022002038 | 0
+
+Block: 540690022002038
+
+0
+
+Block: 540690022002039 | 169
+
+Block: 540690022002039
+
+169
+
+Block: 540690022002040 | 6
+
+Block: 540690022002040
+
+6
+
+Block: 540690022002041 | 3
+
+Block: 540690022002041
+
+3
+
+Block: 540690022002042 | 0
+
+Block: 540690022002042
+
+0
+
+Block: 540690022002043 | 0
+
+Block: 540690022002043
+
+0
+
+Block: 540690022002044 | 59
+
+Block: 540690022002044
+
+59
+
+Block: 540690022002045 | 1
+
+Block: 540690022002045
+
+1
+
+Block: 540690022002046 | 0
+
+Block: 540690022002046
+
+0
+
+Block: 540690022002047 | 20
+
+Block: 540690022002047
+
+20
+
+Block: 540690022002048 | 0
+
+Block: 540690022002048
+
+0
+
+Block: 540690022002049 | 0
+
+Block: 540690022002049
+
+0
+
+Block: 540690022002050 | 8
+
+Block: 540690022002050
+
+8
+
+Block: 540690022002051 | 0
+
+Block: 540690022002051
+
+0
+
+Block: 540690022002052 | 83
+
+Block: 540690022002052
+
+83
+
+Block: 540690022002053 | 11
+
+Block: 540690022002053
+
+11
+
+Block: 540690022002054 | 0
+
+Block: 540690022002054
+
+0
+
+Block: 540690022002055 | 7
+
+Block: 540690022002055
+
+7
+
+Block: 540690022002056 | 4
+
+Block: 540690022002056
+
+4
+
+Block: 540690022002057 | 0
+
+Block: 540690022002057
+
+0
+
+Block: 540690022002058 | 3
+
+Block: 540690022002058
+
+3
+
+Block: 540690022002059 | 2
+
+Block: 540690022002059
+
+2
+
+Block: 540690022002060 | 43
+
+Block: 540690022002060
+
+43
+
+Block: 540690022002061 | 0
+
+Block: 540690022002061
+
+0
+
+Block: 540690022002062 | 8
+
+Block: 540690022002062
+
+8
+
+Block: 540690022002063 | 0
+
+Block: 540690022002063
+
+0
+
+Block: 540690022002064 | 6
+
+Block: 540690022002064
+
+6
+
+Block: 540690022002065 | 86
+
+Block: 540690022002065
+
+86
+
+Block: 540690022002066 | 44
+
+Block: 540690022002066
+
+44
+
+Block: 540690022002067 | 18
+
+Block: 540690022002067
+
+18
+
+Block: 540690022002068 | 0
+
+Block: 540690022002068
+
+0
+
+Block: 540690022002069 | 12
+
+Block: 540690022002069
+
+12
+
+Block: 540690022002070 | 0
+
+Block: 540690022002070
+
+0
+
+Block: 540690022002071 | 58
+
+Block: 540690022002071
+
+58
+
+Block: 540690022002072 | 0
+
+Block: 540690022002072
+
+0
+
+Block: 540690022002073 | 0
+
+Block: 540690022002073
+
+0
+
+Block: 540690022002074 | 23
+
+Block: 540690022002074
+
+23
+
+Block: 540690022002078 | 0
+
+Block: 540690022002078
+
+0
+
+Block: 540690022002079 | 0
+
+Block: 540690022002079
+
+0
+
+Block: 540690022002080 | 0
+
+Block: 540690022002080
+
+0
+
+Block: 540690022002081 | 51
+
+Block: 540690022002081
+
+51
+
+Block: 540690022002082 | 2
+
+Block: 540690022002082
+
+2
+
+Block: 540690022002083 | 8
+
+Block: 540690022002083
+
+8
+
+Block: 540690022002084 | 38
+
+Block: 540690022002084
+
+38
+
+Block: 540690022002085 | 16
+
+Block: 540690022002085
+
+16
+
+Block: 540690022002086 | 21
+
+Block: 540690022002086
+
+21
+
+Block: 540690022002087 | 8
+
+Block: 540690022002087
+
+8
+
+Block: 540690022002088 | 10
+
+Block: 540690022002088
+
+10
+
+Block: 540690022002089 | 20
+
+Block: 540690022002089
+
+20
+
+Block: 540690022002090 | 0
+
+Block: 540690022002090
+
+0
+
+Block: 540690022002091 | 89
+
+Block: 540690022002091
+
+89
+
+Block: 540690022002092 | 0
+
+Block: 540690022002092
+
+0
+
+Block: 540690022002093 | 1
+
+Block: 540690022002093
+
+1
+
+Block: 540690022002094 | 2
+
+Block: 540690022002094
+
+2
+
+Block: 540690022002095 | 22
+
+Block: 540690022002095
+
+22
+
+Block: 540690022002096 | 0
+
+Block: 540690022002096
+
+0
+
+Block: 540690022002097 | 4
+
+Block: 540690022002097
+
+4
+
+Block: 540690022002098 | 0
+
+Block: 540690022002098
+
+0
+
+Block: 540690022002099 | 16
+
+Block: 540690022002099
+
+16
+
+VTD 146 Subtotal | 1,538
+
+VTD 146 Subtotal
+
+1,538
+
+Ohio WV County Subtotal | 3,415
+
+Ohio WV County Subtotal
+
+3,415
+
+District 4 Subtotal | 36,522
+
+District 4 Subtotal
+
+36,522
+
+District 5 | 
+
+District 5
+
+Monongalia WV County | 
+
+Monongalia WV County
+
+VTD: 40 | 466
+
+VTD: 40
+
+466
+
+VTD: 42 | 567
+
+VTD: 42
+
+567
+
+Monongalia WV County
+Subtotal | 1,033
+
+Monongalia WV County Subtotal
+
+1,033
+
+Wetzel WV County | 16,583
+
+Wetzel WV County
+
+16,583
+
+District 5 Subtotal | 17,616
+
+District 5 Subtotal
+
+17,616
+
+District 6 | 
+
+District 6
+
+Doddridge WV County | 8,202
+
+Doddridge WV County
+
+8,202
+
+Pleasants WV County | 
+
+Pleasants WV County
+
+VTD: 7 Arvilla | 318
+
+VTD: 7 Arvilla
+
+318
+
+Pleasants WV County
+Subtotal | 318
+
+Pleasants WV County Subtotal
+
+318
+
+Tyler WV County | 9,208
+
+Tyler WV County
+
+9,208
+
+District 6 Subtotal | 17,728
+
+District 6 Subtotal
+
+17,728
+
+District 7 | 
+
+District 7
+
+Pleasants WV County | 
+
+Pleasants WV County
+
+VTD: 1 Eureka | 827
+
+VTD: 1 Eureka
+
+827
+
+VTD: 10 High School | 548
+
+VTD: 10 High School
+
+548
+
+VTD: 11 Pioneer | 525
+
+VTD: 11 Pioneer
+
+525
+
+VTD: 2 Belmont | 903
+
+VTD: 2 Belmont
+
+903
+
+VTD: 3 Schultz | 328
+
+VTD: 3 Schultz
+
+328
+
+VTD: 4 Hebron | 435
+
+VTD: 4 Hebron
+
+435
+
+VTD: 5 Ninemile | 655
+
+VTD: 5 Ninemile
+
+655
+
+VTD: 6 PRT | 1,589
+
+VTD: 6 PRT
+
+1,589
+
+VTD: 8 Calcutta | 374
+
+VTD: 8 Calcutta
+
+374
+
+VTD: 9 Grade School | 1,103
+
+VTD: 9 Grade School
+
+1,103
+
+Pleasants WV County
+Subtotal | 7,287
+
+Pleasants WV County Subtotal
+
+7,287
+
+Ritchie WV County | 10,449
+
+Ritchie WV County
+
+10,449
+
+District 7 Subtotal | 17,736
+
+District 7 Subtotal
+
+17,736
+
+District 8 | 
+
+District 8
+
+Wood WV County | 
+
+Wood WV County
+
+VTD: 34A | 
+
+VTD: 34A
+
+Block: 541070001001029 | 2
+
+Block: 541070001001029
+
+2
+
+Block: 541070105022030 | 0
+
+Block: 541070105022030
+
+0
+
+Block: 541070105022032 | 0
+
+Block: 541070105022032
+
+0
+
+Block: 541070105022035 | 0
+
+Block: 541070105022035
+
+0
+
+Block: 541070105022073 | 0
+
+Block: 541070105022073
+
+0
+
+Block: 541070105022074 | 0
+
+Block: 541070105022074
+
+0
+
+Block: 541070105022075 | 0
+
+Block: 541070105022075
+
+0
+
+Block: 541070105022076 | 0
+
+Block: 541070105022076
+
+0
+
+Block: 541070105022077 | 0
+
+Block: 541070105022077
+
+0
+
+Block: 541070105022078 | 0
+
+Block: 541070105022078
+
+0
+
+Block: 541070105023035 | 0
+
+Block: 541070105023035
+
+0
+
+Block: 541070105023036 | 0
+
+Block: 541070105023036
+
+0
+
+Block: 541070105023043 | 0
+
+Block: 541070105023043
+
+0
+
+Block: 541070105023046 | 2
+
+Block: 541070105023046
+
+2
+
+VTD 34A Subtotal | 4
+
+VTD 34A Subtotal
+
+4
+
+VTD: 36B | 
+
+VTD: 36B
+
+Block: 541070001002009 | 0
+
+Block: 541070001002009
+
+0
+
+Block: 541070001002013 | 0
+
+Block: 541070001002013
+
+0
+
+VTD 36B Subtotal | 0
+
+VTD 36B Subtotal
+
+0
+
+VTD: 38 | 
+
+VTD: 38
+
+Block: 541070106021070 | 0
+
+Block: 541070106021070
+
+0
+
+VTD 38 Subtotal | 0
+
+VTD 38 Subtotal
+
+0
+
+VTD: 40 | 936
+
+VTD: 40
+
+936
+
+VTD: 40A | 
+
+VTD: 40A
+
+Block: 541070001001000 | 4
+
+Block: 541070001001000
+
+4
+
+Block: 541070001001001 | 30
+
+Block: 541070001001001
+
+30
+
+Block: 541070001001002 | 3
+
+Block: 541070001001002
+
+3
+
+Block: 541070001001003 | 0
+
+Block: 541070001001003
+
+0
+
+Block: 541070001001005 | 0
+
+Block: 541070001001005
+
+0
+
+Block: 541070001001006 | 0
+
+Block: 541070001001006
+
+0
+
+Block: 541070001001007 | 4
+
+Block: 541070001001007
+
+4
+
+Block: 541070001001008 | 22
+
+Block: 541070001001008
+
+22
+
+Block: 541070001001027 | 97
+
+Block: 541070001001027
+
+97
+
+Block: 541070001001028 | 0
+
+Block: 541070001001028
+
+0
+
+Block: 541070001001030 | 11
+
+Block: 541070001001030
+
+11
+
+Block: 541070001001031 | 112
+
+Block: 541070001001031
+
+112
+
+Block: 541070001001032 | 0
+
+Block: 541070001001032
+
+0
+
+Block: 541070001001033 | 0
+
+Block: 541070001001033
+
+0
+
+Block: 541070001001035 | 0
+
+Block: 541070001001035
+
+0
+
+Block: 541070001001036 | 26
+
+Block: 541070001001036
+
+26
+
+Block: 541070001001038 | 40
+
+Block: 541070001001038
+
+40
+
+Block: 541070001001039 | 14
+
+Block: 541070001001039
+
+14
+
+Block: 541070001001040 | 5
+
+Block: 541070001001040
+
+5
+
+Block: 541070001001041 | 5
+
+Block: 541070001001041
+
+5
+
+Block: 541070001001047 | 11
+
+Block: 541070001001047
+
+11
+
+Block: 541070001001048 | 13
+
+Block: 541070001001048
+
+13
+
+Block: 541070001001081 | 0
+
+Block: 541070001001081
+
+0
+
+Block: 541070101021020 | 0
+
+Block: 541070101021020
+
+0
+
+Block: 541070101022016 | 315
+
+Block: 541070101022016
+
+315
+
+Block: 541070101022020 | 3
+
+Block: 541070101022020
+
+3
+
+Block: 541070101022021 | 3
+
+Block: 541070101022021
+
+3
+
+Block: 541070101022022 | 0
+
+Block: 541070101022022
+
+0
+
+Block: 541070101022023 | 4
+
+Block: 541070101022023
+
+4
+
+Block: 541070101022024 | 17
+
+Block: 541070101022024
+
+17
+
+Block: 541070101022025 | 0
+
+Block: 541070101022025
+
+0
+
+Block: 541070101022026 | 0
+
+Block: 541070101022026
+
+0
+
+Block: 541070101022027 | 0
+
+Block: 541070101022027
+
+0
+
+Block: 541070101022034 | 8
+
+Block: 541070101022034
+
+8
+
+Block: 541070101022035 | 0
+
+Block: 541070101022035
+
+0
+
+Block: 541070101022036 | 44
+
+Block: 541070101022036
+
+44
+
+Block: 541070101022037 | 48
+
+Block: 541070101022037
+
+48
+
+Block: 541070101022038 | 228
+
+Block: 541070101022038
+
+228
+
+Block: 541070101022041 | 13
+
+Block: 541070101022041
+
+13
+
+Block: 541070101022044 | 0
+
+Block: 541070101022044
+
+0
+
+Block: 541070101022045 | 30
+
+Block: 541070101022045
+
+30
+
+Block: 541070105021009 | 0
+
+Block: 541070105021009
+
+0
+
+Block: 541070105021012 | 0
+
+Block: 541070105021012
+
+0
+
+Block: 541070105021045 | 3
+
+Block: 541070105021045
+
+3
+
+Block: 541070105022021 | 29
+
+Block: 541070105022021
+
+29
+
+Block: 541070105022023 | 32
+
+Block: 541070105022023
+
+32
+
+Block: 541070105022025 | 27
+
+Block: 541070105022025
+
+27
+
+Block: 541070105022033 | 0
+
+Block: 541070105022033
+
+0
+
+Block: 541070105022034 | 15
+
+Block: 541070105022034
+
+15
+
+Block: 541070105022036 | 79
+
+Block: 541070105022036
+
+79
+
+Block: 541070105022068 | 21
+
+Block: 541070105022068
+
+21
+
+Block: 541070105022069 | 51
+
+Block: 541070105022069
+
+51
+
+Block: 541070105022070 | 4
+
+Block: 541070105022070
+
+4
+
+Block: 541070105022071 | 78
+
+Block: 541070105022071
+
+78
+
+Block: 541070105022079 | 0
+
+Block: 541070105022079
+
+0
+
+Block: 541070105022083 | 0
+
+Block: 541070105022083
+
+0
+
+Block: 541070105022084 | 3
+
+Block: 541070105022084
+
+3
+
+Block: 541070105023004 | 2
+
+Block: 541070105023004
+
+2
+
+Block: 541070105023007 | 10
+
+Block: 541070105023007
+
+10
+
+Block: 541070105023027 | 47
+
+Block: 541070105023027
+
+47
+
+Block: 541070105023028 | 0
+
+Block: 541070105023028
+
+0
+
+Block: 541070105023044 | 81
+
+Block: 541070105023044
+
+81
+
+Block: 541070105023045 | 53
+
+Block: 541070105023045
+
+53
+
+Block: 541070105023047 | 10
+
+Block: 541070105023047
+
+10
+
+VTD 40A Subtotal | 1,655
+
+VTD 40A Subtotal
+
+1,655
+
+VTD: 46B | 
+
+VTD: 46B
+
+Block: 541070101011065 | 6
+
+Block: 541070101011065
+
+6
+
+VTD 46B Subtotal | 6
+
+VTD 46B Subtotal
+
+6
+
+VTD: 47 | 
+
+VTD: 47
+
+Block: 541070101011022 | 0
+
+Block: 541070101011022
+
+0
+
+Block: 541070101011040 | 6
+
+Block: 541070101011040
+
+6
+
+Block: 541070101011041 | 0
+
+Block: 541070101011041
+
+0
+
+Block: 541070101011042 | 0
+
+Block: 541070101011042
+
+0
+
+Block: 541070101011043 | 0
+
+Block: 541070101011043
+
+0
+
+Block: 541070101011044 | 131
+
+Block: 541070101011044
+
+131
+
+Block: 541070101011045 | 0
+
+Block: 541070101011045
+
+0
+
+Block: 541070101011046 | 2
+
+Block: 541070101011046
+
+2
+
+Block: 541070101011047 | 0
+
+Block: 541070101011047
+
+0
+
+Block: 541070101011048 | 0
+
+Block: 541070101011048
+
+0
+
+Block: 541070101011049 | 4
+
+Block: 541070101011049
+
+4
+
+Block: 541070101011050 | 0
+
+Block: 541070101011050
+
+0
+
+Block: 541070101011051 | 8
+
+Block: 541070101011051
+
+8
+
+Block: 541070101011052 | 0
+
+Block: 541070101011052
+
+0
+
+Block: 541070101011053 | 0
+
+Block: 541070101011053
+
+0
+
+Block: 541070101011054 | 0
+
+Block: 541070101011054
+
+0
+
+Block: 541070101011055 | 18
+
+Block: 541070101011055
+
+18
+
+Block: 541070101011058 | 129
+
+Block: 541070101011058
+
+129
+
+Block: 541070101011059 | 2
+
+Block: 541070101011059
+
+2
+
+Block: 541070101011060 | 4
+
+Block: 541070101011060
+
+4
+
+Block: 541070101011061 | 3
+
+Block: 541070101011061
+
+3
+
+Block: 541070101011062 | 0
+
+Block: 541070101011062
+
+0
+
+Block: 541070101011063 | 1
+
+Block: 541070101011063
+
+1
+
+Block: 541070101011064 | 6
+
+Block: 541070101011064
+
+6
+
+Block: 541070101011066 | 3
+
+Block: 541070101011066
+
+3
+
+Block: 541070101011075 | 3
+
+Block: 541070101011075
+
+3
+
+Block: 541070101011076 | 0
+
+Block: 541070101011076
+
+0
+
+Block: 541070101011077 | 0
+
+Block: 541070101011077
+
+0
+
+Block: 541070101011078 | 4
+
+Block: 541070101011078
+
+4
+
+Block: 541070101011079 | 6
+
+Block: 541070101011079
+
+6
+
+Block: 541070101011080 | 0
+
+Block: 541070101011080
+
+0
+
+Block: 541070103001000 | 37
+
+Block: 541070103001000
+
+37
+
+Block: 541070103001002 | 5
+
+Block: 541070103001002
+
+5
+
+Block: 541070103001003 | 0
+
+Block: 541070103001003
+
+0
+
+Block: 541070103001004 | 0
+
+Block: 541070103001004
+
+0
+
+Block: 541070103001005 | 0
+
+Block: 541070103001005
+
+0
+
+Block: 541070103001009 | 28
+
+Block: 541070103001009
+
+28
+
+Block: 541070103001010 | 0
+
+Block: 541070103001010
+
+0
+
+Block: 541070103001011 | 0
+
+Block: 541070103001011
+
+0
+
+Block: 541070103001012 | 0
+
+Block: 541070103001012
+
+0
+
+Block: 541070103001031 | 0
+
+Block: 541070103001031
+
+0
+
+Block: 541070103001051 | 53
+
+Block: 541070103001051
+
+53
+
+Block: 541070103001057 | 65
+
+Block: 541070103001057
+
+65
+
+Block: 541070103001058 | 8
+
+Block: 541070103001058
+
+8
+
+Block: 541070103001059 | 3
+
+Block: 541070103001059
+
+3
+
+Block: 541070103001060 | 0
+
+Block: 541070103001060
+
+0
+
+Block: 541070103001061 | 0
+
+Block: 541070103001061
+
+0
+
+Block: 541070103001062 | 0
+
+Block: 541070103001062
+
+0
+
+Block: 541070103001063 | 2
+
+Block: 541070103001063
+
+2
+
+Block: 541070103001064 | 2
+
+Block: 541070103001064
+
+2
+
+Block: 541070103001070 | 23
+
+Block: 541070103001070
+
+23
+
+Block: 541070103002000 | 25
+
+Block: 541070103002000
+
+25
+
+Block: 541070103002001 | 18
+
+Block: 541070103002001
+
+18
+
+Block: 541070103002012 | 12
+
+Block: 541070103002012
+
+12
+
+Block: 541070103002013 | 6
+
+Block: 541070103002013
+
+6
+
+Block: 541070103002036 | 0
+
+Block: 541070103002036
+
+0
+
+Block: 541070103002037 | 9
+
+Block: 541070103002037
+
+9
+
+Block: 541070103002038 | 3
+
+Block: 541070103002038
+
+3
+
+Block: 541070103002039 | 7
+
+Block: 541070103002039
+
+7
+
+Block: 541070103002049 | 17
+
+Block: 541070103002049
+
+17
+
+Block: 541070103002050 | 30
+
+Block: 541070103002050
+
+30
+
+Block: 541070104001000 | 0
+
+Block: 541070104001000
+
+0
+
+Block: 541070104001001 | 0
+
+Block: 541070104001001
+
+0
+
+Block: 541070104001003 | 0
+
+Block: 541070104001003
+
+0
+
+Block: 541070104001004 | 1
+
+Block: 541070104001004
+
+1
+
+Block: 541070104001005 | 0
+
+Block: 541070104001005
+
+0
+
+Block: 541070104001006 | 6
+
+Block: 541070104001006
+
+6
+
+Block: 541070104001007 | 0
+
+Block: 541070104001007
+
+0
+
+Block: 541070104001008 | 0
+
+Block: 541070104001008
+
+0
+
+Block: 541070104001009 | 0
+
+Block: 541070104001009
+
+0
+
+Block: 541070104001010 | 0
+
+Block: 541070104001010
+
+0
+
+Block: 541070104001011 | 0
+
+Block: 541070104001011
+
+0
+
+Block: 541070104001012 | 0
+
+Block: 541070104001012
+
+0
+
+Block: 541070104001024 | 0
+
+Block: 541070104001024
+
+0
+
+Block: 541070104001025 | 0
+
+Block: 541070104001025
+
+0
+
+Block: 541070104001026 | 36
+
+Block: 541070104001026
+
+36
+
+Block: 541070104001044 | 16
+
+Block: 541070104001044
+
+16
+
+Block: 541070104001053 | 0
+
+Block: 541070104001053
+
+0
+
+Block: 541070104001055 | 2
+
+Block: 541070104001055
+
+2
+
+Block: 541070104001056 | 0
+
+Block: 541070104001056
+
+0
+
+Block: 541070104001057 | 0
+
+Block: 541070104001057
+
+0
+
+Block: 541070104001058 | 0
+
+Block: 541070104001058
+
+0
+
+Block: 541070104001059 | 1
+
+Block: 541070104001059
+
+1
+
+Block: 541070105021000 | 0
+
+Block: 541070105021000
+
+0
+
+Block: 541070105021001 | 2
+
+Block: 541070105021001
+
+2
+
+Block: 541070105021008 | 0
+
+Block: 541070105021008
+
+0
+
+VTD 47 Subtotal | 747
+
+VTD 47 Subtotal
+
+747
+
+VTD: 48 | 1,416
+
+VTD: 48
+
+1,416
+
+VTD: 49 | 1,601
+
+VTD: 49
+
+1,601
+
+VTD: 49A | 932
+
+VTD: 49A
+
+932
+
+VTD: 50 | 642
+
+VTD: 50
+
+642
+
+VTD: 51 | 1,910
+
+VTD: 51
+
+1,910
+
+VTD: 52 | 998
+
+VTD: 52
+
+998
+
+VTD: 53 | 1,014
+
+VTD: 53
+
+1,014
+
+VTD: 53A | 919
+
+VTD: 53A
+
+919
+
+VTD: 54 | 896
+
+VTD: 54
+
+896
+
+VTD: 54A | 1,026
+
+VTD: 54A
+
+1,026
+
+VTD: 56 | 658
+
+VTD: 56
+
+658
+
+VTD: 56A | 1,121
+
+VTD: 56A
+
+1,121
+
+VTD: 60 | 666
+
+VTD: 60
+
+666
+
+VTD: 61 | 1,281
+
+VTD: 61
+
+1,281
+
+Wood WV County Subtotal | 18,428
+
+Wood WV County Subtotal
+
+18,428
+
+District 8 Subtotal | 18,428
+
+District 8 Subtotal
+
+18,428
+
+District 9 | 
+
+District 9
+
+Wirt WV County | 5,717
+
+Wirt WV County
+
+5,717
+
+Wood WV County | 
+
+Wood WV County
+
+VTD: 38 | 
+
+VTD: 38
+
+Block: 541070008011000 | 0
+
+Block: 541070008011000
+
+0
+
+Block: 541070008021000 | 0
+
+Block: 541070008021000
+
+0
+
+Block: 541070106021034 | 0
+
+Block: 541070106021034
+
+0
+
+Block: 541070106021042 | 0
+
+Block: 541070106021042
+
+0
+
+Block: 541070106021055 | 0
+
+Block: 541070106021055
+
+0
+
+Block: 541070106021056 | 37
+
+Block: 541070106021056
+
+37
+
+Block: 541070106021057 | 7
+
+Block: 541070106021057
+
+7
+
+Block: 541070106021058 | 0
+
+Block: 541070106021058
+
+0
+
+Block: 541070106021059 | 10
+
+Block: 541070106021059
+
+10
+
+Block: 541070106021060 | 4
+
+Block: 541070106021060
+
+4
+
+Block: 541070106021061 | 0
+
+Block: 541070106021061
+
+0
+
+Block: 541070106021062 | 0
+
+Block: 541070106021062
+
+0
+
+Block: 541070106021063 | 0
+
+Block: 541070106021063
+
+0
+
+Block: 541070106021064 | 0
+
+Block: 541070106021064
+
+0
+
+Block: 541070106021065 | 0
+
+Block: 541070106021065
+
+0
+
+Block: 541070106021066 | 0
+
+Block: 541070106021066
+
+0
+
+Block: 541070106021067 | 0
+
+Block: 541070106021067
+
+0
+
+Block: 541070106021068 | 0
+
+Block: 541070106021068
+
+0
+
+Block: 541070106021071 | 0
+
+Block: 541070106021071
+
+0
+
+Block: 541070106021072 | 0
+
+Block: 541070106021072
+
+0
+
+Block: 541070106021073 | 0
+
+Block: 541070106021073
+
+0
+
+Block: 541070106021074 | 22
+
+Block: 541070106021074
+
+22
+
+Block: 541070106021075 | 47
+
+Block: 541070106021075
+
+47
+
+Block: 541070106021076 | 6
+
+Block: 541070106021076
+
+6
+
+Block: 541070106021077 | 0
+
+Block: 541070106021077
+
+0
+
+Block: 541070106021078 | 0
+
+Block: 541070106021078
+
+0
+
+Block: 541070106021079 | 0
+
+Block: 541070106021079
+
+0
+
+Block: 541070106021080 | 0
+
+Block: 541070106021080
+
+0
+
+Block: 541070106021081 | 0
+
+Block: 541070106021081
+
+0
+
+Block: 541070107011000 | 40
+
+Block: 541070107011000
+
+40
+
+Block: 541070107011001 | 1
+
+Block: 541070107011001
+
+1
+
+Block: 541070107011002 | 0
+
+Block: 541070107011002
+
+0
+
+Block: 541070107011010 | 53
+
+Block: 541070107011010
+
+53
+
+Block: 541070107011011 | 22
+
+Block: 541070107011011
+
+22
+
+Block: 541070107011012 | 2
+
+Block: 541070107011012
+
+2
+
+Block: 541070107011013 | 0
+
+Block: 541070107011013
+
+0
+
+Block: 541070107011014 | 0
+
+Block: 541070107011014
+
+0
+
+Block: 541070107011015 | 0
+
+Block: 541070107011015
+
+0
+
+Block: 541070107011016 | 0
+
+Block: 541070107011016
+
+0
+
+Block: 541070107011017 | 0
+
+Block: 541070107011017
+
+0
+
+Block: 541070107011018 | 0
+
+Block: 541070107011018
+
+0
+
+Block: 541070107011019 | 0
+
+Block: 541070107011019
+
+0
+
+Block: 541070107011020 | 4
+
+Block: 541070107011020
+
+4
+
+Block: 541070107011021 | 0
+
+Block: 541070107011021
+
+0
+
+Block: 541070107011022 | 0
+
+Block: 541070107011022
+
+0
+
+Block: 541070107011023 | 0
+
+Block: 541070107011023
+
+0
+
+Block: 541070107011024 | 0
+
+Block: 541070107011024
+
+0
+
+Block: 541070107011025 | 0
+
+Block: 541070107011025
+
+0
+
+Block: 541070107011026 | 0
+
+Block: 541070107011026
+
+0
+
+Block: 541070107011027 | 0
+
+Block: 541070107011027
+
+0
+
+Block: 541070107011028 | 0
+
+Block: 541070107011028
+
+0
+
+Block: 541070107011029 | 0
+
+Block: 541070107011029
+
+0
+
+Block: 541070107011030 | 0
+
+Block: 541070107011030
+
+0
+
+Block: 541070107011031 | 44
+
+Block: 541070107011031
+
+44
+
+Block: 541070107011032 | 0
+
+Block: 541070107011032
+
+0
+
+Block: 541070107011033 | 0
+
+Block: 541070107011033
+
+0
+
+Block: 541070107011034 | 0
+
+Block: 541070107011034
+
+0
+
+Block: 541070107011035 | 0
+
+Block: 541070107011035
+
+0
+
+Block: 541070107011036 | 12
+
+Block: 541070107011036
+
+12
+
+Block: 541070107011037 | 0
+
+Block: 541070107011037
+
+0
+
+Block: 541070107011038 | 0
+
+Block: 541070107011038
+
+0
+
+Block: 541070107011039 | 0
+
+Block: 541070107011039
+
+0
+
+Block: 541070107011040 | 0
+
+Block: 541070107011040
+
+0
+
+Block: 541070107011042 | 0
+
+Block: 541070107011042
+
+0
+
+Block: 541070107011043 | 0
+
+Block: 541070107011043
+
+0
+
+Block: 541070107011044 | 0
+
+Block: 541070107011044
+
+0
+
+Block: 541070107011045 | 0
+
+Block: 541070107011045
+
+0
+
+Block: 541070107011046 | 0
+
+Block: 541070107011046
+
+0
+
+Block: 541070107011047 | 0
+
+Block: 541070107011047
+
+0
+
+Block: 541070107011048 | 0
+
+Block: 541070107011048
+
+0
+
+Block: 541070107011049 | 11
+
+Block: 541070107011049
+
+11
+
+Block: 541070107011050 | 0
+
+Block: 541070107011050
+
+0
+
+Block: 541070107011051 | 0
+
+Block: 541070107011051
+
+0
+
+Block: 541070107011055 | 3
+
+Block: 541070107011055
+
+3
+
+Block: 541070107011056 | 0
+
+Block: 541070107011056
+
+0
+
+Block: 541070107011057 | 0
+
+Block: 541070107011057
+
+0
+
+Block: 541070107011064 | 0
+
+Block: 541070107011064
+
+0
+
+Block: 541070107011065 | 0
+
+Block: 541070107011065
+
+0
+
+Block: 541070107012004 | 0
+
+Block: 541070107012004
+
+0
+
+Block: 541070107012005 | 0
+
+Block: 541070107012005
+
+0
+
+Block: 541070107012006 | 0
+
+Block: 541070107012006
+
+0
+
+Block: 541070107012007 | 0
+
+Block: 541070107012007
+
+0
+
+Block: 541070107012008 | 0
+
+Block: 541070107012008
+
+0
+
+Block: 541070107012009 | 1
+
+Block: 541070107012009
+
+1
+
+Block: 541070107012010 | 1
+
+Block: 541070107012010
+
+1
+
+Block: 541070107012011 | 0
+
+Block: 541070107012011
+
+0
+
+Block: 541070107012012 | 0
+
+Block: 541070107012012
+
+0
+
+Block: 541070107012015 | 0
+
+Block: 541070107012015
+
+0
+
+VTD 38 Subtotal | 327
+
+VTD 38 Subtotal
+
+327
+
+VTD: 57 | 959
+
+VTD: 57
+
+959
+
+VTD: 57A | 
+
+VTD: 57A
+
+Block: 541070107011052 | 0
+
+Block: 541070107011052
+
+0
+
+Block: 541070107011062 | 0
+
+Block: 541070107011062
+
+0
+
+Block: 541070107011063 | 0
+
+Block: 541070107011063
+
+0
+
+Block: 541070107011066 | 18
+
+Block: 541070107011066
+
+18
+
+Block: 541070107011067 | 0
+
+Block: 541070107011067
+
+0
+
+Block: 541070107011068 | 96
+
+Block: 541070107011068
+
+96
+
+Block: 541070107011069 | 10
+
+Block: 541070107011069
+
+10
+
+Block: 541070107011070 | 0
+
+Block: 541070107011070
+
+0
+
+Block: 541070107011071 | 4
+
+Block: 541070107011071
+
+4
+
+Block: 541070107011072 | 0
+
+Block: 541070107011072
+
+0
+
+Block: 541070107011073 | 0
+
+Block: 541070107011073
+
+0
+
+Block: 541070107011074 | 8
+
+Block: 541070107011074
+
+8
+
+Block: 541070107011075 | 34
+
+Block: 541070107011075
+
+34
+
+Block: 541070107011076 | 16
+
+Block: 541070107011076
+
+16
+
+Block: 541070107011077 | 5
+
+Block: 541070107011077
+
+5
+
+Block: 541070107011078 | 9
+
+Block: 541070107011078
+
+9
+
+Block: 541070107011079 | 81
+
+Block: 541070107011079
+
+81
+
+Block: 541070107011080 | 0
+
+Block: 541070107011080
+
+0
+
+Block: 541070107011081 | 0
+
+Block: 541070107011081
+
+0
+
+Block: 541070107011082 | 11
+
+Block: 541070107011082
+
+11
+
+Block: 541070107011083 | 0
+
+Block: 541070107011083
+
+0
+
+Block: 541070107011084 | 0
+
+Block: 541070107011084
+
+0
+
+Block: 541070107011085 | 97
+
+Block: 541070107011085
+
+97
+
+Block: 541070107011086 | 24
+
+Block: 541070107011086
+
+24
+
+Block: 541070107011087 | 3
+
+Block: 541070107011087
+
+3
+
+Block: 541070107011088 | 0
+
+Block: 541070107011088
+
+0
+
+Block: 541070107011089 | 0
+
+Block: 541070107011089
+
+0
+
+Block: 541070107011090 | 0
+
+Block: 541070107011090
+
+0
+
+Block: 541070107011091 | 206
+
+Block: 541070107011091
+
+206
+
+Block: 541070107011092 | 0
+
+Block: 541070107011092
+
+0
+
+Block: 541070107011094 | 0
+
+Block: 541070107011094
+
+0
+
+Block: 541070107011095 | 0
+
+Block: 541070107011095
+
+0
+
+Block: 541070107011098 | 0
+
+Block: 541070107011098
+
+0
+
+Block: 541070107011099 | 1
+
+Block: 541070107011099
+
+1
+
+Block: 541070107011100 | 6
+
+Block: 541070107011100
+
+6
+
+Block: 541070107011102 | 64
+
+Block: 541070107011102
+
+64
+
+Block: 541070107011103 | 4
+
+Block: 541070107011103
+
+4
+
+Block: 541070107011104 | 0
+
+Block: 541070107011104
+
+0
+
+Block: 541070107011105 | 0
+
+Block: 541070107011105
+
+0
+
+Block: 541070107011106 | 0
+
+Block: 541070107011106
+
+0
+
+Block: 541070107011107 | 16
+
+Block: 541070107011107
+
+16
+
+Block: 541070107011108 | 0
+
+Block: 541070107011108
+
+0
+
+Block: 541070107011109 | 15
+
+Block: 541070107011109
+
+15
+
+Block: 541070107011110 | 0
+
+Block: 541070107011110
+
+0
+
+Block: 541070107011111 | 20
+
+Block: 541070107011111
+
+20
+
+Block: 541070107011112 | 0
+
+Block: 541070107011112
+
+0
+
+Block: 541070107011113 | 0
+
+Block: 541070107011113
+
+0
+
+Block: 541070107011114 | 0
+
+Block: 541070107011114
+
+0
+
+Block: 541070107011115 | 8
+
+Block: 541070107011115
+
+8
+
+Block: 541070107011116 | 0
+
+Block: 541070107011116
+
+0
+
+Block: 541070107012047 | 0
+
+Block: 541070107012047
+
+0
+
+Block: 541070107012067 | 0
+
+Block: 541070107012067
+
+0
+
+Block: 541070107012068 | 154
+
+Block: 541070107012068
+
+154
+
+Block: 541070107012069 | 0
+
+Block: 541070107012069
+
+0
+
+Block: 541070107012070 | 41
+
+Block: 541070107012070
+
+41
+
+Block: 541070107012071 | 0
+
+Block: 541070107012071
+
+0
+
+Block: 541070107012072 | 2
+
+Block: 541070107012072
+
+2
+
+Block: 541070107012073 | 227
+
+Block: 541070107012073
+
+227
+
+Block: 541070107012074 | 1
+
+Block: 541070107012074
+
+1
+
+Block: 541070107012076 | 0
+
+Block: 541070107012076
+
+0
+
+Block: 541070107012077 | 3
+
+Block: 541070107012077
+
+3
+
+Block: 541070107012078 | 0
+
+Block: 541070107012078
+
+0
+
+Block: 541070107012079 | 0
+
+Block: 541070107012079
+
+0
+
+Block: 541070107012080 | 0
+
+Block: 541070107012080
+
+0
+
+Block: 541070107012081 | 4
+
+Block: 541070107012081
+
+4
+
+Block: 541070107012112 | 0
+
+Block: 541070107012112
+
+0
+
+Block: 541070107012118 | 38
+
+Block: 541070107012118
+
+38
+
+Block: 541070107013000 | 64
+
+Block: 541070107013000
+
+64
+
+Block: 541070107013001 | 0
+
+Block: 541070107013001
+
+0
+
+Block: 541070107013002 | 7
+
+Block: 541070107013002
+
+7
+
+Block: 541070107013003 | 9
+
+Block: 541070107013003
+
+9
+
+Block: 541070107013004 | 451
+
+Block: 541070107013004
+
+451
+
+Block: 541070107013005 | 0
+
+Block: 541070107013005
+
+0
+
+Block: 541070107013006 | 0
+
+Block: 541070107013006
+
+0
+
+Block: 541070107013007 | 0
+
+Block: 541070107013007
+
+0
+
+Block: 541070107013008 | 12
+
+Block: 541070107013008
+
+12
+
+Block: 541070107013009 | 27
+
+Block: 541070107013009
+
+27
+
+Block: 541070107013010 | 76
+
+Block: 541070107013010
+
+76
+
+Block: 541070107013011 | 13
+
+Block: 541070107013011
+
+13
+
+Block: 541070107013012 | 0
+
+Block: 541070107013012
+
+0
+
+Block: 541070107013013 | 44
+
+Block: 541070107013013
+
+44
+
+Block: 541070107013014 | 0
+
+Block: 541070107013014
+
+0
+
+Block: 541070107013015 | 91
+
+Block: 541070107013015
+
+91
+
+Block: 541070107013016 | 46
+
+Block: 541070107013016
+
+46
+
+Block: 541070107013017 | 107
+
+Block: 541070107013017
+
+107
+
+Block: 541070107013018 | 37
+
+Block: 541070107013018
+
+37
+
+Block: 541070107013019 | 43
+
+Block: 541070107013019
+
+43
+
+Block: 541070107013020 | 0
+
+Block: 541070107013020
+
+0
+
+Block: 541070107015010 | 73
+
+Block: 541070107015010
+
+73
+
+Block: 541070107015017 | 14
+
+Block: 541070107015017
+
+14
+
+Block: 541070107015023 | 8
+
+Block: 541070107015023
+
+8
+
+Block: 541070107015043 | 11
+
+Block: 541070107015043
+
+11
+
+Block: 541070107015044 | 138
+
+Block: 541070107015044
+
+138
+
+Block: 541070107015045 | 0
+
+Block: 541070107015045
+
+0
+
+Block: 541070107015046 | 0
+
+Block: 541070107015046
+
+0
+
+Block: 541070107015047 | 0
+
+Block: 541070107015047
+
+0
+
+Block: 541070107015048 | 9
+
+Block: 541070107015048
+
+9
+
+Block: 541070107021029 | 0
+
+Block: 541070107021029
+
+0
+
+Block: 541070107021046 | 0
+
+Block: 541070107021046
+
+0
+
+Block: 541070107025003 | 0
+
+Block: 541070107025003
+
+0
+
+VTD 57A Subtotal | 2,506
+
+VTD 57A Subtotal
+
+2,506
+
+VTD: 58 | 1,042
+
+VTD: 58
+
+1,042
+
+VTD: 79 | 
+
+VTD: 79
+
+Block: 541070107024075 | 0
+
+Block: 541070107024075
+
+0
+
+VTD 79 Subtotal | 0
+
+VTD 79 Subtotal
+
+0
+
+VTD: 81 | 683
+
+VTD: 81
+
+683
+
+VTD: 82 | 1,159
+
+VTD: 82
+
+1,159
+
+VTD: 84 | 408
+
+VTD: 84
+
+408
+
+VTD: 85 | 
+
+VTD: 85
+
+Block: 541070107024071 | 20
+
+Block: 541070107024071
+
+20
+
+Block: 541070107024072 | 9
+
+Block: 541070107024072
+
+9
+
+Block: 541070107024073 | 7
+
+Block: 541070107024073
+
+7
+
+Block: 541070107024074 | 1
+
+Block: 541070107024074
+
+1
+
+Block: 541070107024098 | 7
+
+Block: 541070107024098
+
+7
+
+Block: 541070107024099 | 46
+
+Block: 541070107024099
+
+46
+
+Block: 541070107024100 | 5
+
+Block: 541070107024100
+
+5
+
+Block: 541070107024101 | 0
+
+Block: 541070107024101
+
+0
+
+Block: 541070107024104 | 2
+
+Block: 541070107024104
+
+2
+
+Block: 541070107024105 | 1
+
+Block: 541070107024105
+
+1
+
+Block: 541070107024106 | 0
+
+Block: 541070107024106
+
+0
+
+Block: 541070107024107 | 22
+
+Block: 541070107024107
+
+22
+
+Block: 541070107025130 | 0
+
+Block: 541070107025130
+
+0
+
+Block: 541070107025131 | 38
+
+Block: 541070107025131
+
+38
+
+Block: 541070107025132 | 0
+
+Block: 541070107025132
+
+0
+
+Block: 541070107025136 | 0
+
+Block: 541070107025136
+
+0
+
+Block: 541070107025137 | 3
+
+Block: 541070107025137
+
+3
+
+Block: 541070108001001 | 33
+
+Block: 541070108001001
+
+33
+
+Block: 541070108001002 | 3
+
+Block: 541070108001002
+
+3
+
+Block: 541070108001008 | 38
+
+Block: 541070108001008
+
+38
+
+Block: 541070108001009 | 0
+
+Block: 541070108001009
+
+0
+
+Block: 541070108001010 | 0
+
+Block: 541070108001010
+
+0
+
+Block: 541070108001011 | 0
+
+Block: 541070108001011
+
+0
+
+Block: 541070108001012 | 0
+
+Block: 541070108001012
+
+0
+
+Block: 541070108001013 | 0
+
+Block: 541070108001013
+
+0
+
+Block: 541070108001014 | 0
+
+Block: 541070108001014
+
+0
+
+Block: 541070108001015 | 52
+
+Block: 541070108001015
+
+52
+
+Block: 541070108001016 | 23
+
+Block: 541070108001016
+
+23
+
+Block: 541070108001017 | 44
+
+Block: 541070108001017
+
+44
+
+Block: 541070108001018 | 2
+
+Block: 541070108001018
+
+2
+
+Block: 541070108001019 | 9
+
+Block: 541070108001019
+
+9
+
+Block: 541070108001020 | 1
+
+Block: 541070108001020
+
+1
+
+Block: 541070108001021 | 0
+
+Block: 541070108001021
+
+0
+
+Block: 541070108001022 | 30
+
+Block: 541070108001022
+
+30
+
+Block: 541070108001023 | 0
+
+Block: 541070108001023
+
+0
+
+Block: 541070108001024 | 0
+
+Block: 541070108001024
+
+0
+
+Block: 541070108001025 | 9
+
+Block: 541070108001025
+
+9
+
+Block: 541070108001026 | 8
+
+Block: 541070108001026
+
+8
+
+Block: 541070108001027 | 0
+
+Block: 541070108001027
+
+0
+
+Block: 541070108001028 | 0
+
+Block: 541070108001028
+
+0
+
+Block: 541070108001029 | 2
+
+Block: 541070108001029
+
+2
+
+Block: 541070108001030 | 34
+
+Block: 541070108001030
+
+34
+
+Block: 541070108001031 | 0
+
+Block: 541070108001031
+
+0
+
+Block: 541070108001032 | 0
+
+Block: 541070108001032
+
+0
+
+Block: 541070108001033 | 0
+
+Block: 541070108001033
+
+0
+
+Block: 541070108001034 | 0
+
+Block: 541070108001034
+
+0
+
+Block: 541070108001035 | 0
+
+Block: 541070108001035
+
+0
+
+Block: 541070108001036 | 11
+
+Block: 541070108001036
+
+11
+
+Block: 541070108001037 | 0
+
+Block: 541070108001037
+
+0
+
+Block: 541070108001038 | 0
+
+Block: 541070108001038
+
+0
+
+Block: 541070108001039 | 16
+
+Block: 541070108001039
+
+16
+
+Block: 541070108001040 | 78
+
+Block: 541070108001040
+
+78
+
+Block: 541070108001041 | 0
+
+Block: 541070108001041
+
+0
+
+Block: 541070108001042 | 0
+
+Block: 541070108001042
+
+0
+
+Block: 541070108001043 | 0
+
+Block: 541070108001043
+
+0
+
+Block: 541070108001044 | 0
+
+Block: 541070108001044
+
+0
+
+Block: 541070108001045 | 0
+
+Block: 541070108001045
+
+0
+
+Block: 541070108001046 | 70
+
+Block: 541070108001046
+
+70
+
+Block: 541070108001047 | 0
+
+Block: 541070108001047
+
+0
+
+Block: 541070108001048 | 0
+
+Block: 541070108001048
+
+0
+
+Block: 541070108001049 | 0
+
+Block: 541070108001049
+
+0
+
+Block: 541070108001050 | 0
+
+Block: 541070108001050
+
+0
+
+Block: 541070108001051 | 0
+
+Block: 541070108001051
+
+0
+
+Block: 541070108001052 | 52
+
+Block: 541070108001052
+
+52
+
+Block: 541070108001054 | 30
+
+Block: 541070108001054
+
+30
+
+Block: 541070108001055 | 57
+
+Block: 541070108001055
+
+57
+
+Block: 541070108001056 | 0
+
+Block: 541070108001056
+
+0
+
+Block: 541070108001057 | 0
+
+Block: 541070108001057
+
+0
+
+Block: 541070108001058 | 0
+
+Block: 541070108001058
+
+0
+
+Block: 541070108001059 | 3
+
+Block: 541070108001059
+
+3
+
+Block: 541070108001089 | 14
+
+Block: 541070108001089
+
+14
+
+Block: 541070108001090 | 0
+
+Block: 541070108001090
+
+0
+
+Block: 541070108001091 | 3
+
+Block: 541070108001091
+
+3
+
+Block: 541070108001092 | 12
+
+Block: 541070108001092
+
+12
+
+Block: 541070108001093 | 0
+
+Block: 541070108001093
+
+0
+
+Block: 541070108001097 | 0
+
+Block: 541070108001097
+
+0
+
+Block: 541070108001098 | 0
+
+Block: 541070108001098
+
+0
+
+VTD 85 Subtotal | 795
+
+VTD 85 Subtotal
+
+795
+
+VTD: 86 | 1,169
+
+VTD: 86
+
+1,169
+
+VTD: 87 | 1,527
+
+VTD: 87
+
+1,527
+
+VTD: 88 | 1,180
+
+VTD: 88
+
+1,180
+
+VTD: 89 | 816
+
+VTD: 89
+
+816
+
+Wood WV County Subtotal | 12,571
+
+Wood WV County Subtotal
+
+12,571
+
+District 9 Subtotal | 18,288
+
+District 9 Subtotal
+
+18,288
+
+District 10 | 
+
+District 10
+
+Wood WV County | 
+
+Wood WV County
+
+VTD: 1 | 567
+
+VTD: 1
+
+567
+
+VTD: 10 | 1,102
+
+VTD: 10
+
+1,102
+
+VTD: 13 | 959
+
+VTD: 13
+
+959
+
+VTD: 16 | 476
+
+VTD: 16
+
+476
+
+VTD: 17 | 833
+
+VTD: 17
+
+833
+
+VTD: 19 | 1,476
+
+VTD: 19
+
+1,476
+
+VTD: 23 | 787
+
+VTD: 23
+
+787
+
+VTD: 24 | 946
+
+VTD: 24
+
+946
+
+VTD: 27 | 914
+
+VTD: 27
+
+914
+
+VTD: 29 | 1,000
+
+VTD: 29
+
+1,000
+
+VTD: 31 | 901
+
+VTD: 31
+
+901
+
+VTD: 32 | 1,971
+
+VTD: 32
+
+1,971
+
+VTD: 33 | 802
+
+VTD: 33
+
+802
+
+VTD: 34A | 
+
+VTD: 34A
+
+Block: 541070001001049 | 0
+
+Block: 541070001001049
+
+0
+
+Block: 541070105022018 | 5
+
+Block: 541070105022018
+
+5
+
+Block: 541070105022019 | 0
+
+Block: 541070105022019
+
+0
+
+Block: 541070105022020 | 22
+
+Block: 541070105022020
+
+22
+
+Block: 541070105022022 | 0
+
+Block: 541070105022022
+
+0
+
+Block: 541070105022024 | 30
+
+Block: 541070105022024
+
+30
+
+Block: 541070105022027 | 3
+
+Block: 541070105022027
+
+3
+
+Block: 541070105022029 | 17
+
+Block: 541070105022029
+
+17
+
+Block: 541070105022031 | 38
+
+Block: 541070105022031
+
+38
+
+Block: 541070105022037 | 7
+
+Block: 541070105022037
+
+7
+
+Block: 541070105022038 | 20
+
+Block: 541070105022038
+
+20
+
+Block: 541070105022039 | 0
+
+Block: 541070105022039
+
+0
+
+Block: 541070105022040 | 19
+
+Block: 541070105022040
+
+19
+
+Block: 541070105022041 | 0
+
+Block: 541070105022041
+
+0
+
+Block: 541070105022045 | 0
+
+Block: 541070105022045
+
+0
+
+Block: 541070105022058 | 0
+
+Block: 541070105022058
+
+0
+
+Block: 541070105022066 | 21
+
+Block: 541070105022066
+
+21
+
+Block: 541070105022087 | 1
+
+Block: 541070105022087
+
+1
+
+Block: 541070105023037 | 61
+
+Block: 541070105023037
+
+61
+
+Block: 541070105023038 | 6
+
+Block: 541070105023038
+
+6
+
+Block: 541070105023039 | 0
+
+Block: 541070105023039
+
+0
+
+Block: 541070105023040 | 9
+
+Block: 541070105023040
+
+9
+
+Block: 541070105023041 | 126
+
+Block: 541070105023041
+
+126
+
+Block: 541070110001000 | 43
+
+Block: 541070110001000
+
+43
+
+Block: 541070110001001 | 88
+
+Block: 541070110001001
+
+88
+
+Block: 541070110001002 | 190
+
+Block: 541070110001002
+
+190
+
+Block: 541070110001003 | 8
+
+Block: 541070110001003
+
+8
+
+Block: 541070110001004 | 0
+
+Block: 541070110001004
+
+0
+
+Block: 541070110001005 | 24
+
+Block: 541070110001005
+
+24
+
+Block: 541070110001006 | 51
+
+Block: 541070110001006
+
+51
+
+Block: 541070110001007 | 32
+
+Block: 541070110001007
+
+32
+
+Block: 541070110001011 | 7
+
+Block: 541070110001011
+
+7
+
+Block: 541070110001012 | 24
+
+Block: 541070110001012
+
+24
+
+Block: 541070110001013 | 30
+
+Block: 541070110001013
+
+30
+
+Block: 541070110001014 | 68
+
+Block: 541070110001014
+
+68
+
+Block: 541070110001020 | 23
+
+Block: 541070110001020
+
+23
+
+Block: 541070110001021 | 26
+
+Block: 541070110001021
+
+26
+
+Block: 541070110001022 | 6
+
+Block: 541070110001022
+
+6
+
+Block: 541070110001034 | 7
+
+Block: 541070110001034
+
+7
+
+Block: 541070110001122 | 18
+
+Block: 541070110001122
+
+18
+
+VTD 34A Subtotal | 1,030
+
+VTD 34A Subtotal
+
+1,030
+
+VTD: 35 | 1,055
+
+VTD: 35
+
+1,055
+
+VTD: 36 | 1,222
+
+VTD: 36
+
+1,222
+
+VTD: 36B | 
+
+VTD: 36B
+
+Block: 541070001001004 | 0
+
+Block: 541070001001004
+
+0
+
+Block: 541070001001010 | 3
+
+Block: 541070001001010
+
+3
+
+Block: 541070001001059 | 0
+
+Block: 541070001001059
+
+0
+
+Block: 541070001001060 | 6
+
+Block: 541070001001060
+
+6
+
+Block: 541070001001061 | 30
+
+Block: 541070001001061
+
+30
+
+Block: 541070001001062 | 5
+
+Block: 541070001001062
+
+5
+
+Block: 541070001001063 | 0
+
+Block: 541070001001063
+
+0
+
+Block: 541070001001064 | 0
+
+Block: 541070001001064
+
+0
+
+Block: 541070001001065 | 71
+
+Block: 541070001001065
+
+71
+
+Block: 541070001001066 | 0
+
+Block: 541070001001066
+
+0
+
+Block: 541070001001067 | 0
+
+Block: 541070001001067
+
+0
+
+Block: 541070001001068 | 0
+
+Block: 541070001001068
+
+0
+
+Block: 541070001001069 | 0
+
+Block: 541070001001069
+
+0
+
+Block: 541070001001085 | 0
+
+Block: 541070001001085
+
+0
+
+Block: 541070001002007 | 0
+
+Block: 541070001002007
+
+0
+
+Block: 541070001002008 | 6
+
+Block: 541070001002008
+
+6
+
+Block: 541070001002011 | 20
+
+Block: 541070001002011
+
+20
+
+Block: 541070001002012 | 0
+
+Block: 541070001002012
+
+0
+
+Block: 541070001002029 | 54
+
+Block: 541070001002029
+
+54
+
+Block: 541070001002030 | 39
+
+Block: 541070001002030
+
+39
+
+Block: 541070001002031 | 32
+
+Block: 541070001002031
+
+32
+
+Block: 541070001002032 | 11
+
+Block: 541070001002032
+
+11
+
+Block: 541070001002033 | 0
+
+Block: 541070001002033
+
+0
+
+Block: 541070001002034 | 56
+
+Block: 541070001002034
+
+56
+
+Block: 541070001002035 | 44
+
+Block: 541070001002035
+
+44
+
+Block: 541070001002036 | 26
+
+Block: 541070001002036
+
+26
+
+Block: 541070001002037 | 39
+
+Block: 541070001002037
+
+39
+
+Block: 541070001002038 | 32
+
+Block: 541070001002038
+
+32
+
+Block: 541070001002039 | 3
+
+Block: 541070001002039
+
+3
+
+Block: 541070001002047 | 0
+
+Block: 541070001002047
+
+0
+
+VTD 36B Subtotal | 477
+
+VTD 36B Subtotal
+
+477
+
+VTD: 36C | 721
+
+VTD: 36C
+
+721
+
+VTD: 37 | 524
+
+VTD: 37
+
+524
+
+VTD: 37A | 577
+
+VTD: 37A
+
+577
+
+VTD: 37B | 571
+
+VTD: 37B
+
+571
+
+VTD: 37C | 525
+
+VTD: 37C
+
+525
+
+VTD: 37D | 539
+
+VTD: 37D
+
+539
+
+VTD: 38 | 
+
+VTD: 38
+
+Block: 541070008011001 | 0
+
+Block: 541070008011001
+
+0
+
+VTD 38 Subtotal | 0
+
+VTD 38 Subtotal
+
+0
+
+VTD: 40A | 
+
+VTD: 40A
+
+Block: 541070104001018 | 0
+
+Block: 541070104001018
+
+0
+
+Block: 541070104001019 | 0
+
+Block: 541070104001019
+
+0
+
+Block: 541070104001020 | 7
+
+Block: 541070104001020
+
+7
+
+Block: 541070104001021 | 0
+
+Block: 541070104001021
+
+0
+
+Block: 541070104001062 | 0
+
+Block: 541070104001062
+
+0
+
+Block: 541070104001063 | 0
+
+Block: 541070104001063
+
+0
+
+Block: 541070104001068 | 0
+
+Block: 541070104001068
+
+0
+
+Block: 541070104002044 | 4
+
+Block: 541070104002044
+
+4
+
+Block: 541070104002045 | 0
+
+Block: 541070104002045
+
+0
+
+Block: 541070104002046 | 0
+
+Block: 541070104002046
+
+0
+
+Block: 541070104002048 | 0
+
+Block: 541070104002048
+
+0
+
+Block: 541070104002058 | 1
+
+Block: 541070104002058
+
+1
+
+Block: 541070104002059 | 2
+
+Block: 541070104002059
+
+2
+
+Block: 541070105012033 | 21
+
+Block: 541070105012033
+
+21
+
+Block: 541070105012034 | 28
+
+Block: 541070105012034
+
+28
+
+Block: 541070105012035 | 0
+
+Block: 541070105012035
+
+0
+
+Block: 541070105012042 | 0
+
+Block: 541070105012042
+
+0
+
+Block: 541070105012043 | 10
+
+Block: 541070105012043
+
+10
+
+Block: 541070105012044 | 0
+
+Block: 541070105012044
+
+0
+
+Block: 541070105012045 | 0
+
+Block: 541070105012045
+
+0
+
+Block: 541070105012046 | 0
+
+Block: 541070105012046
+
+0
+
+Block: 541070105012047 | 0
+
+Block: 541070105012047
+
+0
+
+Block: 541070105012048 | 0
+
+Block: 541070105012048
+
+0
+
+Block: 541070105022026 | 0
+
+Block: 541070105022026
+
+0
+
+Block: 541070105022042 | 0
+
+Block: 541070105022042
+
+0
+
+Block: 541070105022056 | 0
+
+Block: 541070105022056
+
+0
+
+Block: 541070105022060 | 17
+
+Block: 541070105022060
+
+17
+
+Block: 541070105022061 | 0
+
+Block: 541070105022061
+
+0
+
+Block: 541070105022062 | 0
+
+Block: 541070105022062
+
+0
+
+Block: 541070105022064 | 7
+
+Block: 541070105022064
+
+7
+
+Block: 541070105022065 | 5
+
+Block: 541070105022065
+
+5
+
+Block: 541070105022088 | 0
+
+Block: 541070105022088
+
+0
+
+Block: 541070105023003 | 2
+
+Block: 541070105023003
+
+2
+
+Block: 541070105023042 | 0
+
+Block: 541070105023042
+
+0
+
+Block: 541070110002005 | 0
+
+Block: 541070110002005
+
+0
+
+Block: 541070110002006 | 0
+
+Block: 541070110002006
+
+0
+
+Block: 541070110002007 | 0
+
+Block: 541070110002007
+
+0
+
+Block: 541070110002008 | 0
+
+Block: 541070110002008
+
+0
+
+Block: 541070110002009 | 0
+
+Block: 541070110002009
+
+0
+
+Block: 541070110002015 | 0
+
+Block: 541070110002015
+
+0
+
+Block: 541070110002016 | 0
+
+Block: 541070110002016
+
+0
+
+Block: 541070110002017 | 0
+
+Block: 541070110002017
+
+0
+
+Block: 541070110002022 | 0
+
+Block: 541070110002022
+
+0
+
+Block: 541070110002026 | 0
+
+Block: 541070110002026
+
+0
+
+Block: 541070110002080 | 1
+
+Block: 541070110002080
+
+1
+
+VTD 40A Subtotal | 105
+
+VTD 40A Subtotal
+
+105
+
+VTD: 41 | 906
+
+VTD: 41
+
+906
+
+VTD: 42 | 862
+
+VTD: 42
+
+862
+
+VTD: 42A | 1,685
+
+VTD: 42A
+
+1,685
+
+VTD: 43A | 1,442
+
+VTD: 43A
+
+1,442
+
+VTD: 44 | 1,019
+
+VTD: 44
+
+1,019
+
+VTD: 44A | 745
+
+VTD: 44A
+
+745
+
+VTD: 45 | 560
+
+VTD: 45
+
+560
+
+VTD: 45A | 735
+
+VTD: 45A
+
+735
+
+VTD: 46 | 570
+
+VTD: 46
+
+570
+
+VTD: 46A | 785
+
+VTD: 46A
+
+785
+
+VTD: 46B | 
+
+VTD: 46B
+
+Block: 541070103001001 | 25
+
+Block: 541070103001001
+
+25
+
+Block: 541070103001006 | 94
+
+Block: 541070103001006
+
+94
+
+Block: 541070103001007 | 0
+
+Block: 541070103001007
+
+0
+
+Block: 541070103001008 | 0
+
+Block: 541070103001008
+
+0
+
+Block: 541070103001013 | 155
+
+Block: 541070103001013
+
+155
+
+Block: 541070103001014 | 6
+
+Block: 541070103001014
+
+6
+
+Block: 541070103001015 | 49
+
+Block: 541070103001015
+
+49
+
+Block: 541070103001016 | 74
+
+Block: 541070103001016
+
+74
+
+Block: 541070103001017 | 301
+
+Block: 541070103001017
+
+301
+
+Block: 541070103001018 | 22
+
+Block: 541070103001018
+
+22
+
+Block: 541070103001019 | 42
+
+Block: 541070103001019
+
+42
+
+Block: 541070103001020 | 0
+
+Block: 541070103001020
+
+0
+
+Block: 541070103001021 | 22
+
+Block: 541070103001021
+
+22
+
+Block: 541070103001024 | 0
+
+Block: 541070103001024
+
+0
+
+Block: 541070103001025 | 4
+
+Block: 541070103001025
+
+4
+
+Block: 541070103001026 | 65
+
+Block: 541070103001026
+
+65
+
+Block: 541070103001027 | 7
+
+Block: 541070103001027
+
+7
+
+Block: 541070103001028 | 0
+
+Block: 541070103001028
+
+0
+
+Block: 541070103001029 | 8
+
+Block: 541070103001029
+
+8
+
+Block: 541070103001032 | 242
+
+Block: 541070103001032
+
+242
+
+Block: 541070103001033 | 0
+
+Block: 541070103001033
+
+0
+
+Block: 541070103001034 | 0
+
+Block: 541070103001034
+
+0
+
+Block: 541070103001036 | 0
+
+Block: 541070103001036
+
+0
+
+Block: 541070103001037 | 149
+
+Block: 541070103001037
+
+149
+
+Block: 541070103001042 | 27
+
+Block: 541070103001042
+
+27
+
+Block: 541070103001065 | 20
+
+Block: 541070103001065
+
+20
+
+Block: 541070103001066 | 65
+
+Block: 541070103001066
+
+65
+
+Block: 541070103001067 | 20
+
+Block: 541070103001067
+
+20
+
+Block: 541070103001068 | 17
+
+Block: 541070103001068
+
+17
+
+Block: 541070103001071 | 3
+
+Block: 541070103001071
+
+3
+
+VTD 46B Subtotal | 1,417
+
+VTD 46B Subtotal
+
+1,417
+
+VTD: 47 | 
+
+VTD: 47
+
+Block: 541070103001022 | 7
+
+Block: 541070103001022
+
+7
+
+Block: 541070103002054 | 5
+
+Block: 541070103002054
+
+5
+
+Block: 541070103002084 | 7
+
+Block: 541070103002084
+
+7
+
+VTD 47 Subtotal | 19
+
+VTD 47 Subtotal
+
+19
+
+VTD: 57A | 
+
+VTD: 57A
+
+Block: 541070008021027 | 0
+
+Block: 541070008021027
+
+0
+
+Block: 541070008021028 | 0
+
+Block: 541070008021028
+
+0
+
+Block: 541070008021037 | 0
+
+Block: 541070008021037
+
+0
+
+Block: 541070008021045 | 0
+
+Block: 541070008021045
+
+0
+
+Block: 541070008021050 | 0
+
+Block: 541070008021050
+
+0
+
+Block: 541070107021000 | 0
+
+Block: 541070107021000
+
+0
+
+Block: 541070107021012 | 0
+
+Block: 541070107021012
+
+0
+
+Block: 541070107021013 | 0
+
+Block: 541070107021013
+
+0
+
+VTD 57A Subtotal | 0
+
+VTD 57A Subtotal
+
+0
+
+VTD: 62A | 1,604
+
+VTD: 62A
+
+1,604
+
+VTD: 63 | 1,345
+
+VTD: 63
+
+1,345
+
+VTD: 63A | 952
+
+VTD: 63A
+
+952
+
+VTD: 63B | 757
+
+VTD: 63B
+
+757
+
+VTD: 64 | 1,163
+
+VTD: 64
+
+1,163
+
+VTD: 66 | 1,185
+
+VTD: 66
+
+1,185
+
+VTD: 67 | 2,220
+
+VTD: 67
+
+2,220
+
+VTD: 67A | 1,927
+
+VTD: 67A
+
+1,927
+
+VTD: 69 | 797
+
+VTD: 69
+
+797
+
+VTD: 71 | 527
+
+VTD: 71
+
+527
+
+VTD: 71U | 281
+
+VTD: 71U
+
+281
+
+VTD: 74 | 1,015
+
+VTD: 74
+
+1,015
+
+VTD: 74A | 814
+
+VTD: 74A
+
+814
+
+VTD: 74B | 1,482
+
+VTD: 74B
+
+1,482
+
+VTD: 74C | 1,613
+
+VTD: 74C
+
+1,613
+
+VTD: 75 | 1,530
+
+VTD: 75
+
+1,530
+
+VTD: 77 | 1,915
+
+VTD: 77
+
+1,915
+
+VTD: 78 | 1,404
+
+VTD: 78
+
+1,404
+
+VTD: 78A | 852
+
+VTD: 78A
+
+852
+
+VTD: 79 | 
+
+VTD: 79
+
+Block: 541070008021033 | 0
+
+Block: 541070008021033
+
+0
+
+Block: 541070008021042 | 0
+
+Block: 541070008021042
+
+0
+
+Block: 541070008021046 | 11
+
+Block: 541070008021046
+
+11
+
+Block: 541070008021047 | 0
+
+Block: 541070008021047
+
+0
+
+Block: 541070008021051 | 4
+
+Block: 541070008021051
+
+4
+
+Block: 541070008021052 | 21
+
+Block: 541070008021052
+
+21
+
+Block: 541070008022053 | 21
+
+Block: 541070008022053
+
+21
+
+Block: 541070107021001 | 22
+
+Block: 541070107021001
+
+22
+
+Block: 541070107021002 | 4
+
+Block: 541070107021002
+
+4
+
+Block: 541070107021003 | 0
+
+Block: 541070107021003
+
+0
+
+Block: 541070107021006 | 0
+
+Block: 541070107021006
+
+0
+
+Block: 541070107021007 | 0
+
+Block: 541070107021007
+
+0
+
+Block: 541070107021008 | 0
+
+Block: 541070107021008
+
+0
+
+Block: 541070107021009 | 0
+
+Block: 541070107021009
+
+0
+
+Block: 541070107021010 | 33
+
+Block: 541070107021010
+
+33
+
+Block: 541070107021011 | 10
+
+Block: 541070107021011
+
+10
+
+Block: 541070107021014 | 8
+
+Block: 541070107021014
+
+8
+
+Block: 541070107021015 | 0
+
+Block: 541070107021015
+
+0
+
+Block: 541070107021016 | 0
+
+Block: 541070107021016
+
+0
+
+Block: 541070107021017 | 3
+
+Block: 541070107021017
+
+3
+
+Block: 541070107021018 | 0
+
+Block: 541070107021018
+
+0
+
+Block: 541070107021019 | 0
+
+Block: 541070107021019
+
+0
+
+Block: 541070107021020 | 0
+
+Block: 541070107021020
+
+0
+
+Block: 541070107021027 | 0
+
+Block: 541070107021027
+
+0
+
+Block: 541070107021030 | 0
+
+Block: 541070107021030
+
+0
+
+Block: 541070107021031 | 4
+
+Block: 541070107021031
+
+4
+
+Block: 541070107021032 | 0
+
+Block: 541070107021032
+
+0
+
+Block: 541070107021033 | 0
+
+Block: 541070107021033
+
+0
+
+Block: 541070107021034 | 0
+
+Block: 541070107021034
+
+0
+
+Block: 541070107021035 | 0
+
+Block: 541070107021035
+
+0
+
+Block: 541070107021036 | 0
+
+Block: 541070107021036
+
+0
+
+Block: 541070107021037 | 0
+
+Block: 541070107021037
+
+0
+
+Block: 541070107021038 | 0
+
+Block: 541070107021038
+
+0
+
+Block: 541070107021039 | 0
+
+Block: 541070107021039
+
+0
+
+Block: 541070107021109 | 0
+
+Block: 541070107021109
+
+0
+
+Block: 541070107021110 | 0
+
+Block: 541070107021110
+
+0
+
+Block: 541070107021111 | 0
+
+Block: 541070107021111
+
+0
+
+Block: 541070107021112 | 0
+
+Block: 541070107021112
+
+0
+
+Block: 541070107021113 | 4
+
+Block: 541070107021113
+
+4
+
+Block: 541070107021114 | 0
+
+Block: 541070107021114
+
+0
+
+Block: 541070107021115 | 0
+
+Block: 541070107021115
+
+0
+
+Block: 541070107021118 | 0
+
+Block: 541070107021118
+
+0
+
+Block: 541070107022006 | 0
+
+Block: 541070107022006
+
+0
+
+Block: 541070107022009 | 0
+
+Block: 541070107022009
+
+0
+
+Block: 541070107022025 | 43
+
+Block: 541070107022025
+
+43
+
+Block: 541070107022027 | 0
+
+Block: 541070107022027
+
+0
+
+Block: 541070107022029 | 0
+
+Block: 541070107022029
+
+0
+
+Block: 541070107022030 | 0
+
+Block: 541070107022030
+
+0
+
+Block: 541070107022031 | 0
+
+Block: 541070107022031
+
+0
+
+Block: 541070107022032 | 0
+
+Block: 541070107022032
+
+0
+
+Block: 541070107022033 | 32
+
+Block: 541070107022033
+
+32
+
+Block: 541070107022037 | 69
+
+Block: 541070107022037
+
+69
+
+Block: 541070107022043 | 19
+
+Block: 541070107022043
+
+19
+
+Block: 541070107022044 | 3
+
+Block: 541070107022044
+
+3
+
+Block: 541070107022045 | 143
+
+Block: 541070107022045
+
+143
+
+Block: 541070107022046 | 42
+
+Block: 541070107022046
+
+42
+
+Block: 541070107022047 | 81
+
+Block: 541070107022047
+
+81
+
+Block: 541070107022048 | 29
+
+Block: 541070107022048
+
+29
+
+Block: 541070107022049 | 0
+
+Block: 541070107022049
+
+0
+
+Block: 541070107022050 | 25
+
+Block: 541070107022050
+
+25
+
+Block: 541070107022051 | 0
+
+Block: 541070107022051
+
+0
+
+Block: 541070107022052 | 0
+
+Block: 541070107022052
+
+0
+
+Block: 541070107022053 | 0
+
+Block: 541070107022053
+
+0
+
+Block: 541070107022054 | 0
+
+Block: 541070107022054
+
+0
+
+Block: 541070107022058 | 0
+
+Block: 541070107022058
+
+0
+
+Block: 541070107022066 | 0
+
+Block: 541070107022066
+
+0
+
+Block: 541070107022067 | 0
+
+Block: 541070107022067
+
+0
+
+Block: 541070107022068 | 0
+
+Block: 541070107022068
+
+0
+
+Block: 541070107022069 | 26
+
+Block: 541070107022069
+
+26
+
+Block: 541070107022070 | 0
+
+Block: 541070107022070
+
+0
+
+Block: 541070107022072 | 2
+
+Block: 541070107022072
+
+2
+
+Block: 541070107023050 | 0
+
+Block: 541070107023050
+
+0
+
+Block: 541070107023051 | 23
+
+Block: 541070107023051
+
+23
+
+Block: 541070107023052 | 2
+
+Block: 541070107023052
+
+2
+
+Block: 541070107023053 | 112
+
+Block: 541070107023053
+
+112
+
+Block: 541070107023054 | 27
+
+Block: 541070107023054
+
+27
+
+Block: 541070107023055 | 4
+
+Block: 541070107023055
+
+4
+
+Block: 541070107023056 | 0
+
+Block: 541070107023056
+
+0
+
+Block: 541070107023059 | 30
+
+Block: 541070107023059
+
+30
+
+Block: 541070107023060 | 2
+
+Block: 541070107023060
+
+2
+
+Block: 541070107023061 | 0
+
+Block: 541070107023061
+
+0
+
+Block: 541070107023062 | 3
+
+Block: 541070107023062
+
+3
+
+Block: 541070107023063 | 17
+
+Block: 541070107023063
+
+17
+
+Block: 541070107023064 | 0
+
+Block: 541070107023064
+
+0
+
+Block: 541070107023065 | 0
+
+Block: 541070107023065
+
+0
+
+Block: 541070107023066 | 0
+
+Block: 541070107023066
+
+0
+
+Block: 541070107023067 | 24
+
+Block: 541070107023067
+
+24
+
+Block: 541070107023068 | 0
+
+Block: 541070107023068
+
+0
+
+Block: 541070107023069 | 0
+
+Block: 541070107023069
+
+0
+
+Block: 541070107023070 | 0
+
+Block: 541070107023070
+
+0
+
+Block: 541070107023071 | 0
+
+Block: 541070107023071
+
+0
+
+Block: 541070107023072 | 0
+
+Block: 541070107023072
+
+0
+
+Block: 541070107024028 | 0
+
+Block: 541070107024028
+
+0
+
+Block: 541070107024029 | 1
+
+Block: 541070107024029
+
+1
+
+Block: 541070107024030 | 1
+
+Block: 541070107024030
+
+1
+
+Block: 541070107024031 | 46
+
+Block: 541070107024031
+
+46
+
+Block: 541070107024032 | 0
+
+Block: 541070107024032
+
+0
+
+Block: 541070107024033 | 0
+
+Block: 541070107024033
+
+0
+
+Block: 541070107024034 | 0
+
+Block: 541070107024034
+
+0
+
+Block: 541070107024035 | 1
+
+Block: 541070107024035
+
+1
+
+Block: 541070107024036 | 4
+
+Block: 541070107024036
+
+4
+
+Block: 541070107024037 | 7
+
+Block: 541070107024037
+
+7
+
+Block: 541070107024038 | 0
+
+Block: 541070107024038
+
+0
+
+Block: 541070107024039 | 0
+
+Block: 541070107024039
+
+0
+
+Block: 541070107024040 | 21
+
+Block: 541070107024040
+
+21
+
+Block: 541070107024041 | 0
+
+Block: 541070107024041
+
+0
+
+Block: 541070107024042 | 0
+
+Block: 541070107024042
+
+0
+
+Block: 541070107024048 | 0
+
+Block: 541070107024048
+
+0
+
+Block: 541070107024049 | 0
+
+Block: 541070107024049
+
+0
+
+Block: 541070107024050 | 0
+
+Block: 541070107024050
+
+0
+
+Block: 541070107024051 | 0
+
+Block: 541070107024051
+
+0
+
+Block: 541070107024052 | 0
+
+Block: 541070107024052
+
+0
+
+Block: 541070107024053 | 7
+
+Block: 541070107024053
+
+7
+
+Block: 541070107024054 | 0
+
+Block: 541070107024054
+
+0
+
+Block: 541070107024055 | 0
+
+Block: 541070107024055
+
+0
+
+Block: 541070107024056 | 9
+
+Block: 541070107024056
+
+9
+
+Block: 541070107024057 | 0
+
+Block: 541070107024057
+
+0
+
+Block: 541070107024058 | 48
+
+Block: 541070107024058
+
+48
+
+Block: 541070107024059 | 4
+
+Block: 541070107024059
+
+4
+
+Block: 541070107024060 | 5
+
+Block: 541070107024060
+
+5
+
+Block: 541070107024061 | 0
+
+Block: 541070107024061
+
+0
+
+Block: 541070107024062 | 16
+
+Block: 541070107024062
+
+16
+
+Block: 541070107024063 | 29
+
+Block: 541070107024063
+
+29
+
+Block: 541070107024064 | 0
+
+Block: 541070107024064
+
+0
+
+Block: 541070107024065 | 0
+
+Block: 541070107024065
+
+0
+
+Block: 541070107024066 | 0
+
+Block: 541070107024066
+
+0
+
+Block: 541070107024067 | 5
+
+Block: 541070107024067
+
+5
+
+Block: 541070107024069 | 0
+
+Block: 541070107024069
+
+0
+
+Block: 541070107024084 | 0
+
+Block: 541070107024084
+
+0
+
+VTD 79 Subtotal | 1,107
+
+VTD 79 Subtotal
+
+1,107
+
+VTD: 8 | 640
+
+VTD: 8
+
+640
+
+VTD: 85 | 
+
+VTD: 85
+
+Block: 541070107024068 | 2
+
+Block: 541070107024068
+
+2
+
+Block: 541070107024070 | 0
+
+Block: 541070107024070
+
+0
+
+VTD 85 Subtotal | 2
+
+VTD 85 Subtotal
+
+2
+
+Wood WV County Subtotal | 55,957
+
+Wood WV County Subtotal
+
+55,957
+
+District 10 Subtotal | 55,957
+
+District 10 Subtotal
+
+55,957
+
+District 11 | 
+
+District 11
+
+Jackson WV County | 
+
+Jackson WV County
+
+VTD: 22 | 1,324
+
+VTD: 22
+
+1,324
+
+VTD: 23 | 1,379
+
+VTD: 23
+
+1,379
+
+VTD: 43 | 758
+
+VTD: 43
+
+758
+
+Jackson WV County Subtotal | 3,461
+
+Jackson WV County Subtotal
+
+3,461
+
+Roane WV County | 14,926
+
+Roane WV County
+
+14,926
+
+District 11 Subtotal | 18,387
+
+District 11 Subtotal
+
+18,387
+
+District 12 | 
+
+District 12
+
+Jackson WV County | 
+
+Jackson WV County
+
+VTD: 1 | 579
+
+VTD: 1
+
+579
+
+VTD: 10 | 351
+
+VTD: 10
+
+351
+
+VTD: 11 | 1,304
+
+VTD: 11
+
+1,304
+
+VTD: 14 | 1,011
+
+VTD: 14
+
+1,011
+
+VTD: 18 | 953
+
+VTD: 18
+
+953
+
+VTD: 19 | 409
+
+VTD: 19
+
+409
+
+VTD: 20 | 565
+
+VTD: 20
+
+565
+
+VTD: 21 | 1,340
+
+VTD: 21
+
+1,340
+
+VTD: 24 | 332
+
+VTD: 24
+
+332
+
+VTD: 26 | 1,805
+
+VTD: 26
+
+1,805
+
+VTD: 27 | 1,331
+
+VTD: 27
+
+1,331
+
+VTD: 28 | 2,203
+
+VTD: 28
+
+2,203
+
+VTD: 29 | 346
+
+VTD: 29
+
+346
+
+VTD: 33 | 1,090
+
+VTD: 33
+
+1,090
+
+VTD: 37 | 571
+
+VTD: 37
+
+571
+
+VTD: 38 | 382
+
+VTD: 38
+
+382
+
+VTD: 39 | 615
+
+VTD: 39
+
+615
+
+VTD: 4 | 1,246
+
+VTD: 4
+
+1,246
+
+VTD: 5 | 698
+
+VTD: 5
+
+698
+
+VTD: 6 | 
+
+VTD: 6
+
+Block: 540359633001002 | 0
+
+Block: 540359633001002
+
+0
+
+Block: 540359633001006 | 20
+
+Block: 540359633001006
+
+20
+
+Block: 540359633001007 | 4
+
+Block: 540359633001007
+
+4
+
+Block: 540359633001008 | 0
+
+Block: 540359633001008
+
+0
+
+Block: 540359633001009 | 0
+
+Block: 540359633001009
+
+0
+
+Block: 540359633001010 | 31
+
+Block: 540359633001010
+
+31
+
+Block: 540359633001013 | 0
+
+Block: 540359633001013
+
+0
+
+Block: 540359633001014 | 0
+
+Block: 540359633001014
+
+0
+
+Block: 540359633001015 | 0
+
+Block: 540359633001015
+
+0
+
+Block: 540359633001016 | 0
+
+Block: 540359633001016
+
+0
+
+Block: 540359633001019 | 0
+
+Block: 540359633001019
+
+0
+
+Block: 540359633001020 | 0
+
+Block: 540359633001020
+
+0
+
+Block: 540359633001021 | 0
+
+Block: 540359633001021
+
+0
+
+Block: 540359633001022 | 6
+
+Block: 540359633001022
+
+6
+
+Block: 540359633001023 | 0
+
+Block: 540359633001023
+
+0
+
+Block: 540359633001024 | 55
+
+Block: 540359633001024
+
+55
+
+Block: 540359633001025 | 3
+
+Block: 540359633001025
+
+3
+
+Block: 540359633001026 | 116
+
+Block: 540359633001026
+
+116
+
+Block: 540359633001027 | 0
+
+Block: 540359633001027
+
+0
+
+Block: 540359633001029 | 0
+
+Block: 540359633001029
+
+0
+
+Block: 540359633001049 | 0
+
+Block: 540359633001049
+
+0
+
+Block: 540359633003058 | 0
+
+Block: 540359633003058
+
+0
+
+Block: 540359633003059 | 16
+
+Block: 540359633003059
+
+16
+
+Block: 540359633004006 | 248
+
+Block: 540359633004006
+
+248
+
+Block: 540359633004007 | 0
+
+Block: 540359633004007
+
+0
+
+Block: 540359633004009 | 13
+
+Block: 540359633004009
+
+13
+
+Block: 540359633004010 | 2
+
+Block: 540359633004010
+
+2
+
+Block: 540359633004011 | 21
+
+Block: 540359633004011
+
+21
+
+Block: 540359633004012 | 0
+
+Block: 540359633004012
+
+0
+
+Block: 540359633004013 | 0
+
+Block: 540359633004013
+
+0
+
+Block: 540359633004014 | 0
+
+Block: 540359633004014
+
+0
+
+Block: 540359633004015 | 9
+
+Block: 540359633004015
+
+9
+
+Block: 540359633004017 | 18
+
+Block: 540359633004017
+
+18
+
+Block: 540359633004018 | 2
+
+Block: 540359633004018
+
+2
+
+Block: 540359633004019 | 8
+
+Block: 540359633004019
+
+8
+
+Block: 540359633004020 | 19
+
+Block: 540359633004020
+
+19
+
+Block: 540359633004023 | 46
+
+Block: 540359633004023
+
+46
+
+Block: 540359633004040 | 16
+
+Block: 540359633004040
+
+16
+
+Block: 540359633004041 | 0
+
+Block: 540359633004041
+
+0
+
+Block: 540359633004048 | 0
+
+Block: 540359633004048
+
+0
+
+Block: 540359633004053 | 0
+
+Block: 540359633004053
+
+0
+
+Block: 540359633004054 | 23
+
+Block: 540359633004054
+
+23
+
+Block: 540359633004056 | 16
+
+Block: 540359633004056
+
+16
+
+Block: 540359633004057 | 0
+
+Block: 540359633004057
+
+0
+
+Block: 540359633004058 | 0
+
+Block: 540359633004058
+
+0
+
+Block: 540359633004077 | 0
+
+Block: 540359633004077
+
+0
+
+Block: 540359633004079 | 7
+
+Block: 540359633004079
+
+7
+
+Block: 540359633004081 | 0
+
+Block: 540359633004081
+
+0
+
+VTD 6 Subtotal | 699
+
+VTD 6 Subtotal
+
+699
+
+VTD: 9 | 
+
+VTD: 9
+
+Block: 540359633004016 | 0
+
+Block: 540359633004016
+
+0
+
+Block: 540359633004021 | 0
+
+Block: 540359633004021
+
+0
+
+Block: 540359633004038 | 0
+
+Block: 540359633004038
+
+0
+
+Block: 540359633004039 | 0
+
+Block: 540359633004039
+
+0
+
+Block: 540359633004049 | 0
+
+Block: 540359633004049
+
+0
+
+VTD 9 Subtotal | 0
+
+VTD 9 Subtotal
+
+0
+
+Jackson WV County Subtotal | 17,830
+
+Jackson WV County Subtotal
+
+17,830
+
+District 12 Subtotal | 17,830
+
+District 12 Subtotal
+
+17,830
+
+District 13 | 
+
+District 13
+
+Jackson WV County | 
+
+Jackson WV County
+
+VTD: 15 (5403515) | 691
+
+VTD: 15 (5403515)
+
+691
+
+VTD: 16 (5403516) | 417
+
+VTD: 16 (5403516)
+
+417
+
+VTD: 17 (5403517) | 909
+
+VTD: 17 (5403517)
+
+909
+
+VTD: 30 | 1,895
+
+VTD: 30
+
+1,895
+
+VTD: 32 | 1,350
+
+VTD: 32
+
+1,350
+
+VTD: 6 | 
+
+VTD: 6
+
+Block: 540359633001028 | 0
+
+Block: 540359633001028
+
+0
+
+Block: 540359633004024 | 8
+
+Block: 540359633004024
+
+8
+
+VTD 6 Subtotal | 8
+
+VTD 6 Subtotal
+
+8
+
+VTD: 7 (540357) | 799
+
+VTD: 7 (540357)
+
+799
+
+VTD: 8 (540358) | 1,021
+
+VTD: 8 (540358)
+
+1,021
+
+VTD: 9 | 
+
+VTD: 9
+
+Block: 540359633002010 | 59
+
+Block: 540359633002010
+
+59
+
+Block: 540359633002011 | 14
+
+Block: 540359633002011
+
+14
+
+Block: 540359633002019 | 59
+
+Block: 540359633002019
+
+59
+
+Block: 540359633003013 | 0
+
+Block: 540359633003013
+
+0
+
+Block: 540359633003014 | 0
+
+Block: 540359633003014
+
+0
+
+Block: 540359633003015 | 112
+
+Block: 540359633003015
+
+112
+
+Block: 540359633003016 | 0
+
+Block: 540359633003016
+
+0
+
+Block: 540359633003017 | 2
+
+Block: 540359633003017
+
+2
+
+Block: 540359633003018 | 2
+
+Block: 540359633003018
+
+2
+
+Block: 540359633003019 | 2
+
+Block: 540359633003019
+
+2
+
+Block: 540359633003023 | 0
+
+Block: 540359633003023
+
+0
+
+Block: 540359633003024 | 0
+
+Block: 540359633003024
+
+0
+
+Block: 540359633003025 | 0
+
+Block: 540359633003025
+
+0
+
+Block: 540359633003026 | 8
+
+Block: 540359633003026
+
+8
+
+Block: 540359633003027 | 9
+
+Block: 540359633003027
+
+9
+
+Block: 540359633003028 | 9
+
+Block: 540359633003028
+
+9
+
+Block: 540359633003029 | 7
+
+Block: 540359633003029
+
+7
+
+Block: 540359633003030 | 4
+
+Block: 540359633003030
+
+4
+
+Block: 540359633003039 | 13
+
+Block: 540359633003039
+
+13
+
+Block: 540359633003040 | 20
+
+Block: 540359633003040
+
+20
+
+Block: 540359633003041 | 16
+
+Block: 540359633003041
+
+16
+
+Block: 540359633003042 | 17
+
+Block: 540359633003042
+
+17
+
+Block: 540359633003043 | 10
+
+Block: 540359633003043
+
+10
+
+Block: 540359633003044 | 7
+
+Block: 540359633003044
+
+7
+
+Block: 540359633003045 | 77
+
+Block: 540359633003045
+
+77
+
+Block: 540359633003057 | 0
+
+Block: 540359633003057
+
+0
+
+Block: 540359633004025 | 17
+
+Block: 540359633004025
+
+17
+
+Block: 540359633004026 | 23
+
+Block: 540359633004026
+
+23
+
+Block: 540359633004027 | 28
+
+Block: 540359633004027
+
+28
+
+Block: 540359633004028 | 24
+
+Block: 540359633004028
+
+24
+
+Block: 540359633004029 | 21
+
+Block: 540359633004029
+
+21
+
+Block: 540359633004030 | 39
+
+Block: 540359633004030
+
+39
+
+Block: 540359633004031 | 8
+
+Block: 540359633004031
+
+8
+
+Block: 540359633004032 | 16
+
+Block: 540359633004032
+
+16
+
+Block: 540359633004033 | 15
+
+Block: 540359633004033
+
+15
+
+Block: 540359633004034 | 3
+
+Block: 540359633004034
+
+3
+
+Block: 540359633004035 | 4
+
+Block: 540359633004035
+
+4
+
+Block: 540359633004036 | 28
+
+Block: 540359633004036
+
+28
+
+Block: 540359633004037 | 19
+
+Block: 540359633004037
+
+19
+
+Block: 540359633004042 | 22
+
+Block: 540359633004042
+
+22
+
+Block: 540359633004043 | 35
+
+Block: 540359633004043
+
+35
+
+Block: 540359633004044 | 17
+
+Block: 540359633004044
+
+17
+
+Block: 540359633004045 | 27
+
+Block: 540359633004045
+
+27
+
+Block: 540359633004046 | 18
+
+Block: 540359633004046
+
+18
+
+Block: 540359633004047 | 19
+
+Block: 540359633004047
+
+19
+
+VTD 9 Subtotal | 830
+
+VTD 9 Subtotal
+
+830
+
+Jackson WV County Subtotal | 7,920
+
+Jackson WV County Subtotal
+
+7,920
+
+Mason WV County | 
+
+Mason WV County
+
+VTD: 1 | 887
+
+VTD: 1
+
+887
+
+VTD: 10 | 997
+
+VTD: 10
+
+997
+
+VTD: 11 | 706
+
+VTD: 11
+
+706
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540539548023115 | 15
+
+Block: 540539548023115
+
+15
+
+Block: 540539548023116 | 4
+
+Block: 540539548023116
+
+4
+
+Block: 540539549001106 | 0
+
+Block: 540539549001106
+
+0
+
+Block: 540539549001109 | 18
+
+Block: 540539549001109
+
+18
+
+Block: 540539549001110 | 0
+
+Block: 540539549001110
+
+0
+
+Block: 540539549001117 | 178
+
+Block: 540539549001117
+
+178
+
+Block: 540539549001118 | 0
+
+Block: 540539549001118
+
+0
+
+Block: 540539549001119 | 10
+
+Block: 540539549001119
+
+10
+
+Block: 540539549001121 | 59
+
+Block: 540539549001121
+
+59
+
+Block: 540539549001123 | 1
+
+Block: 540539549001123
+
+1
+
+Block: 540539549001124 | 197
+
+Block: 540539549001124
+
+197
+
+Block: 540539549001125 | 30
+
+Block: 540539549001125
+
+30
+
+Block: 540539549001126 | 17
+
+Block: 540539549001126
+
+17
+
+Block: 540539549001127 | 75
+
+Block: 540539549001127
+
+75
+
+Block: 540539549001128 | 27
+
+Block: 540539549001128
+
+27
+
+Block: 540539549002000 | 6
+
+Block: 540539549002000
+
+6
+
+Block: 540539549002001 | 6
+
+Block: 540539549002001
+
+6
+
+Block: 540539549002006 | 0
+
+Block: 540539549002006
+
+0
+
+Block: 540539549002050 | 7
+
+Block: 540539549002050
+
+7
+
+Block: 540539549002051 | 2
+
+Block: 540539549002051
+
+2
+
+Block: 540539549003034 | 10
+
+Block: 540539549003034
+
+10
+
+Block: 540539550001000 | 0
+
+Block: 540539550001000
+
+0
+
+Block: 540539550001001 | 0
+
+Block: 540539550001001
+
+0
+
+Block: 540539550001002 | 0
+
+Block: 540539550001002
+
+0
+
+Block: 540539550001003 | 3
+
+Block: 540539550001003
+
+3
+
+Block: 540539550001004 | 0
+
+Block: 540539550001004
+
+0
+
+Block: 540539550001005 | 0
+
+Block: 540539550001005
+
+0
+
+Block: 540539550001006 | 0
+
+Block: 540539550001006
+
+0
+
+Block: 540539550001007 | 0
+
+Block: 540539550001007
+
+0
+
+Block: 540539550001008 | 0
+
+Block: 540539550001008
+
+0
+
+Block: 540539550001009 | 0
+
+Block: 540539550001009
+
+0
+
+Block: 540539550001010 | 0
+
+Block: 540539550001010
+
+0
+
+Block: 540539550001011 | 0
+
+Block: 540539550001011
+
+0
+
+Block: 540539550001012 | 0
+
+Block: 540539550001012
+
+0
+
+Block: 540539550001013 | 0
+
+Block: 540539550001013
+
+0
+
+Block: 540539550001014 | 0
+
+Block: 540539550001014
+
+0
+
+Block: 540539550001019 | 14
+
+Block: 540539550001019
+
+14
+
+Block: 540539550001020 | 0
+
+Block: 540539550001020
+
+0
+
+Block: 540539550001021 | 0
+
+Block: 540539550001021
+
+0
+
+Block: 540539550001022 | 0
+
+Block: 540539550001022
+
+0
+
+Block: 540539550001023 | 0
+
+Block: 540539550001023
+
+0
+
+Block: 540539550001024 | 0
+
+Block: 540539550001024
+
+0
+
+Block: 540539550001025 | 0
+
+Block: 540539550001025
+
+0
+
+Block: 540539550001026 | 3
+
+Block: 540539550001026
+
+3
+
+Block: 540539550001027 | 0
+
+Block: 540539550001027
+
+0
+
+Block: 540539550001028 | 0
+
+Block: 540539550001028
+
+0
+
+Block: 540539550001029 | 0
+
+Block: 540539550001029
+
+0
+
+Block: 540539550001030 | 0
+
+Block: 540539550001030
+
+0
+
+Block: 540539550001031 | 5
+
+Block: 540539550001031
+
+5
+
+Block: 540539550001032 | 0
+
+Block: 540539550001032
+
+0
+
+Block: 540539550001033 | 4
+
+Block: 540539550001033
+
+4
+
+Block: 540539550001034 | 12
+
+Block: 540539550001034
+
+12
+
+Block: 540539550001035 | 0
+
+Block: 540539550001035
+
+0
+
+Block: 540539550001036 | 0
+
+Block: 540539550001036
+
+0
+
+Block: 540539550001037 | 0
+
+Block: 540539550001037
+
+0
+
+Block: 540539550001038 | 0
+
+Block: 540539550001038
+
+0
+
+Block: 540539550001039 | 75
+
+Block: 540539550001039
+
+75
+
+Block: 540539550001040 | 0
+
+Block: 540539550001040
+
+0
+
+Block: 540539550001041 | 0
+
+Block: 540539550001041
+
+0
+
+Block: 540539550001042 | 123
+
+Block: 540539550001042
+
+123
+
+Block: 540539550001043 | 68
+
+Block: 540539550001043
+
+68
+
+Block: 540539550001044 | 0
+
+Block: 540539550001044
+
+0
+
+Block: 540539550001045 | 0
+
+Block: 540539550001045
+
+0
+
+Block: 540539550001047 | 0
+
+Block: 540539550001047
+
+0
+
+Block: 540539550001048 | 2
+
+Block: 540539550001048
+
+2
+
+Block: 540539550001049 | 0
+
+Block: 540539550001049
+
+0
+
+Block: 540539550001065 | 24
+
+Block: 540539550001065
+
+24
+
+Block: 540539550001077 | 0
+
+Block: 540539550001077
+
+0
+
+Block: 540539550001078 | 9
+
+Block: 540539550001078
+
+9
+
+Block: 540539550001079 | 0
+
+Block: 540539550001079
+
+0
+
+Block: 540539550002000 | 78
+
+Block: 540539550002000
+
+78
+
+Block: 540539550002001 | 6
+
+Block: 540539550002001
+
+6
+
+Block: 540539550002010 | 18
+
+Block: 540539550002010
+
+18
+
+Block: 540539550002011 | 2
+
+Block: 540539550002011
+
+2
+
+Block: 540539550002045 | 10
+
+Block: 540539550002045
+
+10
+
+Block: 540539550003000 | 2
+
+Block: 540539550003000
+
+2
+
+VTD 12 Subtotal | 1,120
+
+VTD 12 Subtotal
+
+1,120
+
+VTD: 13 | 234
+
+VTD: 13
+
+234
+
+VTD: 14 | 940
+
+VTD: 14
+
+940
+
+VTD: 15 (5405315) | 943
+
+VTD: 15 (5405315)
+
+943
+
+VTD: 16 | 1,181
+
+VTD: 16
+
+1,181
+
+VTD: 17 (5405317) | 921
+
+VTD: 17 (5405317)
+
+921
+
+VTD: 19 | 
+
+VTD: 19
+
+Block: 540539550001066 | 0
+
+Block: 540539550001066
+
+0
+
+Block: 540539550001067 | 0
+
+Block: 540539550001067
+
+0
+
+Block: 540539550001068 | 0
+
+Block: 540539550001068
+
+0
+
+Block: 540539550001069 | 0
+
+Block: 540539550001069
+
+0
+
+Block: 540539550002024 | 5
+
+Block: 540539550002024
+
+5
+
+Block: 540539550002025 | 0
+
+Block: 540539550002025
+
+0
+
+Block: 540539550003001 | 4
+
+Block: 540539550003001
+
+4
+
+Block: 540539550003002 | 0
+
+Block: 540539550003002
+
+0
+
+Block: 540539550003003 | 4
+
+Block: 540539550003003
+
+4
+
+Block: 540539550003004 | 0
+
+Block: 540539550003004
+
+0
+
+VTD 19 Subtotal | 13
+
+VTD 19 Subtotal
+
+13
+
+VTD: 2 | 329
+
+VTD: 2
+
+329
+
+VTD: 3 | 735
+
+VTD: 3
+
+735
+
+VTD: 4 | 978
+
+VTD: 4
+
+978
+
+VTD: 5 | 352
+
+VTD: 5
+
+352
+
+VTD: 6 | 614
+
+VTD: 6
+
+614
+
+VTD: 7 | 795
+
+VTD: 7
+
+795
+
+VTD: 8 | 676
+
+VTD: 8
+
+676
+
+VTD: 9 | 763
+
+VTD: 9
+
+763
+
+Mason WV County Subtotal | 13,184
+
+Mason WV County Subtotal
+
+13,184
+
+Putnam WV County | 
+
+Putnam WV County
+
+VTD: 1 (540791) | 1,687
+
+VTD: 1 (540791)
+
+1,687
+
+VTD: 15 | 677
+
+VTD: 15
+
+677
+
+VTD: 16 (5407916) | 2,238
+
+VTD: 16 (5407916)
+
+2,238
+
+VTD: 17 | 512
+
+VTD: 17
+
+512
+
+VTD: 18 | 1,220
+
+VTD: 18
+
+1,220
+
+VTD: 19 | 379
+
+VTD: 19
+
+379
+
+VTD: 2 (540792) | 855
+
+VTD: 2 (540792)
+
+855
+
+VTD: 21 | 565
+
+VTD: 21
+
+565
+
+VTD: 23 | 2,079
+
+VTD: 23
+
+2,079
+
+VTD: 34 | 910
+
+VTD: 34
+
+910
+
+VTD: 35 | 382
+
+VTD: 35
+
+382
+
+VTD: 36 | 795
+
+VTD: 36
+
+795
+
+VTD: 37 | 670
+
+VTD: 37
+
+670
+
+VTD: 38 | 886
+
+VTD: 38
+
+886
+
+VTD: 4 (540794) | 950
+
+VTD: 4 (540794)
+
+950
+
+VTD: 40 | 1,362
+
+VTD: 40
+
+1,362
+
+Putnam WV County Subtotal | 16,167
+
+Putnam WV County Subtotal
+
+16,167
+
+District 13 Subtotal | 37,271
+
+District 13 Subtotal
+
+37,271
+
+District 14 | 
+
+District 14
+
+Mason WV County | 
+
+Mason WV County
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540539550002003 | 0
+
+Block: 540539550002003
+
+0
+
+VTD 12 Subtotal | 0
+
+VTD 12 Subtotal
+
+0
+
+VTD: 18 | 792
+
+VTD: 18
+
+792
+
+VTD: 19 | 
+
+VTD: 19
+
+Block: 540539550002002 | 23
+
+Block: 540539550002002
+
+23
+
+Block: 540539550002004 | 12
+
+Block: 540539550002004
+
+12
+
+Block: 540539550002005 | 2
+
+Block: 540539550002005
+
+2
+
+Block: 540539550002006 | 0
+
+Block: 540539550002006
+
+0
+
+Block: 540539550002007 | 49
+
+Block: 540539550002007
+
+49
+
+Block: 540539550002008 | 0
+
+Block: 540539550002008
+
+0
+
+Block: 540539550002009 | 15
+
+Block: 540539550002009
+
+15
+
+Block: 540539550002012 | 8
+
+Block: 540539550002012
+
+8
+
+Block: 540539550002013 | 0
+
+Block: 540539550002013
+
+0
+
+Block: 540539550002014 | 15
+
+Block: 540539550002014
+
+15
+
+Block: 540539550002015 | 19
+
+Block: 540539550002015
+
+19
+
+Block: 540539550002016 | 11
+
+Block: 540539550002016
+
+11
+
+Block: 540539550002017 | 5
+
+Block: 540539550002017
+
+5
+
+Block: 540539550002018 | 14
+
+Block: 540539550002018
+
+14
+
+Block: 540539550002019 | 4
+
+Block: 540539550002019
+
+4
+
+Block: 540539550002020 | 39
+
+Block: 540539550002020
+
+39
+
+Block: 540539550002021 | 8
+
+Block: 540539550002021
+
+8
+
+Block: 540539550002022 | 34
+
+Block: 540539550002022
+
+34
+
+Block: 540539550002023 | 27
+
+Block: 540539550002023
+
+27
+
+Block: 540539550002026 | 27
+
+Block: 540539550002026
+
+27
+
+Block: 540539550002027 | 69
+
+Block: 540539550002027
+
+69
+
+Block: 540539550002028 | 0
+
+Block: 540539550002028
+
+0
+
+Block: 540539550002029 | 46
+
+Block: 540539550002029
+
+46
+
+Block: 540539550002030 | 0
+
+Block: 540539550002030
+
+0
+
+Block: 540539550002031 | 34
+
+Block: 540539550002031
+
+34
+
+Block: 540539550002033 | 0
+
+Block: 540539550002033
+
+0
+
+Block: 540539550002034 | 0
+
+Block: 540539550002034
+
+0
+
+Block: 540539550002035 | 0
+
+Block: 540539550002035
+
+0
+
+Block: 540539550002036 | 41
+
+Block: 540539550002036
+
+41
+
+Block: 540539550002037 | 35
+
+Block: 540539550002037
+
+35
+
+VTD 19 Subtotal | 537
+
+VTD 19 Subtotal
+
+537
+
+VTD: 20 | 355
+
+VTD: 20
+
+355
+
+VTD: 21 | 430
+
+VTD: 21
+
+430
+
+VTD: 22 | 715
+
+VTD: 22
+
+715
+
+VTD: 23 | 837
+
+VTD: 23
+
+837
+
+VTD: 24 | 513
+
+VTD: 24
+
+513
+
+VTD: 25 | 534
+
+VTD: 25
+
+534
+
+VTD: 26 | 730
+
+VTD: 26
+
+730
+
+VTD: 27 | 336
+
+VTD: 27
+
+336
+
+VTD: 28 | 508
+
+VTD: 28
+
+508
+
+VTD: 29 | 271
+
+VTD: 29
+
+271
+
+VTD: 30 (5405330) | 975
+
+VTD: 30 (5405330)
+
+975
+
+VTD: 31 | 670
+
+VTD: 31
+
+670
+
+VTD: 32 | 619
+
+VTD: 32
+
+619
+
+VTD: 33 | 864
+
+VTD: 33
+
+864
+
+VTD: 34 | 535
+
+VTD: 34
+
+535
+
+VTD: 35 | 902
+
+VTD: 35
+
+902
+
+VTD: 36 | 839
+
+VTD: 36
+
+839
+
+VTD: 37 | 627
+
+VTD: 37
+
+627
+
+VTD: 38 | 1,551
+
+VTD: 38
+
+1,551
+
+Mason WV County Subtotal | 14,140
+
+Mason WV County Subtotal
+
+14,140
+
+Putnam WV County | 
+
+Putnam WV County
+
+VTD: 30 | 1,555
+
+VTD: 30
+
+1,555
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540790203002043 | 7
+
+Block: 540790203002043
+
+7
+
+Block: 540790203002044 | 0
+
+Block: 540790203002044
+
+0
+
+Block: 540790203002045 | 51
+
+Block: 540790203002045
+
+51
+
+Block: 540790203002046 | 29
+
+Block: 540790203002046
+
+29
+
+Block: 540790203002047 | 72
+
+Block: 540790203002047
+
+72
+
+Block: 540790203002048 | 16
+
+Block: 540790203002048
+
+16
+
+Block: 540790203002049 | 13
+
+Block: 540790203002049
+
+13
+
+Block: 540790203002051 | 0
+
+Block: 540790203002051
+
+0
+
+Block: 540790203002052 | 0
+
+Block: 540790203002052
+
+0
+
+Block: 540790203002053 | 165
+
+Block: 540790203002053
+
+165
+
+Block: 540790203002054 | 2
+
+Block: 540790203002054
+
+2
+
+Block: 540790203002055 | 0
+
+Block: 540790203002055
+
+0
+
+Block: 540790203002056 | 0
+
+Block: 540790203002056
+
+0
+
+Block: 540790203002057 | 2
+
+Block: 540790203002057
+
+2
+
+Block: 540790203002058 | 6
+
+Block: 540790203002058
+
+6
+
+Block: 540790203002059 | 7
+
+Block: 540790203002059
+
+7
+
+Block: 540790203002060 | 19
+
+Block: 540790203002060
+
+19
+
+Block: 540790203002061 | 5
+
+Block: 540790203002061
+
+5
+
+Block: 540790203002062 | 9
+
+Block: 540790203002062
+
+9
+
+Block: 540790203002063 | 81
+
+Block: 540790203002063
+
+81
+
+Block: 540790203002064 | 0
+
+Block: 540790203002064
+
+0
+
+Block: 540790203002065 | 4
+
+Block: 540790203002065
+
+4
+
+Block: 540790203002066 | 28
+
+Block: 540790203002066
+
+28
+
+Block: 540790203002067 | 0
+
+Block: 540790203002067
+
+0
+
+Block: 540790203002068 | 0
+
+Block: 540790203002068
+
+0
+
+Block: 540790203002069 | 0
+
+Block: 540790203002069
+
+0
+
+Block: 540790203002070 | 0
+
+Block: 540790203002070
+
+0
+
+Block: 540790203002071 | 113
+
+Block: 540790203002071
+
+113
+
+Block: 540790203002072 | 0
+
+Block: 540790203002072
+
+0
+
+Block: 540790203002073 | 0
+
+Block: 540790203002073
+
+0
+
+Block: 540790203002074 | 2
+
+Block: 540790203002074
+
+2
+
+Block: 540790203002075 | 0
+
+Block: 540790203002075
+
+0
+
+Block: 540790203002076 | 0
+
+Block: 540790203002076
+
+0
+
+Block: 540790203002077 | 0
+
+Block: 540790203002077
+
+0
+
+Block: 540790203002078 | 0
+
+Block: 540790203002078
+
+0
+
+Block: 540790203003109 | 146
+
+Block: 540790203003109
+
+146
+
+Block: 540790203003110 | 2
+
+Block: 540790203003110
+
+2
+
+Block: 540790203003112 | 0
+
+Block: 540790203003112
+
+0
+
+Block: 540790203003113 | 0
+
+Block: 540790203003113
+
+0
+
+Block: 540790203003114 | 0
+
+Block: 540790203003114
+
+0
+
+Block: 540790203003115 | 0
+
+Block: 540790203003115
+
+0
+
+Block: 540790203003116 | 0
+
+Block: 540790203003116
+
+0
+
+Block: 540790203003117 | 0
+
+Block: 540790203003117
+
+0
+
+Block: 540790203003121 | 0
+
+Block: 540790203003121
+
+0
+
+Block: 540790203003122 | 60
+
+Block: 540790203003122
+
+60
+
+Block: 540790203003123 | 0
+
+Block: 540790203003123
+
+0
+
+Block: 540790203003124 | 6
+
+Block: 540790203003124
+
+6
+
+Block: 540790203003125 | 0
+
+Block: 540790203003125
+
+0
+
+Block: 540790203003126 | 0
+
+Block: 540790203003126
+
+0
+
+Block: 540790203003127 | 1
+
+Block: 540790203003127
+
+1
+
+Block: 540790203003128 | 16
+
+Block: 540790203003128
+
+16
+
+Block: 540790203003129 | 1
+
+Block: 540790203003129
+
+1
+
+Block: 540790203003139 | 0
+
+Block: 540790203003139
+
+0
+
+Block: 540790203003140 | 4
+
+Block: 540790203003140
+
+4
+
+Block: 540790203003141 | 48
+
+Block: 540790203003141
+
+48
+
+Block: 540790203003142 | 0
+
+Block: 540790203003142
+
+0
+
+Block: 540790203003143 | 0
+
+Block: 540790203003143
+
+0
+
+Block: 540790203003144 | 0
+
+Block: 540790203003144
+
+0
+
+Block: 540790203003145 | 0
+
+Block: 540790203003145
+
+0
+
+Block: 540790203003146 | 0
+
+Block: 540790203003146
+
+0
+
+Block: 540790203003147 | 0
+
+Block: 540790203003147
+
+0
+
+VTD 31 Subtotal | 915
+
+VTD 31 Subtotal
+
+915
+
+VTD: 32 | 
+
+VTD: 32
+
+Block: 540790203002017 | 15
+
+Block: 540790203002017
+
+15
+
+Block: 540790203002018 | 0
+
+Block: 540790203002018
+
+0
+
+Block: 540790203002019 | 0
+
+Block: 540790203002019
+
+0
+
+Block: 540790203002026 | 0
+
+Block: 540790203002026
+
+0
+
+Block: 540790203002027 | 0
+
+Block: 540790203002027
+
+0
+
+Block: 540790203002032 | 8
+
+Block: 540790203002032
+
+8
+
+Block: 540790203002033 | 6
+
+Block: 540790203002033
+
+6
+
+Block: 540790203002034 | 83
+
+Block: 540790203002034
+
+83
+
+Block: 540790203002035 | 6
+
+Block: 540790203002035
+
+6
+
+Block: 540790203002036 | 0
+
+Block: 540790203002036
+
+0
+
+Block: 540790203002037 | 6
+
+Block: 540790203002037
+
+6
+
+Block: 540790203002038 | 0
+
+Block: 540790203002038
+
+0
+
+Block: 540790203002039 | 15
+
+Block: 540790203002039
+
+15
+
+Block: 540790203002040 | 0
+
+Block: 540790203002040
+
+0
+
+Block: 540790203002041 | 4
+
+Block: 540790203002041
+
+4
+
+Block: 540790203002042 | 0
+
+Block: 540790203002042
+
+0
+
+Block: 540790203003011 | 0
+
+Block: 540790203003011
+
+0
+
+Block: 540790203003012 | 0
+
+Block: 540790203003012
+
+0
+
+Block: 540790203003013 | 0
+
+Block: 540790203003013
+
+0
+
+Block: 540790203003019 | 0
+
+Block: 540790203003019
+
+0
+
+Block: 540790203003020 | 0
+
+Block: 540790203003020
+
+0
+
+Block: 540790203003021 | 0
+
+Block: 540790203003021
+
+0
+
+Block: 540790203003022 | 0
+
+Block: 540790203003022
+
+0
+
+Block: 540790203003023 | 2
+
+Block: 540790203003023
+
+2
+
+Block: 540790203003024 | 0
+
+Block: 540790203003024
+
+0
+
+Block: 540790203003025 | 0
+
+Block: 540790203003025
+
+0
+
+Block: 540790203003031 | 5
+
+Block: 540790203003031
+
+5
+
+Block: 540790203003032 | 0
+
+Block: 540790203003032
+
+0
+
+Block: 540790203003034 | 11
+
+Block: 540790203003034
+
+11
+
+Block: 540790203003035 | 0
+
+Block: 540790203003035
+
+0
+
+Block: 540790203003036 | 0
+
+Block: 540790203003036
+
+0
+
+Block: 540790203003037 | 0
+
+Block: 540790203003037
+
+0
+
+Block: 540790203003038 | 0
+
+Block: 540790203003038
+
+0
+
+Block: 540790203003039 | 0
+
+Block: 540790203003039
+
+0
+
+Block: 540790203003042 | 0
+
+Block: 540790203003042
+
+0
+
+Block: 540790203003045 | 0
+
+Block: 540790203003045
+
+0
+
+Block: 540790203003046 | 0
+
+Block: 540790203003046
+
+0
+
+Block: 540790203003047 | 115
+
+Block: 540790203003047
+
+115
+
+Block: 540790203003048 | 0
+
+Block: 540790203003048
+
+0
+
+Block: 540790203003049 | 0
+
+Block: 540790203003049
+
+0
+
+Block: 540790203003050 | 3
+
+Block: 540790203003050
+
+3
+
+Block: 540790203003051 | 44
+
+Block: 540790203003051
+
+44
+
+Block: 540790203003052 | 19
+
+Block: 540790203003052
+
+19
+
+Block: 540790203003053 | 28
+
+Block: 540790203003053
+
+28
+
+Block: 540790203003063 | 0
+
+Block: 540790203003063
+
+0
+
+Block: 540790203003064 | 7
+
+Block: 540790203003064
+
+7
+
+Block: 540790203003065 | 0
+
+Block: 540790203003065
+
+0
+
+Block: 540790203003066 | 18
+
+Block: 540790203003066
+
+18
+
+Block: 540790203003067 | 59
+
+Block: 540790203003067
+
+59
+
+Block: 540790203003068 | 0
+
+Block: 540790203003068
+
+0
+
+Block: 540790203003069 | 0
+
+Block: 540790203003069
+
+0
+
+Block: 540790203003070 | 4
+
+Block: 540790203003070
+
+4
+
+Block: 540790203003071 | 0
+
+Block: 540790203003071
+
+0
+
+Block: 540790203003072 | 0
+
+Block: 540790203003072
+
+0
+
+Block: 540790203003073 | 3
+
+Block: 540790203003073
+
+3
+
+Block: 540790203003074 | 5
+
+Block: 540790203003074
+
+5
+
+Block: 540790203003075 | 349
+
+Block: 540790203003075
+
+349
+
+Block: 540790203003076 | 31
+
+Block: 540790203003076
+
+31
+
+Block: 540790203003077 | 2
+
+Block: 540790203003077
+
+2
+
+Block: 540790203003078 | 4
+
+Block: 540790203003078
+
+4
+
+Block: 540790203003079 | 0
+
+Block: 540790203003079
+
+0
+
+Block: 540790203003080 | 9
+
+Block: 540790203003080
+
+9
+
+Block: 540790203003081 | 42
+
+Block: 540790203003081
+
+42
+
+Block: 540790203003082 | 34
+
+Block: 540790203003082
+
+34
+
+Block: 540790203003083 | 0
+
+Block: 540790203003083
+
+0
+
+Block: 540790203003084 | 18
+
+Block: 540790203003084
+
+18
+
+Block: 540790203003085 | 0
+
+Block: 540790203003085
+
+0
+
+Block: 540790203003105 | 0
+
+Block: 540790203003105
+
+0
+
+Block: 540790203003106 | 79
+
+Block: 540790203003106
+
+79
+
+Block: 540790203003107 | 0
+
+Block: 540790203003107
+
+0
+
+Block: 540790203003108 | 2
+
+Block: 540790203003108
+
+2
+
+Block: 540790203003118 | 0
+
+Block: 540790203003118
+
+0
+
+Block: 540790203003119 | 0
+
+Block: 540790203003119
+
+0
+
+Block: 540790203003120 | 0
+
+Block: 540790203003120
+
+0
+
+Block: 540790203003130 | 7
+
+Block: 540790203003130
+
+7
+
+Block: 540790203003131 | 0
+
+Block: 540790203003131
+
+0
+
+Block: 540790203003148 | 0
+
+Block: 540790203003148
+
+0
+
+Block: 540790203003149 | 0
+
+Block: 540790203003149
+
+0
+
+Block: 540790203003150 | 24
+
+Block: 540790203003150
+
+24
+
+VTD 32 Subtotal | 1,067
+
+VTD 32 Subtotal
+
+1,067
+
+Putnam WV County Subtotal | 3,537
+
+Putnam WV County Subtotal
+
+3,537
+
+District 14 Subtotal | 17,677
+
+District 14 Subtotal
+
+17,677
+
+District 15 | 
+
+District 15
+
+Putnam WV County | 
+
+Putnam WV County
+
+VTD: 24 | 1,038
+
+VTD: 24
+
+1,038
+
+VTD: 25 | 2,850
+
+VTD: 25
+
+2,850
+
+VTD: 26 | 
+
+VTD: 26
+
+Block: 540790201003028 | 0
+
+Block: 540790201003028
+
+0
+
+Block: 540790203003040 | 0
+
+Block: 540790203003040
+
+0
+
+Block: 540790203003041 | 20
+
+Block: 540790203003041
+
+20
+
+Block: 540790203003043 | 0
+
+Block: 540790203003043
+
+0
+
+Block: 540790203003044 | 6
+
+Block: 540790203003044
+
+6
+
+Block: 540790203003054 | 128
+
+Block: 540790203003054
+
+128
+
+Block: 540790203003055 | 0
+
+Block: 540790203003055
+
+0
+
+Block: 540790203003056 | 0
+
+Block: 540790203003056
+
+0
+
+Block: 540790203003057 | 0
+
+Block: 540790203003057
+
+0
+
+Block: 540790203003058 | 0
+
+Block: 540790203003058
+
+0
+
+Block: 540790203003059 | 0
+
+Block: 540790203003059
+
+0
+
+Block: 540790203003060 | 12
+
+Block: 540790203003060
+
+12
+
+Block: 540790203003061 | 5
+
+Block: 540790203003061
+
+5
+
+Block: 540790203003062 | 0
+
+Block: 540790203003062
+
+0
+
+Block: 540790203003153 | 0
+
+Block: 540790203003153
+
+0
+
+Block: 540790204001000 | 840
+
+Block: 540790204001000
+
+840
+
+Block: 540790204001001 | 21
+
+Block: 540790204001001
+
+21
+
+Block: 540790204001002 | 0
+
+Block: 540790204001002
+
+0
+
+Block: 540790204001003 | 0
+
+Block: 540790204001003
+
+0
+
+Block: 540790204001004 | 0
+
+Block: 540790204001004
+
+0
+
+Block: 540790204001005 | 0
+
+Block: 540790204001005
+
+0
+
+Block: 540790204001006 | 0
+
+Block: 540790204001006
+
+0
+
+Block: 540790204001007 | 0
+
+Block: 540790204001007
+
+0
+
+Block: 540790204001008 | 0
+
+Block: 540790204001008
+
+0
+
+Block: 540790204001009 | 6
+
+Block: 540790204001009
+
+6
+
+Block: 540790204001010 | 33
+
+Block: 540790204001010
+
+33
+
+Block: 540790204001011 | 12
+
+Block: 540790204001011
+
+12
+
+Block: 540790204001012 | 0
+
+Block: 540790204001012
+
+0
+
+Block: 540790204001013 | 0
+
+Block: 540790204001013
+
+0
+
+Block: 540790204001015 | 0
+
+Block: 540790204001015
+
+0
+
+Block: 540790204001016 | 116
+
+Block: 540790204001016
+
+116
+
+Block: 540790204001017 | 0
+
+Block: 540790204001017
+
+0
+
+Block: 540790204001018 | 0
+
+Block: 540790204001018
+
+0
+
+Block: 540790204001019 | 0
+
+Block: 540790204001019
+
+0
+
+Block: 540790204001020 | 14
+
+Block: 540790204001020
+
+14
+
+Block: 540790204001021 | 32
+
+Block: 540790204001021
+
+32
+
+Block: 540790204001022 | 35
+
+Block: 540790204001022
+
+35
+
+Block: 540790204001024 | 0
+
+Block: 540790204001024
+
+0
+
+Block: 540790204001025 | 0
+
+Block: 540790204001025
+
+0
+
+Block: 540790204001030 | 0
+
+Block: 540790204001030
+
+0
+
+Block: 540790204001043 | 6
+
+Block: 540790204001043
+
+6
+
+Block: 540790204001046 | 0
+
+Block: 540790204001046
+
+0
+
+Block: 540790204001047 | 0
+
+Block: 540790204001047
+
+0
+
+Block: 540790204001048 | 0
+
+Block: 540790204001048
+
+0
+
+Block: 540790204001049 | 0
+
+Block: 540790204001049
+
+0
+
+Block: 540790204001050 | 0
+
+Block: 540790204001050
+
+0
+
+Block: 540790204001060 | 0
+
+Block: 540790204001060
+
+0
+
+Block: 540790204002000 | 0
+
+Block: 540790204002000
+
+0
+
+Block: 540790204002001 | 26
+
+Block: 540790204002001
+
+26
+
+Block: 540790204002002 | 0
+
+Block: 540790204002002
+
+0
+
+Block: 540790204002003 | 0
+
+Block: 540790204002003
+
+0
+
+Block: 540790204002004 | 24
+
+Block: 540790204002004
+
+24
+
+Block: 540790204002005 | 316
+
+Block: 540790204002005
+
+316
+
+Block: 540790204002006 | 30
+
+Block: 540790204002006
+
+30
+
+Block: 540790204002007 | 57
+
+Block: 540790204002007
+
+57
+
+Block: 540790204002008 | 177
+
+Block: 540790204002008
+
+177
+
+Block: 540790204002009 | 0
+
+Block: 540790204002009
+
+0
+
+Block: 540790204002010 | 17
+
+Block: 540790204002010
+
+17
+
+Block: 540790204002011 | 10
+
+Block: 540790204002011
+
+10
+
+Block: 540790204002012 | 0
+
+Block: 540790204002012
+
+0
+
+Block: 540790204002013 | 0
+
+Block: 540790204002013
+
+0
+
+Block: 540790204002014 | 0
+
+Block: 540790204002014
+
+0
+
+Block: 540790204002015 | 31
+
+Block: 540790204002015
+
+31
+
+Block: 540790204002016 | 8
+
+Block: 540790204002016
+
+8
+
+Block: 540790204002017 | 32
+
+Block: 540790204002017
+
+32
+
+Block: 540790204002018 | 15
+
+Block: 540790204002018
+
+15
+
+Block: 540790204002019 | 7
+
+Block: 540790204002019
+
+7
+
+Block: 540790204002020 | 0
+
+Block: 540790204002020
+
+0
+
+Block: 540790204002021 | 0
+
+Block: 540790204002021
+
+0
+
+Block: 540790204002022 | 16
+
+Block: 540790204002022
+
+16
+
+Block: 540790204002023 | 0
+
+Block: 540790204002023
+
+0
+
+Block: 540790204002024 | 25
+
+Block: 540790204002024
+
+25
+
+Block: 540790204002025 | 23
+
+Block: 540790204002025
+
+23
+
+Block: 540790204002026 | 6
+
+Block: 540790204002026
+
+6
+
+Block: 540790204002027 | 24
+
+Block: 540790204002027
+
+24
+
+Block: 540790204002028 | 0
+
+Block: 540790204002028
+
+0
+
+Block: 540790204002029 | 0
+
+Block: 540790204002029
+
+0
+
+Block: 540790204002030 | 0
+
+Block: 540790204002030
+
+0
+
+Block: 540790204002031 | 7
+
+Block: 540790204002031
+
+7
+
+Block: 540790204002032 | 0
+
+Block: 540790204002032
+
+0
+
+Block: 540790204002033 | 4
+
+Block: 540790204002033
+
+4
+
+Block: 540790204002034 | 0
+
+Block: 540790204002034
+
+0
+
+Block: 540790204002035 | 32
+
+Block: 540790204002035
+
+32
+
+Block: 540790204002036 | 0
+
+Block: 540790204002036
+
+0
+
+Block: 540790204002037 | 0
+
+Block: 540790204002037
+
+0
+
+Block: 540790204002038 | 7
+
+Block: 540790204002038
+
+7
+
+Block: 540790204002039 | 14
+
+Block: 540790204002039
+
+14
+
+Block: 540790204002040 | 11
+
+Block: 540790204002040
+
+11
+
+Block: 540790204002041 | 0
+
+Block: 540790204002041
+
+0
+
+Block: 540790204002042 | 0
+
+Block: 540790204002042
+
+0
+
+Block: 540790204002043 | 31
+
+Block: 540790204002043
+
+31
+
+Block: 540790204002044 | 1
+
+Block: 540790204002044
+
+1
+
+Block: 540790204002045 | 0
+
+Block: 540790204002045
+
+0
+
+Block: 540790204002046 | 23
+
+Block: 540790204002046
+
+23
+
+Block: 540790204002047 | 17
+
+Block: 540790204002047
+
+17
+
+Block: 540790204002048 | 8
+
+Block: 540790204002048
+
+8
+
+Block: 540790204002049 | 0
+
+Block: 540790204002049
+
+0
+
+Block: 540790204002050 | 0
+
+Block: 540790204002050
+
+0
+
+Block: 540790204002051 | 0
+
+Block: 540790204002051
+
+0
+
+Block: 540790204002052 | 29
+
+Block: 540790204002052
+
+29
+
+Block: 540790204002053 | 22
+
+Block: 540790204002053
+
+22
+
+Block: 540790204002054 | 0
+
+Block: 540790204002054
+
+0
+
+Block: 540790204002055 | 0
+
+Block: 540790204002055
+
+0
+
+Block: 540790204002056 | 82
+
+Block: 540790204002056
+
+82
+
+Block: 540790204002057 | 23
+
+Block: 540790204002057
+
+23
+
+Block: 540790204002058 | 8
+
+Block: 540790204002058
+
+8
+
+Block: 540790204002059 | 0
+
+Block: 540790204002059
+
+0
+
+Block: 540790204002060 | 2
+
+Block: 540790204002060
+
+2
+
+Block: 540790204002061 | 0
+
+Block: 540790204002061
+
+0
+
+Block: 540790204002062 | 4
+
+Block: 540790204002062
+
+4
+
+Block: 540790204002063 | 0
+
+Block: 540790204002063
+
+0
+
+Block: 540790204002064 | 2
+
+Block: 540790204002064
+
+2
+
+Block: 540790204002065 | 4
+
+Block: 540790204002065
+
+4
+
+Block: 540790204002066 | 0
+
+Block: 540790204002066
+
+0
+
+Block: 540790204002067 | 0
+
+Block: 540790204002067
+
+0
+
+Block: 540790204002068 | 0
+
+Block: 540790204002068
+
+0
+
+Block: 540790204002069 | 0
+
+Block: 540790204002069
+
+0
+
+Block: 540790204002070 | 0
+
+Block: 540790204002070
+
+0
+
+Block: 540790204002071 | 4
+
+Block: 540790204002071
+
+4
+
+Block: 540790204002072 | 6
+
+Block: 540790204002072
+
+6
+
+Block: 540790204002073 | 12
+
+Block: 540790204002073
+
+12
+
+Block: 540790204002074 | 19
+
+Block: 540790204002074
+
+19
+
+Block: 540790204002075 | 3
+
+Block: 540790204002075
+
+3
+
+Block: 540790204002076 | 2
+
+Block: 540790204002076
+
+2
+
+Block: 540790204002077 | 0
+
+Block: 540790204002077
+
+0
+
+Block: 540790204002078 | 7
+
+Block: 540790204002078
+
+7
+
+Block: 540790204002079 | 28
+
+Block: 540790204002079
+
+28
+
+Block: 540790204002080 | 1
+
+Block: 540790204002080
+
+1
+
+Block: 540790204002082 | 0
+
+Block: 540790204002082
+
+0
+
+Block: 540790204002083 | 74
+
+Block: 540790204002083
+
+74
+
+Block: 540790204002084 | 0
+
+Block: 540790204002084
+
+0
+
+Block: 540790204002085 | 10
+
+Block: 540790204002085
+
+10
+
+Block: 540790204002086 | 0
+
+Block: 540790204002086
+
+0
+
+Block: 540790204002089 | 76
+
+Block: 540790204002089
+
+76
+
+Block: 540790204002090 | 33
+
+Block: 540790204002090
+
+33
+
+Block: 540790204002096 | 0
+
+Block: 540790204002096
+
+0
+
+Block: 540790204002100 | 18
+
+Block: 540790204002100
+
+18
+
+Block: 540790204002101 | 10
+
+Block: 540790204002101
+
+10
+
+Block: 540790204002102 | 23
+
+Block: 540790204002102
+
+23
+
+Block: 540790204003000 | 3
+
+Block: 540790204003000
+
+3
+
+Block: 540790204003001 | 0
+
+Block: 540790204003001
+
+0
+
+Block: 540790204003019 | 7
+
+Block: 540790204003019
+
+7
+
+Block: 540790204003020 | 13
+
+Block: 540790204003020
+
+13
+
+Block: 540790204003021 | 8
+
+Block: 540790204003021
+
+8
+
+Block: 540790204003022 | 1
+
+Block: 540790204003022
+
+1
+
+Block: 540790204003024 | 5
+
+Block: 540790204003024
+
+5
+
+Block: 540790204003025 | 0
+
+Block: 540790204003025
+
+0
+
+Block: 540790204003027 | 0
+
+Block: 540790204003027
+
+0
+
+Block: 540790204003028 | 0
+
+Block: 540790204003028
+
+0
+
+Block: 540790204003029 | 0
+
+Block: 540790204003029
+
+0
+
+VTD 26 Subtotal | 2,824
+
+VTD 26 Subtotal
+
+2,824
+
+VTD: 29 | 3,488
+
+VTD: 29
+
+3,488
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540790203003111 | 0
+
+Block: 540790203003111
+
+0
+
+Block: 540790203003134 | 0
+
+Block: 540790203003134
+
+0
+
+Block: 540790203003135 | 0
+
+Block: 540790203003135
+
+0
+
+Block: 540790203003136 | 0
+
+Block: 540790203003136
+
+0
+
+Block: 540790203003137 | 0
+
+Block: 540790203003137
+
+0
+
+Block: 540790203003138 | 0
+
+Block: 540790203003138
+
+0
+
+VTD 31 Subtotal | 0
+
+VTD 31 Subtotal
+
+0
+
+VTD: 32 | 
+
+VTD: 32
+
+Block: 540790203003086 | 0
+
+Block: 540790203003086
+
+0
+
+Block: 540790203003087 | 0
+
+Block: 540790203003087
+
+0
+
+Block: 540790203003088 | 0
+
+Block: 540790203003088
+
+0
+
+Block: 540790203003089 | 0
+
+Block: 540790203003089
+
+0
+
+Block: 540790203003103 | 0
+
+Block: 540790203003103
+
+0
+
+Block: 540790203003104 | 0
+
+Block: 540790203003104
+
+0
+
+Block: 540790203003132 | 0
+
+Block: 540790203003132
+
+0
+
+Block: 540790203003133 | 0
+
+Block: 540790203003133
+
+0
+
+VTD 32 Subtotal | 0
+
+VTD 32 Subtotal
+
+0
+
+VTD: 33 | 1,672
+
+VTD: 33
+
+1,672
+
+VTD: 41 | 1,180
+
+VTD: 41
+
+1,180
+
+VTD: 42 | 1,754
+
+VTD: 42
+
+1,754
+
+VTD: 43 | 3,578
+
+VTD: 43
+
+3,578
+
+Putnam WV County Subtotal | 18,384
+
+Putnam WV County Subtotal
+
+18,384
+
+District 15 Subtotal | 18,384
+
+District 15 Subtotal
+
+18,384
+
+District 16 | 
+
+District 16
+
+Cabell WV County | 
+
+Cabell WV County
+
+VTD: 10 | 1,395
+
+VTD: 10
+
+1,395
+
+VTD: 11 | 
+
+VTD: 11
+
+Block: 540110005001000 | 0
+
+Block: 540110005001000
+
+0
+
+Block: 540110005001004 | 0
+
+Block: 540110005001004
+
+0
+
+Block: 540110005001008 | 0
+
+Block: 540110005001008
+
+0
+
+Block: 540110005001009 | 0
+
+Block: 540110005001009
+
+0
+
+Block: 540110005001010 | 0
+
+Block: 540110005001010
+
+0
+
+Block: 540110005001011 | 0
+
+Block: 540110005001011
+
+0
+
+Block: 540110005001013 | 153
+
+Block: 540110005001013
+
+153
+
+Block: 540110005001016 | 0
+
+Block: 540110005001016
+
+0
+
+Block: 540110005001017 | 112
+
+Block: 540110005001017
+
+112
+
+Block: 540110005001022 | 0
+
+Block: 540110005001022
+
+0
+
+Block: 540110005001023 | 54
+
+Block: 540110005001023
+
+54
+
+Block: 540110005001024 | 29
+
+Block: 540110005001024
+
+29
+
+Block: 540110005001025 | 1
+
+Block: 540110005001025
+
+1
+
+Block: 540110005001026 | 0
+
+Block: 540110005001026
+
+0
+
+Block: 540110005001028 | 90
+
+Block: 540110005001028
+
+90
+
+Block: 540110005001029 | 58
+
+Block: 540110005001029
+
+58
+
+Block: 540110005001035 | 44
+
+Block: 540110005001035
+
+44
+
+Block: 540110005001036 | 23
+
+Block: 540110005001036
+
+23
+
+Block: 540110005001038 | 26
+
+Block: 540110005001038
+
+26
+
+Block: 540110005001039 | 93
+
+Block: 540110005001039
+
+93
+
+Block: 540110005001040 | 72
+
+Block: 540110005001040
+
+72
+
+Block: 540110005001041 | 53
+
+Block: 540110005001041
+
+53
+
+Block: 540110006001000 | 0
+
+Block: 540110006001000
+
+0
+
+Block: 540110006001001 | 0
+
+Block: 540110006001001
+
+0
+
+Block: 540110006001002 | 0
+
+Block: 540110006001002
+
+0
+
+Block: 540110006001003 | 6
+
+Block: 540110006001003
+
+6
+
+Block: 540110006001004 | 0
+
+Block: 540110006001004
+
+0
+
+Block: 540110006001017 | 11
+
+Block: 540110006001017
+
+11
+
+Block: 540110006001018 | 7
+
+Block: 540110006001018
+
+7
+
+Block: 540110006001031 | 15
+
+Block: 540110006001031
+
+15
+
+Block: 540110006001050 | 12
+
+Block: 540110006001050
+
+12
+
+Block: 540110006001052 | 49
+
+Block: 540110006001052
+
+49
+
+Block: 540110006001053 | 13
+
+Block: 540110006001053
+
+13
+
+Block: 540110006001054 | 0
+
+Block: 540110006001054
+
+0
+
+Block: 540110109002045 | 1
+
+Block: 540110109002045
+
+1
+
+Block: 540110109002046 | 0
+
+Block: 540110109002046
+
+0
+
+VTD 11 Subtotal | 922
+
+VTD 11 Subtotal
+
+922
+
+VTD: 12 | 1,382
+
+VTD: 12
+
+1,382
+
+VTD: 13 | 1,253
+
+VTD: 13
+
+1,253
+
+VTD: 16 | 1,158
+
+VTD: 16
+
+1,158
+
+VTD: 17 | 1,177
+
+VTD: 17
+
+1,177
+
+VTD: 18 | 534
+
+VTD: 18
+
+534
+
+VTD: 19 | 2,204
+
+VTD: 19
+
+2,204
+
+VTD: 20 | 2,413
+
+VTD: 20
+
+2,413
+
+VTD: 21 | 1,177
+
+VTD: 21
+
+1,177
+
+VTD: 22 | 
+
+VTD: 22
+
+Block: 540110015001000 | 39
+
+Block: 540110015001000
+
+39
+
+Block: 540110020001000 | 69
+
+Block: 540110020001000
+
+69
+
+Block: 540110020001001 | 21
+
+Block: 540110020001001
+
+21
+
+Block: 540110020001002 | 126
+
+Block: 540110020001002
+
+126
+
+Block: 540110020001003 | 15
+
+Block: 540110020001003
+
+15
+
+Block: 540110020001004 | 13
+
+Block: 540110020001004
+
+13
+
+Block: 540110020001005 | 49
+
+Block: 540110020001005
+
+49
+
+Block: 540110020001006 | 35
+
+Block: 540110020001006
+
+35
+
+Block: 540110020001009 | 0
+
+Block: 540110020001009
+
+0
+
+Block: 540110020001010 | 61
+
+Block: 540110020001010
+
+61
+
+Block: 540110020001011 | 18
+
+Block: 540110020001011
+
+18
+
+Block: 540110020001012 | 16
+
+Block: 540110020001012
+
+16
+
+Block: 540110020001013 | 37
+
+Block: 540110020001013
+
+37
+
+Block: 540110020001014 | 55
+
+Block: 540110020001014
+
+55
+
+Block: 540110020001015 | 55
+
+Block: 540110020001015
+
+55
+
+Block: 540110020001016 | 0
+
+Block: 540110020001016
+
+0
+
+Block: 540110020001017 | 44
+
+Block: 540110020001017
+
+44
+
+Block: 540110020002008 | 104
+
+Block: 540110020002008
+
+104
+
+Block: 540110020002010 | 89
+
+Block: 540110020002010
+
+89
+
+Block: 540110020002011 | 47
+
+Block: 540110020002011
+
+47
+
+Block: 540110020002012 | 12
+
+Block: 540110020002012
+
+12
+
+Block: 540110020002013 | 10
+
+Block: 540110020002013
+
+10
+
+Block: 540110020002024 | 4
+
+Block: 540110020002024
+
+4
+
+Block: 540110020002026 | 0
+
+Block: 540110020002026
+
+0
+
+Block: 540110020002027 | 13
+
+Block: 540110020002027
+
+13
+
+Block: 540110020002028 | 115
+
+Block: 540110020002028
+
+115
+
+Block: 540110020002036 | 0
+
+Block: 540110020002036
+
+0
+
+Block: 540110020002037 | 6
+
+Block: 540110020002037
+
+6
+
+Block: 540110020002038 | 64
+
+Block: 540110020002038
+
+64
+
+Block: 540110020002039 | 0
+
+Block: 540110020002039
+
+0
+
+VTD 22 Subtotal | 1,117
+
+VTD 22 Subtotal
+
+1,117
+
+VTD: 23 | 1,574
+
+VTD: 23
+
+1,574
+
+VTD: 24 | 939
+
+VTD: 24
+
+939
+
+VTD: 25 | 
+
+VTD: 25
+
+Block: 540110020002003 | 130
+
+Block: 540110020002003
+
+130
+
+Block: 540110020002004 | 99
+
+Block: 540110020002004
+
+99
+
+Block: 540110020002005 | 85
+
+Block: 540110020002005
+
+85
+
+Block: 540110020002006 | 151
+
+Block: 540110020002006
+
+151
+
+Block: 540110020002007 | 71
+
+Block: 540110020002007
+
+71
+
+Block: 540110020002009 | 47
+
+Block: 540110020002009
+
+47
+
+Block: 540110020002014 | 63
+
+Block: 540110020002014
+
+63
+
+Block: 540110020002015 | 184
+
+Block: 540110020002015
+
+184
+
+Block: 540110020002018 | 0
+
+Block: 540110020002018
+
+0
+
+VTD 25 Subtotal | 830
+
+VTD 25 Subtotal
+
+830
+
+VTD: 26 | 1,346
+
+VTD: 26
+
+1,346
+
+VTD: 27 | 1,067
+
+VTD: 27
+
+1,067
+
+VTD: 28 | 1,804
+
+VTD: 28
+
+1,804
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540110020002022 | 2
+
+Block: 540110020002022
+
+2
+
+Block: 540110020002034 | 0
+
+Block: 540110020002034
+
+0
+
+Block: 540110020002035 | 4
+
+Block: 540110020002035
+
+4
+
+VTD 31 Subtotal | 6
+
+VTD 31 Subtotal
+
+6
+
+VTD: 32 | 1,198
+
+VTD: 32
+
+1,198
+
+VTD: 33 | 1,188
+
+VTD: 33
+
+1,188
+
+VTD: 34-01 | 1,280
+
+VTD: 34-01
+
+1,280
+
+VTD: 34-02 | 443
+
+VTD: 34-02
+
+443
+
+VTD: 35 | 
+
+VTD: 35
+
+Block: 540110021001051 | 292
+
+Block: 540110021001051
+
+292
+
+Block: 540110021002015 | 0
+
+Block: 540110021002015
+
+0
+
+Block: 540110021002017 | 0
+
+Block: 540110021002017
+
+0
+
+Block: 540110021002018 | 0
+
+Block: 540110021002018
+
+0
+
+Block: 540110021002022 | 0
+
+Block: 540110021002022
+
+0
+
+Block: 540110021002023 | 0
+
+Block: 540110021002023
+
+0
+
+Block: 540110021002024 | 0
+
+Block: 540110021002024
+
+0
+
+Block: 540110021002034 | 0
+
+Block: 540110021002034
+
+0
+
+VTD 35 Subtotal | 292
+
+VTD 35 Subtotal
+
+292
+
+VTD: 52 | 
+
+VTD: 52
+
+Block: 540110104004056 | 0
+
+Block: 540110104004056
+
+0
+
+Block: 540110104004058 | 0
+
+Block: 540110104004058
+
+0
+
+Block: 540110104004059 | 0
+
+Block: 540110104004059
+
+0
+
+Block: 540110104004061 | 0
+
+Block: 540110104004061
+
+0
+
+Block: 540110104004062 | 0
+
+Block: 540110104004062
+
+0
+
+Block: 540110104004064 | 0
+
+Block: 540110104004064
+
+0
+
+Block: 540110104004066 | 6
+
+Block: 540110104004066
+
+6
+
+VTD 52 Subtotal | 6
+
+VTD 52 Subtotal
+
+6
+
+VTD: 53 | 
+
+VTD: 53
+
+Block: 540110103003000 | 152
+
+Block: 540110103003000
+
+152
+
+Block: 540110103003002 | 64
+
+Block: 540110103003002
+
+64
+
+Block: 540110103003003 | 0
+
+Block: 540110103003003
+
+0
+
+Block: 540110103003004 | 154
+
+Block: 540110103003004
+
+154
+
+Block: 540110103003005 | 53
+
+Block: 540110103003005
+
+53
+
+Block: 540110103003006 | 0
+
+Block: 540110103003006
+
+0
+
+Block: 540110103003007 | 0
+
+Block: 540110103003007
+
+0
+
+Block: 540110103003008 | 65
+
+Block: 540110103003008
+
+65
+
+Block: 540110103003009 | 15
+
+Block: 540110103003009
+
+15
+
+Block: 540110103003010 | 0
+
+Block: 540110103003010
+
+0
+
+Block: 540110103003012 | 0
+
+Block: 540110103003012
+
+0
+
+Block: 540110103003013 | 77
+
+Block: 540110103003013
+
+77
+
+Block: 540110103003015 | 0
+
+Block: 540110103003015
+
+0
+
+Block: 540110103003016 | 0
+
+Block: 540110103003016
+
+0
+
+Block: 540110103003017 | 0
+
+Block: 540110103003017
+
+0
+
+Block: 540110103003018 | 0
+
+Block: 540110103003018
+
+0
+
+Block: 540110103003019 | 0
+
+Block: 540110103003019
+
+0
+
+Block: 540110103003029 | 0
+
+Block: 540110103003029
+
+0
+
+Block: 540110103003030 | 0
+
+Block: 540110103003030
+
+0
+
+Block: 540110103003031 | 187
+
+Block: 540110103003031
+
+187
+
+Block: 540110103003032 | 115
+
+Block: 540110103003032
+
+115
+
+Block: 540110103003033 | 0
+
+Block: 540110103003033
+
+0
+
+Block: 540110103003034 | 31
+
+Block: 540110103003034
+
+31
+
+Block: 540110103003036 | 7
+
+Block: 540110103003036
+
+7
+
+Block: 540110103003037 | 0
+
+Block: 540110103003037
+
+0
+
+Block: 540110103003038 | 4
+
+Block: 540110103003038
+
+4
+
+Block: 540110103003039 | 0
+
+Block: 540110103003039
+
+0
+
+Block: 540110103003040 | 0
+
+Block: 540110103003040
+
+0
+
+Block: 540110103003041 | 0
+
+Block: 540110103003041
+
+0
+
+Block: 540110103003042 | 0
+
+Block: 540110103003042
+
+0
+
+Block: 540110103003043 | 0
+
+Block: 540110103003043
+
+0
+
+Block: 540110103003044 | 0
+
+Block: 540110103003044
+
+0
+
+Block: 540110103003045 | 0
+
+Block: 540110103003045
+
+0
+
+Block: 540110103003046 | 0
+
+Block: 540110103003046
+
+0
+
+Block: 540110103003050 | 0
+
+Block: 540110103003050
+
+0
+
+Block: 540110104004042 | 0
+
+Block: 540110104004042
+
+0
+
+Block: 540110104004043 | 0
+
+Block: 540110104004043
+
+0
+
+Block: 540110104004044 | 0
+
+Block: 540110104004044
+
+0
+
+Block: 540110104004045 | 0
+
+Block: 540110104004045
+
+0
+
+Block: 540110104004057 | 0
+
+Block: 540110104004057
+
+0
+
+Block: 540110104004060 | 0
+
+Block: 540110104004060
+
+0
+
+Block: 540110104004073 | 0
+
+Block: 540110104004073
+
+0
+
+Block: 540110104004074 | 0
+
+Block: 540110104004074
+
+0
+
+Block: 540110107001036 | 0
+
+Block: 540110107001036
+
+0
+
+Block: 540110107002037 | 0
+
+Block: 540110107002037
+
+0
+
+VTD 53 Subtotal | 924
+
+VTD 53 Subtotal
+
+924
+
+VTD: 54 | 2,288
+
+VTD: 54
+
+2,288
+
+VTD: 55 | 1,814
+
+VTD: 55
+
+1,814
+
+VTD: 56 | 929
+
+VTD: 56
+
+929
+
+VTD: 57 | 1,068
+
+VTD: 57
+
+1,068
+
+VTD: 58 | 2,496
+
+VTD: 58
+
+2,496
+
+VTD: 59 | 1,748
+
+VTD: 59
+
+1,748
+
+VTD: 6 | 
+
+VTD: 6
+
+Block: 540110021002002 | 0
+
+Block: 540110021002002
+
+0
+
+VTD 6 Subtotal | 0
+
+VTD 6 Subtotal
+
+0
+
+VTD: 62 | 1,993
+
+VTD: 62
+
+1,993
+
+VTD: 63 | 1,830
+
+VTD: 63
+
+1,830
+
+VTD: 64 | 1,409
+
+VTD: 64
+
+1,409
+
+VTD: 65 | 1,071
+
+VTD: 65
+
+1,071
+
+VTD: 66 | 1,198
+
+VTD: 66
+
+1,198
+
+VTD: 67 | 1,272
+
+VTD: 67
+
+1,272
+
+VTD: 6W | 
+
+VTD: 6W
+
+Block: 540110021001048 | 0
+
+Block: 540110021001048
+
+0
+
+Block: 540110021001049 | 0
+
+Block: 540110021001049
+
+0
+
+Block: 540110021001050 | 0
+
+Block: 540110021001050
+
+0
+
+Block: 540110021002005 | 0
+
+Block: 540110021002005
+
+0
+
+Block: 540110021002006 | 126
+
+Block: 540110021002006
+
+126
+
+Block: 540110021002007 | 9
+
+Block: 540110021002007
+
+9
+
+Block: 540110021002014 | 142
+
+Block: 540110021002014
+
+142
+
+Block: 540110021002019 | 61
+
+Block: 540110021002019
+
+61
+
+Block: 540110021002033 | 0
+
+Block: 540110021002033
+
+0
+
+Block: 540110021002037 | 0
+
+Block: 540110021002037
+
+0
+
+VTD 6W Subtotal | 338
+
+VTD 6W Subtotal
+
+338
+
+VTD: 7 | 1,978
+
+VTD: 7
+
+1,978
+
+Cabell WV County Subtotal | 49,061
+
+Cabell WV County Subtotal
+
+49,061
+
+Lincoln WV County | 
+
+Lincoln WV County
+
+VTD: 1 | 519
+
+VTD: 1
+
+519
+
+VTD: 2 | 488
+
+VTD: 2
+
+488
+
+VTD: 25 | 
+
+VTD: 25
+
+Block: 540439555002082 | 0
+
+Block: 540439555002082
+
+0
+
+Block: 540439556001000 | 117
+
+Block: 540439556001000
+
+117
+
+Block: 540439556001001 | 10
+
+Block: 540439556001001
+
+10
+
+Block: 540439556001002 | 3
+
+Block: 540439556001002
+
+3
+
+Block: 540439556001003 | 2
+
+Block: 540439556001003
+
+2
+
+Block: 540439556001004 | 0
+
+Block: 540439556001004
+
+0
+
+Block: 540439556001005 | 0
+
+Block: 540439556001005
+
+0
+
+Block: 540439556001006 | 0
+
+Block: 540439556001006
+
+0
+
+Block: 540439556001007 | 0
+
+Block: 540439556001007
+
+0
+
+Block: 540439556001008 | 0
+
+Block: 540439556001008
+
+0
+
+Block: 540439556001009 | 6
+
+Block: 540439556001009
+
+6
+
+Block: 540439556001010 | 0
+
+Block: 540439556001010
+
+0
+
+Block: 540439556001013 | 11
+
+Block: 540439556001013
+
+11
+
+Block: 540439556001026 | 41
+
+Block: 540439556001026
+
+41
+
+Block: 540439556001027 | 0
+
+Block: 540439556001027
+
+0
+
+Block: 540439556001028 | 87
+
+Block: 540439556001028
+
+87
+
+Block: 540439556001029 | 4
+
+Block: 540439556001029
+
+4
+
+Block: 540439556001030 | 0
+
+Block: 540439556001030
+
+0
+
+Block: 540439556001031 | 0
+
+Block: 540439556001031
+
+0
+
+Block: 540439556001032 | 24
+
+Block: 540439556001032
+
+24
+
+Block: 540439556001033 | 3
+
+Block: 540439556001033
+
+3
+
+Block: 540439556001034 | 0
+
+Block: 540439556001034
+
+0
+
+Block: 540439556001062 | 11
+
+Block: 540439556001062
+
+11
+
+Block: 540439556002000 | 0
+
+Block: 540439556002000
+
+0
+
+Block: 540439556002001 | 5
+
+Block: 540439556002001
+
+5
+
+Block: 540439556002002 | 0
+
+Block: 540439556002002
+
+0
+
+Block: 540439556002013 | 11
+
+Block: 540439556002013
+
+11
+
+VTD 25 Subtotal | 335
+
+VTD 25 Subtotal
+
+335
+
+VTD: 3 | 1,180
+
+VTD: 3
+
+1,180
+
+VTD: 4 | 360
+
+VTD: 4
+
+360
+
+VTD: 5 | 867
+
+VTD: 5
+
+867
+
+Lincoln WV County Subtotal | 3,749
+
+Lincoln WV County Subtotal
+
+3,749
+
+District 16 Subtotal | 52,810
+
+District 16 Subtotal
+
+52,810
+
+District 17 | 
+
+District 17
+
+Cabell WV County | 
+
+Cabell WV County
+
+VTD: 1 | 1,057
+
+VTD: 1
+
+1,057
+
+VTD: 11 | 
+
+VTD: 11
+
+Block: 540110006001010 | 284
+
+Block: 540110006001010
+
+284
+
+Block: 540110006001011 | 0
+
+Block: 540110006001011
+
+0
+
+Block: 540110006001012 | 0
+
+Block: 540110006001012
+
+0
+
+Block: 540110006001013 | 0
+
+Block: 540110006001013
+
+0
+
+Block: 540110006001016 | 47
+
+Block: 540110006001016
+
+47
+
+Block: 540110006001019 | 14
+
+Block: 540110006001019
+
+14
+
+Block: 540110006001020 | 18
+
+Block: 540110006001020
+
+18
+
+Block: 540110006001021 | 33
+
+Block: 540110006001021
+
+33
+
+Block: 540110006001022 | 57
+
+Block: 540110006001022
+
+57
+
+Block: 540110006001023 | 61
+
+Block: 540110006001023
+
+61
+
+Block: 540110006001024 | 42
+
+Block: 540110006001024
+
+42
+
+Block: 540110006001025 | 103
+
+Block: 540110006001025
+
+103
+
+Block: 540110006001026 | 21
+
+Block: 540110006001026
+
+21
+
+Block: 540110006001027 | 68
+
+Block: 540110006001027
+
+68
+
+Block: 540110006001028 | 40
+
+Block: 540110006001028
+
+40
+
+Block: 540110006001029 | 0
+
+Block: 540110006001029
+
+0
+
+Block: 540110006001032 | 22
+
+Block: 540110006001032
+
+22
+
+Block: 540110006001033 | 84
+
+Block: 540110006001033
+
+84
+
+Block: 540110006001034 | 73
+
+Block: 540110006001034
+
+73
+
+Block: 540110006001035 | 0
+
+Block: 540110006001035
+
+0
+
+Block: 540110006001036 | 0
+
+Block: 540110006001036
+
+0
+
+Block: 540110006001037 | 34
+
+Block: 540110006001037
+
+34
+
+Block: 540110006001038 | 9
+
+Block: 540110006001038
+
+9
+
+Block: 540110006001039 | 64
+
+Block: 540110006001039
+
+64
+
+Block: 540110006001040 | 34
+
+Block: 540110006001040
+
+34
+
+Block: 540110006001041 | 6
+
+Block: 540110006001041
+
+6
+
+Block: 540110006001042 | 74
+
+Block: 540110006001042
+
+74
+
+Block: 540110006001043 | 1
+
+Block: 540110006001043
+
+1
+
+Block: 540110006001044 | 28
+
+Block: 540110006001044
+
+28
+
+Block: 540110006001045 | 9
+
+Block: 540110006001045
+
+9
+
+Block: 540110006001046 | 97
+
+Block: 540110006001046
+
+97
+
+Block: 540110006001047 | 91
+
+Block: 540110006001047
+
+91
+
+Block: 540110006001048 | 48
+
+Block: 540110006001048
+
+48
+
+Block: 540110006001049 | 43
+
+Block: 540110006001049
+
+43
+
+Block: 540110006001051 | 9
+
+Block: 540110006001051
+
+9
+
+Block: 540110109001000 | 137
+
+Block: 540110109001000
+
+137
+
+Block: 540110109001001 | 0
+
+Block: 540110109001001
+
+0
+
+Block: 540110109001012 | 0
+
+Block: 540110109001012
+
+0
+
+Block: 540110109001013 | 0
+
+Block: 540110109001013
+
+0
+
+Block: 540110109001014 | 0
+
+Block: 540110109001014
+
+0
+
+Block: 540110109001015 | 0
+
+Block: 540110109001015
+
+0
+
+Block: 540110109001025 | 7
+
+Block: 540110109001025
+
+7
+
+Block: 540110109001026 | 10
+
+Block: 540110109001026
+
+10
+
+Block: 540110109001027 | 1
+
+Block: 540110109001027
+
+1
+
+Block: 540110109001028 | 5
+
+Block: 540110109001028
+
+5
+
+Block: 540110109002000 | 0
+
+Block: 540110109002000
+
+0
+
+Block: 540110109002001 | 0
+
+Block: 540110109002001
+
+0
+
+Block: 540110109002024 | 2
+
+Block: 540110109002024
+
+2
+
+Block: 540110109002025 | 0
+
+Block: 540110109002025
+
+0
+
+Block: 540110109002026 | 0
+
+Block: 540110109002026
+
+0
+
+Block: 540110109002027 | 0
+
+Block: 540110109002027
+
+0
+
+Block: 540110109002043 | 199
+
+Block: 540110109002043
+
+199
+
+Block: 540110109002044 | 0
+
+Block: 540110109002044
+
+0
+
+VTD 11 Subtotal | 1,875
+
+VTD 11 Subtotal
+
+1,875
+
+VTD: 14 | 1,485
+
+VTD: 14
+
+1,485
+
+VTD: 1A | 1,049
+
+VTD: 1A
+
+1,049
+
+VTD: 2 | 1,070
+
+VTD: 2
+
+1,070
+
+VTD: 22 | 
+
+VTD: 22
+
+Block: 540110020002048 | 22
+
+Block: 540110020002048
+
+22
+
+VTD 22 Subtotal | 22
+
+VTD 22 Subtotal
+
+22
+
+VTD: 25 | 
+
+VTD: 25
+
+Block: 540110020002017 | 156
+
+Block: 540110020002017
+
+156
+
+Block: 540110020002019 | 0
+
+Block: 540110020002019
+
+0
+
+Block: 540110020002043 | 0
+
+Block: 540110020002043
+
+0
+
+Block: 540110101025026 | 0
+
+Block: 540110101025026
+
+0
+
+Block: 540110101025027 | 0
+
+Block: 540110101025027
+
+0
+
+VTD 25 Subtotal | 156
+
+VTD 25 Subtotal
+
+156
+
+VTD: 29 | 805
+
+VTD: 29
+
+805
+
+VTD: 3 | 1,942
+
+VTD: 3
+
+1,942
+
+VTD: 30 | 879
+
+VTD: 30
+
+879
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540110001021031 | 17
+
+Block: 540110001021031
+
+17
+
+Block: 540110001022013 | 216
+
+Block: 540110001022013
+
+216
+
+Block: 540110001022015 | 70
+
+Block: 540110001022015
+
+70
+
+Block: 540110001022016 | 3
+
+Block: 540110001022016
+
+3
+
+Block: 540110001022017 | 210
+
+Block: 540110001022017
+
+210
+
+Block: 540110019002009 | 12
+
+Block: 540110019002009
+
+12
+
+Block: 540110019002010 | 184
+
+Block: 540110019002010
+
+184
+
+Block: 540110019002011 | 28
+
+Block: 540110019002011
+
+28
+
+Block: 540110019002012 | 55
+
+Block: 540110019002012
+
+55
+
+Block: 540110019002014 | 38
+
+Block: 540110019002014
+
+38
+
+Block: 540110019002015 | 4
+
+Block: 540110019002015
+
+4
+
+Block: 540110019002018 | 21
+
+Block: 540110019002018
+
+21
+
+Block: 540110020002000 | 115
+
+Block: 540110020002000
+
+115
+
+Block: 540110020002016 | 34
+
+Block: 540110020002016
+
+34
+
+Block: 540110020002020 | 82
+
+Block: 540110020002020
+
+82
+
+Block: 540110020002032 | 18
+
+Block: 540110020002032
+
+18
+
+Block: 540110020002033 | 0
+
+Block: 540110020002033
+
+0
+
+Block: 540110020002040 | 0
+
+Block: 540110020002040
+
+0
+
+Block: 540110020002042 | 0
+
+Block: 540110020002042
+
+0
+
+Block: 540110020002046 | 1
+
+Block: 540110020002046
+
+1
+
+Block: 540110020002047 | 0
+
+Block: 540110020002047
+
+0
+
+Block: 540110020002050 | 0
+
+Block: 540110020002050
+
+0
+
+Block: 540110101024000 | 0
+
+Block: 540110101024000
+
+0
+
+Block: 540110101024001 | 0
+
+Block: 540110101024001
+
+0
+
+Block: 540110101024002 | 0
+
+Block: 540110101024002
+
+0
+
+Block: 540110101025009 | 0
+
+Block: 540110101025009
+
+0
+
+Block: 540110101025010 | 0
+
+Block: 540110101025010
+
+0
+
+Block: 540110101025011 | 0
+
+Block: 540110101025011
+
+0
+
+Block: 540110101025012 | 0
+
+Block: 540110101025012
+
+0
+
+Block: 540110101025013 | 0
+
+Block: 540110101025013
+
+0
+
+Block: 540110101025014 | 0
+
+Block: 540110101025014
+
+0
+
+Block: 540110101025017 | 37
+
+Block: 540110101025017
+
+37
+
+Block: 540110101025022 | 37
+
+Block: 540110101025022
+
+37
+
+Block: 540110101025023 | 7
+
+Block: 540110101025023
+
+7
+
+Block: 540110101025025 | 8
+
+Block: 540110101025025
+
+8
+
+Block: 540110101025028 | 26
+
+Block: 540110101025028
+
+26
+
+Block: 540110101025035 | 0
+
+Block: 540110101025035
+
+0
+
+Block: 540110101025036 | 0
+
+Block: 540110101025036
+
+0
+
+VTD 31 Subtotal | 1,223
+
+VTD 31 Subtotal
+
+1,223
+
+VTD: 35 | 
+
+VTD: 35
+
+Block: 540110021001019 | 9
+
+Block: 540110021001019
+
+9
+
+Block: 540110021001021 | 0
+
+Block: 540110021001021
+
+0
+
+Block: 540110021001024 | 23
+
+Block: 540110021001024
+
+23
+
+Block: 540110021001038 | 0
+
+Block: 540110021001038
+
+0
+
+Block: 540110021001042 | 0
+
+Block: 540110021001042
+
+0
+
+Block: 540110021001044 | 0
+
+Block: 540110021001044
+
+0
+
+Block: 540110021001054 | 15
+
+Block: 540110021001054
+
+15
+
+Block: 540110021001057 | 6
+
+Block: 540110021001057
+
+6
+
+Block: 540110021001058 | 9
+
+Block: 540110021001058
+
+9
+
+Block: 540110021001059 | 20
+
+Block: 540110021001059
+
+20
+
+Block: 540110021001060 | 6
+
+Block: 540110021001060
+
+6
+
+Block: 540110021001061 | 2
+
+Block: 540110021001061
+
+2
+
+Block: 540110021001062 | 5
+
+Block: 540110021001062
+
+5
+
+Block: 540110021001063 | 0
+
+Block: 540110021001063
+
+0
+
+Block: 540110021001064 | 17
+
+Block: 540110021001064
+
+17
+
+Block: 540110021001065 | 2
+
+Block: 540110021001065
+
+2
+
+Block: 540110021002016 | 0
+
+Block: 540110021002016
+
+0
+
+Block: 540110021002025 | 16
+
+Block: 540110021002025
+
+16
+
+Block: 540110021002027 | 27
+
+Block: 540110021002027
+
+27
+
+Block: 540110021002028 | 1
+
+Block: 540110021002028
+
+1
+
+Block: 540110021002030 | 0
+
+Block: 540110021002030
+
+0
+
+Block: 540110021003014 | 9
+
+Block: 540110021003014
+
+9
+
+Block: 540110021003015 | 21
+
+Block: 540110021003015
+
+21
+
+Block: 540110021003016 | 0
+
+Block: 540110021003016
+
+0
+
+Block: 540110021003017 | 0
+
+Block: 540110021003017
+
+0
+
+Block: 540110021003021 | 0
+
+Block: 540110021003021
+
+0
+
+Block: 540110021003032 | 0
+
+Block: 540110021003032
+
+0
+
+Block: 540110021003033 | 5
+
+Block: 540110021003033
+
+5
+
+Block: 540110021003035 | 17
+
+Block: 540110021003035
+
+17
+
+Block: 540110101023000 | 57
+
+Block: 540110101023000
+
+57
+
+Block: 540110101023001 | 19
+
+Block: 540110101023001
+
+19
+
+Block: 540110101023002 | 265
+
+Block: 540110101023002
+
+265
+
+Block: 540110101023006 | 0
+
+Block: 540110101023006
+
+0
+
+Block: 540110101024005 | 234
+
+Block: 540110101024005
+
+234
+
+Block: 540110101024006 | 12
+
+Block: 540110101024006
+
+12
+
+Block: 540110101024008 | 4
+
+Block: 540110101024008
+
+4
+
+Block: 540110101024009 | 0
+
+Block: 540110101024009
+
+0
+
+Block: 540110101024013 | 0
+
+Block: 540110101024013
+
+0
+
+Block: 540110101024014 | 91
+
+Block: 540110101024014
+
+91
+
+Block: 540110101024015 | 0
+
+Block: 540110101024015
+
+0
+
+Block: 540110101024017 | 94
+
+Block: 540110101024017
+
+94
+
+Block: 540110101024018 | 0
+
+Block: 540110101024018
+
+0
+
+Block: 540110101024019 | 5
+
+Block: 540110101024019
+
+5
+
+Block: 540110101024020 | 310
+
+Block: 540110101024020
+
+310
+
+Block: 540110101024021 | 2
+
+Block: 540110101024021
+
+2
+
+Block: 540110101024022 | 0
+
+Block: 540110101024022
+
+0
+
+Block: 540110101024023 | 0
+
+Block: 540110101024023
+
+0
+
+Block: 540110101024024 | 0
+
+Block: 540110101024024
+
+0
+
+Block: 540110101024025 | 2
+
+Block: 540110101024025
+
+2
+
+Block: 540110101025037 | 0
+
+Block: 540110101025037
+
+0
+
+VTD 35 Subtotal | 1,305
+
+VTD 35 Subtotal
+
+1,305
+
+VTD: 36 | 1,863
+
+VTD: 36
+
+1,863
+
+VTD: 37 | 1,225
+
+VTD: 37
+
+1,225
+
+VTD: 38 | 944
+
+VTD: 38
+
+944
+
+VTD: 39 | 1,714
+
+VTD: 39
+
+1,714
+
+VTD: 4 | 1,117
+
+VTD: 4
+
+1,117
+
+VTD: 40 | 920
+
+VTD: 40
+
+920
+
+VTD: 41 | 2,740
+
+VTD: 41
+
+2,740
+
+VTD: 43 | 
+
+VTD: 43
+
+Block: 540110102012006 | 12
+
+Block: 540110102012006
+
+12
+
+Block: 540110102012007 | 677
+
+Block: 540110102012007
+
+677
+
+Block: 540110102012008 | 0
+
+Block: 540110102012008
+
+0
+
+Block: 540110102012009 | 66
+
+Block: 540110102012009
+
+66
+
+Block: 540110102012010 | 0
+
+Block: 540110102012010
+
+0
+
+Block: 540110102012011 | 0
+
+Block: 540110102012011
+
+0
+
+Block: 540110102012012 | 0
+
+Block: 540110102012012
+
+0
+
+Block: 540110102012013 | 6
+
+Block: 540110102012013
+
+6
+
+Block: 540110102012014 | 0
+
+Block: 540110102012014
+
+0
+
+Block: 540110102022004 | 48
+
+Block: 540110102022004
+
+48
+
+Block: 540110102022005 | 2
+
+Block: 540110102022005
+
+2
+
+Block: 540110102022006 | 4
+
+Block: 540110102022006
+
+4
+
+Block: 540110102022007 | 6
+
+Block: 540110102022007
+
+6
+
+Block: 540110102022008 | 1
+
+Block: 540110102022008
+
+1
+
+Block: 540110102022009 | 0
+
+Block: 540110102022009
+
+0
+
+Block: 540110102022010 | 99
+
+Block: 540110102022010
+
+99
+
+Block: 540110102022011 | 278
+
+Block: 540110102022011
+
+278
+
+Block: 540110102022012 | 63
+
+Block: 540110102022012
+
+63
+
+Block: 540110102022013 | 0
+
+Block: 540110102022013
+
+0
+
+Block: 540110102022020 | 0
+
+Block: 540110102022020
+
+0
+
+Block: 540110102022021 | 0
+
+Block: 540110102022021
+
+0
+
+Block: 540110102022022 | 0
+
+Block: 540110102022022
+
+0
+
+Block: 540110102022038 | 0
+
+Block: 540110102022038
+
+0
+
+VTD 43 Subtotal | 1,262
+
+VTD 43 Subtotal
+
+1,262
+
+VTD: 46 | 
+
+VTD: 46
+
+Block: 540110102022014 | 0
+
+Block: 540110102022014
+
+0
+
+Block: 540110102022016 | 2
+
+Block: 540110102022016
+
+2
+
+VTD 46 Subtotal | 2
+
+VTD 46 Subtotal
+
+2
+
+VTD: 47 | 
+
+VTD: 47
+
+Block: 540110102022028 | 20
+
+Block: 540110102022028
+
+20
+
+Block: 540110102022029 | 8
+
+Block: 540110102022029
+
+8
+
+Block: 540110102022039 | 7
+
+Block: 540110102022039
+
+7
+
+VTD 47 Subtotal | 35
+
+VTD 47 Subtotal
+
+35
+
+VTD: 48 | 800
+
+VTD: 48
+
+800
+
+VTD: 49 | 
+
+VTD: 49
+
+Block: 540110101021039 | 5
+
+Block: 540110101021039
+
+5
+
+VTD 49 Subtotal | 5
+
+VTD 49 Subtotal
+
+5
+
+VTD: 5 | 764
+
+VTD: 5
+
+764
+
+VTD: 6 | 
+
+VTD: 6
+
+Block: 540110012002004 | 23
+
+Block: 540110012002004
+
+23
+
+Block: 540110012002005 | 5
+
+Block: 540110012002005
+
+5
+
+Block: 540110012002010 | 41
+
+Block: 540110012002010
+
+41
+
+Block: 540110012002011 | 41
+
+Block: 540110012002011
+
+41
+
+Block: 540110012002012 | 31
+
+Block: 540110012002012
+
+31
+
+Block: 540110012002018 | 30
+
+Block: 540110012002018
+
+30
+
+Block: 540110012002019 | 34
+
+Block: 540110012002019
+
+34
+
+Block: 540110012002020 | 43
+
+Block: 540110012002020
+
+43
+
+Block: 540110012002025 | 19
+
+Block: 540110012002025
+
+19
+
+Block: 540110012002026 | 20
+
+Block: 540110012002026
+
+20
+
+Block: 540110012003000 | 0
+
+Block: 540110012003000
+
+0
+
+Block: 540110012003001 | 33
+
+Block: 540110012003001
+
+33
+
+Block: 540110012003002 | 65
+
+Block: 540110012003002
+
+65
+
+Block: 540110012003003 | 32
+
+Block: 540110012003003
+
+32
+
+Block: 540110012003004 | 21
+
+Block: 540110012003004
+
+21
+
+Block: 540110012003005 | 54
+
+Block: 540110012003005
+
+54
+
+Block: 540110012003006 | 0
+
+Block: 540110012003006
+
+0
+
+Block: 540110012003007 | 14
+
+Block: 540110012003007
+
+14
+
+Block: 540110012003008 | 38
+
+Block: 540110012003008
+
+38
+
+Block: 540110012003009 | 41
+
+Block: 540110012003009
+
+41
+
+Block: 540110012003010 | 42
+
+Block: 540110012003010
+
+42
+
+Block: 540110012003011 | 44
+
+Block: 540110012003011
+
+44
+
+Block: 540110012003012 | 55
+
+Block: 540110012003012
+
+55
+
+Block: 540110012003013 | 34
+
+Block: 540110012003013
+
+34
+
+Block: 540110012003014 | 35
+
+Block: 540110012003014
+
+35
+
+Block: 540110012003015 | 53
+
+Block: 540110012003015
+
+53
+
+Block: 540110012003016 | 47
+
+Block: 540110012003016
+
+47
+
+Block: 540110012003017 | 25
+
+Block: 540110012003017
+
+25
+
+Block: 540110012003018 | 24
+
+Block: 540110012003018
+
+24
+
+Block: 540110012003019 | 43
+
+Block: 540110012003019
+
+43
+
+Block: 540110012003020 | 13
+
+Block: 540110012003020
+
+13
+
+Block: 540110012003021 | 15
+
+Block: 540110012003021
+
+15
+
+Block: 540110012003022 | 36
+
+Block: 540110012003022
+
+36
+
+Block: 540110012003023 | 25
+
+Block: 540110012003023
+
+25
+
+Block: 540110012003024 | 18
+
+Block: 540110012003024
+
+18
+
+Block: 540110012003025 | 11
+
+Block: 540110012003025
+
+11
+
+Block: 540110012003026 | 35
+
+Block: 540110012003026
+
+35
+
+Block: 540110012003027 | 18
+
+Block: 540110012003027
+
+18
+
+Block: 540110012003028 | 12
+
+Block: 540110012003028
+
+12
+
+Block: 540110012003029 | 11
+
+Block: 540110012003029
+
+11
+
+Block: 540110012003030 | 17
+
+Block: 540110012003030
+
+17
+
+Block: 540110012003031 | 35
+
+Block: 540110012003031
+
+35
+
+Block: 540110012003032 | 35
+
+Block: 540110012003032
+
+35
+
+Block: 540110012003033 | 28
+
+Block: 540110012003033
+
+28
+
+Block: 540110012003034 | 4
+
+Block: 540110012003034
+
+4
+
+Block: 540110012003035 | 21
+
+Block: 540110012003035
+
+21
+
+Block: 540110012003036 | 50
+
+Block: 540110012003036
+
+50
+
+Block: 540110021002003 | 6
+
+Block: 540110021002003
+
+6
+
+VTD 6 Subtotal | 1,377
+
+VTD 6 Subtotal
+
+1,377
+
+VTD: 6W | 
+
+VTD: 6W
+
+Block: 540110021001040 | 0
+
+Block: 540110021001040
+
+0
+
+Block: 540110021001041 | 5
+
+Block: 540110021001041
+
+5
+
+Block: 540110021001043 | 0
+
+Block: 540110021001043
+
+0
+
+Block: 540110021001052 | 0
+
+Block: 540110021001052
+
+0
+
+Block: 540110021001053 | 0
+
+Block: 540110021001053
+
+0
+
+Block: 540110021002004 | 89
+
+Block: 540110021002004
+
+89
+
+Block: 540110021002036 | 13
+
+Block: 540110021002036
+
+13
+
+Block: 540110021003034 | 0
+
+Block: 540110021003034
+
+0
+
+Block: 540110101024004 | 0
+
+Block: 540110101024004
+
+0
+
+Block: 540110101024007 | 0
+
+Block: 540110101024007
+
+0
+
+Block: 540110101024010 | 21
+
+Block: 540110101024010
+
+21
+
+Block: 540110101024011 | 49
+
+Block: 540110101024011
+
+49
+
+Block: 540110101024012 | 0
+
+Block: 540110101024012
+
+0
+
+VTD 6W Subtotal | 177
+
+VTD 6W Subtotal
+
+177
+
+VTD: 9 | 1,837
+
+VTD: 9
+
+1,837
+
+Cabell WV County Subtotal | 29,650
+
+Cabell WV County Subtotal
+
+29,650
+
+Wayne WV County | 
+
+Wayne WV County
+
+VTD: 56 | 1,579
+
+VTD: 56
+
+1,579
+
+VTD: 59 | 1,136
+
+VTD: 59
+
+1,136
+
+VTD: 60 | 1,134
+
+VTD: 60
+
+1,134
+
+VTD: 61 | 926
+
+VTD: 61
+
+926
+
+VTD: 63 | 785
+
+VTD: 63
+
+785
+
+Wayne WV County Subtotal | 5,560
+
+Wayne WV County Subtotal
+
+5,560
+
+District 17 Subtotal | 35,210
+
+District 17 Subtotal
+
+35,210
+
+District 18 | 
+
+District 18
+
+Cabell WV County | 
+
+Cabell WV County
+
+VTD: 42 | 1,648
+
+VTD: 42
+
+1,648
+
+VTD: 43 | 
+
+VTD: 43
+
+Block: 540110102011035 | 0
+
+Block: 540110102011035
+
+0
+
+Block: 540110102022000 | 0
+
+Block: 540110102022000
+
+0
+
+Block: 540110102022001 | 0
+
+Block: 540110102022001
+
+0
+
+VTD 43 Subtotal | 0
+
+VTD 43 Subtotal
+
+0
+
+VTD: 44 | 967
+
+VTD: 44
+
+967
+
+VTD: 45 | 1,460
+
+VTD: 45
+
+1,460
+
+VTD: 46 | 
+
+VTD: 46
+
+Block: 540110102022015 | 0
+
+Block: 540110102022015
+
+0
+
+Block: 540110102022017 | 6
+
+Block: 540110102022017
+
+6
+
+Block: 540110102022018 | 0
+
+Block: 540110102022018
+
+0
+
+Block: 540110102022019 | 0
+
+Block: 540110102022019
+
+0
+
+Block: 540110104002004 | 5
+
+Block: 540110104002004
+
+5
+
+Block: 540110104002005 | 27
+
+Block: 540110104002005
+
+27
+
+Block: 540110104002006 | 12
+
+Block: 540110104002006
+
+12
+
+Block: 540110104002007 | 5
+
+Block: 540110104002007
+
+5
+
+Block: 540110104002008 | 14
+
+Block: 540110104002008
+
+14
+
+Block: 540110104002009 | 25
+
+Block: 540110104002009
+
+25
+
+Block: 540110104002010 | 13
+
+Block: 540110104002010
+
+13
+
+Block: 540110104002011 | 4
+
+Block: 540110104002011
+
+4
+
+Block: 540110104002012 | 20
+
+Block: 540110104002012
+
+20
+
+Block: 540110104002013 | 24
+
+Block: 540110104002013
+
+24
+
+Block: 540110104002014 | 10
+
+Block: 540110104002014
+
+10
+
+Block: 540110104002015 | 23
+
+Block: 540110104002015
+
+23
+
+Block: 540110104002016 | 9
+
+Block: 540110104002016
+
+9
+
+Block: 540110104002017 | 12
+
+Block: 540110104002017
+
+12
+
+Block: 540110104002018 | 19
+
+Block: 540110104002018
+
+19
+
+Block: 540110104002019 | 9
+
+Block: 540110104002019
+
+9
+
+Block: 540110104002020 | 45
+
+Block: 540110104002020
+
+45
+
+Block: 540110104002021 | 17
+
+Block: 540110104002021
+
+17
+
+Block: 540110104002022 | 5
+
+Block: 540110104002022
+
+5
+
+Block: 540110104002023 | 25
+
+Block: 540110104002023
+
+25
+
+Block: 540110104002024 | 23
+
+Block: 540110104002024
+
+23
+
+Block: 540110104002025 | 22
+
+Block: 540110104002025
+
+22
+
+Block: 540110104002026 | 9
+
+Block: 540110104002026
+
+9
+
+Block: 540110104002027 | 16
+
+Block: 540110104002027
+
+16
+
+Block: 540110104002028 | 22
+
+Block: 540110104002028
+
+22
+
+Block: 540110104002029 | 22
+
+Block: 540110104002029
+
+22
+
+Block: 540110104002030 | 5
+
+Block: 540110104002030
+
+5
+
+Block: 540110104002031 | 38
+
+Block: 540110104002031
+
+38
+
+Block: 540110104002032 | 23
+
+Block: 540110104002032
+
+23
+
+Block: 540110104002033 | 41
+
+Block: 540110104002033
+
+41
+
+Block: 540110104002034 | 21
+
+Block: 540110104002034
+
+21
+
+Block: 540110104002035 | 14
+
+Block: 540110104002035
+
+14
+
+Block: 540110104002036 | 10
+
+Block: 540110104002036
+
+10
+
+Block: 540110104002037 | 14
+
+Block: 540110104002037
+
+14
+
+Block: 540110104002038 | 14
+
+Block: 540110104002038
+
+14
+
+Block: 540110104002039 | 13
+
+Block: 540110104002039
+
+13
+
+Block: 540110104003004 | 130
+
+Block: 540110104003004
+
+130
+
+Block: 540110104003006 | 22
+
+Block: 540110104003006
+
+22
+
+Block: 540110104003007 | 270
+
+Block: 540110104003007
+
+270
+
+Block: 540110104003008 | 16
+
+Block: 540110104003008
+
+16
+
+Block: 540110104003009 | 25
+
+Block: 540110104003009
+
+25
+
+Block: 540110104003010 | 80
+
+Block: 540110104003010
+
+80
+
+Block: 540110104003011 | 12
+
+Block: 540110104003011
+
+12
+
+Block: 540110104003012 | 280
+
+Block: 540110104003012
+
+280
+
+Block: 540110104003013 | 38
+
+Block: 540110104003013
+
+38
+
+Block: 540110104003014 | 1
+
+Block: 540110104003014
+
+1
+
+Block: 540110104003015 | 14
+
+Block: 540110104003015
+
+14
+
+Block: 540110104003016 | 120
+
+Block: 540110104003016
+
+120
+
+Block: 540110104003017 | 0
+
+Block: 540110104003017
+
+0
+
+Block: 540110104003018 | 43
+
+Block: 540110104003018
+
+43
+
+Block: 540110104003019 | 63
+
+Block: 540110104003019
+
+63
+
+Block: 540110104003020 | 0
+
+Block: 540110104003020
+
+0
+
+Block: 540110104003021 | 0
+
+Block: 540110104003021
+
+0
+
+Block: 540110104003026 | 0
+
+Block: 540110104003026
+
+0
+
+Block: 540110104003028 | 0
+
+Block: 540110104003028
+
+0
+
+Block: 540110104003032 | 0
+
+Block: 540110104003032
+
+0
+
+Block: 540110104003033 | 3
+
+Block: 540110104003033
+
+3
+
+Block: 540110104003034 | 82
+
+Block: 540110104003034
+
+82
+
+VTD 46 Subtotal | 1,835
+
+VTD 46 Subtotal
+
+1,835
+
+VTD: 47 | 
+
+VTD: 47
+
+Block: 540110101021006 | 0
+
+Block: 540110101021006
+
+0
+
+Block: 540110102022023 | 0
+
+Block: 540110102022023
+
+0
+
+Block: 540110102022024 | 148
+
+Block: 540110102022024
+
+148
+
+Block: 540110102022025 | 47
+
+Block: 540110102022025
+
+47
+
+Block: 540110102022026 | 21
+
+Block: 540110102022026
+
+21
+
+Block: 540110102022027 | 43
+
+Block: 540110102022027
+
+43
+
+Block: 540110102022030 | 62
+
+Block: 540110102022030
+
+62
+
+Block: 540110102022031 | 45
+
+Block: 540110102022031
+
+45
+
+Block: 540110102022032 | 80
+
+Block: 540110102022032
+
+80
+
+Block: 540110102022033 | 125
+
+Block: 540110102022033
+
+125
+
+Block: 540110102022034 | 162
+
+Block: 540110102022034
+
+162
+
+Block: 540110102022035 | 37
+
+Block: 540110102022035
+
+37
+
+Block: 540110102022036 | 68
+
+Block: 540110102022036
+
+68
+
+Block: 540110102022037 | 0
+
+Block: 540110102022037
+
+0
+
+Block: 540110102022040 | 66
+
+Block: 540110102022040
+
+66
+
+Block: 540110102022041 | 40
+
+Block: 540110102022041
+
+40
+
+Block: 540110102022042 | 36
+
+Block: 540110102022042
+
+36
+
+VTD 47 Subtotal | 980
+
+VTD 47 Subtotal
+
+980
+
+VTD: 49 | 
+
+VTD: 49
+
+Block: 540110101021000 | 0
+
+Block: 540110101021000
+
+0
+
+Block: 540110101021001 | 174
+
+Block: 540110101021001
+
+174
+
+Block: 540110101021002 | 49
+
+Block: 540110101021002
+
+49
+
+Block: 540110101021003 | 0
+
+Block: 540110101021003
+
+0
+
+Block: 540110101021009 | 15
+
+Block: 540110101021009
+
+15
+
+Block: 540110101021023 | 297
+
+Block: 540110101021023
+
+297
+
+Block: 540110101021024 | 29
+
+Block: 540110101021024
+
+29
+
+Block: 540110101021025 | 27
+
+Block: 540110101021025
+
+27
+
+Block: 540110101021026 | 0
+
+Block: 540110101021026
+
+0
+
+Block: 540110101021027 | 9
+
+Block: 540110101021027
+
+9
+
+Block: 540110101021028 | 0
+
+Block: 540110101021028
+
+0
+
+Block: 540110101021029 | 8
+
+Block: 540110101021029
+
+8
+
+Block: 540110101021030 | 85
+
+Block: 540110101021030
+
+85
+
+Block: 540110101021031 | 0
+
+Block: 540110101021031
+
+0
+
+Block: 540110101021032 | 65
+
+Block: 540110101021032
+
+65
+
+Block: 540110101021033 | 2
+
+Block: 540110101021033
+
+2
+
+Block: 540110101021034 | 0
+
+Block: 540110101021034
+
+0
+
+Block: 540110101021035 | 18
+
+Block: 540110101021035
+
+18
+
+Block: 540110101021036 | 5
+
+Block: 540110101021036
+
+5
+
+Block: 540110101021037 | 4
+
+Block: 540110101021037
+
+4
+
+Block: 540110101021038 | 62
+
+Block: 540110101021038
+
+62
+
+Block: 540110101021040 | 0
+
+Block: 540110101021040
+
+0
+
+Block: 540110101021041 | 9
+
+Block: 540110101021041
+
+9
+
+Block: 540110101021042 | 11
+
+Block: 540110101021042
+
+11
+
+Block: 540110101021043 | 20
+
+Block: 540110101021043
+
+20
+
+Block: 540110101021044 | 5
+
+Block: 540110101021044
+
+5
+
+Block: 540110101021045 | 4
+
+Block: 540110101021045
+
+4
+
+Block: 540110101021047 | 11
+
+Block: 540110101021047
+
+11
+
+Block: 540110105001014 | 59
+
+Block: 540110105001014
+
+59
+
+Block: 540110105001015 | 13
+
+Block: 540110105001015
+
+13
+
+Block: 540110105001016 | 3
+
+Block: 540110105001016
+
+3
+
+Block: 540110105001017 | 41
+
+Block: 540110105001017
+
+41
+
+Block: 540110105001018 | 3
+
+Block: 540110105001018
+
+3
+
+Block: 540110105001019 | 24
+
+Block: 540110105001019
+
+24
+
+Block: 540110105001023 | 70
+
+Block: 540110105001023
+
+70
+
+Block: 540110105001029 | 30
+
+Block: 540110105001029
+
+30
+
+Block: 540110105001030 | 0
+
+Block: 540110105001030
+
+0
+
+Block: 540110105002009 | 0
+
+Block: 540110105002009
+
+0
+
+Block: 540110105002010 | 0
+
+Block: 540110105002010
+
+0
+
+Block: 540110105002011 | 16
+
+Block: 540110105002011
+
+16
+
+Block: 540110105002012 | 117
+
+Block: 540110105002012
+
+117
+
+Block: 540110105002013 | 31
+
+Block: 540110105002013
+
+31
+
+Block: 540110105002014 | 61
+
+Block: 540110105002014
+
+61
+
+Block: 540110105002015 | 10
+
+Block: 540110105002015
+
+10
+
+Block: 540110105002016 | 0
+
+Block: 540110105002016
+
+0
+
+Block: 540110105002017 | 153
+
+Block: 540110105002017
+
+153
+
+Block: 540110105002018 | 2
+
+Block: 540110105002018
+
+2
+
+Block: 540110105002019 | 0
+
+Block: 540110105002019
+
+0
+
+Block: 540110105002020 | 13
+
+Block: 540110105002020
+
+13
+
+Block: 540110105002021 | 51
+
+Block: 540110105002021
+
+51
+
+Block: 540110105002022 | 126
+
+Block: 540110105002022
+
+126
+
+Block: 540110105002023 | 0
+
+Block: 540110105002023
+
+0
+
+Block: 540110105002024 | 16
+
+Block: 540110105002024
+
+16
+
+Block: 540110105002025 | 21
+
+Block: 540110105002025
+
+21
+
+Block: 540110105002026 | 16
+
+Block: 540110105002026
+
+16
+
+Block: 540110105002034 | 0
+
+Block: 540110105002034
+
+0
+
+Block: 540110105002035 | 2
+
+Block: 540110105002035
+
+2
+
+Block: 540110105002036 | 123
+
+Block: 540110105002036
+
+123
+
+Block: 540110105002037 | 22
+
+Block: 540110105002037
+
+22
+
+Block: 540110105002038 | 13
+
+Block: 540110105002038
+
+13
+
+Block: 540110105002039 | 6
+
+Block: 540110105002039
+
+6
+
+Block: 540110105002040 | 0
+
+Block: 540110105002040
+
+0
+
+Block: 540110105002041 | 15
+
+Block: 540110105002041
+
+15
+
+Block: 540110105002042 | 22
+
+Block: 540110105002042
+
+22
+
+Block: 540110105002043 | 75
+
+Block: 540110105002043
+
+75
+
+Block: 540110105002044 | 3
+
+Block: 540110105002044
+
+3
+
+Block: 540110105002098 | 7
+
+Block: 540110105002098
+
+7
+
+VTD 49 Subtotal | 2,073
+
+VTD 49 Subtotal
+
+2,073
+
+VTD: 50 | 2,801
+
+VTD: 50
+
+2,801
+
+VTD: 51 | 1,437
+
+VTD: 51
+
+1,437
+
+VTD: 52 | 
+
+VTD: 52
+
+Block: 540110104003000 | 370
+
+Block: 540110104003000
+
+370
+
+Block: 540110104003001 | 0
+
+Block: 540110104003001
+
+0
+
+Block: 540110104003023 | 11
+
+Block: 540110104003023
+
+11
+
+Block: 540110104003024 | 0
+
+Block: 540110104003024
+
+0
+
+Block: 540110104003025 | 0
+
+Block: 540110104003025
+
+0
+
+Block: 540110104003027 | 0
+
+Block: 540110104003027
+
+0
+
+Block: 540110104004013 | 0
+
+Block: 540110104004013
+
+0
+
+Block: 540110104004014 | 0
+
+Block: 540110104004014
+
+0
+
+Block: 540110104004015 | 0
+
+Block: 540110104004015
+
+0
+
+Block: 540110104004019 | 0
+
+Block: 540110104004019
+
+0
+
+Block: 540110104004020 | 64
+
+Block: 540110104004020
+
+64
+
+Block: 540110104004027 | 0
+
+Block: 540110104004027
+
+0
+
+Block: 540110104004028 | 15
+
+Block: 540110104004028
+
+15
+
+Block: 540110104004029 | 6
+
+Block: 540110104004029
+
+6
+
+Block: 540110104004034 | 6
+
+Block: 540110104004034
+
+6
+
+Block: 540110104004035 | 22
+
+Block: 540110104004035
+
+22
+
+Block: 540110104004065 | 43
+
+Block: 540110104004065
+
+43
+
+Block: 540110104004072 | 28
+
+Block: 540110104004072
+
+28
+
+Block: 540110104004075 | 101
+
+Block: 540110104004075
+
+101
+
+Block: 540110104004076 | 0
+
+Block: 540110104004076
+
+0
+
+Block: 540110104004077 | 13
+
+Block: 540110104004077
+
+13
+
+Block: 540110104004078 | 0
+
+Block: 540110104004078
+
+0
+
+Block: 540110104004079 | 54
+
+Block: 540110104004079
+
+54
+
+Block: 540110104004080 | 37
+
+Block: 540110104004080
+
+37
+
+Block: 540110104004081 | 0
+
+Block: 540110104004081
+
+0
+
+Block: 540110104004082 | 0
+
+Block: 540110104004082
+
+0
+
+Block: 540110104004083 | 121
+
+Block: 540110104004083
+
+121
+
+Block: 540110104004084 | 40
+
+Block: 540110104004084
+
+40
+
+Block: 540110104004085 | 12
+
+Block: 540110104004085
+
+12
+
+Block: 540110104004086 | 14
+
+Block: 540110104004086
+
+14
+
+Block: 540110104004087 | 0
+
+Block: 540110104004087
+
+0
+
+Block: 540110104004088 | 0
+
+Block: 540110104004088
+
+0
+
+Block: 540110104004089 | 0
+
+Block: 540110104004089
+
+0
+
+Block: 540110104005000 | 14
+
+Block: 540110104005000
+
+14
+
+Block: 540110104005001 | 0
+
+Block: 540110104005001
+
+0
+
+Block: 540110104005002 | 0
+
+Block: 540110104005002
+
+0
+
+Block: 540110104005003 | 0
+
+Block: 540110104005003
+
+0
+
+Block: 540110104005004 | 0
+
+Block: 540110104005004
+
+0
+
+Block: 540110104005005 | 0
+
+Block: 540110104005005
+
+0
+
+Block: 540110104005006 | 4
+
+Block: 540110104005006
+
+4
+
+Block: 540110104005007 | 179
+
+Block: 540110104005007
+
+179
+
+Block: 540110104005008 | 18
+
+Block: 540110104005008
+
+18
+
+Block: 540110104005012 | 202
+
+Block: 540110104005012
+
+202
+
+Block: 540110104005013 | 5
+
+Block: 540110104005013
+
+5
+
+Block: 540110104005017 | 25
+
+Block: 540110104005017
+
+25
+
+Block: 540110104005020 | 0
+
+Block: 540110104005020
+
+0
+
+VTD 52 Subtotal | 1,404
+
+VTD 52 Subtotal
+
+1,404
+
+VTD: 53 | 
+
+VTD: 53
+
+Block: 540110103003014 | 0
+
+Block: 540110103003014
+
+0
+
+VTD 53 Subtotal | 0
+
+VTD 53 Subtotal
+
+0
+
+VTD: 60 | 3,003
+
+VTD: 60
+
+3,003
+
+Cabell WV County Subtotal | 17,608
+
+Cabell WV County Subtotal
+
+17,608
+
+District 18 Subtotal | 17,608
+
+District 18 Subtotal
+
+17,608
+
+District 19 | 
+
+District 19
+
+Wayne WV County | 
+
+Wayne WV County
+
+VTD: 1 | 1,659
+
+VTD: 1
+
+1,659
+
+VTD: 11 | 724
+
+VTD: 11
+
+724
+
+VTD: 12 | 755
+
+VTD: 12
+
+755
+
+VTD: 13 | 1,355
+
+VTD: 13
+
+1,355
+
+VTD: 14 | 1,805
+
+VTD: 14
+
+1,805
+
+VTD: 16 | 651
+
+VTD: 16
+
+651
+
+VTD: 17 | 1,136
+
+VTD: 17
+
+1,136
+
+VTD: 18 | 1,046
+
+VTD: 18
+
+1,046
+
+VTD: 19 | 1,749
+
+VTD: 19
+
+1,749
+
+VTD: 20 | 1,086
+
+VTD: 20
+
+1,086
+
+VTD: 21 | 775
+
+VTD: 21
+
+775
+
+VTD: 22 | 933
+
+VTD: 22
+
+933
+
+VTD: 3 | 1,412
+
+VTD: 3
+
+1,412
+
+VTD: 30 | 822
+
+VTD: 30
+
+822
+
+VTD: 31 | 1,269
+
+VTD: 31
+
+1,269
+
+VTD: 34 | 798
+
+VTD: 34
+
+798
+
+VTD: 36 | 1,117
+
+VTD: 36
+
+1,117
+
+VTD: 37 | 1,111
+
+VTD: 37
+
+1,111
+
+VTD: 38 | 192
+
+VTD: 38
+
+192
+
+VTD: 41 | 1,066
+
+VTD: 41
+
+1,066
+
+VTD: 42 | 650
+
+VTD: 42
+
+650
+
+VTD: 45 | 1,070
+
+VTD: 45
+
+1,070
+
+VTD: 48 | 1,466
+
+VTD: 48
+
+1,466
+
+VTD: 49 | 1,834
+
+VTD: 49
+
+1,834
+
+VTD: 5 | 1,486
+
+VTD: 5
+
+1,486
+
+VTD: 50 | 1,555
+
+VTD: 50
+
+1,555
+
+VTD: 51 | 1,083
+
+VTD: 51
+
+1,083
+
+VTD: 52 | 693
+
+VTD: 52
+
+693
+
+VTD: 53 | 1,287
+
+VTD: 53
+
+1,287
+
+VTD: 54 | 888
+
+VTD: 54
+
+888
+
+VTD: 57 | 1,209
+
+VTD: 57
+
+1,209
+
+VTD: 6 | 705
+
+VTD: 6
+
+705
+
+VTD: 62 | 1,534
+
+VTD: 62
+
+1,534
+
+Wayne WV County Subtotal | 36,921
+
+Wayne WV County Subtotal
+
+36,921
+
+District 19 Subtotal | 36,921
+
+District 19 Subtotal
+
+36,921
+
+District 20 | 
+
+District 20
+
+Logan WV County | 
+
+Logan WV County
+
+VTD: 43 | 1,223
+
+VTD: 43
+
+1,223
+
+VTD: 45 | 
+
+VTD: 45
+
+Block: 540459567002023 | 5
+
+Block: 540459567002023
+
+5
+
+Block: 540459567002024 | 0
+
+Block: 540459567002024
+
+0
+
+Block: 540459567002025 | 320
+
+Block: 540459567002025
+
+320
+
+Block: 540459567002027 | 8
+
+Block: 540459567002027
+
+8
+
+Block: 540459567002028 | 2
+
+Block: 540459567002028
+
+2
+
+Block: 540459567002029 | 1
+
+Block: 540459567002029
+
+1
+
+Block: 540459567002030 | 18
+
+Block: 540459567002030
+
+18
+
+Block: 540459567002031 | 8
+
+Block: 540459567002031
+
+8
+
+Block: 540459567002032 | 0
+
+Block: 540459567002032
+
+0
+
+Block: 540459567002033 | 0
+
+Block: 540459567002033
+
+0
+
+Block: 540459567002035 | 0
+
+Block: 540459567002035
+
+0
+
+Block: 540459567002036 | 0
+
+Block: 540459567002036
+
+0
+
+Block: 540459567002037 | 0
+
+Block: 540459567002037
+
+0
+
+Block: 540459567002040 | 0
+
+Block: 540459567002040
+
+0
+
+Block: 540459567003000 | 67
+
+Block: 540459567003000
+
+67
+
+Block: 540459567003001 | 4
+
+Block: 540459567003001
+
+4
+
+Block: 540459567003002 | 23
+
+Block: 540459567003002
+
+23
+
+Block: 540459567003003 | 98
+
+Block: 540459567003003
+
+98
+
+Block: 540459567003004 | 106
+
+Block: 540459567003004
+
+106
+
+Block: 540459567003005 | 13
+
+Block: 540459567003005
+
+13
+
+Block: 540459567003006 | 5
+
+Block: 540459567003006
+
+5
+
+Block: 540459567003007 | 3
+
+Block: 540459567003007
+
+3
+
+Block: 540459567003008 | 17
+
+Block: 540459567003008
+
+17
+
+Block: 540459567003009 | 8
+
+Block: 540459567003009
+
+8
+
+Block: 540459567003010 | 35
+
+Block: 540459567003010
+
+35
+
+Block: 540459567003011 | 0
+
+Block: 540459567003011
+
+0
+
+Block: 540459567003012 | 37
+
+Block: 540459567003012
+
+37
+
+Block: 540459567003013 | 33
+
+Block: 540459567003013
+
+33
+
+Block: 540459567003014 | 0
+
+Block: 540459567003014
+
+0
+
+Block: 540459567003015 | 1
+
+Block: 540459567003015
+
+1
+
+Block: 540459567003016 | 19
+
+Block: 540459567003016
+
+19
+
+Block: 540459567003017 | 0
+
+Block: 540459567003017
+
+0
+
+Block: 540459567003018 | 2
+
+Block: 540459567003018
+
+2
+
+Block: 540459567003019 | 1
+
+Block: 540459567003019
+
+1
+
+Block: 540459567003020 | 39
+
+Block: 540459567003020
+
+39
+
+Block: 540459567003021 | 0
+
+Block: 540459567003021
+
+0
+
+Block: 540459567003022 | 0
+
+Block: 540459567003022
+
+0
+
+Block: 540459567003027 | 0
+
+Block: 540459567003027
+
+0
+
+Block: 540459567003028 | 0
+
+Block: 540459567003028
+
+0
+
+Block: 540459567003044 | 0
+
+Block: 540459567003044
+
+0
+
+Block: 540459567003049 | 13
+
+Block: 540459567003049
+
+13
+
+Block: 540459567004012 | 42
+
+Block: 540459567004012
+
+42
+
+Block: 540459567005037 | 6
+
+Block: 540459567005037
+
+6
+
+Block: 540459567005040 | 6
+
+Block: 540459567005040
+
+6
+
+Block: 540459567005041 | 0
+
+Block: 540459567005041
+
+0
+
+Block: 540459567005043 | 20
+
+Block: 540459567005043
+
+20
+
+Block: 540459567005044 | 1
+
+Block: 540459567005044
+
+1
+
+VTD 45 Subtotal | 961
+
+VTD 45 Subtotal
+
+961
+
+VTD: 49 | 
+
+VTD: 49
+
+Block: 540459567001037 | 0
+
+Block: 540459567001037
+
+0
+
+Block: 540459567001038 | 0
+
+Block: 540459567001038
+
+0
+
+Block: 540459567001039 | 0
+
+Block: 540459567001039
+
+0
+
+Block: 540459567001040 | 0
+
+Block: 540459567001040
+
+0
+
+Block: 540459567001041 | 0
+
+Block: 540459567001041
+
+0
+
+Block: 540459567001042 | 0
+
+Block: 540459567001042
+
+0
+
+Block: 540459567001043 | 0
+
+Block: 540459567001043
+
+0
+
+Block: 540459567001044 | 0
+
+Block: 540459567001044
+
+0
+
+Block: 540459567001045 | 0
+
+Block: 540459567001045
+
+0
+
+Block: 540459567001046 | 0
+
+Block: 540459567001046
+
+0
+
+Block: 540459567001047 | 0
+
+Block: 540459567001047
+
+0
+
+Block: 540459567001048 | 0
+
+Block: 540459567001048
+
+0
+
+Block: 540459567001049 | 0
+
+Block: 540459567001049
+
+0
+
+Block: 540459567001050 | 0
+
+Block: 540459567001050
+
+0
+
+Block: 540459567001051 | 0
+
+Block: 540459567001051
+
+0
+
+Block: 540459567001052 | 0
+
+Block: 540459567001052
+
+0
+
+Block: 540459567001053 | 0
+
+Block: 540459567001053
+
+0
+
+Block: 540459567001054 | 0
+
+Block: 540459567001054
+
+0
+
+Block: 540459567001055 | 0
+
+Block: 540459567001055
+
+0
+
+Block: 540459567001056 | 0
+
+Block: 540459567001056
+
+0
+
+Block: 540459567001057 | 0
+
+Block: 540459567001057
+
+0
+
+Block: 540459567001058 | 0
+
+Block: 540459567001058
+
+0
+
+Block: 540459567001059 | 0
+
+Block: 540459567001059
+
+0
+
+Block: 540459567001060 | 0
+
+Block: 540459567001060
+
+0
+
+Block: 540459567003029 | 0
+
+Block: 540459567003029
+
+0
+
+Block: 540459567003030 | 0
+
+Block: 540459567003030
+
+0
+
+Block: 540459567003031 | 0
+
+Block: 540459567003031
+
+0
+
+Block: 540459567003032 | 0
+
+Block: 540459567003032
+
+0
+
+Block: 540459567003033 | 0
+
+Block: 540459567003033
+
+0
+
+Block: 540459567003034 | 0
+
+Block: 540459567003034
+
+0
+
+Block: 540459567003035 | 0
+
+Block: 540459567003035
+
+0
+
+Block: 540459567003048 | 11
+
+Block: 540459567003048
+
+11
+
+VTD 49 Subtotal | 11
+
+VTD 49 Subtotal
+
+11
+
+VTD: 54 | 
+
+VTD: 54
+
+Block: 540459562001104 | 0
+
+Block: 540459562001104
+
+0
+
+Block: 540459562001155 | 0
+
+Block: 540459562001155
+
+0
+
+Block: 540459567002016 | 0
+
+Block: 540459567002016
+
+0
+
+Block: 540459567002017 | 0
+
+Block: 540459567002017
+
+0
+
+Block: 540459567002034 | 0
+
+Block: 540459567002034
+
+0
+
+VTD 54 Subtotal | 0
+
+VTD 54 Subtotal
+
+0
+
+Logan WV County Subtotal | 2,195
+
+Logan WV County Subtotal
+
+2,195
+
+Mingo WV County | 
+
+Mingo WV County
+
+VTD: 1 | 523
+
+VTD: 1
+
+523
+
+VTD: 22 | 1,126
+
+VTD: 22
+
+1,126
+
+VTD: 23 | 820
+
+VTD: 23
+
+820
+
+VTD: 26 | 700
+
+VTD: 26
+
+700
+
+VTD: 27 | 579
+
+VTD: 27
+
+579
+
+VTD: 28 | 1,599
+
+VTD: 28
+
+1,599
+
+VTD: 3 | 193
+
+VTD: 3
+
+193
+
+VTD: 41 | 1,074
+
+VTD: 41
+
+1,074
+
+VTD: 43 (5405943) | 991
+
+VTD: 43 (5405943)
+
+991
+
+VTD: 44 | 1,075
+
+VTD: 44
+
+1,075
+
+VTD: 45 | 989
+
+VTD: 45
+
+989
+
+VTD: 46 | 1,394
+
+VTD: 46
+
+1,394
+
+VTD: 47 | 323
+
+VTD: 47
+
+323
+
+VTD: 48 | 1,565
+
+VTD: 48
+
+1,565
+
+VTD: 5 | 22
+
+VTD: 5
+
+22
+
+VTD: 6 | 622
+
+VTD: 6
+
+622
+
+VTD: 7 | 462
+
+VTD: 7
+
+462
+
+VTD: 9 | 1,369
+
+VTD: 9
+
+1,369
+
+Mingo WV County Subtotal | 15,426
+
+Mingo WV County Subtotal
+
+15,426
+
+District 20 Subtotal | 17,621
+
+District 20 Subtotal
+
+17,621
+
+District 21 | 
+
+District 21
+
+McDowell WV County | 
+
+McDowell WV County
+
+VTD: 104 | 1,434
+
+VTD: 104
+
+1,434
+
+VTD: 105 | 
+
+VTD: 105
+
+Block: 540479538001048 | 0
+
+Block: 540479538001048
+
+0
+
+Block: 540479539001084 | 0
+
+Block: 540479539001084
+
+0
+
+Block: 540479539001088 | 0
+
+Block: 540479539001088
+
+0
+
+Block: 540479539003005 | 0
+
+Block: 540479539003005
+
+0
+
+Block: 540479539003006 | 0
+
+Block: 540479539003006
+
+0
+
+VTD 105 Subtotal | 0
+
+VTD 105 Subtotal
+
+0
+
+VTD: 107 | 515
+
+VTD: 107
+
+515
+
+VTD: 111 | 904
+
+VTD: 111
+
+904
+
+VTD: 112 | 397
+
+VTD: 112
+
+397
+
+VTD: 113 | 667
+
+VTD: 113
+
+667
+
+VTD: 114 | 345
+
+VTD: 114
+
+345
+
+McDowell WV County Subtotal | 4,262
+
+McDowell WV County Subtotal
+
+4,262
+
+Mingo WV County | 
+
+Mingo WV County
+
+VTD: 30 | 995
+
+VTD: 30
+
+995
+
+VTD: 50 | 493
+
+VTD: 50
+
+493
+
+VTD: 51 | 146
+
+VTD: 51
+
+146
+
+VTD: 54 | 255
+
+VTD: 54
+
+255
+
+VTD: 55 | 2,548
+
+VTD: 55
+
+2,548
+
+VTD: 56 | 469
+
+VTD: 56
+
+469
+
+VTD: 57 | 643
+
+VTD: 57
+
+643
+
+VTD: 59 | 970
+
+VTD: 59
+
+970
+
+VTD: 72 | 578
+
+VTD: 72
+
+578
+
+VTD: 73 | 1,052
+
+VTD: 73
+
+1,052
+
+VTD: 74 | 1,470
+
+VTD: 74
+
+1,470
+
+VTD: 75 | 775
+
+VTD: 75
+
+775
+
+VTD: 76 | 450
+
+VTD: 76
+
+450
+
+VTD: 77 | 569
+
+VTD: 77
+
+569
+
+Mingo WV County Subtotal | 11,413
+
+Mingo WV County Subtotal
+
+11,413
+
+Wyoming WV County | 
+
+Wyoming WV County
+
+VTD: 20 | 
+
+VTD: 20
+
+Block: 541090029012038 | 15
+
+Block: 541090029012038
+
+15
+
+Block: 541090029012039 | 74
+
+Block: 541090029012039
+
+74
+
+Block: 541090029012040 | 0
+
+Block: 541090029012040
+
+0
+
+Block: 541090029012042 | 0
+
+Block: 541090029012042
+
+0
+
+Block: 541090029012043 | 0
+
+Block: 541090029012043
+
+0
+
+Block: 541090029012044 | 0
+
+Block: 541090029012044
+
+0
+
+Block: 541090029012045 | 0
+
+Block: 541090029012045
+
+0
+
+Block: 541090029012047 | 9
+
+Block: 541090029012047
+
+9
+
+Block: 541090029012048 | 0
+
+Block: 541090029012048
+
+0
+
+Block: 541090029012049 | 6
+
+Block: 541090029012049
+
+6
+
+Block: 541090029012083 | 0
+
+Block: 541090029012083
+
+0
+
+Block: 541090029012084 | 0
+
+Block: 541090029012084
+
+0
+
+Block: 541090029012085 | 0
+
+Block: 541090029012085
+
+0
+
+Block: 541090029012086 | 4
+
+Block: 541090029012086
+
+4
+
+Block: 541090029012088 | 9
+
+Block: 541090029012088
+
+9
+
+Block: 541090029012089 | 0
+
+Block: 541090029012089
+
+0
+
+Block: 541090029012090 | 1
+
+Block: 541090029012090
+
+1
+
+Block: 541090029012091 | 0
+
+Block: 541090029012091
+
+0
+
+Block: 541090029012092 | 0
+
+Block: 541090029012092
+
+0
+
+Block: 541090029012093 | 0
+
+Block: 541090029012093
+
+0
+
+Block: 541090029012094 | 175
+
+Block: 541090029012094
+
+175
+
+Block: 541090029012095 | 3
+
+Block: 541090029012095
+
+3
+
+Block: 541090029012096 | 0
+
+Block: 541090029012096
+
+0
+
+Block: 541090029012097 | 0
+
+Block: 541090029012097
+
+0
+
+Block: 541090029012098 | 0
+
+Block: 541090029012098
+
+0
+
+Block: 541090029012099 | 2
+
+Block: 541090029012099
+
+2
+
+Block: 541090029012100 | 0
+
+Block: 541090029012100
+
+0
+
+Block: 541090029012101 | 18
+
+Block: 541090029012101
+
+18
+
+Block: 541090029012102 | 112
+
+Block: 541090029012102
+
+112
+
+Block: 541090029012104 | 0
+
+Block: 541090029012104
+
+0
+
+Block: 541090029012116 | 0
+
+Block: 541090029012116
+
+0
+
+Block: 541090029012117 | 7
+
+Block: 541090029012117
+
+7
+
+Block: 541090029012118 | 2
+
+Block: 541090029012118
+
+2
+
+Block: 541090029012119 | 2
+
+Block: 541090029012119
+
+2
+
+Block: 541090029012120 | 22
+
+Block: 541090029012120
+
+22
+
+Block: 541090029012121 | 0
+
+Block: 541090029012121
+
+0
+
+Block: 541090029012124 | 12
+
+Block: 541090029012124
+
+12
+
+Block: 541090029012125 | 2
+
+Block: 541090029012125
+
+2
+
+Block: 541090029012126 | 16
+
+Block: 541090029012126
+
+16
+
+Block: 541090029012127 | 0
+
+Block: 541090029012127
+
+0
+
+Block: 541090029012137 | 0
+
+Block: 541090029012137
+
+0
+
+Block: 541090029012138 | 0
+
+Block: 541090029012138
+
+0
+
+Block: 541090029012139 | 3
+
+Block: 541090029012139
+
+3
+
+Block: 541090029012140 | 0
+
+Block: 541090029012140
+
+0
+
+Block: 541090029012141 | 0
+
+Block: 541090029012141
+
+0
+
+Block: 541090029012144 | 0
+
+Block: 541090029012144
+
+0
+
+Block: 541090029012145 | 4
+
+Block: 541090029012145
+
+4
+
+Block: 541090029022058 | 121
+
+Block: 541090029022058
+
+121
+
+Block: 541090029022059 | 0
+
+Block: 541090029022059
+
+0
+
+Block: 541090029022060 | 0
+
+Block: 541090029022060
+
+0
+
+Block: 541090029022062 | 0
+
+Block: 541090029022062
+
+0
+
+Block: 541090029022065 | 4
+
+Block: 541090029022065
+
+4
+
+Block: 541090029022066 | 0
+
+Block: 541090029022066
+
+0
+
+Block: 541090029022067 | 169
+
+Block: 541090029022067
+
+169
+
+Block: 541090029022068 | 0
+
+Block: 541090029022068
+
+0
+
+Block: 541090029022069 | 0
+
+Block: 541090029022069
+
+0
+
+Block: 541090030001134 | 0
+
+Block: 541090030001134
+
+0
+
+Block: 541090030001143 | 0
+
+Block: 541090030001143
+
+0
+
+Block: 541090030001144 | 4
+
+Block: 541090030001144
+
+4
+
+Block: 541090030001145 | 17
+
+Block: 541090030001145
+
+17
+
+Block: 541090030001146 | 2
+
+Block: 541090030001146
+
+2
+
+Block: 541090030001147 | 0
+
+Block: 541090030001147
+
+0
+
+Block: 541090030001148 | 0
+
+Block: 541090030001148
+
+0
+
+Block: 541090030001149 | 14
+
+Block: 541090030001149
+
+14
+
+Block: 541090030001150 | 0
+
+Block: 541090030001150
+
+0
+
+Block: 541090030001151 | 0
+
+Block: 541090030001151
+
+0
+
+Block: 541090030001152 | 0
+
+Block: 541090030001152
+
+0
+
+Block: 541090030001153 | 0
+
+Block: 541090030001153
+
+0
+
+Block: 541090030001154 | 0
+
+Block: 541090030001154
+
+0
+
+Block: 541090030001155 | 0
+
+Block: 541090030001155
+
+0
+
+Block: 541090030001156 | 0
+
+Block: 541090030001156
+
+0
+
+Block: 541090030001157 | 0
+
+Block: 541090030001157
+
+0
+
+Block: 541090030001158 | 0
+
+Block: 541090030001158
+
+0
+
+Block: 541090030001159 | 19
+
+Block: 541090030001159
+
+19
+
+Block: 541090030001160 | 13
+
+Block: 541090030001160
+
+13
+
+Block: 541090030001162 | 0
+
+Block: 541090030001162
+
+0
+
+VTD 20 Subtotal | 861
+
+VTD 20 Subtotal
+
+861
+
+VTD: 21 | 549
+
+VTD: 21
+
+549
+
+VTD: 22 | 119
+
+VTD: 22
+
+119
+
+VTD: 23 | 461
+
+VTD: 23
+
+461
+
+VTD: 24 | 1,604
+
+VTD: 24
+
+1,604
+
+Wyoming WV County Subtotal | 3,594
+
+Wyoming WV County Subtotal
+
+3,594
+
+District 21 Subtotal | 19,269
+
+District 21 Subtotal
+
+19,269
+
+District 22 | 
+
+District 22
+
+Boone WV County | 
+
+Boone WV County
+
+VTD: 1 | 520
+
+VTD: 1
+
+520
+
+VTD: 11 | 378
+
+VTD: 11
+
+378
+
+VTD: 17 (5400517) | 847
+
+VTD: 17 (5400517)
+
+847
+
+VTD: 18 | 307
+
+VTD: 18
+
+307
+
+VTD: 53 | 820
+
+VTD: 53
+
+820
+
+Boone WV County Subtotal | 2,872
+
+Boone WV County Subtotal
+
+2,872
+
+Lincoln WV County | 
+
+Lincoln WV County
+
+VTD: 10 | 526
+
+VTD: 10
+
+526
+
+VTD: 12 | 458
+
+VTD: 12
+
+458
+
+VTD: 13 | 964
+
+VTD: 13
+
+964
+
+VTD: 14 | 544
+
+VTD: 14
+
+544
+
+VTD: 15 | 660
+
+VTD: 15
+
+660
+
+VTD: 16 | 733
+
+VTD: 16
+
+733
+
+VTD: 17 | 922
+
+VTD: 17
+
+922
+
+VTD: 20 | 273
+
+VTD: 20
+
+273
+
+VTD: 21 | 1,045
+
+VTD: 21
+
+1,045
+
+VTD: 22 | 221
+
+VTD: 22
+
+221
+
+VTD: 23 | 810
+
+VTD: 23
+
+810
+
+VTD: 24 | 1,309
+
+VTD: 24
+
+1,309
+
+VTD: 25 | 
+
+VTD: 25
+
+Block: 540439556001011 | 3
+
+Block: 540439556001011
+
+3
+
+Block: 540439556001012 | 393
+
+Block: 540439556001012
+
+393
+
+Block: 540439556001014 | 0
+
+Block: 540439556001014
+
+0
+
+Block: 540439556001015 | 12
+
+Block: 540439556001015
+
+12
+
+Block: 540439556001016 | 22
+
+Block: 540439556001016
+
+22
+
+Block: 540439556001017 | 6
+
+Block: 540439556001017
+
+6
+
+Block: 540439556001018 | 1
+
+Block: 540439556001018
+
+1
+
+Block: 540439556001019 | 3
+
+Block: 540439556001019
+
+3
+
+Block: 540439556001020 | 26
+
+Block: 540439556001020
+
+26
+
+Block: 540439556001021 | 0
+
+Block: 540439556001021
+
+0
+
+Block: 540439556001022 | 11
+
+Block: 540439556001022
+
+11
+
+Block: 540439556001023 | 0
+
+Block: 540439556001023
+
+0
+
+Block: 540439556001024 | 15
+
+Block: 540439556001024
+
+15
+
+Block: 540439556001025 | 53
+
+Block: 540439556001025
+
+53
+
+Block: 540439556001035 | 2
+
+Block: 540439556001035
+
+2
+
+Block: 540439556001036 | 37
+
+Block: 540439556001036
+
+37
+
+Block: 540439556001037 | 0
+
+Block: 540439556001037
+
+0
+
+Block: 540439556001041 | 26
+
+Block: 540439556001041
+
+26
+
+Block: 540439556001055 | 17
+
+Block: 540439556001055
+
+17
+
+Block: 540439556001056 | 3
+
+Block: 540439556001056
+
+3
+
+Block: 540439556001057 | 2
+
+Block: 540439556001057
+
+2
+
+Block: 540439556001059 | 5
+
+Block: 540439556001059
+
+5
+
+Block: 540439556001060 | 0
+
+Block: 540439556001060
+
+0
+
+Block: 540439556001061 | 0
+
+Block: 540439556001061
+
+0
+
+Block: 540439556001063 | 11
+
+Block: 540439556001063
+
+11
+
+Block: 540439556002003 | 83
+
+Block: 540439556002003
+
+83
+
+Block: 540439556002004 | 59
+
+Block: 540439556002004
+
+59
+
+Block: 540439556002005 | 5
+
+Block: 540439556002005
+
+5
+
+Block: 540439556002006 | 2
+
+Block: 540439556002006
+
+2
+
+Block: 540439556002007 | 40
+
+Block: 540439556002007
+
+40
+
+Block: 540439556002008 | 0
+
+Block: 540439556002008
+
+0
+
+Block: 540439556002009 | 7
+
+Block: 540439556002009
+
+7
+
+Block: 540439556002011 | 20
+
+Block: 540439556002011
+
+20
+
+Block: 540439556002012 | 0
+
+Block: 540439556002012
+
+0
+
+Block: 540439556002014 | 4
+
+Block: 540439556002014
+
+4
+
+Block: 540439556002015 | 0
+
+Block: 540439556002015
+
+0
+
+Block: 540439556002016 | 7
+
+Block: 540439556002016
+
+7
+
+Block: 540439556002092 | 12
+
+Block: 540439556002092
+
+12
+
+Block: 540439556002093 | 0
+
+Block: 540439556002093
+
+0
+
+Block: 540439556002094 | 0
+
+Block: 540439556002094
+
+0
+
+Block: 540439556002095 | 35
+
+Block: 540439556002095
+
+35
+
+VTD 25 Subtotal | 922
+
+VTD 25 Subtotal
+
+922
+
+VTD: 26 | 733
+
+VTD: 26
+
+733
+
+VTD: 28 | 1,389
+
+VTD: 28
+
+1,389
+
+VTD: 29 | 569
+
+VTD: 29
+
+569
+
+VTD: 31 | 1,967
+
+VTD: 31
+
+1,967
+
+VTD: 32 | 632
+
+VTD: 32
+
+632
+
+VTD: 33 | 568
+
+VTD: 33
+
+568
+
+VTD: 7 (540437) | 898
+
+VTD: 7 (540437)
+
+898
+
+VTD: 8 | 1,207
+
+VTD: 8
+
+1,207
+
+VTD: 9 | 621
+
+VTD: 9
+
+621
+
+Lincoln WV County Subtotal | 17,971
+
+Lincoln WV County Subtotal
+
+17,971
+
+Logan WV County | 
+
+Logan WV County
+
+VTD: 2 | 2,401
+
+VTD: 2
+
+2,401
+
+VTD: 5 | 
+
+VTD: 5
+
+Block: 540459561013000 | 0
+
+Block: 540459561013000
+
+0
+
+Block: 540459561013014 | 0
+
+Block: 540459561013014
+
+0
+
+Block: 540459561013015 | 0
+
+Block: 540459561013015
+
+0
+
+Block: 540459561013017 | 0
+
+Block: 540459561013017
+
+0
+
+Block: 540459561015000 | 0
+
+Block: 540459561015000
+
+0
+
+Block: 540459561015001 | 0
+
+Block: 540459561015001
+
+0
+
+Block: 540459561015002 | 0
+
+Block: 540459561015002
+
+0
+
+Block: 540459561015003 | 0
+
+Block: 540459561015003
+
+0
+
+Block: 540459561015004 | 4
+
+Block: 540459561015004
+
+4
+
+Block: 540459561015005 | 0
+
+Block: 540459561015005
+
+0
+
+Block: 540459561015006 | 7
+
+Block: 540459561015006
+
+7
+
+Block: 540459561015007 | 36
+
+Block: 540459561015007
+
+36
+
+Block: 540459561015008 | 2
+
+Block: 540459561015008
+
+2
+
+Block: 540459561015009 | 22
+
+Block: 540459561015009
+
+22
+
+Block: 540459561015010 | 0
+
+Block: 540459561015010
+
+0
+
+Block: 540459561015012 | 0
+
+Block: 540459561015012
+
+0
+
+Block: 540459561015041 | 0
+
+Block: 540459561015041
+
+0
+
+Block: 540459561015042 | 0
+
+Block: 540459561015042
+
+0
+
+Block: 540459561015043 | 22
+
+Block: 540459561015043
+
+22
+
+Block: 540459561015044 | 6
+
+Block: 540459561015044
+
+6
+
+Block: 540459561015045 | 6
+
+Block: 540459561015045
+
+6
+
+Block: 540459561015046 | 0
+
+Block: 540459561015046
+
+0
+
+Block: 540459561015056 | 10
+
+Block: 540459561015056
+
+10
+
+Block: 540459561021005 | 0
+
+Block: 540459561021005
+
+0
+
+Block: 540459561021007 | 52
+
+Block: 540459561021007
+
+52
+
+Block: 540459561021008 | 19
+
+Block: 540459561021008
+
+19
+
+Block: 540459561021009 | 0
+
+Block: 540459561021009
+
+0
+
+Block: 540459561021010 | 0
+
+Block: 540459561021010
+
+0
+
+Block: 540459561021011 | 2
+
+Block: 540459561021011
+
+2
+
+Block: 540459561021012 | 0
+
+Block: 540459561021012
+
+0
+
+Block: 540459561021020 | 0
+
+Block: 540459561021020
+
+0
+
+Block: 540459561021021 | 5
+
+Block: 540459561021021
+
+5
+
+Block: 540459561021022 | 63
+
+Block: 540459561021022
+
+63
+
+Block: 540459561021023 | 4
+
+Block: 540459561021023
+
+4
+
+Block: 540459561021024 | 0
+
+Block: 540459561021024
+
+0
+
+Block: 540459561021025 | 19
+
+Block: 540459561021025
+
+19
+
+Block: 540459561021026 | 17
+
+Block: 540459561021026
+
+17
+
+Block: 540459561021027 | 0
+
+Block: 540459561021027
+
+0
+
+Block: 540459561021028 | 0
+
+Block: 540459561021028
+
+0
+
+Block: 540459561021029 | 0
+
+Block: 540459561021029
+
+0
+
+Block: 540459561021030 | 5
+
+Block: 540459561021030
+
+5
+
+Block: 540459561022001 | 53
+
+Block: 540459561022001
+
+53
+
+Block: 540459561022002 | 56
+
+Block: 540459561022002
+
+56
+
+Block: 540459561022003 | 6
+
+Block: 540459561022003
+
+6
+
+Block: 540459561022004 | 0
+
+Block: 540459561022004
+
+0
+
+Block: 540459561022005 | 10
+
+Block: 540459561022005
+
+10
+
+Block: 540459561022006 | 6
+
+Block: 540459561022006
+
+6
+
+Block: 540459561022007 | 95
+
+Block: 540459561022007
+
+95
+
+Block: 540459561022008 | 0
+
+Block: 540459561022008
+
+0
+
+Block: 540459561022009 | 16
+
+Block: 540459561022009
+
+16
+
+Block: 540459561022010 | 10
+
+Block: 540459561022010
+
+10
+
+Block: 540459561022011 | 10
+
+Block: 540459561022011
+
+10
+
+Block: 540459561022012 | 0
+
+Block: 540459561022012
+
+0
+
+Block: 540459561022013 | 0
+
+Block: 540459561022013
+
+0
+
+Block: 540459561022025 | 8
+
+Block: 540459561022025
+
+8
+
+Block: 540459561022026 | 0
+
+Block: 540459561022026
+
+0
+
+Block: 540459561022030 | 0
+
+Block: 540459561022030
+
+0
+
+Block: 540459561023000 | 258
+
+Block: 540459561023000
+
+258
+
+Block: 540459561023001 | 4
+
+Block: 540459561023001
+
+4
+
+Block: 540459561023002 | 3
+
+Block: 540459561023002
+
+3
+
+Block: 540459561023003 | 0
+
+Block: 540459561023003
+
+0
+
+Block: 540459561023004 | 8
+
+Block: 540459561023004
+
+8
+
+Block: 540459561023005 | 3
+
+Block: 540459561023005
+
+3
+
+Block: 540459561023006 | 12
+
+Block: 540459561023006
+
+12
+
+Block: 540459561023007 | 0
+
+Block: 540459561023007
+
+0
+
+Block: 540459561023008 | 0
+
+Block: 540459561023008
+
+0
+
+Block: 540459561023009 | 0
+
+Block: 540459561023009
+
+0
+
+Block: 540459561023010 | 0
+
+Block: 540459561023010
+
+0
+
+Block: 540459561023011 | 17
+
+Block: 540459561023011
+
+17
+
+Block: 540459561023012 | 3
+
+Block: 540459561023012
+
+3
+
+Block: 540459561023013 | 18
+
+Block: 540459561023013
+
+18
+
+Block: 540459561023014 | 14
+
+Block: 540459561023014
+
+14
+
+Block: 540459561023015 | 49
+
+Block: 540459561023015
+
+49
+
+Block: 540459561023016 | 3
+
+Block: 540459561023016
+
+3
+
+Block: 540459561023017 | 20
+
+Block: 540459561023017
+
+20
+
+Block: 540459561023018 | 25
+
+Block: 540459561023018
+
+25
+
+Block: 540459561023019 | 6
+
+Block: 540459561023019
+
+6
+
+Block: 540459561023020 | 12
+
+Block: 540459561023020
+
+12
+
+Block: 540459561023021 | 0
+
+Block: 540459561023021
+
+0
+
+Block: 540459561023022 | 0
+
+Block: 540459561023022
+
+0
+
+Block: 540459561023023 | 47
+
+Block: 540459561023023
+
+47
+
+Block: 540459561023024 | 0
+
+Block: 540459561023024
+
+0
+
+Block: 540459561023025 | 0
+
+Block: 540459561023025
+
+0
+
+Block: 540459561023026 | 9
+
+Block: 540459561023026
+
+9
+
+Block: 540459561023027 | 0
+
+Block: 540459561023027
+
+0
+
+Block: 540459561023028 | 0
+
+Block: 540459561023028
+
+0
+
+Block: 540459561023029 | 14
+
+Block: 540459561023029
+
+14
+
+Block: 540459561023030 | 0
+
+Block: 540459561023030
+
+0
+
+Block: 540459561023031 | 0
+
+Block: 540459561023031
+
+0
+
+Block: 540459561023036 | 0
+
+Block: 540459561023036
+
+0
+
+Block: 540459561023042 | 0
+
+Block: 540459561023042
+
+0
+
+Block: 540459561023054 | 0
+
+Block: 540459561023054
+
+0
+
+Block: 540459561023055 | 80
+
+Block: 540459561023055
+
+80
+
+Block: 540459561023056 | 11
+
+Block: 540459561023056
+
+11
+
+Block: 540459561023057 | 0
+
+Block: 540459561023057
+
+0
+
+Block: 540459561023059 | 62
+
+Block: 540459561023059
+
+62
+
+Block: 540459561023060 | 2
+
+Block: 540459561023060
+
+2
+
+Block: 540459561023061 | 17
+
+Block: 540459561023061
+
+17
+
+Block: 540459561023062 | 38
+
+Block: 540459561023062
+
+38
+
+Block: 540459561023063 | 38
+
+Block: 540459561023063
+
+38
+
+Block: 540459561023064 | 0
+
+Block: 540459561023064
+
+0
+
+Block: 540459561023065 | 0
+
+Block: 540459561023065
+
+0
+
+Block: 540459561023066 | 0
+
+Block: 540459561023066
+
+0
+
+Block: 540459561023067 | 0
+
+Block: 540459561023067
+
+0
+
+Block: 540459561023068 | 0
+
+Block: 540459561023068
+
+0
+
+Block: 540459561023069 | 0
+
+Block: 540459561023069
+
+0
+
+Block: 540459561023070 | 0
+
+Block: 540459561023070
+
+0
+
+Block: 540459561023071 | 0
+
+Block: 540459561023071
+
+0
+
+Block: 540459561023072 | 3
+
+Block: 540459561023072
+
+3
+
+Block: 540459561023073 | 0
+
+Block: 540459561023073
+
+0
+
+Block: 540459561023074 | 0
+
+Block: 540459561023074
+
+0
+
+Block: 540459561023091 | 121
+
+Block: 540459561023091
+
+121
+
+Block: 540459561023092 | 0
+
+Block: 540459561023092
+
+0
+
+Block: 540459561023093 | 3
+
+Block: 540459561023093
+
+3
+
+Block: 540459561023094 | 3
+
+Block: 540459561023094
+
+3
+
+Block: 540459561023095 | 17
+
+Block: 540459561023095
+
+17
+
+Block: 540459561023096 | 12
+
+Block: 540459561023096
+
+12
+
+Block: 540459561023097 | 0
+
+Block: 540459561023097
+
+0
+
+Block: 540459561023102 | 5
+
+Block: 540459561023102
+
+5
+
+VTD 5 Subtotal | 1,508
+
+VTD 5 Subtotal
+
+1,508
+
+VTD: 55 | 
+
+VTD: 55
+
+Block: 540459561011003 | 0
+
+Block: 540459561011003
+
+0
+
+Block: 540459561011008 | 0
+
+Block: 540459561011008
+
+0
+
+VTD 55 Subtotal | 0
+
+VTD 55 Subtotal
+
+0
+
+VTD: 7 | 
+
+VTD: 7
+
+Block: 540459561013022 | 0
+
+Block: 540459561013022
+
+0
+
+Block: 540459561013023 | 0
+
+Block: 540459561013023
+
+0
+
+Block: 540459561022014 | 0
+
+Block: 540459561022014
+
+0
+
+Block: 540459561022015 | 0
+
+Block: 540459561022015
+
+0
+
+Block: 540459561022016 | 88
+
+Block: 540459561022016
+
+88
+
+Block: 540459561022017 | 5
+
+Block: 540459561022017
+
+5
+
+Block: 540459561022018 | 3
+
+Block: 540459561022018
+
+3
+
+Block: 540459561022019 | 0
+
+Block: 540459561022019
+
+0
+
+Block: 540459561022020 | 8
+
+Block: 540459561022020
+
+8
+
+Block: 540459561022021 | 30
+
+Block: 540459561022021
+
+30
+
+Block: 540459561022022 | 30
+
+Block: 540459561022022
+
+30
+
+Block: 540459561022023 | 3
+
+Block: 540459561022023
+
+3
+
+Block: 540459561022024 | 2
+
+Block: 540459561022024
+
+2
+
+Block: 540459561022027 | 0
+
+Block: 540459561022027
+
+0
+
+Block: 540459561022028 | 84
+
+Block: 540459561022028
+
+84
+
+Block: 540459561022029 | 5
+
+Block: 540459561022029
+
+5
+
+Block: 540459561022031 | 9
+
+Block: 540459561022031
+
+9
+
+Block: 540459561022038 | 38
+
+Block: 540459561022038
+
+38
+
+Block: 540459561022039 | 4
+
+Block: 540459561022039
+
+4
+
+Block: 540459561022040 | 0
+
+Block: 540459561022040
+
+0
+
+Block: 540459561022041 | 6
+
+Block: 540459561022041
+
+6
+
+Block: 540459561022042 | 24
+
+Block: 540459561022042
+
+24
+
+Block: 540459561022043 | 26
+
+Block: 540459561022043
+
+26
+
+Block: 540459561022044 | 15
+
+Block: 540459561022044
+
+15
+
+Block: 540459561022045 | 2
+
+Block: 540459561022045
+
+2
+
+Block: 540459561022046 | 0
+
+Block: 540459561022046
+
+0
+
+Block: 540459561022047 | 35
+
+Block: 540459561022047
+
+35
+
+Block: 540459561022048 | 10
+
+Block: 540459561022048
+
+10
+
+Block: 540459561022049 | 19
+
+Block: 540459561022049
+
+19
+
+Block: 540459561022050 | 5
+
+Block: 540459561022050
+
+5
+
+Block: 540459561022051 | 0
+
+Block: 540459561022051
+
+0
+
+Block: 540459561022056 | 6
+
+Block: 540459561022056
+
+6
+
+Block: 540459561022057 | 1
+
+Block: 540459561022057
+
+1
+
+Block: 540459561022058 | 2
+
+Block: 540459561022058
+
+2
+
+Block: 540459561022059 | 11
+
+Block: 540459561022059
+
+11
+
+Block: 540459561022061 | 13
+
+Block: 540459561022061
+
+13
+
+VTD 7 Subtotal | 484
+
+VTD 7 Subtotal
+
+484
+
+Logan WV County Subtotal | 4,393
+
+Logan WV County Subtotal
+
+4,393
+
+Putnam WV County | 
+
+Putnam WV County
+
+VTD: 10 (5407910) | 1,864
+
+VTD: 10 (5407910)
+
+1,864
+
+VTD: 13 (5407913) | 1,161
+
+VTD: 13 (5407913)
+
+1,161
+
+VTD: 6 | 2,981
+
+VTD: 6
+
+2,981
+
+VTD: 7 | 1,154
+
+VTD: 7
+
+1,154
+
+VTD: 8 (540798) | 1,536
+
+VTD: 8 (540798)
+
+1,536
+
+VTD: 9 (540799) | 1,317
+
+VTD: 9 (540799)
+
+1,317
+
+Putnam WV County Subtotal | 10,013
+
+Putnam WV County Subtotal
+
+10,013
+
+District 22 Subtotal | 35,249
+
+District 22 Subtotal
+
+35,249
+
+District 23 | 
+
+District 23
+
+Boone WV County | 
+
+Boone WV County
+
+VTD: 12 | 990
+
+VTD: 12
+
+990
+
+VTD: 13 | 969
+
+VTD: 13
+
+969
+
+VTD: 14 | 1,200
+
+VTD: 14
+
+1,200
+
+VTD: 15 | 1,260
+
+VTD: 15
+
+1,260
+
+VTD: 16 | 446
+
+VTD: 16
+
+446
+
+VTD: 19 | 710
+
+VTD: 19
+
+710
+
+VTD: 22 | 999
+
+VTD: 22
+
+999
+
+VTD: 23 | 834
+
+VTD: 23
+
+834
+
+VTD: 25 | 1,153
+
+VTD: 25
+
+1,153
+
+VTD: 30 | 1,111
+
+VTD: 30
+
+1,111
+
+VTD: 31 | 592
+
+VTD: 31
+
+592
+
+VTD: 32 | 772
+
+VTD: 32
+
+772
+
+VTD: 33 | 562
+
+VTD: 33
+
+562
+
+VTD: 35 | 323
+
+VTD: 35
+
+323
+
+VTD: 36 | 481
+
+VTD: 36
+
+481
+
+VTD: 38 | 414
+
+VTD: 38
+
+414
+
+VTD: 40 | 398
+
+VTD: 40
+
+398
+
+VTD: 41 | 473
+
+VTD: 41
+
+473
+
+VTD: 45 | 1,018
+
+VTD: 45
+
+1,018
+
+VTD: 46 | 636
+
+VTD: 46
+
+636
+
+VTD: 47 | 236
+
+VTD: 47
+
+236
+
+VTD: 48 | 211
+
+VTD: 48
+
+211
+
+VTD: 49 | 481
+
+VTD: 49
+
+481
+
+VTD: 50 | 309
+
+VTD: 50
+
+309
+
+VTD: 51 | 414
+
+VTD: 51
+
+414
+
+VTD: 52 | 
+
+VTD: 52
+
+Block: 540059587001056 | 0
+
+Block: 540059587001056
+
+0
+
+Block: 540059587001057 | 265
+
+Block: 540059587001057
+
+265
+
+Block: 540059587001058 | 0
+
+Block: 540059587001058
+
+0
+
+Block: 540059587001059 | 7
+
+Block: 540059587001059
+
+7
+
+Block: 540059587001060 | 0
+
+Block: 540059587001060
+
+0
+
+Block: 540059587001061 | 17
+
+Block: 540059587001061
+
+17
+
+Block: 540059587001062 | 0
+
+Block: 540059587001062
+
+0
+
+Block: 540059587001063 | 7
+
+Block: 540059587001063
+
+7
+
+Block: 540059587001064 | 0
+
+Block: 540059587001064
+
+0
+
+Block: 540059587001065 | 12
+
+Block: 540059587001065
+
+12
+
+Block: 540059587001066 | 0
+
+Block: 540059587001066
+
+0
+
+Block: 540059587001067 | 10
+
+Block: 540059587001067
+
+10
+
+Block: 540059587001068 | 6
+
+Block: 540059587001068
+
+6
+
+Block: 540059587001070 | 0
+
+Block: 540059587001070
+
+0
+
+Block: 540059587001071 | 0
+
+Block: 540059587001071
+
+0
+
+Block: 540059587001072 | 7
+
+Block: 540059587001072
+
+7
+
+Block: 540059587001073 | 0
+
+Block: 540059587001073
+
+0
+
+Block: 540059587001074 | 23
+
+Block: 540059587001074
+
+23
+
+Block: 540059587001075 | 0
+
+Block: 540059587001075
+
+0
+
+Block: 540059587001076 | 0
+
+Block: 540059587001076
+
+0
+
+Block: 540059587001077 | 0
+
+Block: 540059587001077
+
+0
+
+Block: 540059587001078 | 4
+
+Block: 540059587001078
+
+4
+
+Block: 540059587001079 | 4
+
+Block: 540059587001079
+
+4
+
+Block: 540059587001080 | 4
+
+Block: 540059587001080
+
+4
+
+Block: 540059587001081 | 13
+
+Block: 540059587001081
+
+13
+
+Block: 540059587001082 | 11
+
+Block: 540059587001082
+
+11
+
+Block: 540059587001083 | 2
+
+Block: 540059587001083
+
+2
+
+Block: 540059587001084 | 2
+
+Block: 540059587001084
+
+2
+
+Block: 540059587001085 | 10
+
+Block: 540059587001085
+
+10
+
+Block: 540059587001086 | 10
+
+Block: 540059587001086
+
+10
+
+Block: 540059587001087 | 15
+
+Block: 540059587001087
+
+15
+
+Block: 540059587001088 | 0
+
+Block: 540059587001088
+
+0
+
+Block: 540059587001090 | 0
+
+Block: 540059587001090
+
+0
+
+Block: 540059587001233 | 0
+
+Block: 540059587001233
+
+0
+
+Block: 540059587001236 | 9
+
+Block: 540059587001236
+
+9
+
+Block: 540059587001256 | 3
+
+Block: 540059587001256
+
+3
+
+Block: 540059587001257 | 0
+
+Block: 540059587001257
+
+0
+
+Block: 540059587001258 | 0
+
+Block: 540059587001258
+
+0
+
+Block: 540059587001259 | 0
+
+Block: 540059587001259
+
+0
+
+Block: 540059587001260 | 0
+
+Block: 540059587001260
+
+0
+
+Block: 540059587001261 | 0
+
+Block: 540059587001261
+
+0
+
+Block: 540059587001262 | 0
+
+Block: 540059587001262
+
+0
+
+Block: 540059587001263 | 0
+
+Block: 540059587001263
+
+0
+
+Block: 540059587001264 | 0
+
+Block: 540059587001264
+
+0
+
+Block: 540059587001265 | 0
+
+Block: 540059587001265
+
+0
+
+Block: 540059587001266 | 0
+
+Block: 540059587001266
+
+0
+
+Block: 540059587001267 | 0
+
+Block: 540059587001267
+
+0
+
+Block: 540059587001268 | 0
+
+Block: 540059587001268
+
+0
+
+Block: 540059587001269 | 0
+
+Block: 540059587001269
+
+0
+
+Block: 540059587001270 | 0
+
+Block: 540059587001270
+
+0
+
+Block: 540059587001287 | 0
+
+Block: 540059587001287
+
+0
+
+Block: 540059587001288 | 0
+
+Block: 540059587001288
+
+0
+
+Block: 540059587001289 | 0
+
+Block: 540059587001289
+
+0
+
+Block: 540059587001290 | 0
+
+Block: 540059587001290
+
+0
+
+Block: 540059587001291 | 0
+
+Block: 540059587001291
+
+0
+
+Block: 540059587001294 | 0
+
+Block: 540059587001294
+
+0
+
+Block: 540059587001295 | 0
+
+Block: 540059587001295
+
+0
+
+Block: 540059587001296 | 0
+
+Block: 540059587001296
+
+0
+
+Block: 540059587001297 | 0
+
+Block: 540059587001297
+
+0
+
+Block: 540059587001298 | 0
+
+Block: 540059587001298
+
+0
+
+Block: 540059587001299 | 0
+
+Block: 540059587001299
+
+0
+
+Block: 540059587001300 | 0
+
+Block: 540059587001300
+
+0
+
+Block: 540059587001317 | 0
+
+Block: 540059587001317
+
+0
+
+Block: 540059587001324 | 19
+
+Block: 540059587001324
+
+19
+
+Block: 540059587001327 | 0
+
+Block: 540059587001327
+
+0
+
+VTD 52 Subtotal | 460
+
+VTD 52 Subtotal
+
+460
+
+VTD: 53 | 421
+
+VTD: 53
+
+421
+
+Boone WV County Subtotal | 17,873
+
+Boone WV County Subtotal
+
+17,873
+
+District 23 Subtotal | 17,873
+
+District 23 Subtotal
+
+17,873
+
+District 24 | 
+
+District 24
+
+Boone WV County | 
+
+Boone WV County
+
+VTD: 2 | 915
+
+VTD: 2
+
+915
+
+VTD: 4 | 444
+
+VTD: 4
+
+444
+
+VTD: 5 | 482
+
+VTD: 5
+
+482
+
+VTD: 52 | 
+
+VTD: 52
+
+Block: 540059587001286 | 0
+
+Block: 540059587001286
+
+0
+
+Block: 540059587001292 | 0
+
+Block: 540059587001292
+
+0
+
+Block: 540059587001293 | 0
+
+Block: 540059587001293
+
+0
+
+Block: 540059587001303 | 0
+
+Block: 540059587001303
+
+0
+
+Block: 540059587001305 | 0
+
+Block: 540059587001305
+
+0
+
+Block: 540059587001306 | 0
+
+Block: 540059587001306
+
+0
+
+Block: 540059587001307 | 0
+
+Block: 540059587001307
+
+0
+
+Block: 540059587001310 | 0
+
+Block: 540059587001310
+
+0
+
+VTD 52 Subtotal | 0
+
+VTD 52 Subtotal
+
+0
+
+VTD: 59 | 634
+
+VTD: 59
+
+634
+
+VTD: 7 | 1,409
+
+VTD: 7
+
+1,409
+
+Boone WV County Subtotal | 3,884
+
+Boone WV County Subtotal
+
+3,884
+
+Logan WV County | 
+
+Logan WV County
+
+VTD: 1 | 1,455
+
+VTD: 1
+
+1,455
+
+VTD: 10 | 602
+
+VTD: 10
+
+602
+
+VTD: 11 | 608
+
+VTD: 11
+
+608
+
+VTD: 13 | 598
+
+VTD: 13
+
+598
+
+VTD: 14 | 338
+
+VTD: 14
+
+338
+
+VTD: 15 | 1,665
+
+VTD: 15
+
+1,665
+
+VTD: 20 | 1,702
+
+VTD: 20
+
+1,702
+
+VTD: 21 | 952
+
+VTD: 21
+
+952
+
+VTD: 22 | 696
+
+VTD: 22
+
+696
+
+VTD: 25 | 1,237
+
+VTD: 25
+
+1,237
+
+VTD: 26 | 759
+
+VTD: 26
+
+759
+
+VTD: 27 | 1,761
+
+VTD: 27
+
+1,761
+
+VTD: 28 | 326
+
+VTD: 28
+
+326
+
+VTD: 31 | 475
+
+VTD: 31
+
+475
+
+VTD: 36 | 892
+
+VTD: 36
+
+892
+
+VTD: 37 | 799
+
+VTD: 37
+
+799
+
+VTD: 39 | 916
+
+VTD: 39
+
+916
+
+VTD: 4 (540454) | 1,960
+
+VTD: 4 (540454)
+
+1,960
+
+VTD: 40 | 682
+
+VTD: 40
+
+682
+
+VTD: 41 | 660
+
+VTD: 41
+
+660
+
+VTD: 45 | 
+
+VTD: 45
+
+Block: 540459567002026 | 56
+
+Block: 540459567002026
+
+56
+
+Block: 540459567005035 | 377
+
+Block: 540459567005035
+
+377
+
+Block: 540459567005036 | 16
+
+Block: 540459567005036
+
+16
+
+Block: 540459567005038 | 12
+
+Block: 540459567005038
+
+12
+
+Block: 540459567005039 | 13
+
+Block: 540459567005039
+
+13
+
+Block: 540459567005042 | 20
+
+Block: 540459567005042
+
+20
+
+Block: 540459567005045 | 8
+
+Block: 540459567005045
+
+8
+
+Block: 540459567005046 | 0
+
+Block: 540459567005046
+
+0
+
+VTD 45 Subtotal | 502
+
+VTD 45 Subtotal
+
+502
+
+VTD: 46 | 856
+
+VTD: 46
+
+856
+
+VTD: 47 | 626
+
+VTD: 47
+
+626
+
+VTD: 49 | 
+
+VTD: 49
+
+Block: 540459566002002 | 0
+
+Block: 540459566002002
+
+0
+
+Block: 540459566002003 | 0
+
+Block: 540459566002003
+
+0
+
+Block: 540459566002004 | 0
+
+Block: 540459566002004
+
+0
+
+Block: 540459566002005 | 94
+
+Block: 540459566002005
+
+94
+
+Block: 540459566002006 | 3
+
+Block: 540459566002006
+
+3
+
+Block: 540459566002007 | 22
+
+Block: 540459566002007
+
+22
+
+Block: 540459566002008 | 40
+
+Block: 540459566002008
+
+40
+
+Block: 540459566002009 | 7
+
+Block: 540459566002009
+
+7
+
+Block: 540459566002010 | 0
+
+Block: 540459566002010
+
+0
+
+Block: 540459566002011 | 0
+
+Block: 540459566002011
+
+0
+
+Block: 540459566002012 | 12
+
+Block: 540459566002012
+
+12
+
+Block: 540459566002013 | 173
+
+Block: 540459566002013
+
+173
+
+Block: 540459566002014 | 6
+
+Block: 540459566002014
+
+6
+
+Block: 540459566002015 | 0
+
+Block: 540459566002015
+
+0
+
+Block: 540459566002016 | 17
+
+Block: 540459566002016
+
+17
+
+Block: 540459566002017 | 0
+
+Block: 540459566002017
+
+0
+
+Block: 540459566002018 | 9
+
+Block: 540459566002018
+
+9
+
+Block: 540459566002019 | 118
+
+Block: 540459566002019
+
+118
+
+Block: 540459566002020 | 0
+
+Block: 540459566002020
+
+0
+
+Block: 540459566002021 | 0
+
+Block: 540459566002021
+
+0
+
+Block: 540459566002022 | 0
+
+Block: 540459566002022
+
+0
+
+Block: 540459566002023 | 13
+
+Block: 540459566002023
+
+13
+
+Block: 540459566002024 | 0
+
+Block: 540459566002024
+
+0
+
+Block: 540459566002025 | 3
+
+Block: 540459566002025
+
+3
+
+Block: 540459566002026 | 0
+
+Block: 540459566002026
+
+0
+
+Block: 540459566002027 | 0
+
+Block: 540459566002027
+
+0
+
+Block: 540459566002028 | 0
+
+Block: 540459566002028
+
+0
+
+Block: 540459566002029 | 41
+
+Block: 540459566002029
+
+41
+
+Block: 540459566002030 | 0
+
+Block: 540459566002030
+
+0
+
+Block: 540459566002031 | 16
+
+Block: 540459566002031
+
+16
+
+Block: 540459566002032 | 45
+
+Block: 540459566002032
+
+45
+
+Block: 540459566002033 | 28
+
+Block: 540459566002033
+
+28
+
+Block: 540459566002034 | 0
+
+Block: 540459566002034
+
+0
+
+Block: 540459566002035 | 0
+
+Block: 540459566002035
+
+0
+
+Block: 540459566002036 | 0
+
+Block: 540459566002036
+
+0
+
+Block: 540459566002037 | 1
+
+Block: 540459566002037
+
+1
+
+Block: 540459566002038 | 9
+
+Block: 540459566002038
+
+9
+
+Block: 540459566002039 | 27
+
+Block: 540459566002039
+
+27
+
+Block: 540459566002040 | 0
+
+Block: 540459566002040
+
+0
+
+Block: 540459566002041 | 0
+
+Block: 540459566002041
+
+0
+
+Block: 540459566002042 | 9
+
+Block: 540459566002042
+
+9
+
+Block: 540459566002071 | 32
+
+Block: 540459566002071
+
+32
+
+Block: 540459566002072 | 9
+
+Block: 540459566002072
+
+9
+
+Block: 540459566002073 | 78
+
+Block: 540459566002073
+
+78
+
+Block: 540459566002074 | 0
+
+Block: 540459566002074
+
+0
+
+Block: 540459566002078 | 0
+
+Block: 540459566002078
+
+0
+
+Block: 540459566002079 | 25
+
+Block: 540459566002079
+
+25
+
+Block: 540459566002117 | 10
+
+Block: 540459566002117
+
+10
+
+Block: 540459567001000 | 0
+
+Block: 540459567001000
+
+0
+
+Block: 540459567001001 | 0
+
+Block: 540459567001001
+
+0
+
+Block: 540459567001002 | 18
+
+Block: 540459567001002
+
+18
+
+Block: 540459567001003 | 0
+
+Block: 540459567001003
+
+0
+
+Block: 540459567001004 | 0
+
+Block: 540459567001004
+
+0
+
+Block: 540459567001005 | 50
+
+Block: 540459567001005
+
+50
+
+Block: 540459567001033 | 32
+
+Block: 540459567001033
+
+32
+
+Block: 540459567001034 | 0
+
+Block: 540459567001034
+
+0
+
+Block: 540459567001035 | 0
+
+Block: 540459567001035
+
+0
+
+Block: 540459567001036 | 0
+
+Block: 540459567001036
+
+0
+
+Block: 540459567003023 | 20
+
+Block: 540459567003023
+
+20
+
+Block: 540459567003024 | 0
+
+Block: 540459567003024
+
+0
+
+Block: 540459567003025 | 0
+
+Block: 540459567003025
+
+0
+
+Block: 540459567003026 | 0
+
+Block: 540459567003026
+
+0
+
+Block: 540459567003036 | 57
+
+Block: 540459567003036
+
+57
+
+Block: 540459567003037 | 0
+
+Block: 540459567003037
+
+0
+
+Block: 540459567003038 | 54
+
+Block: 540459567003038
+
+54
+
+Block: 540459567003039 | 0
+
+Block: 540459567003039
+
+0
+
+Block: 540459567003040 | 2
+
+Block: 540459567003040
+
+2
+
+Block: 540459567003041 | 0
+
+Block: 540459567003041
+
+0
+
+Block: 540459567003042 | 0
+
+Block: 540459567003042
+
+0
+
+Block: 540459567003043 | 0
+
+Block: 540459567003043
+
+0
+
+Block: 540459567003045 | 7
+
+Block: 540459567003045
+
+7
+
+Block: 540459567003046 | 0
+
+Block: 540459567003046
+
+0
+
+Block: 540459567003047 | 0
+
+Block: 540459567003047
+
+0
+
+Block: 540459567004013 | 0
+
+Block: 540459567004013
+
+0
+
+Block: 540459567004014 | 0
+
+Block: 540459567004014
+
+0
+
+Block: 540459567004045 | 88
+
+Block: 540459567004045
+
+88
+
+Block: 540459567004046 | 17
+
+Block: 540459567004046
+
+17
+
+Block: 540459567004047 | 8
+
+Block: 540459567004047
+
+8
+
+Block: 540459567004048 | 2
+
+Block: 540459567004048
+
+2
+
+Block: 540459567004049 | 9
+
+Block: 540459567004049
+
+9
+
+Block: 540459567004050 | 0
+
+Block: 540459567004050
+
+0
+
+Block: 540459567004051 | 0
+
+Block: 540459567004051
+
+0
+
+Block: 540459567004054 | 15
+
+Block: 540459567004054
+
+15
+
+Block: 540459567004055 | 0
+
+Block: 540459567004055
+
+0
+
+Block: 540459567004056 | 0
+
+Block: 540459567004056
+
+0
+
+Block: 540459567004057 | 12
+
+Block: 540459567004057
+
+12
+
+Block: 540459567004058 | 40
+
+Block: 540459567004058
+
+40
+
+Block: 540459567004062 | 24
+
+Block: 540459567004062
+
+24
+
+Block: 540459567004063 | 21
+
+Block: 540459567004063
+
+21
+
+Block: 540459567004070 | 11
+
+Block: 540459567004070
+
+11
+
+VTD 49 Subtotal | 1,334
+
+VTD 49 Subtotal
+
+1,334
+
+VTD: 5 | 
+
+VTD: 5
+
+Block: 540459561021004 | 65
+
+Block: 540459561021004
+
+65
+
+Block: 540459561021006 | 74
+
+Block: 540459561021006
+
+74
+
+Block: 540459561021019 | 16
+
+Block: 540459561021019
+
+16
+
+VTD 5 Subtotal | 155
+
+VTD 5 Subtotal
+
+155
+
+VTD: 50 | 1,009
+
+VTD: 50
+
+1,009
+
+VTD: 53 | 1,267
+
+VTD: 53
+
+1,267
+
+VTD: 54 | 
+
+VTD: 54
+
+Block: 540459562001015 | 0
+
+Block: 540459562001015
+
+0
+
+Block: 540459562001016 | 47
+
+Block: 540459562001016
+
+47
+
+Block: 540459562001017 | 142
+
+Block: 540459562001017
+
+142
+
+Block: 540459562001018 | 0
+
+Block: 540459562001018
+
+0
+
+Block: 540459562001020 | 6
+
+Block: 540459562001020
+
+6
+
+Block: 540459562001021 | 8
+
+Block: 540459562001021
+
+8
+
+Block: 540459562001022 | 8
+
+Block: 540459562001022
+
+8
+
+Block: 540459562001047 | 0
+
+Block: 540459562001047
+
+0
+
+Block: 540459562001048 | 0
+
+Block: 540459562001048
+
+0
+
+Block: 540459562001058 | 0
+
+Block: 540459562001058
+
+0
+
+Block: 540459562001059 | 0
+
+Block: 540459562001059
+
+0
+
+Block: 540459562001060 | 0
+
+Block: 540459562001060
+
+0
+
+Block: 540459562001105 | 0
+
+Block: 540459562001105
+
+0
+
+Block: 540459562001106 | 0
+
+Block: 540459562001106
+
+0
+
+Block: 540459562001107 | 1
+
+Block: 540459562001107
+
+1
+
+Block: 540459562001108 | 0
+
+Block: 540459562001108
+
+0
+
+Block: 540459562001109 | 0
+
+Block: 540459562001109
+
+0
+
+Block: 540459562001111 | 3
+
+Block: 540459562001111
+
+3
+
+Block: 540459562001112 | 5
+
+Block: 540459562001112
+
+5
+
+Block: 540459562001113 | 29
+
+Block: 540459562001113
+
+29
+
+Block: 540459562001114 | 24
+
+Block: 540459562001114
+
+24
+
+Block: 540459562001115 | 77
+
+Block: 540459562001115
+
+77
+
+Block: 540459562001116 | 17
+
+Block: 540459562001116
+
+17
+
+Block: 540459562001117 | 28
+
+Block: 540459562001117
+
+28
+
+Block: 540459562001118 | 11
+
+Block: 540459562001118
+
+11
+
+Block: 540459562001119 | 21
+
+Block: 540459562001119
+
+21
+
+Block: 540459562001121 | 0
+
+Block: 540459562001121
+
+0
+
+Block: 540459562001122 | 34
+
+Block: 540459562001122
+
+34
+
+Block: 540459562001135 | 7
+
+Block: 540459562001135
+
+7
+
+Block: 540459562001136 | 2
+
+Block: 540459562001136
+
+2
+
+Block: 540459562001137 | 9
+
+Block: 540459562001137
+
+9
+
+Block: 540459562001151 | 4
+
+Block: 540459562001151
+
+4
+
+Block: 540459567002000 | 0
+
+Block: 540459567002000
+
+0
+
+Block: 540459567002001 | 4
+
+Block: 540459567002001
+
+4
+
+Block: 540459567002002 | 85
+
+Block: 540459567002002
+
+85
+
+Block: 540459567002003 | 12
+
+Block: 540459567002003
+
+12
+
+Block: 540459567002004 | 13
+
+Block: 540459567002004
+
+13
+
+Block: 540459567002005 | 18
+
+Block: 540459567002005
+
+18
+
+Block: 540459567002006 | 0
+
+Block: 540459567002006
+
+0
+
+Block: 540459567002007 | 13
+
+Block: 540459567002007
+
+13
+
+Block: 540459567002008 | 0
+
+Block: 540459567002008
+
+0
+
+Block: 540459567002009 | 2
+
+Block: 540459567002009
+
+2
+
+Block: 540459567002010 | 10
+
+Block: 540459567002010
+
+10
+
+Block: 540459567002011 | 6
+
+Block: 540459567002011
+
+6
+
+Block: 540459567002012 | 0
+
+Block: 540459567002012
+
+0
+
+Block: 540459567002013 | 0
+
+Block: 540459567002013
+
+0
+
+Block: 540459567002014 | 0
+
+Block: 540459567002014
+
+0
+
+Block: 540459567002015 | 0
+
+Block: 540459567002015
+
+0
+
+Block: 540459567005028 | 0
+
+Block: 540459567005028
+
+0
+
+Block: 540459567005029 | 185
+
+Block: 540459567005029
+
+185
+
+Block: 540459567005030 | 24
+
+Block: 540459567005030
+
+24
+
+Block: 540459567005031 | 12
+
+Block: 540459567005031
+
+12
+
+Block: 540459567005032 | 0
+
+Block: 540459567005032
+
+0
+
+Block: 540459567005047 | 0
+
+Block: 540459567005047
+
+0
+
+Block: 540459567005048 | 0
+
+Block: 540459567005048
+
+0
+
+VTD 54 Subtotal | 867
+
+VTD 54 Subtotal
+
+867
+
+VTD: 55 | 
+
+VTD: 55
+
+Block: 540459561011025 | 0
+
+Block: 540459561011025
+
+0
+
+Block: 540459561011036 | 0
+
+Block: 540459561011036
+
+0
+
+Block: 540459561011037 | 0
+
+Block: 540459561011037
+
+0
+
+Block: 540459561011038 | 0
+
+Block: 540459561011038
+
+0
+
+Block: 540459561011039 | 0
+
+Block: 540459561011039
+
+0
+
+Block: 540459561011041 | 0
+
+Block: 540459561011041
+
+0
+
+Block: 540459561011042 | 0
+
+Block: 540459561011042
+
+0
+
+Block: 540459561011043 | 0
+
+Block: 540459561011043
+
+0
+
+Block: 540459561011044 | 0
+
+Block: 540459561011044
+
+0
+
+Block: 540459561011045 | 0
+
+Block: 540459561011045
+
+0
+
+Block: 540459561011046 | 28
+
+Block: 540459561011046
+
+28
+
+Block: 540459561011047 | 3
+
+Block: 540459561011047
+
+3
+
+Block: 540459562001023 | 99
+
+Block: 540459562001023
+
+99
+
+Block: 540459562001024 | 0
+
+Block: 540459562001024
+
+0
+
+Block: 540459562001025 | 0
+
+Block: 540459562001025
+
+0
+
+Block: 540459562001026 | 0
+
+Block: 540459562001026
+
+0
+
+Block: 540459562002009 | 0
+
+Block: 540459562002009
+
+0
+
+Block: 540459562002014 | 125
+
+Block: 540459562002014
+
+125
+
+Block: 540459562002015 | 0
+
+Block: 540459562002015
+
+0
+
+Block: 540459562002016 | 0
+
+Block: 540459562002016
+
+0
+
+Block: 540459562002017 | 0
+
+Block: 540459562002017
+
+0
+
+Block: 540459562002018 | 0
+
+Block: 540459562002018
+
+0
+
+Block: 540459562002019 | 0
+
+Block: 540459562002019
+
+0
+
+Block: 540459562002020 | 0
+
+Block: 540459562002020
+
+0
+
+Block: 540459562002088 | 0
+
+Block: 540459562002088
+
+0
+
+Block: 540459562002089 | 0
+
+Block: 540459562002089
+
+0
+
+Block: 540459562002090 | 0
+
+Block: 540459562002090
+
+0
+
+Block: 540459562002091 | 0
+
+Block: 540459562002091
+
+0
+
+Block: 540459562002092 | 96
+
+Block: 540459562002092
+
+96
+
+Block: 540459562002093 | 17
+
+Block: 540459562002093
+
+17
+
+Block: 540459562002094 | 0
+
+Block: 540459562002094
+
+0
+
+Block: 540459562002095 | 11
+
+Block: 540459562002095
+
+11
+
+Block: 540459562002096 | 0
+
+Block: 540459562002096
+
+0
+
+Block: 540459562002097 | 0
+
+Block: 540459562002097
+
+0
+
+Block: 540459562002098 | 17
+
+Block: 540459562002098
+
+17
+
+Block: 540459562002099 | 0
+
+Block: 540459562002099
+
+0
+
+Block: 540459562002100 | 0
+
+Block: 540459562002100
+
+0
+
+Block: 540459562002101 | 0
+
+Block: 540459562002101
+
+0
+
+Block: 540459562002102 | 9
+
+Block: 540459562002102
+
+9
+
+Block: 540459562002103 | 26
+
+Block: 540459562002103
+
+26
+
+Block: 540459562002104 | 18
+
+Block: 540459562002104
+
+18
+
+Block: 540459562002105 | 22
+
+Block: 540459562002105
+
+22
+
+Block: 540459562002106 | 0
+
+Block: 540459562002106
+
+0
+
+Block: 540459562002107 | 0
+
+Block: 540459562002107
+
+0
+
+Block: 540459562002108 | 0
+
+Block: 540459562002108
+
+0
+
+Block: 540459562002109 | 0
+
+Block: 540459562002109
+
+0
+
+Block: 540459562002110 | 31
+
+Block: 540459562002110
+
+31
+
+Block: 540459562002111 | 18
+
+Block: 540459562002111
+
+18
+
+Block: 540459562002112 | 0
+
+Block: 540459562002112
+
+0
+
+Block: 540459562002113 | 11
+
+Block: 540459562002113
+
+11
+
+Block: 540459562002114 | 11
+
+Block: 540459562002114
+
+11
+
+Block: 540459562002115 | 0
+
+Block: 540459562002115
+
+0
+
+Block: 540459562002116 | 0
+
+Block: 540459562002116
+
+0
+
+Block: 540459562002117 | 0
+
+Block: 540459562002117
+
+0
+
+Block: 540459562002118 | 0
+
+Block: 540459562002118
+
+0
+
+Block: 540459562002119 | 7
+
+Block: 540459562002119
+
+7
+
+Block: 540459562002120 | 48
+
+Block: 540459562002120
+
+48
+
+Block: 540459562002121 | 13
+
+Block: 540459562002121
+
+13
+
+Block: 540459562002122 | 11
+
+Block: 540459562002122
+
+11
+
+Block: 540459562002123 | 52
+
+Block: 540459562002123
+
+52
+
+Block: 540459562002124 | 13
+
+Block: 540459562002124
+
+13
+
+Block: 540459562002125 | 0
+
+Block: 540459562002125
+
+0
+
+Block: 540459562002126 | 0
+
+Block: 540459562002126
+
+0
+
+Block: 540459562002127 | 2
+
+Block: 540459562002127
+
+2
+
+Block: 540459562002128 | 1
+
+Block: 540459562002128
+
+1
+
+Block: 540459562002137 | 0
+
+Block: 540459562002137
+
+0
+
+VTD 55 Subtotal | 689
+
+VTD 55 Subtotal
+
+689
+
+VTD: 56 | 486
+
+VTD: 56
+
+486
+
+VTD: 6 | 1,218
+
+VTD: 6
+
+1,218
+
+VTD: 7 | 
+
+VTD: 7
+
+Block: 540459561022032 | 188
+
+Block: 540459561022032
+
+188
+
+Block: 540459561022033 | 3
+
+Block: 540459561022033
+
+3
+
+Block: 540459561022034 | 0
+
+Block: 540459561022034
+
+0
+
+Block: 540459561022035 | 6
+
+Block: 540459561022035
+
+6
+
+Block: 540459561022036 | 0
+
+Block: 540459561022036
+
+0
+
+Block: 540459561022037 | 0
+
+Block: 540459561022037
+
+0
+
+Block: 540459561022052 | 0
+
+Block: 540459561022052
+
+0
+
+Block: 540459561022053 | 0
+
+Block: 540459561022053
+
+0
+
+Block: 540459561022054 | 0
+
+Block: 540459561022054
+
+0
+
+Block: 540459561022055 | 0
+
+Block: 540459561022055
+
+0
+
+Block: 540459561022060 | 7
+
+Block: 540459561022060
+
+7
+
+Block: 540459561022062 | 7
+
+Block: 540459561022062
+
+7
+
+Block: 540459561022063 | 4
+
+Block: 540459561022063
+
+4
+
+Block: 540459568003023 | 532
+
+Block: 540459568003023
+
+532
+
+Block: 540459568003024 | 48
+
+Block: 540459568003024
+
+48
+
+Block: 540459568003025 | 7
+
+Block: 540459568003025
+
+7
+
+Block: 540459568003026 | 10
+
+Block: 540459568003026
+
+10
+
+Block: 540459568003027 | 2
+
+Block: 540459568003027
+
+2
+
+Block: 540459568003028 | 79
+
+Block: 540459568003028
+
+79
+
+Block: 540459568003029 | 9
+
+Block: 540459568003029
+
+9
+
+Block: 540459568003030 | 0
+
+Block: 540459568003030
+
+0
+
+Block: 540459568003031 | 0
+
+Block: 540459568003031
+
+0
+
+Block: 540459568003032 | 0
+
+Block: 540459568003032
+
+0
+
+Block: 540459568003033 | 39
+
+Block: 540459568003033
+
+39
+
+Block: 540459568003034 | 27
+
+Block: 540459568003034
+
+27
+
+Block: 540459568003035 | 0
+
+Block: 540459568003035
+
+0
+
+Block: 540459568003036 | 5
+
+Block: 540459568003036
+
+5
+
+Block: 540459568003037 | 3
+
+Block: 540459568003037
+
+3
+
+Block: 540459568003038 | 31
+
+Block: 540459568003038
+
+31
+
+Block: 540459568003039 | 10
+
+Block: 540459568003039
+
+10
+
+Block: 540459568003048 | 0
+
+Block: 540459568003048
+
+0
+
+Block: 540459568003052 | 18
+
+Block: 540459568003052
+
+18
+
+Block: 540459568003053 | 0
+
+Block: 540459568003053
+
+0
+
+VTD 7 Subtotal | 1,035
+
+VTD 7 Subtotal
+
+1,035
+
+VTD: 8 | 1,028
+
+VTD: 8
+
+1,028
+
+Logan WV County Subtotal | 30,155
+
+Logan WV County Subtotal
+
+30,155
+
+Wyoming WV County | 
+
+Wyoming WV County
+
+VTD: 29 | 1,134
+
+VTD: 29
+
+1,134
+
+VTD: 32 | 
+
+VTD: 32
+
+Block: 541090029012008 | 0
+
+Block: 541090029012008
+
+0
+
+Block: 541090029012012 | 10
+
+Block: 541090029012012
+
+10
+
+Block: 541090029012016 | 58
+
+Block: 541090029012016
+
+58
+
+Block: 541090029012050 | 0
+
+Block: 541090029012050
+
+0
+
+Block: 541090029012064 | 0
+
+Block: 541090029012064
+
+0
+
+Block: 541090029012146 | 9
+
+Block: 541090029012146
+
+9
+
+VTD 32 Subtotal | 77
+
+VTD 32 Subtotal
+
+77
+
+Wyoming WV County Subtotal | 1,211
+
+Wyoming WV County Subtotal
+
+1,211
+
+District 24 Subtotal | 35,250
+
+District 24 Subtotal
+
+35,250
+
+District 25 | 
+
+District 25
+
+McDowell WV County | 
+
+McDowell WV County
+
+VTD: 105 | 
+
+VTD: 105
+
+Block: 540479538001058 | 0
+
+Block: 540479538001058
+
+0
+
+Block: 540479538001073 | 17
+
+Block: 540479538001073
+
+17
+
+Block: 540479538001074 | 27
+
+Block: 540479538001074
+
+27
+
+Block: 540479538001101 | 4
+
+Block: 540479538001101
+
+4
+
+Block: 540479538001102 | 20
+
+Block: 540479538001102
+
+20
+
+Block: 540479538001103 | 0
+
+Block: 540479538001103
+
+0
+
+Block: 540479538001104 | 0
+
+Block: 540479538001104
+
+0
+
+Block: 540479538001105 | 0
+
+Block: 540479538001105
+
+0
+
+Block: 540479538001134 | 7
+
+Block: 540479538001134
+
+7
+
+Block: 540479538001135 | 0
+
+Block: 540479538001135
+
+0
+
+Block: 540479538001141 | 0
+
+Block: 540479538001141
+
+0
+
+Block: 540479538001145 | 0
+
+Block: 540479538001145
+
+0
+
+Block: 540479538001146 | 33
+
+Block: 540479538001146
+
+33
+
+Block: 540479545041022 | 0
+
+Block: 540479545041022
+
+0
+
+Block: 540479545041023 | 40
+
+Block: 540479545041023
+
+40
+
+Block: 540479545041024 | 0
+
+Block: 540479545041024
+
+0
+
+Block: 540479545041025 | 0
+
+Block: 540479545041025
+
+0
+
+Block: 540479545041026 | 2
+
+Block: 540479545041026
+
+2
+
+Block: 540479545041028 | 8
+
+Block: 540479545041028
+
+8
+
+Block: 540479545041029 | 0
+
+Block: 540479545041029
+
+0
+
+Block: 540479545041056 | 54
+
+Block: 540479545041056
+
+54
+
+VTD 105 Subtotal | 212
+
+VTD 105 Subtotal
+
+212
+
+VTD: 109 | 108
+
+VTD: 109
+
+108
+
+VTD: 20 | 499
+
+VTD: 20
+
+499
+
+VTD: 21 | 381
+
+VTD: 21
+
+381
+
+VTD: 23 | 821
+
+VTD: 23
+
+821
+
+McDowell WV County Subtotal | 2,021
+
+McDowell WV County Subtotal
+
+2,021
+
+Mercer WV County | 
+
+Mercer WV County
+
+VTD: 49 | 298
+
+VTD: 49
+
+298
+
+VTD: 52 | 458
+
+VTD: 52
+
+458
+
+VTD: 54 | 1,337
+
+VTD: 54
+
+1,337
+
+Mercer WV County Subtotal | 2,093
+
+Mercer WV County Subtotal
+
+2,093
+
+Wyoming WV County | 
+
+Wyoming WV County
+
+VTD: 1 | 1,134
+
+VTD: 1
+
+1,134
+
+VTD: 10 | 567
+
+VTD: 10
+
+567
+
+VTD: 12 | 416
+
+VTD: 12
+
+416
+
+VTD: 13 | 517
+
+VTD: 13
+
+517
+
+VTD: 14 | 583
+
+VTD: 14
+
+583
+
+VTD: 15 | 444
+
+VTD: 15
+
+444
+
+VTD: 16 | 758
+
+VTD: 16
+
+758
+
+VTD: 17 | 497
+
+VTD: 17
+
+497
+
+VTD: 18 | 376
+
+VTD: 18
+
+376
+
+VTD: 19 | 457
+
+VTD: 19
+
+457
+
+VTD: 2 | 687
+
+VTD: 2
+
+687
+
+VTD: 20 | 
+
+VTD: 20
+
+Block: 541090029012035 | 26
+
+Block: 541090029012035
+
+26
+
+Block: 541090029012046 | 0
+
+Block: 541090029012046
+
+0
+
+Block: 541090029012065 | 0
+
+Block: 541090029012065
+
+0
+
+Block: 541090029012066 | 4
+
+Block: 541090029012066
+
+4
+
+Block: 541090029012067 | 0
+
+Block: 541090029012067
+
+0
+
+Block: 541090029012068 | 0
+
+Block: 541090029012068
+
+0
+
+Block: 541090029012070 | 0
+
+Block: 541090029012070
+
+0
+
+Block: 541090029012071 | 3
+
+Block: 541090029012071
+
+3
+
+Block: 541090029012072 | 0
+
+Block: 541090029012072
+
+0
+
+Block: 541090029012073 | 0
+
+Block: 541090029012073
+
+0
+
+Block: 541090029012074 | 12
+
+Block: 541090029012074
+
+12
+
+Block: 541090029012075 | 60
+
+Block: 541090029012075
+
+60
+
+Block: 541090029012076 | 7
+
+Block: 541090029012076
+
+7
+
+Block: 541090029012077 | 0
+
+Block: 541090029012077
+
+0
+
+Block: 541090029012078 | 35
+
+Block: 541090029012078
+
+35
+
+Block: 541090029012079 | 37
+
+Block: 541090029012079
+
+37
+
+Block: 541090029012080 | 0
+
+Block: 541090029012080
+
+0
+
+Block: 541090029012081 | 25
+
+Block: 541090029012081
+
+25
+
+Block: 541090029012087 | 15
+
+Block: 541090029012087
+
+15
+
+Block: 541090029022003 | 0
+
+Block: 541090029022003
+
+0
+
+Block: 541090029022007 | 2
+
+Block: 541090029022007
+
+2
+
+Block: 541090029022009 | 6
+
+Block: 541090029022009
+
+6
+
+Block: 541090029022047 | 0
+
+Block: 541090029022047
+
+0
+
+Block: 541090029022048 | 0
+
+Block: 541090029022048
+
+0
+
+Block: 541090029022053 | 4
+
+Block: 541090029022053
+
+4
+
+Block: 541090029022054 | 8
+
+Block: 541090029022054
+
+8
+
+Block: 541090029022063 | 0
+
+Block: 541090029022063
+
+0
+
+Block: 541090029022064 | 0
+
+Block: 541090029022064
+
+0
+
+Block: 541090029022070 | 64
+
+Block: 541090029022070
+
+64
+
+Block: 541090029022071 | 0
+
+Block: 541090029022071
+
+0
+
+Block: 541090029022072 | 113
+
+Block: 541090029022072
+
+113
+
+Block: 541090029022073 | 20
+
+Block: 541090029022073
+
+20
+
+Block: 541090029022074 | 108
+
+Block: 541090029022074
+
+108
+
+Block: 541090029022075 | 5
+
+Block: 541090029022075
+
+5
+
+Block: 541090029022078 | 4
+
+Block: 541090029022078
+
+4
+
+Block: 541090029022079 | 5
+
+Block: 541090029022079
+
+5
+
+Block: 541090029022145 | 0
+
+Block: 541090029022145
+
+0
+
+VTD 20 Subtotal | 563
+
+VTD 20 Subtotal
+
+563
+
+VTD: 26 | 957
+
+VTD: 26
+
+957
+
+VTD: 32 | 
+
+VTD: 32
+
+Block: 541090029012000 | 273
+
+Block: 541090029012000
+
+273
+
+Block: 541090029012001 | 0
+
+Block: 541090029012001
+
+0
+
+Block: 541090029012002 | 2
+
+Block: 541090029012002
+
+2
+
+Block: 541090029012003 | 0
+
+Block: 541090029012003
+
+0
+
+Block: 541090029012004 | 0
+
+Block: 541090029012004
+
+0
+
+Block: 541090029012005 | 0
+
+Block: 541090029012005
+
+0
+
+Block: 541090029012007 | 0
+
+Block: 541090029012007
+
+0
+
+Block: 541090029012009 | 3
+
+Block: 541090029012009
+
+3
+
+Block: 541090029012010 | 0
+
+Block: 541090029012010
+
+0
+
+Block: 541090029012011 | 0
+
+Block: 541090029012011
+
+0
+
+Block: 541090029012013 | 0
+
+Block: 541090029012013
+
+0
+
+Block: 541090029012014 | 0
+
+Block: 541090029012014
+
+0
+
+Block: 541090029012015 | 0
+
+Block: 541090029012015
+
+0
+
+Block: 541090029012017 | 2
+
+Block: 541090029012017
+
+2
+
+Block: 541090029012051 | 122
+
+Block: 541090029012051
+
+122
+
+Block: 541090029012052 | 34
+
+Block: 541090029012052
+
+34
+
+Block: 541090029012053 | 17
+
+Block: 541090029012053
+
+17
+
+Block: 541090029012054 | 0
+
+Block: 541090029012054
+
+0
+
+Block: 541090029012055 | 11
+
+Block: 541090029012055
+
+11
+
+Block: 541090029012056 | 15
+
+Block: 541090029012056
+
+15
+
+Block: 541090029012057 | 15
+
+Block: 541090029012057
+
+15
+
+Block: 541090029012058 | 17
+
+Block: 541090029012058
+
+17
+
+Block: 541090029012059 | 35
+
+Block: 541090029012059
+
+35
+
+Block: 541090029012061 | 7
+
+Block: 541090029012061
+
+7
+
+Block: 541090029012062 | 7
+
+Block: 541090029012062
+
+7
+
+Block: 541090029012063 | 3
+
+Block: 541090029012063
+
+3
+
+Block: 541090029012069 | 0
+
+Block: 541090029012069
+
+0
+
+Block: 541090029012082 | 0
+
+Block: 541090029012082
+
+0
+
+Block: 541090029012109 | 49
+
+Block: 541090029012109
+
+49
+
+Block: 541090029012110 | 3
+
+Block: 541090029012110
+
+3
+
+Block: 541090029012111 | 0
+
+Block: 541090029012111
+
+0
+
+Block: 541090029012131 | 15
+
+Block: 541090029012131
+
+15
+
+Block: 541090029012132 | 9
+
+Block: 541090029012132
+
+9
+
+Block: 541090029012133 | 33
+
+Block: 541090029012133
+
+33
+
+Block: 541090029012134 | 21
+
+Block: 541090029012134
+
+21
+
+Block: 541090029012136 | 36
+
+Block: 541090029012136
+
+36
+
+Block: 541090029021053 | 0
+
+Block: 541090029021053
+
+0
+
+Block: 541090029021054 | 0
+
+Block: 541090029021054
+
+0
+
+Block: 541090029021055 | 0
+
+Block: 541090029021055
+
+0
+
+Block: 541090029021056 | 57
+
+Block: 541090029021056
+
+57
+
+Block: 541090029021057 | 32
+
+Block: 541090029021057
+
+32
+
+Block: 541090029021058 | 10
+
+Block: 541090029021058
+
+10
+
+Block: 541090029021059 | 7
+
+Block: 541090029021059
+
+7
+
+Block: 541090029021060 | 13
+
+Block: 541090029021060
+
+13
+
+Block: 541090029021061 | 25
+
+Block: 541090029021061
+
+25
+
+Block: 541090029021062 | 24
+
+Block: 541090029021062
+
+24
+
+Block: 541090029021063 | 9
+
+Block: 541090029021063
+
+9
+
+Block: 541090029021064 | 14
+
+Block: 541090029021064
+
+14
+
+Block: 541090029022002 | 4
+
+Block: 541090029022002
+
+4
+
+Block: 541090029022004 | 0
+
+Block: 541090029022004
+
+0
+
+Block: 541090029022005 | 12
+
+Block: 541090029022005
+
+12
+
+Block: 541090029022008 | 0
+
+Block: 541090029022008
+
+0
+
+Block: 541090029022010 | 34
+
+Block: 541090029022010
+
+34
+
+Block: 541090029022011 | 2
+
+Block: 541090029022011
+
+2
+
+Block: 541090029022012 | 4
+
+Block: 541090029022012
+
+4
+
+Block: 541090029022013 | 8
+
+Block: 541090029022013
+
+8
+
+Block: 541090029022014 | 1
+
+Block: 541090029022014
+
+1
+
+Block: 541090029022015 | 0
+
+Block: 541090029022015
+
+0
+
+Block: 541090029022016 | 2
+
+Block: 541090029022016
+
+2
+
+Block: 541090029022080 | 12
+
+Block: 541090029022080
+
+12
+
+VTD 32 Subtotal | 999
+
+VTD 32 Subtotal
+
+999
+
+VTD: 33 | 705
+
+VTD: 33
+
+705
+
+VTD: 34 | 289
+
+VTD: 34
+
+289
+
+VTD: 37 | 672
+
+VTD: 37
+
+672
+
+VTD: 38 | 314
+
+VTD: 38
+
+314
+
+VTD: 39 | 356
+
+VTD: 39
+
+356
+
+VTD: 4 | 264
+
+VTD: 4
+
+264
+
+VTD: 43 | 947
+
+VTD: 43
+
+947
+
+VTD: 44 | 741
+
+VTD: 44
+
+741
+
+VTD: 6 | 730
+
+VTD: 6
+
+730
+
+VTD: 7 | 423
+
+VTD: 7
+
+423
+
+VTD: 9 | 579
+
+VTD: 9
+
+579
+
+Wyoming WV County Subtotal | 14,975
+
+Wyoming WV County Subtotal
+
+14,975
+
+District 25 Subtotal | 19,089
+
+District 25 Subtotal
+
+19,089
+
+District 26 | 
+
+District 26
+
+McDowell WV County | 
+
+McDowell WV County
+
+VTD: 1 | 351
+
+VTD: 1
+
+351
+
+VTD: 100 | 896
+
+VTD: 100
+
+896
+
+VTD: 102 | 473
+
+VTD: 102
+
+473
+
+VTD: 103 | 301
+
+VTD: 103
+
+301
+
+VTD: 105 | 
+
+VTD: 105
+
+Block: 540479538001049 | 0
+
+Block: 540479538001049
+
+0
+
+Block: 540479538001050 | 0
+
+Block: 540479538001050
+
+0
+
+Block: 540479538001051 | 0
+
+Block: 540479538001051
+
+0
+
+Block: 540479538001069 | 0
+
+Block: 540479538001069
+
+0
+
+Block: 540479538001070 | 0
+
+Block: 540479538001070
+
+0
+
+Block: 540479538001071 | 2
+
+Block: 540479538001071
+
+2
+
+Block: 540479538001072 | 0
+
+Block: 540479538001072
+
+0
+
+Block: 540479538001098 | 0
+
+Block: 540479538001098
+
+0
+
+Block: 540479538001099 | 45
+
+Block: 540479538001099
+
+45
+
+Block: 540479538001100 | 0
+
+Block: 540479538001100
+
+0
+
+Block: 540479539003019 | 12
+
+Block: 540479539003019
+
+12
+
+Block: 540479539003020 | 2
+
+Block: 540479539003020
+
+2
+
+Block: 540479539003021 | 0
+
+Block: 540479539003021
+
+0
+
+Block: 540479539003022 | 0
+
+Block: 540479539003022
+
+0
+
+Block: 540479539003023 | 0
+
+Block: 540479539003023
+
+0
+
+Block: 540479539003025 | 0
+
+Block: 540479539003025
+
+0
+
+Block: 540479539003026 | 0
+
+Block: 540479539003026
+
+0
+
+Block: 540479539003027 | 0
+
+Block: 540479539003027
+
+0
+
+Block: 540479539003070 | 0
+
+Block: 540479539003070
+
+0
+
+Block: 540479539003071 | 0
+
+Block: 540479539003071
+
+0
+
+Block: 540479539003072 | 0
+
+Block: 540479539003072
+
+0
+
+Block: 540479539003073 | 0
+
+Block: 540479539003073
+
+0
+
+Block: 540479539003086 | 0
+
+Block: 540479539003086
+
+0
+
+Block: 540479539003087 | 75
+
+Block: 540479539003087
+
+75
+
+Block: 540479539003088 | 3
+
+Block: 540479539003088
+
+3
+
+Block: 540479539003089 | 0
+
+Block: 540479539003089
+
+0
+
+Block: 540479539003090 | 1
+
+Block: 540479539003090
+
+1
+
+Block: 540479539003091 | 0
+
+Block: 540479539003091
+
+0
+
+Block: 540479539003092 | 26
+
+Block: 540479539003092
+
+26
+
+Block: 540479539003093 | 1
+
+Block: 540479539003093
+
+1
+
+Block: 540479539003094 | 0
+
+Block: 540479539003094
+
+0
+
+Block: 540479539003095 | 0
+
+Block: 540479539003095
+
+0
+
+Block: 540479539003096 | 0
+
+Block: 540479539003096
+
+0
+
+Block: 540479539003097 | 0
+
+Block: 540479539003097
+
+0
+
+Block: 540479539003104 | 35
+
+Block: 540479539003104
+
+35
+
+Block: 540479539003105 | 0
+
+Block: 540479539003105
+
+0
+
+Block: 540479539003106 | 0
+
+Block: 540479539003106
+
+0
+
+Block: 540479539003107 | 0
+
+Block: 540479539003107
+
+0
+
+Block: 540479539003108 | 0
+
+Block: 540479539003108
+
+0
+
+Block: 540479539003113 | 0
+
+Block: 540479539003113
+
+0
+
+Block: 540479539003114 | 0
+
+Block: 540479539003114
+
+0
+
+Block: 540479539003116 | 6
+
+Block: 540479539003116
+
+6
+
+Block: 540479539003117 | 4
+
+Block: 540479539003117
+
+4
+
+Block: 540479539003118 | 3
+
+Block: 540479539003118
+
+3
+
+Block: 540479539003119 | 0
+
+Block: 540479539003119
+
+0
+
+Block: 540479539003120 | 0
+
+Block: 540479539003120
+
+0
+
+Block: 540479539003121 | 0
+
+Block: 540479539003121
+
+0
+
+Block: 540479539003122 | 23
+
+Block: 540479539003122
+
+23
+
+Block: 540479545041021 | 0
+
+Block: 540479545041021
+
+0
+
+Block: 540479545041027 | 0
+
+Block: 540479545041027
+
+0
+
+Block: 540479545041042 | 0
+
+Block: 540479545041042
+
+0
+
+Block: 540479545041043 | 65
+
+Block: 540479545041043
+
+65
+
+Block: 540479545041044 | 0
+
+Block: 540479545041044
+
+0
+
+Block: 540479545041045 | 0
+
+Block: 540479545041045
+
+0
+
+Block: 540479545041046 | 0
+
+Block: 540479545041046
+
+0
+
+Block: 540479545041047 | 0
+
+Block: 540479545041047
+
+0
+
+Block: 540479545041048 | 0
+
+Block: 540479545041048
+
+0
+
+Block: 540479545041049 | 0
+
+Block: 540479545041049
+
+0
+
+Block: 540479545041050 | 0
+
+Block: 540479545041050
+
+0
+
+Block: 540479545041051 | 108
+
+Block: 540479545041051
+
+108
+
+Block: 540479545041052 | 17
+
+Block: 540479545041052
+
+17
+
+Block: 540479545041053 | 0
+
+Block: 540479545041053
+
+0
+
+Block: 540479545041054 | 0
+
+Block: 540479545041054
+
+0
+
+Block: 540479545041055 | 1
+
+Block: 540479545041055
+
+1
+
+Block: 540479545041057 | 12
+
+Block: 540479545041057
+
+12
+
+Block: 540479545041058 | 0
+
+Block: 540479545041058
+
+0
+
+Block: 540479545041059 | 0
+
+Block: 540479545041059
+
+0
+
+Block: 540479545041066 | 0
+
+Block: 540479545041066
+
+0
+
+Block: 540479545041067 | 0
+
+Block: 540479545041067
+
+0
+
+Block: 540479545041068 | 12
+
+Block: 540479545041068
+
+12
+
+Block: 540479545041069 | 0
+
+Block: 540479545041069
+
+0
+
+Block: 540479545041070 | 0
+
+Block: 540479545041070
+
+0
+
+Block: 540479545041071 | 0
+
+Block: 540479545041071
+
+0
+
+Block: 540479545041072 | 0
+
+Block: 540479545041072
+
+0
+
+Block: 540479545041073 | 0
+
+Block: 540479545041073
+
+0
+
+Block: 540479545041074 | 0
+
+Block: 540479545041074
+
+0
+
+Block: 540479545041078 | 0
+
+Block: 540479545041078
+
+0
+
+Block: 540479545041079 | 0
+
+Block: 540479545041079
+
+0
+
+Block: 540479545041080 | 0
+
+Block: 540479545041080
+
+0
+
+Block: 540479545041081 | 0
+
+Block: 540479545041081
+
+0
+
+Block: 540479545041082 | 0
+
+Block: 540479545041082
+
+0
+
+Block: 540479545041083 | 0
+
+Block: 540479545041083
+
+0
+
+Block: 540479545041091 | 0
+
+Block: 540479545041091
+
+0
+
+Block: 540479545041092 | 0
+
+Block: 540479545041092
+
+0
+
+Block: 540479545041093 | 0
+
+Block: 540479545041093
+
+0
+
+Block: 540479545041094 | 7
+
+Block: 540479545041094
+
+7
+
+Block: 540479545041095 | 0
+
+Block: 540479545041095
+
+0
+
+Block: 540479545041096 | 9
+
+Block: 540479545041096
+
+9
+
+Block: 540479545041097 | 0
+
+Block: 540479545041097
+
+0
+
+Block: 540479545041098 | 0
+
+Block: 540479545041098
+
+0
+
+Block: 540479545041099 | 0
+
+Block: 540479545041099
+
+0
+
+Block: 540479545041100 | 0
+
+Block: 540479545041100
+
+0
+
+Block: 540479545041101 | 2
+
+Block: 540479545041101
+
+2
+
+Block: 540479545041103 | 0
+
+Block: 540479545041103
+
+0
+
+Block: 540479545041104 | 0
+
+Block: 540479545041104
+
+0
+
+Block: 540479545041105 | 0
+
+Block: 540479545041105
+
+0
+
+Block: 540479545041106 | 0
+
+Block: 540479545041106
+
+0
+
+Block: 540479545041107 | 0
+
+Block: 540479545041107
+
+0
+
+Block: 540479545041108 | 0
+
+Block: 540479545041108
+
+0
+
+Block: 540479545041109 | 0
+
+Block: 540479545041109
+
+0
+
+Block: 540479545041110 | 0
+
+Block: 540479545041110
+
+0
+
+Block: 540479545041111 | 48
+
+Block: 540479545041111
+
+48
+
+Block: 540479545041112 | 9
+
+Block: 540479545041112
+
+9
+
+Block: 540479545041113 | 6
+
+Block: 540479545041113
+
+6
+
+Block: 540479545041114 | 0
+
+Block: 540479545041114
+
+0
+
+Block: 540479545041115 | 0
+
+Block: 540479545041115
+
+0
+
+Block: 540479545041116 | 0
+
+Block: 540479545041116
+
+0
+
+Block: 540479545041117 | 0
+
+Block: 540479545041117
+
+0
+
+Block: 540479545041118 | 0
+
+Block: 540479545041118
+
+0
+
+Block: 540479545041119 | 0
+
+Block: 540479545041119
+
+0
+
+Block: 540479545041120 | 0
+
+Block: 540479545041120
+
+0
+
+Block: 540479545041121 | 0
+
+Block: 540479545041121
+
+0
+
+Block: 540479545041122 | 0
+
+Block: 540479545041122
+
+0
+
+Block: 540479545041123 | 0
+
+Block: 540479545041123
+
+0
+
+Block: 540479545041126 | 0
+
+Block: 540479545041126
+
+0
+
+Block: 540479545041127 | 0
+
+Block: 540479545041127
+
+0
+
+Block: 540479545041128 | 0
+
+Block: 540479545041128
+
+0
+
+Block: 540479545041129 | 14
+
+Block: 540479545041129
+
+14
+
+Block: 540479545041130 | 0
+
+Block: 540479545041130
+
+0
+
+Block: 540479545041131 | 0
+
+Block: 540479545041131
+
+0
+
+Block: 540479545041132 | 18
+
+Block: 540479545041132
+
+18
+
+Block: 540479545041135 | 0
+
+Block: 540479545041135
+
+0
+
+Block: 540479545041136 | 0
+
+Block: 540479545041136
+
+0
+
+Block: 540479545041137 | 0
+
+Block: 540479545041137
+
+0
+
+Block: 540479545041138 | 0
+
+Block: 540479545041138
+
+0
+
+Block: 540479545042006 | 55
+
+Block: 540479545042006
+
+55
+
+Block: 540479545042007 | 0
+
+Block: 540479545042007
+
+0
+
+Block: 540479545042008 | 0
+
+Block: 540479545042008
+
+0
+
+Block: 540479545042009 | 3
+
+Block: 540479545042009
+
+3
+
+Block: 540479545042010 | 19
+
+Block: 540479545042010
+
+19
+
+Block: 540479545042011 | 0
+
+Block: 540479545042011
+
+0
+
+Block: 540479545042012 | 0
+
+Block: 540479545042012
+
+0
+
+Block: 540479545042014 | 8
+
+Block: 540479545042014
+
+8
+
+Block: 540479545042015 | 7
+
+Block: 540479545042015
+
+7
+
+Block: 540479545042016 | 0
+
+Block: 540479545042016
+
+0
+
+Block: 540479545042017 | 0
+
+Block: 540479545042017
+
+0
+
+Block: 540479545042018 | 0
+
+Block: 540479545042018
+
+0
+
+Block: 540479545042019 | 6
+
+Block: 540479545042019
+
+6
+
+Block: 540479545042020 | 77
+
+Block: 540479545042020
+
+77
+
+Block: 540479545042021 | 8
+
+Block: 540479545042021
+
+8
+
+Block: 540479545042022 | 18
+
+Block: 540479545042022
+
+18
+
+Block: 540479545042023 | 1
+
+Block: 540479545042023
+
+1
+
+Block: 540479545042024 | 29
+
+Block: 540479545042024
+
+29
+
+Block: 540479545042025 | 0
+
+Block: 540479545042025
+
+0
+
+Block: 540479545042026 | 0
+
+Block: 540479545042026
+
+0
+
+Block: 540479545042027 | 19
+
+Block: 540479545042027
+
+19
+
+Block: 540479545042028 | 5
+
+Block: 540479545042028
+
+5
+
+Block: 540479545042029 | 0
+
+Block: 540479545042029
+
+0
+
+Block: 540479545042030 | 12
+
+Block: 540479545042030
+
+12
+
+Block: 540479545042031 | 0
+
+Block: 540479545042031
+
+0
+
+Block: 540479545042032 | 103
+
+Block: 540479545042032
+
+103
+
+Block: 540479545042033 | 0
+
+Block: 540479545042033
+
+0
+
+Block: 540479545042034 | 0
+
+Block: 540479545042034
+
+0
+
+Block: 540479545042035 | 15
+
+Block: 540479545042035
+
+15
+
+Block: 540479545042036 | 45
+
+Block: 540479545042036
+
+45
+
+Block: 540479545042037 | 0
+
+Block: 540479545042037
+
+0
+
+Block: 540479545042038 | 10
+
+Block: 540479545042038
+
+10
+
+Block: 540479545042044 | 18
+
+Block: 540479545042044
+
+18
+
+Block: 540479545042046 | 0
+
+Block: 540479545042046
+
+0
+
+Block: 540479545042047 | 0
+
+Block: 540479545042047
+
+0
+
+Block: 540479545042048 | 19
+
+Block: 540479545042048
+
+19
+
+Block: 540479545042049 | 0
+
+Block: 540479545042049
+
+0
+
+Block: 540479545042052 | 15
+
+Block: 540479545042052
+
+15
+
+Block: 540479545042053 | 0
+
+Block: 540479545042053
+
+0
+
+Block: 540479545042054 | 0
+
+Block: 540479545042054
+
+0
+
+Block: 540479545042055 | 0
+
+Block: 540479545042055
+
+0
+
+Block: 540479545042061 | 0
+
+Block: 540479545042061
+
+0
+
+Block: 540479545042062 | 0
+
+Block: 540479545042062
+
+0
+
+Block: 540479545042071 | 14
+
+Block: 540479545042071
+
+14
+
+Block: 540479545042072 | 4
+
+Block: 540479545042072
+
+4
+
+Block: 540479545042073 | 0
+
+Block: 540479545042073
+
+0
+
+Block: 540479545042074 | 0
+
+Block: 540479545042074
+
+0
+
+VTD 105 Subtotal | 1,076
+
+VTD 105 Subtotal
+
+1,076
+
+VTD: 106 | 302
+
+VTD: 106
+
+302
+
+VTD: 11 | 506
+
+VTD: 11
+
+506
+
+VTD: 116 | 382
+
+VTD: 116
+
+382
+
+VTD: 14 | 288
+
+VTD: 14
+
+288
+
+VTD: 17 | 291
+
+VTD: 17
+
+291
+
+VTD: 26 | 545
+
+VTD: 26
+
+545
+
+VTD: 28 | 1,738
+
+VTD: 28
+
+1,738
+
+VTD: 32 | 337
+
+VTD: 32
+
+337
+
+VTD: 34 | 811
+
+VTD: 34
+
+811
+
+VTD: 40 | 729
+
+VTD: 40
+
+729
+
+VTD: 50 | 360
+
+VTD: 50
+
+360
+
+VTD: 58 | 171
+
+VTD: 58
+
+171
+
+VTD: 6 | 436
+
+VTD: 6
+
+436
+
+VTD: 60 | 679
+
+VTD: 60
+
+679
+
+VTD: 63 | 281
+
+VTD: 63
+
+281
+
+VTD: 66 | 180
+
+VTD: 66
+
+180
+
+VTD: 72 | 566
+
+VTD: 72
+
+566
+
+VTD: 73 | 512
+
+VTD: 73
+
+512
+
+VTD: 76 | 196
+
+VTD: 76
+
+196
+
+VTD: 78 | 436
+
+VTD: 78
+
+436
+
+VTD: 81 | 113
+
+VTD: 81
+
+113
+
+VTD: 84 | 920
+
+VTD: 84
+
+920
+
+VTD: 85 | 66
+
+VTD: 85
+
+66
+
+VTD: 86 | 306
+
+VTD: 86
+
+306
+
+VTD: 87 | 649
+
+VTD: 87
+
+649
+
+VTD: 91 | 499
+
+VTD: 91
+
+499
+
+VTD: 93 | 296
+
+VTD: 93
+
+296
+
+VTD: 98 | 138
+
+VTD: 98
+
+138
+
+McDowell WV County Subtotal | 15,830
+
+McDowell WV County Subtotal
+
+15,830
+
+Mercer WV County | 
+
+Mercer WV County
+
+VTD: 2 | 
+
+VTD: 2
+
+Block: 540550017002013 | 73
+
+Block: 540550017002013
+
+73
+
+Block: 540550017002014 | 134
+
+Block: 540550017002014
+
+134
+
+Block: 540550017002015 | 0
+
+Block: 540550017002015
+
+0
+
+Block: 540550017002016 | 9
+
+Block: 540550017002016
+
+9
+
+Block: 540550017002017 | 0
+
+Block: 540550017002017
+
+0
+
+Block: 540550017002027 | 0
+
+Block: 540550017002027
+
+0
+
+Block: 540550017002028 | 66
+
+Block: 540550017002028
+
+66
+
+Block: 540550017002029 | 0
+
+Block: 540550017002029
+
+0
+
+Block: 540550017002030 | 0
+
+Block: 540550017002030
+
+0
+
+Block: 540550017002031 | 0
+
+Block: 540550017002031
+
+0
+
+Block: 540550017002032 | 181
+
+Block: 540550017002032
+
+181
+
+Block: 540550017002033 | 19
+
+Block: 540550017002033
+
+19
+
+Block: 540550017002034 | 50
+
+Block: 540550017002034
+
+50
+
+Block: 540550017002035 | 36
+
+Block: 540550017002035
+
+36
+
+Block: 540550017002036 | 0
+
+Block: 540550017002036
+
+0
+
+Block: 540550017002039 | 0
+
+Block: 540550017002039
+
+0
+
+Block: 540550017002040 | 20
+
+Block: 540550017002040
+
+20
+
+Block: 540550017002052 | 68
+
+Block: 540550017002052
+
+68
+
+Block: 540550017002053 | 47
+
+Block: 540550017002053
+
+47
+
+Block: 540550017002054 | 2
+
+Block: 540550017002054
+
+2
+
+Block: 540550017002055 | 0
+
+Block: 540550017002055
+
+0
+
+Block: 540550017002056 | 6
+
+Block: 540550017002056
+
+6
+
+Block: 540550017002057 | 0
+
+Block: 540550017002057
+
+0
+
+Block: 540550017002058 | 48
+
+Block: 540550017002058
+
+48
+
+Block: 540550017002059 | 0
+
+Block: 540550017002059
+
+0
+
+Block: 540550017002060 | 0
+
+Block: 540550017002060
+
+0
+
+Block: 540550017002061 | 0
+
+Block: 540550017002061
+
+0
+
+Block: 540550017002062 | 9
+
+Block: 540550017002062
+
+9
+
+Block: 540550017002063 | 27
+
+Block: 540550017002063
+
+27
+
+Block: 540550017002064 | 17
+
+Block: 540550017002064
+
+17
+
+Block: 540550017002065 | 12
+
+Block: 540550017002065
+
+12
+
+Block: 540550017002073 | 23
+
+Block: 540550017002073
+
+23
+
+Block: 540550017002074 | 21
+
+Block: 540550017002074
+
+21
+
+Block: 540550017002075 | 2
+
+Block: 540550017002075
+
+2
+
+Block: 540550017002076 | 40
+
+Block: 540550017002076
+
+40
+
+Block: 540550017002081 | 4
+
+Block: 540550017002081
+
+4
+
+Block: 540550017002101 | 0
+
+Block: 540550017002101
+
+0
+
+Block: 540550017003042 | 16
+
+Block: 540550017003042
+
+16
+
+Block: 540550017003043 | 0
+
+Block: 540550017003043
+
+0
+
+Block: 540550017003044 | 0
+
+Block: 540550017003044
+
+0
+
+Block: 540550017003045 | 0
+
+Block: 540550017003045
+
+0
+
+Block: 540550017003046 | 0
+
+Block: 540550017003046
+
+0
+
+Block: 540550017003049 | 0
+
+Block: 540550017003049
+
+0
+
+Block: 540550017003050 | 0
+
+Block: 540550017003050
+
+0
+
+Block: 540550017003051 | 0
+
+Block: 540550017003051
+
+0
+
+Block: 540550017003052 | 0
+
+Block: 540550017003052
+
+0
+
+VTD 2 Subtotal | 930
+
+VTD 2 Subtotal
+
+930
+
+VTD: 60 (5405560) | 477
+
+VTD: 60 (5405560)
+
+477
+
+VTD: 61 | 224
+
+VTD: 61
+
+224
+
+VTD: 66 | 
+
+VTD: 66
+
+Block: 540550016002041 | 9
+
+Block: 540550016002041
+
+9
+
+Block: 540550016002042 | 1
+
+Block: 540550016002042
+
+1
+
+Block: 540550016002043 | 0
+
+Block: 540550016002043
+
+0
+
+Block: 540550016002044 | 0
+
+Block: 540550016002044
+
+0
+
+Block: 540550016002045 | 0
+
+Block: 540550016002045
+
+0
+
+Block: 540550016002050 | 0
+
+Block: 540550016002050
+
+0
+
+Block: 540550016002059 | 5
+
+Block: 540550016002059
+
+5
+
+Block: 540550016002060 | 4
+
+Block: 540550016002060
+
+4
+
+Block: 540550016002061 | 3
+
+Block: 540550016002061
+
+3
+
+Block: 540550016002062 | 6
+
+Block: 540550016002062
+
+6
+
+Block: 540550016002063 | 0
+
+Block: 540550016002063
+
+0
+
+Block: 540550016002064 | 0
+
+Block: 540550016002064
+
+0
+
+Block: 540550016002065 | 0
+
+Block: 540550016002065
+
+0
+
+Block: 540550016002068 | 6
+
+Block: 540550016002068
+
+6
+
+Block: 540550016002069 | 21
+
+Block: 540550016002069
+
+21
+
+Block: 540550016002070 | 14
+
+Block: 540550016002070
+
+14
+
+Block: 540550016002071 | 0
+
+Block: 540550016002071
+
+0
+
+Block: 540550016002072 | 19
+
+Block: 540550016002072
+
+19
+
+Block: 540550016002073 | 2
+
+Block: 540550016002073
+
+2
+
+Block: 540550016002074 | 7
+
+Block: 540550016002074
+
+7
+
+Block: 540550016002075 | 0
+
+Block: 540550016002075
+
+0
+
+Block: 540550016002076 | 7
+
+Block: 540550016002076
+
+7
+
+Block: 540550016002077 | 0
+
+Block: 540550016002077
+
+0
+
+Block: 540550016002080 | 6
+
+Block: 540550016002080
+
+6
+
+Block: 540550016002081 | 9
+
+Block: 540550016002081
+
+9
+
+Block: 540550016002082 | 0
+
+Block: 540550016002082
+
+0
+
+Block: 540550016002083 | 0
+
+Block: 540550016002083
+
+0
+
+Block: 540550016002084 | 9
+
+Block: 540550016002084
+
+9
+
+Block: 540550016002085 | 50
+
+Block: 540550016002085
+
+50
+
+Block: 540550016002086 | 2
+
+Block: 540550016002086
+
+2
+
+Block: 540550016002087 | 12
+
+Block: 540550016002087
+
+12
+
+Block: 540550016002088 | 4
+
+Block: 540550016002088
+
+4
+
+Block: 540550016002089 | 0
+
+Block: 540550016002089
+
+0
+
+Block: 540550016002090 | 0
+
+Block: 540550016002090
+
+0
+
+Block: 540550016002094 | 4
+
+Block: 540550016002094
+
+4
+
+Block: 540550016002095 | 5
+
+Block: 540550016002095
+
+5
+
+Block: 540550016002102 | 6
+
+Block: 540550016002102
+
+6
+
+Block: 540550016002106 | 0
+
+Block: 540550016002106
+
+0
+
+Block: 540550016002107 | 22
+
+Block: 540550016002107
+
+22
+
+Block: 540550017001040 | 4
+
+Block: 540550017001040
+
+4
+
+Block: 540550017002006 | 6
+
+Block: 540550017002006
+
+6
+
+Block: 540550017002007 | 0
+
+Block: 540550017002007
+
+0
+
+Block: 540550017002008 | 0
+
+Block: 540550017002008
+
+0
+
+Block: 540550017002009 | 0
+
+Block: 540550017002009
+
+0
+
+Block: 540550017002010 | 0
+
+Block: 540550017002010
+
+0
+
+Block: 540550017002011 | 0
+
+Block: 540550017002011
+
+0
+
+Block: 540550017002066 | 2
+
+Block: 540550017002066
+
+2
+
+Block: 540550017002067 | 50
+
+Block: 540550017002067
+
+50
+
+Block: 540550017002068 | 0
+
+Block: 540550017002068
+
+0
+
+Block: 540550017002069 | 0
+
+Block: 540550017002069
+
+0
+
+Block: 540550017002070 | 0
+
+Block: 540550017002070
+
+0
+
+Block: 540550017002071 | 26
+
+Block: 540550017002071
+
+26
+
+Block: 540550017002072 | 0
+
+Block: 540550017002072
+
+0
+
+Block: 540550017002077 | 0
+
+Block: 540550017002077
+
+0
+
+Block: 540550017002078 | 0
+
+Block: 540550017002078
+
+0
+
+Block: 540550017002079 | 0
+
+Block: 540550017002079
+
+0
+
+Block: 540550017002080 | 0
+
+Block: 540550017002080
+
+0
+
+Block: 540550017002082 | 0
+
+Block: 540550017002082
+
+0
+
+Block: 540550017002083 | 0
+
+Block: 540550017002083
+
+0
+
+Block: 540550017002084 | 5
+
+Block: 540550017002084
+
+5
+
+Block: 540550017002085 | 8
+
+Block: 540550017002085
+
+8
+
+Block: 540550017002086 | 12
+
+Block: 540550017002086
+
+12
+
+Block: 540550017002087 | 0
+
+Block: 540550017002087
+
+0
+
+Block: 540550017002088 | 0
+
+Block: 540550017002088
+
+0
+
+Block: 540550017002089 | 19
+
+Block: 540550017002089
+
+19
+
+Block: 540550017002090 | 1
+
+Block: 540550017002090
+
+1
+
+Block: 540550017002091 | 0
+
+Block: 540550017002091
+
+0
+
+Block: 540550017002092 | 61
+
+Block: 540550017002092
+
+61
+
+Block: 540550017002093 | 11
+
+Block: 540550017002093
+
+11
+
+Block: 540550017002094 | 0
+
+Block: 540550017002094
+
+0
+
+Block: 540550017002095 | 39
+
+Block: 540550017002095
+
+39
+
+Block: 540550017002096 | 6
+
+Block: 540550017002096
+
+6
+
+Block: 540550017002097 | 25
+
+Block: 540550017002097
+
+25
+
+Block: 540550017002098 | 6
+
+Block: 540550017002098
+
+6
+
+Block: 540550017002099 | 10
+
+Block: 540550017002099
+
+10
+
+Block: 540550017002100 | 0
+
+Block: 540550017002100
+
+0
+
+VTD 66 Subtotal | 524
+
+VTD 66 Subtotal
+
+524
+
+VTD: 67 | 428
+
+VTD: 67
+
+428
+
+VTD: 68 | 211
+
+VTD: 68
+
+211
+
+Mercer WV County Subtotal | 2,794
+
+Mercer WV County Subtotal
+
+2,794
+
+District 26 Subtotal | 18,624
+
+District 26 Subtotal
+
+18,624
+
+District 27 | 
+
+District 27
+
+Mercer WV County | 
+
+Mercer WV County
+
+VTD: 1 | 914
+
+VTD: 1
+
+914
+
+VTD: 14 | 730
+
+VTD: 14
+
+730
+
+VTD: 15 | 1,436
+
+VTD: 15
+
+1,436
+
+VTD: 2 | 
+
+VTD: 2
+
+Block: 540550017002018 | 115
+
+Block: 540550017002018
+
+115
+
+Block: 540550017002019 | 0
+
+Block: 540550017002019
+
+0
+
+Block: 540550017002020 | 12
+
+Block: 540550017002020
+
+12
+
+Block: 540550017002021 | 7
+
+Block: 540550017002021
+
+7
+
+Block: 540550017003029 | 13
+
+Block: 540550017003029
+
+13
+
+Block: 540550017003035 | 0
+
+Block: 540550017003035
+
+0
+
+Block: 540550017003036 | 0
+
+Block: 540550017003036
+
+0
+
+Block: 540550017003037 | 0
+
+Block: 540550017003037
+
+0
+
+Block: 540550017003038 | 2
+
+Block: 540550017003038
+
+2
+
+Block: 540550017003039 | 0
+
+Block: 540550017003039
+
+0
+
+Block: 540550017003040 | 0
+
+Block: 540550017003040
+
+0
+
+Block: 540550017003041 | 0
+
+Block: 540550017003041
+
+0
+
+Block: 540550017003047 | 0
+
+Block: 540550017003047
+
+0
+
+Block: 540550017003048 | 0
+
+Block: 540550017003048
+
+0
+
+VTD 2 Subtotal | 149
+
+VTD 2 Subtotal
+
+149
+
+VTD: 20 | 1,062
+
+VTD: 20
+
+1,062
+
+VTD: 27 | 435
+
+VTD: 27
+
+435
+
+VTD: 28 | 1,145
+
+VTD: 28
+
+1,145
+
+VTD: 3 | 1,556
+
+VTD: 3
+
+1,556
+
+VTD: 30 | 411
+
+VTD: 30
+
+411
+
+VTD: 31 | 756
+
+VTD: 31
+
+756
+
+VTD: 32 | 508
+
+VTD: 32
+
+508
+
+VTD: 33 | 467
+
+VTD: 33
+
+467
+
+VTD: 34 | 946
+
+VTD: 34
+
+946
+
+VTD: 36 | 994
+
+VTD: 36
+
+994
+
+VTD: 37 | 637
+
+VTD: 37
+
+637
+
+VTD: 38 | 902
+
+VTD: 38
+
+902
+
+VTD: 4 | 985
+
+VTD: 4
+
+985
+
+VTD: 42 | 929
+
+VTD: 42
+
+929
+
+VTD: 44 | 1,267
+
+VTD: 44
+
+1,267
+
+VTD: 46 | 109
+
+VTD: 46
+
+109
+
+VTD: 47 | 811
+
+VTD: 47
+
+811
+
+VTD: 48 | 191
+
+VTD: 48
+
+191
+
+VTD: 5 | 1,065
+
+VTD: 5
+
+1,065
+
+VTD: 53 | 1,423
+
+VTD: 53
+
+1,423
+
+VTD: 55 | 652
+
+VTD: 55
+
+652
+
+VTD: 56 | 1,107
+
+VTD: 56
+
+1,107
+
+VTD: 57 | 1,737
+
+VTD: 57
+
+1,737
+
+VTD: 58 | 801
+
+VTD: 58
+
+801
+
+VTD: 59 | 524
+
+VTD: 59
+
+524
+
+VTD: 62 | 1,873
+
+VTD: 62
+
+1,873
+
+VTD: 64 | 921
+
+VTD: 64
+
+921
+
+VTD: 65 | 2,350
+
+VTD: 65
+
+2,350
+
+VTD: 66 | 
+
+VTD: 66
+
+Block: 540550017001033 | 50
+
+Block: 540550017001033
+
+50
+
+Block: 540550017001034 | 3
+
+Block: 540550017001034
+
+3
+
+Block: 540550017001036 | 0
+
+Block: 540550017001036
+
+0
+
+Block: 540550017001037 | 79
+
+Block: 540550017001037
+
+79
+
+Block: 540550017001041 | 0
+
+Block: 540550017001041
+
+0
+
+Block: 540550017001042 | 3
+
+Block: 540550017001042
+
+3
+
+Block: 540550017001043 | 6
+
+Block: 540550017001043
+
+6
+
+Block: 540550017002000 | 173
+
+Block: 540550017002000
+
+173
+
+Block: 540550017002001 | 25
+
+Block: 540550017002001
+
+25
+
+Block: 540550017002002 | 70
+
+Block: 540550017002002
+
+70
+
+Block: 540550017002003 | 13
+
+Block: 540550017002003
+
+13
+
+Block: 540550017002004 | 71
+
+Block: 540550017002004
+
+71
+
+Block: 540550017002005 | 6
+
+Block: 540550017002005
+
+6
+
+Block: 540550017002012 | 1
+
+Block: 540550017002012
+
+1
+
+Block: 540550017002022 | 8
+
+Block: 540550017002022
+
+8
+
+Block: 540550017002023 | 39
+
+Block: 540550017002023
+
+39
+
+Block: 540550017002024 | 66
+
+Block: 540550017002024
+
+66
+
+Block: 540550017002025 | 2
+
+Block: 540550017002025
+
+2
+
+Block: 540550017002026 | 51
+
+Block: 540550017002026
+
+51
+
+VTD 66 Subtotal | 666
+
+VTD 66 Subtotal
+
+666
+
+VTD: 69 | 1,560
+
+VTD: 69
+
+1,560
+
+VTD: 71 | 2,051
+
+VTD: 71
+
+2,051
+
+VTD: 72 | 1,983
+
+VTD: 72
+
+1,983
+
+VTD: 73 | 2,796
+
+VTD: 73
+
+2,796
+
+VTD: 74 | 924
+
+VTD: 74
+
+924
+
+VTD: 77 | 823
+
+VTD: 77
+
+823
+
+VTD: 78 | 623
+
+VTD: 78
+
+623
+
+VTD: 79 | 1,369
+
+VTD: 79
+
+1,369
+
+VTD: 80 | 2,849
+
+VTD: 80
+
+2,849
+
+VTD: 81 | 1,152
+
+VTD: 81
+
+1,152
+
+VTD: 82 | 753
+
+VTD: 82
+
+753
+
+VTD: 83 | 355
+
+VTD: 83
+
+355
+
+VTD: 84 | 1,240
+
+VTD: 84
+
+1,240
+
+VTD: 85 | 436
+
+VTD: 85
+
+436
+
+VTD: 86 | 938
+
+VTD: 86
+
+938
+
+VTD: 87 | 1,122
+
+VTD: 87
+
+1,122
+
+VTD: 88 | 2,694
+
+VTD: 88
+
+2,694
+
+VTD: 89 | 941
+
+VTD: 89
+
+941
+
+VTD: 95 | 632
+
+VTD: 95
+
+632
+
+VTD: 96 | 437
+
+VTD: 96
+
+437
+
+VTD: 98 | 1,240
+
+VTD: 98
+
+1,240
+
+Mercer WV County Subtotal | 57,377
+
+Mercer WV County Subtotal
+
+57,377
+
+Raleigh WV County | 
+
+Raleigh WV County
+
+VTD: 49 | 
+
+VTD: 49
+
+Block: 540810009004000 | 229
+
+Block: 540810009004000
+
+229
+
+Block: 540810009004001 | 10
+
+Block: 540810009004001
+
+10
+
+Block: 540810009004002 | 2
+
+Block: 540810009004002
+
+2
+
+Block: 540810009004003 | 0
+
+Block: 540810009004003
+
+0
+
+Block: 540810009004004 | 19
+
+Block: 540810009004004
+
+19
+
+Block: 540810009004005 | 40
+
+Block: 540810009004005
+
+40
+
+Block: 540810009004006 | 18
+
+Block: 540810009004006
+
+18
+
+Block: 540810009004007 | 0
+
+Block: 540810009004007
+
+0
+
+Block: 540810009004008 | 8
+
+Block: 540810009004008
+
+8
+
+Block: 540810009004009 | 0
+
+Block: 540810009004009
+
+0
+
+Block: 540810009004010 | 92
+
+Block: 540810009004010
+
+92
+
+Block: 540810009004011 | 0
+
+Block: 540810009004011
+
+0
+
+Block: 540810009004012 | 7
+
+Block: 540810009004012
+
+7
+
+Block: 540810009004013 | 0
+
+Block: 540810009004013
+
+0
+
+Block: 540810009004014 | 0
+
+Block: 540810009004014
+
+0
+
+Block: 540810009004015 | 31
+
+Block: 540810009004015
+
+31
+
+Block: 540810009004016 | 7
+
+Block: 540810009004016
+
+7
+
+Block: 540810009004017 | 6
+
+Block: 540810009004017
+
+6
+
+Block: 540810009004018 | 6
+
+Block: 540810009004018
+
+6
+
+Block: 540810009004019 | 3
+
+Block: 540810009004019
+
+3
+
+Block: 540810009004020 | 14
+
+Block: 540810009004020
+
+14
+
+Block: 540810009004021 | 0
+
+Block: 540810009004021
+
+0
+
+Block: 540810009004022 | 3
+
+Block: 540810009004022
+
+3
+
+Block: 540810009004025 | 3
+
+Block: 540810009004025
+
+3
+
+Block: 540810009004026 | 11
+
+Block: 540810009004026
+
+11
+
+Block: 540810009004043 | 13
+
+Block: 540810009004043
+
+13
+
+Block: 540810009004044 | 82
+
+Block: 540810009004044
+
+82
+
+Block: 540810009004046 | 0
+
+Block: 540810009004046
+
+0
+
+Block: 540810009004059 | 165
+
+Block: 540810009004059
+
+165
+
+Block: 540810009004060 | 0
+
+Block: 540810009004060
+
+0
+
+Block: 540810009004061 | 0
+
+Block: 540810009004061
+
+0
+
+Block: 540810009004062 | 1
+
+Block: 540810009004062
+
+1
+
+Block: 540810009004063 | 2
+
+Block: 540810009004063
+
+2
+
+Block: 540810009004064 | 0
+
+Block: 540810009004064
+
+0
+
+Block: 540810009004078 | 0
+
+Block: 540810009004078
+
+0
+
+Block: 540810009004079 | 9
+
+Block: 540810009004079
+
+9
+
+Block: 540810009004080 | 56
+
+Block: 540810009004080
+
+56
+
+Block: 540810009004082 | 0
+
+Block: 540810009004082
+
+0
+
+Block: 540810009004083 | 3
+
+Block: 540810009004083
+
+3
+
+Block: 540810009004084 | 0
+
+Block: 540810009004084
+
+0
+
+Block: 540810009004093 | 0
+
+Block: 540810009004093
+
+0
+
+Block: 540810009004094 | 0
+
+Block: 540810009004094
+
+0
+
+Block: 540810009004095 | 0
+
+Block: 540810009004095
+
+0
+
+VTD 49 Subtotal | 840
+
+VTD 49 Subtotal
+
+840
+
+Raleigh WV County Subtotal | 840
+
+Raleigh WV County Subtotal
+
+840
+
+District 27 Subtotal | 58,217
+
+District 27 Subtotal
+
+58,217
+
+District 28 | 
+
+District 28
+
+Monroe WV County | 
+
+Monroe WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540639502001116 | 59
+
+Block: 540639502001116
+
+59
+
+Block: 540639502001117 | 0
+
+Block: 540639502001117
+
+0
+
+Block: 540639502001118 | 1
+
+Block: 540639502001118
+
+1
+
+Block: 540639502001120 | 0
+
+Block: 540639502001120
+
+0
+
+Block: 540639502001121 | 1
+
+Block: 540639502001121
+
+1
+
+Block: 540639502004033 | 0
+
+Block: 540639502004033
+
+0
+
+Block: 540639502004036 | 24
+
+Block: 540639502004036
+
+24
+
+Block: 540639502004037 | 0
+
+Block: 540639502004037
+
+0
+
+Block: 540639502004038 | 0
+
+Block: 540639502004038
+
+0
+
+Block: 540639502004039 | 0
+
+Block: 540639502004039
+
+0
+
+Block: 540639502004040 | 0
+
+Block: 540639502004040
+
+0
+
+Block: 540639502004041 | 0
+
+Block: 540639502004041
+
+0
+
+Block: 540639502004042 | 0
+
+Block: 540639502004042
+
+0
+
+Block: 540639502004102 | 0
+
+Block: 540639502004102
+
+0
+
+Block: 540639502004103 | 0
+
+Block: 540639502004103
+
+0
+
+VTD 1 Subtotal | 85
+
+VTD 1 Subtotal
+
+85
+
+VTD: 12 (5406312) | 625
+
+VTD: 12 (5406312)
+
+625
+
+VTD: 13 (5406313) | 930
+
+VTD: 13 (5406313)
+
+930
+
+VTD: 16 | 926
+
+VTD: 16
+
+926
+
+VTD: 18 | 355
+
+VTD: 18
+
+355
+
+VTD: 19 | 185
+
+VTD: 19
+
+185
+
+VTD: 22 (5406322) | 1,229
+
+VTD: 22 (5406322)
+
+1,229
+
+VTD: 23 (5406323) | 777
+
+VTD: 23 (5406323)
+
+777
+
+VTD: 29 | 653
+
+VTD: 29
+
+653
+
+VTD: 3 | 170
+
+VTD: 3
+
+170
+
+VTD: 30 | 1,708
+
+VTD: 30
+
+1,708
+
+VTD: 31 | 717
+
+VTD: 31
+
+717
+
+VTD: 32 | 988
+
+VTD: 32
+
+988
+
+VTD: 33 | 1,254
+
+VTD: 33
+
+1,254
+
+VTD: 34 | 465
+
+VTD: 34
+
+465
+
+VTD: 5 | 93
+
+VTD: 5
+
+93
+
+Monroe WV County Subtotal | 11,160
+
+Monroe WV County Subtotal
+
+11,160
+
+Raleigh WV County | 
+
+Raleigh WV County
+
+VTD: 20 | 
+
+VTD: 20
+
+Block: 540810003002011 | 0
+
+Block: 540810003002011
+
+0
+
+Block: 540810003002019 | 0
+
+Block: 540810003002019
+
+0
+
+Block: 540810003002020 | 0
+
+Block: 540810003002020
+
+0
+
+Block: 540810003002027 | 0
+
+Block: 540810003002027
+
+0
+
+Block: 540810003002028 | 0
+
+Block: 540810003002028
+
+0
+
+Block: 540810003002091 | 0
+
+Block: 540810003002091
+
+0
+
+Block: 540810003002092 | 0
+
+Block: 540810003002092
+
+0
+
+Block: 540810003002093 | 0
+
+Block: 540810003002093
+
+0
+
+Block: 540810015003012 | 5
+
+Block: 540810015003012
+
+5
+
+Block: 540810015003013 | 72
+
+Block: 540810015003013
+
+72
+
+Block: 540810015003014 | 126
+
+Block: 540810015003014
+
+126
+
+Block: 540810015003015 | 25
+
+Block: 540810015003015
+
+25
+
+Block: 540810015003016 | 159
+
+Block: 540810015003016
+
+159
+
+Block: 540810015003022 | 0
+
+Block: 540810015003022
+
+0
+
+Block: 540810015003084 | 0
+
+Block: 540810015003084
+
+0
+
+VTD 20 Subtotal | 387
+
+VTD 20 Subtotal
+
+387
+
+VTD: 70 | 
+
+VTD: 70
+
+Block: 540810003002000 | 0
+
+Block: 540810003002000
+
+0
+
+Block: 540810003002002 | 0
+
+Block: 540810003002002
+
+0
+
+Block: 540810003002014 | 4
+
+Block: 540810003002014
+
+4
+
+Block: 540810003002015 | 0
+
+Block: 540810003002015
+
+0
+
+Block: 540810003002016 | 0
+
+Block: 540810003002016
+
+0
+
+Block: 540810003002017 | 0
+
+Block: 540810003002017
+
+0
+
+Block: 540810003002018 | 27
+
+Block: 540810003002018
+
+27
+
+Block: 540810003002094 | 0
+
+Block: 540810003002094
+
+0
+
+Block: 540810003002095 | 0
+
+Block: 540810003002095
+
+0
+
+Block: 540810003002125 | 0
+
+Block: 540810003002125
+
+0
+
+Block: 540810015003078 | 0
+
+Block: 540810015003078
+
+0
+
+VTD 70 Subtotal | 31
+
+VTD 70 Subtotal
+
+31
+
+VTD: 71 | 
+
+VTD: 71
+
+Block: 540810003001000 | 0
+
+Block: 540810003001000
+
+0
+
+Block: 540810003001007 | 0
+
+Block: 540810003001007
+
+0
+
+Block: 540810003001008 | 0
+
+Block: 540810003001008
+
+0
+
+Block: 540810003001009 | 0
+
+Block: 540810003001009
+
+0
+
+Block: 540810003002001 | 0
+
+Block: 540810003002001
+
+0
+
+Block: 540810003002003 | 0
+
+Block: 540810003002003
+
+0
+
+Block: 540810003002004 | 0
+
+Block: 540810003002004
+
+0
+
+Block: 540810003002005 | 0
+
+Block: 540810003002005
+
+0
+
+Block: 540810003002007 | 0
+
+Block: 540810003002007
+
+0
+
+Block: 540810003002008 | 0
+
+Block: 540810003002008
+
+0
+
+Block: 540810003002009 | 0
+
+Block: 540810003002009
+
+0
+
+Block: 540810003002010 | 0
+
+Block: 540810003002010
+
+0
+
+Block: 540810003002012 | 0
+
+Block: 540810003002012
+
+0
+
+Block: 540810003002013 | 0
+
+Block: 540810003002013
+
+0
+
+Block: 540810003002029 | 0
+
+Block: 540810003002029
+
+0
+
+Block: 540810003002030 | 18
+
+Block: 540810003002030
+
+18
+
+Block: 540810003002031 | 0
+
+Block: 540810003002031
+
+0
+
+Block: 540810003002032 | 0
+
+Block: 540810003002032
+
+0
+
+Block: 540810003002033 | 0
+
+Block: 540810003002033
+
+0
+
+Block: 540810003002034 | 0
+
+Block: 540810003002034
+
+0
+
+Block: 540810003002035 | 0
+
+Block: 540810003002035
+
+0
+
+Block: 540810003002036 | 0
+
+Block: 540810003002036
+
+0
+
+Block: 540810003002037 | 0
+
+Block: 540810003002037
+
+0
+
+Block: 540810003002038 | 0
+
+Block: 540810003002038
+
+0
+
+Block: 540810003002039 | 15
+
+Block: 540810003002039
+
+15
+
+Block: 540810003002079 | 0
+
+Block: 540810003002079
+
+0
+
+Block: 540810003002080 | 0
+
+Block: 540810003002080
+
+0
+
+Block: 540810003002088 | 1
+
+Block: 540810003002088
+
+1
+
+Block: 540810003002090 | 0
+
+Block: 540810003002090
+
+0
+
+Block: 540810003002096 | 0
+
+Block: 540810003002096
+
+0
+
+Block: 540810003002097 | 0
+
+Block: 540810003002097
+
+0
+
+Block: 540810003002099 | 0
+
+Block: 540810003002099
+
+0
+
+Block: 540810003002100 | 0
+
+Block: 540810003002100
+
+0
+
+Block: 540810003002101 | 0
+
+Block: 540810003002101
+
+0
+
+Block: 540810003002108 | 13
+
+Block: 540810003002108
+
+13
+
+Block: 540810003002109 | 0
+
+Block: 540810003002109
+
+0
+
+Block: 540810003002113 | 25
+
+Block: 540810003002113
+
+25
+
+Block: 540810003002114 | 2
+
+Block: 540810003002114
+
+2
+
+Block: 540810003002115 | 18
+
+Block: 540810003002115
+
+18
+
+Block: 540810003002123 | 0
+
+Block: 540810003002123
+
+0
+
+Block: 540810003002124 | 0
+
+Block: 540810003002124
+
+0
+
+Block: 540810003002126 | 0
+
+Block: 540810003002126
+
+0
+
+Block: 540810003002127 | 0
+
+Block: 540810003002127
+
+0
+
+VTD 71 Subtotal | 92
+
+VTD 71 Subtotal
+
+92
+
+VTD: 72 | 
+
+VTD: 72
+
+Block: 540810003002006 | 0
+
+Block: 540810003002006
+
+0
+
+Block: 540810003002105 | 0
+
+Block: 540810003002105
+
+0
+
+Block: 540810003002106 | 0
+
+Block: 540810003002106
+
+0
+
+Block: 540810003002107 | 8
+
+Block: 540810003002107
+
+8
+
+Block: 540810003002110 | 44
+
+Block: 540810003002110
+
+44
+
+Block: 540810003002111 | 140
+
+Block: 540810003002111
+
+140
+
+Block: 540810003002112 | 104
+
+Block: 540810003002112
+
+104
+
+Block: 540810003002122 | 82
+
+Block: 540810003002122
+
+82
+
+Block: 540810008023048 | 0
+
+Block: 540810008023048
+
+0
+
+Block: 540810008023049 | 0
+
+Block: 540810008023049
+
+0
+
+Block: 540810008023059 | 58
+
+Block: 540810008023059
+
+58
+
+Block: 540810008023068 | 0
+
+Block: 540810008023068
+
+0
+
+Block: 540810008023069 | 0
+
+Block: 540810008023069
+
+0
+
+Block: 540810008023072 | 0
+
+Block: 540810008023072
+
+0
+
+Block: 540810008023073 | 0
+
+Block: 540810008023073
+
+0
+
+Block: 540810008023087 | 0
+
+Block: 540810008023087
+
+0
+
+Block: 540810008023099 | 4
+
+Block: 540810008023099
+
+4
+
+Block: 540810008041000 | 43
+
+Block: 540810008041000
+
+43
+
+Block: 540810008041001 | 2
+
+Block: 540810008041001
+
+2
+
+Block: 540810008041002 | 0
+
+Block: 540810008041002
+
+0
+
+Block: 540810008041003 | 0
+
+Block: 540810008041003
+
+0
+
+Block: 540810008041004 | 0
+
+Block: 540810008041004
+
+0
+
+Block: 540810008041005 | 9
+
+Block: 540810008041005
+
+9
+
+Block: 540810008041006 | 7
+
+Block: 540810008041006
+
+7
+
+Block: 540810008041007 | 24
+
+Block: 540810008041007
+
+24
+
+Block: 540810008041026 | 2
+
+Block: 540810008041026
+
+2
+
+Block: 540810008041027 | 0
+
+Block: 540810008041027
+
+0
+
+Block: 540810008041028 | 12
+
+Block: 540810008041028
+
+12
+
+Block: 540810008041029 | 20
+
+Block: 540810008041029
+
+20
+
+Block: 540810008041030 | 0
+
+Block: 540810008041030
+
+0
+
+Block: 540810008041031 | 17
+
+Block: 540810008041031
+
+17
+
+Block: 540810008041032 | 0
+
+Block: 540810008041032
+
+0
+
+Block: 540810008041033 | 0
+
+Block: 540810008041033
+
+0
+
+Block: 540810008041034 | 23
+
+Block: 540810008041034
+
+23
+
+Block: 540810008041035 | 25
+
+Block: 540810008041035
+
+25
+
+Block: 540810008041036 | 19
+
+Block: 540810008041036
+
+19
+
+Block: 540810008041037 | 1
+
+Block: 540810008041037
+
+1
+
+Block: 540810008041038 | 30
+
+Block: 540810008041038
+
+30
+
+Block: 540810008041039 | 0
+
+Block: 540810008041039
+
+0
+
+Block: 540810008041040 | 10
+
+Block: 540810008041040
+
+10
+
+Block: 540810008041043 | 11
+
+Block: 540810008041043
+
+11
+
+Block: 540810008041044 | 0
+
+Block: 540810008041044
+
+0
+
+Block: 540810008041047 | 5
+
+Block: 540810008041047
+
+5
+
+Block: 540810008041048 | 9
+
+Block: 540810008041048
+
+9
+
+Block: 540810008041049 | 3
+
+Block: 540810008041049
+
+3
+
+Block: 540810008041050 | 17
+
+Block: 540810008041050
+
+17
+
+Block: 540810008041051 | 0
+
+Block: 540810008041051
+
+0
+
+Block: 540810008041052 | 0
+
+Block: 540810008041052
+
+0
+
+Block: 540810008041054 | 16
+
+Block: 540810008041054
+
+16
+
+Block: 540810008041055 | 17
+
+Block: 540810008041055
+
+17
+
+Block: 540810008042012 | 20
+
+Block: 540810008042012
+
+20
+
+Block: 540810008042013 | 3
+
+Block: 540810008042013
+
+3
+
+Block: 540810008042022 | 18
+
+Block: 540810008042022
+
+18
+
+Block: 540810008042023 | 0
+
+Block: 540810008042023
+
+0
+
+VTD 72 Subtotal | 803
+
+VTD 72 Subtotal
+
+803
+
+VTD: 73 | 4,506
+
+VTD: 73
+
+4,506
+
+VTD: 74 | 1,146
+
+VTD: 74
+
+1,146
+
+VTD: 75 | 
+
+VTD: 75
+
+Block: 540810008041053 | 0
+
+Block: 540810008041053
+
+0
+
+Block: 540810008042000 | 381
+
+Block: 540810008042000
+
+381
+
+Block: 540810008042001 | 0
+
+Block: 540810008042001
+
+0
+
+Block: 540810008042002 | 15
+
+Block: 540810008042002
+
+15
+
+Block: 540810008042003 | 7
+
+Block: 540810008042003
+
+7
+
+Block: 540810008042004 | 0
+
+Block: 540810008042004
+
+0
+
+Block: 540810008042005 | 19
+
+Block: 540810008042005
+
+19
+
+Block: 540810008042006 | 5
+
+Block: 540810008042006
+
+5
+
+Block: 540810008042007 | 175
+
+Block: 540810008042007
+
+175
+
+Block: 540810008042008 | 0
+
+Block: 540810008042008
+
+0
+
+Block: 540810008042009 | 21
+
+Block: 540810008042009
+
+21
+
+Block: 540810008042010 | 11
+
+Block: 540810008042010
+
+11
+
+Block: 540810008042011 | 36
+
+Block: 540810008042011
+
+36
+
+Block: 540810008042014 | 23
+
+Block: 540810008042014
+
+23
+
+Block: 540810008042015 | 19
+
+Block: 540810008042015
+
+19
+
+Block: 540810008042016 | 88
+
+Block: 540810008042016
+
+88
+
+Block: 540810008042017 | 16
+
+Block: 540810008042017
+
+16
+
+Block: 540810008042018 | 168
+
+Block: 540810008042018
+
+168
+
+Block: 540810008042019 | 14
+
+Block: 540810008042019
+
+14
+
+Block: 540810008042020 | 0
+
+Block: 540810008042020
+
+0
+
+Block: 540810008042033 | 4
+
+Block: 540810008042033
+
+4
+
+Block: 540810008042049 | 14
+
+Block: 540810008042049
+
+14
+
+Block: 540810008043000 | 0
+
+Block: 540810008043000
+
+0
+
+Block: 540810008043001 | 851
+
+Block: 540810008043001
+
+851
+
+Block: 540810008043002 | 11
+
+Block: 540810008043002
+
+11
+
+Block: 540810008043003 | 0
+
+Block: 540810008043003
+
+0
+
+Block: 540810008043004 | 0
+
+Block: 540810008043004
+
+0
+
+Block: 540810008043005 | 0
+
+Block: 540810008043005
+
+0
+
+Block: 540810008043006 | 0
+
+Block: 540810008043006
+
+0
+
+Block: 540810008043007 | 15
+
+Block: 540810008043007
+
+15
+
+Block: 540810008043008 | 18
+
+Block: 540810008043008
+
+18
+
+Block: 540810008043009 | 2
+
+Block: 540810008043009
+
+2
+
+Block: 540810008043010 | 27
+
+Block: 540810008043010
+
+27
+
+Block: 540810008043011 | 5
+
+Block: 540810008043011
+
+5
+
+Block: 540810008043012 | 0
+
+Block: 540810008043012
+
+0
+
+Block: 540810008043013 | 0
+
+Block: 540810008043013
+
+0
+
+Block: 540810008043014 | 0
+
+Block: 540810008043014
+
+0
+
+Block: 540810008043015 | 9
+
+Block: 540810008043015
+
+9
+
+Block: 540810008043016 | 2
+
+Block: 540810008043016
+
+2
+
+Block: 540810008043017 | 3
+
+Block: 540810008043017
+
+3
+
+Block: 540810008044000 | 3
+
+Block: 540810008044000
+
+3
+
+Block: 540810008044001 | 15
+
+Block: 540810008044001
+
+15
+
+Block: 540810008044002 | 62
+
+Block: 540810008044002
+
+62
+
+Block: 540810008044006 | 3
+
+Block: 540810008044006
+
+3
+
+Block: 540810008044007 | 6
+
+Block: 540810008044007
+
+6
+
+Block: 540810008044008 | 10
+
+Block: 540810008044008
+
+10
+
+Block: 540810008044015 | 0
+
+Block: 540810008044015
+
+0
+
+Block: 540810008044019 | 20
+
+Block: 540810008044019
+
+20
+
+Block: 540810008044020 | 0
+
+Block: 540810008044020
+
+0
+
+Block: 540810008044021 | 0
+
+Block: 540810008044021
+
+0
+
+VTD 75 Subtotal | 2,078
+
+VTD 75 Subtotal
+
+2,078
+
+VTD: 76 | 3,151
+
+VTD: 76
+
+3,151
+
+VTD: 77 | 1,542
+
+VTD: 77
+
+1,542
+
+VTD: 80 | 717
+
+VTD: 80
+
+717
+
+VTD: 81 | 291
+
+VTD: 81
+
+291
+
+VTD: 85 | 
+
+VTD: 85
+
+Block: 540810008022000 | 0
+
+Block: 540810008022000
+
+0
+
+Block: 540810008022001 | 18
+
+Block: 540810008022001
+
+18
+
+Block: 540810008022002 | 240
+
+Block: 540810008022002
+
+240
+
+Block: 540810008022003 | 0
+
+Block: 540810008022003
+
+0
+
+Block: 540810008022004 | 0
+
+Block: 540810008022004
+
+0
+
+Block: 540810008022005 | 0
+
+Block: 540810008022005
+
+0
+
+Block: 540810008022006 | 3
+
+Block: 540810008022006
+
+3
+
+Block: 540810008022007 | 7
+
+Block: 540810008022007
+
+7
+
+Block: 540810008022008 | 0
+
+Block: 540810008022008
+
+0
+
+Block: 540810008022009 | 0
+
+Block: 540810008022009
+
+0
+
+Block: 540810008022010 | 0
+
+Block: 540810008022010
+
+0
+
+Block: 540810008022011 | 0
+
+Block: 540810008022011
+
+0
+
+Block: 540810008022012 | 88
+
+Block: 540810008022012
+
+88
+
+Block: 540810008022013 | 4
+
+Block: 540810008022013
+
+4
+
+Block: 540810008022014 | 0
+
+Block: 540810008022014
+
+0
+
+Block: 540810008022015 | 0
+
+Block: 540810008022015
+
+0
+
+Block: 540810008022016 | 0
+
+Block: 540810008022016
+
+0
+
+Block: 540810008022017 | 0
+
+Block: 540810008022017
+
+0
+
+Block: 540810008022018 | 0
+
+Block: 540810008022018
+
+0
+
+Block: 540810008022019 | 253
+
+Block: 540810008022019
+
+253
+
+Block: 540810008022020 | 0
+
+Block: 540810008022020
+
+0
+
+Block: 540810008022021 | 44
+
+Block: 540810008022021
+
+44
+
+Block: 540810008022022 | 72
+
+Block: 540810008022022
+
+72
+
+Block: 540810008022023 | 0
+
+Block: 540810008022023
+
+0
+
+Block: 540810008022025 | 160
+
+Block: 540810008022025
+
+160
+
+Block: 540810008022026 | 0
+
+Block: 540810008022026
+
+0
+
+Block: 540810008022027 | 0
+
+Block: 540810008022027
+
+0
+
+Block: 540810008022028 | 0
+
+Block: 540810008022028
+
+0
+
+Block: 540810008022029 | 0
+
+Block: 540810008022029
+
+0
+
+Block: 540810008022030 | 169
+
+Block: 540810008022030
+
+169
+
+Block: 540810008022031 | 2
+
+Block: 540810008022031
+
+2
+
+Block: 540810008022032 | 40
+
+Block: 540810008022032
+
+40
+
+Block: 540810008022033 | 38
+
+Block: 540810008022033
+
+38
+
+Block: 540810008022034 | 0
+
+Block: 540810008022034
+
+0
+
+Block: 540810008022035 | 2
+
+Block: 540810008022035
+
+2
+
+Block: 540810008022036 | 8
+
+Block: 540810008022036
+
+8
+
+Block: 540810008022037 | 0
+
+Block: 540810008022037
+
+0
+
+Block: 540810008022038 | 19
+
+Block: 540810008022038
+
+19
+
+Block: 540810008022039 | 67
+
+Block: 540810008022039
+
+67
+
+Block: 540810008022040 | 5
+
+Block: 540810008022040
+
+5
+
+Block: 540810008022041 | 7
+
+Block: 540810008022041
+
+7
+
+Block: 540810008022042 | 0
+
+Block: 540810008022042
+
+0
+
+Block: 540810008022043 | 0
+
+Block: 540810008022043
+
+0
+
+Block: 540810008022044 | 0
+
+Block: 540810008022044
+
+0
+
+VTD 85 Subtotal | 1,246
+
+VTD 85 Subtotal
+
+1,246
+
+Raleigh WV County Subtotal | 15,990
+
+Raleigh WV County Subtotal
+
+15,990
+
+Summers WV County | 
+
+Summers WV County
+
+VTD: 1 | 980
+
+VTD: 1
+
+980
+
+VTD: 11 | 1,059
+
+VTD: 11
+
+1,059
+
+VTD: 12 | 793
+
+VTD: 12
+
+793
+
+VTD: 13 | 624
+
+VTD: 13
+
+624
+
+VTD: 15 | 910
+
+VTD: 15
+
+910
+
+VTD: 17 | 503
+
+VTD: 17
+
+503
+
+VTD: 22 | 833
+
+VTD: 22
+
+833
+
+VTD: 23 | 964
+
+VTD: 23
+
+964
+
+VTD: 26 | 700
+
+VTD: 26
+
+700
+
+VTD: 27 | 1,244
+
+VTD: 27
+
+1,244
+
+VTD: 30 | 
+
+VTD: 30
+
+Block: 540890005001098 | 0
+
+Block: 540890005001098
+
+0
+
+Block: 540890006001050 | 25
+
+Block: 540890006001050
+
+25
+
+Block: 540890006001051 | 0
+
+Block: 540890006001051
+
+0
+
+Block: 540890006001052 | 0
+
+Block: 540890006001052
+
+0
+
+Block: 540890006001053 | 0
+
+Block: 540890006001053
+
+0
+
+Block: 540890006001057 | 0
+
+Block: 540890006001057
+
+0
+
+Block: 540890006001058 | 0
+
+Block: 540890006001058
+
+0
+
+Block: 540890006001064 | 16
+
+Block: 540890006001064
+
+16
+
+Block: 540890006001070 | 38
+
+Block: 540890006001070
+
+38
+
+Block: 540890006001071 | 6
+
+Block: 540890006001071
+
+6
+
+Block: 540890006001072 | 0
+
+Block: 540890006001072
+
+0
+
+Block: 540890006001073 | 4
+
+Block: 540890006001073
+
+4
+
+Block: 540890006001074 | 0
+
+Block: 540890006001074
+
+0
+
+Block: 540890006001075 | 0
+
+Block: 540890006001075
+
+0
+
+Block: 540890006001076 | 0
+
+Block: 540890006001076
+
+0
+
+Block: 540890006001077 | 0
+
+Block: 540890006001077
+
+0
+
+Block: 540890006001079 | 4
+
+Block: 540890006001079
+
+4
+
+Block: 540890006001080 | 2
+
+Block: 540890006001080
+
+2
+
+Block: 540890006001081 | 0
+
+Block: 540890006001081
+
+0
+
+Block: 540890006001082 | 0
+
+Block: 540890006001082
+
+0
+
+Block: 540890006001083 | 6
+
+Block: 540890006001083
+
+6
+
+Block: 540890006001084 | 10
+
+Block: 540890006001084
+
+10
+
+Block: 540890006001085 | 3
+
+Block: 540890006001085
+
+3
+
+Block: 540890006001086 | 21
+
+Block: 540890006001086
+
+21
+
+Block: 540890006001087 | 0
+
+Block: 540890006001087
+
+0
+
+Block: 540890006001088 | 0
+
+Block: 540890006001088
+
+0
+
+Block: 540890006001089 | 0
+
+Block: 540890006001089
+
+0
+
+Block: 540890006001090 | 2
+
+Block: 540890006001090
+
+2
+
+Block: 540890006001091 | 6
+
+Block: 540890006001091
+
+6
+
+Block: 540890006001092 | 0
+
+Block: 540890006001092
+
+0
+
+Block: 540890006001093 | 0
+
+Block: 540890006001093
+
+0
+
+Block: 540890006001094 | 0
+
+Block: 540890006001094
+
+0
+
+Block: 540890006001095 | 2
+
+Block: 540890006001095
+
+2
+
+Block: 540890006001097 | 31
+
+Block: 540890006001097
+
+31
+
+Block: 540890006001098 | 27
+
+Block: 540890006001098
+
+27
+
+Block: 540890006001099 | 16
+
+Block: 540890006001099
+
+16
+
+Block: 540890006001100 | 0
+
+Block: 540890006001100
+
+0
+
+Block: 540890006001101 | 0
+
+Block: 540890006001101
+
+0
+
+Block: 540890006001102 | 0
+
+Block: 540890006001102
+
+0
+
+Block: 540890006001103 | 0
+
+Block: 540890006001103
+
+0
+
+Block: 540890006001104 | 0
+
+Block: 540890006001104
+
+0
+
+Block: 540890006001105 | 0
+
+Block: 540890006001105
+
+0
+
+Block: 540890006001106 | 0
+
+Block: 540890006001106
+
+0
+
+Block: 540890006001107 | 0
+
+Block: 540890006001107
+
+0
+
+Block: 540890006001108 | 12
+
+Block: 540890006001108
+
+12
+
+Block: 540890006001109 | 0
+
+Block: 540890006001109
+
+0
+
+Block: 540890006001110 | 0
+
+Block: 540890006001110
+
+0
+
+Block: 540890006001111 | 0
+
+Block: 540890006001111
+
+0
+
+Block: 540890006002181 | 0
+
+Block: 540890006002181
+
+0
+
+Block: 540890006002182 | 0
+
+Block: 540890006002182
+
+0
+
+Block: 540890006002183 | 0
+
+Block: 540890006002183
+
+0
+
+Block: 540890006002184 | 0
+
+Block: 540890006002184
+
+0
+
+Block: 540890006002185 | 0
+
+Block: 540890006002185
+
+0
+
+Block: 540890006002186 | 0
+
+Block: 540890006002186
+
+0
+
+Block: 540890006002187 | 0
+
+Block: 540890006002187
+
+0
+
+Block: 540890006002188 | 4
+
+Block: 540890006002188
+
+4
+
+Block: 540890006002189 | 2
+
+Block: 540890006002189
+
+2
+
+Block: 540890006002190 | 0
+
+Block: 540890006002190
+
+0
+
+Block: 540890006002191 | 5
+
+Block: 540890006002191
+
+5
+
+Block: 540890006002192 | 0
+
+Block: 540890006002192
+
+0
+
+Block: 540890006002193 | 6
+
+Block: 540890006002193
+
+6
+
+Block: 540890006002194 | 1
+
+Block: 540890006002194
+
+1
+
+Block: 540890006002195 | 0
+
+Block: 540890006002195
+
+0
+
+Block: 540890006002196 | 33
+
+Block: 540890006002196
+
+33
+
+Block: 540890006002197 | 20
+
+Block: 540890006002197
+
+20
+
+Block: 540890006002198 | 0
+
+Block: 540890006002198
+
+0
+
+Block: 540890006002199 | 2
+
+Block: 540890006002199
+
+2
+
+Block: 540890006002200 | 7
+
+Block: 540890006002200
+
+7
+
+Block: 540890006002201 | 0
+
+Block: 540890006002201
+
+0
+
+Block: 540890006002202 | 4
+
+Block: 540890006002202
+
+4
+
+Block: 540890006002203 | 82
+
+Block: 540890006002203
+
+82
+
+Block: 540890006002204 | 0
+
+Block: 540890006002204
+
+0
+
+Block: 540890006002205 | 0
+
+Block: 540890006002205
+
+0
+
+Block: 540890006002206 | 1
+
+Block: 540890006002206
+
+1
+
+Block: 540890006002207 | 0
+
+Block: 540890006002207
+
+0
+
+Block: 540890006002208 | 50
+
+Block: 540890006002208
+
+50
+
+Block: 540890006002209 | 33
+
+Block: 540890006002209
+
+33
+
+Block: 540890006002210 | 5
+
+Block: 540890006002210
+
+5
+
+Block: 540890006002211 | 0
+
+Block: 540890006002211
+
+0
+
+Block: 540890006002212 | 0
+
+Block: 540890006002212
+
+0
+
+Block: 540890006002213 | 0
+
+Block: 540890006002213
+
+0
+
+Block: 540890006002214 | 0
+
+Block: 540890006002214
+
+0
+
+Block: 540890006002215 | 0
+
+Block: 540890006002215
+
+0
+
+Block: 540890006002216 | 10
+
+Block: 540890006002216
+
+10
+
+Block: 540890006002217 | 0
+
+Block: 540890006002217
+
+0
+
+Block: 540890006002218 | 0
+
+Block: 540890006002218
+
+0
+
+Block: 540890006002219 | 5
+
+Block: 540890006002219
+
+5
+
+Block: 540890006002220 | 0
+
+Block: 540890006002220
+
+0
+
+Block: 540890006002221 | 2
+
+Block: 540890006002221
+
+2
+
+Block: 540890006002222 | 4
+
+Block: 540890006002222
+
+4
+
+Block: 540890006002223 | 2
+
+Block: 540890006002223
+
+2
+
+Block: 540890006002224 | 0
+
+Block: 540890006002224
+
+0
+
+Block: 540890006002225 | 0
+
+Block: 540890006002225
+
+0
+
+Block: 540890006002226 | 3
+
+Block: 540890006002226
+
+3
+
+Block: 540890006002227 | 0
+
+Block: 540890006002227
+
+0
+
+Block: 540890006002228 | 9
+
+Block: 540890006002228
+
+9
+
+Block: 540890006002229 | 0
+
+Block: 540890006002229
+
+0
+
+Block: 540890006002230 | 0
+
+Block: 540890006002230
+
+0
+
+Block: 540890006002258 | 0
+
+Block: 540890006002258
+
+0
+
+Block: 540890006002274 | 7
+
+Block: 540890006002274
+
+7
+
+Block: 540890006002275 | 0
+
+Block: 540890006002275
+
+0
+
+Block: 540890006003000 | 0
+
+Block: 540890006003000
+
+0
+
+Block: 540890006003001 | 0
+
+Block: 540890006003001
+
+0
+
+Block: 540890006003002 | 29
+
+Block: 540890006003002
+
+29
+
+Block: 540890006003003 | 0
+
+Block: 540890006003003
+
+0
+
+Block: 540890006003004 | 0
+
+Block: 540890006003004
+
+0
+
+Block: 540890006003005 | 0
+
+Block: 540890006003005
+
+0
+
+Block: 540890006003006 | 8
+
+Block: 540890006003006
+
+8
+
+Block: 540890006003007 | 27
+
+Block: 540890006003007
+
+27
+
+Block: 540890006003008 | 0
+
+Block: 540890006003008
+
+0
+
+Block: 540890006003009 | 0
+
+Block: 540890006003009
+
+0
+
+Block: 540890006003010 | 0
+
+Block: 540890006003010
+
+0
+
+Block: 540890006003011 | 0
+
+Block: 540890006003011
+
+0
+
+Block: 540890006003012 | 0
+
+Block: 540890006003012
+
+0
+
+Block: 540890006003013 | 0
+
+Block: 540890006003013
+
+0
+
+Block: 540890006003014 | 0
+
+Block: 540890006003014
+
+0
+
+Block: 540890006003015 | 39
+
+Block: 540890006003015
+
+39
+
+Block: 540890006003016 | 0
+
+Block: 540890006003016
+
+0
+
+Block: 540890006003017 | 218
+
+Block: 540890006003017
+
+218
+
+Block: 540890006003018 | 13
+
+Block: 540890006003018
+
+13
+
+Block: 540890006003020 | 3
+
+Block: 540890006003020
+
+3
+
+Block: 540890006003021 | 0
+
+Block: 540890006003021
+
+0
+
+Block: 540890006003022 | 0
+
+Block: 540890006003022
+
+0
+
+Block: 540890006003023 | 3
+
+Block: 540890006003023
+
+3
+
+Block: 540890006003024 | 0
+
+Block: 540890006003024
+
+0
+
+Block: 540890006003025 | 0
+
+Block: 540890006003025
+
+0
+
+Block: 540890006003026 | 0
+
+Block: 540890006003026
+
+0
+
+Block: 540890006003027 | 0
+
+Block: 540890006003027
+
+0
+
+Block: 540890006003028 | 4
+
+Block: 540890006003028
+
+4
+
+Block: 540890006003029 | 3
+
+Block: 540890006003029
+
+3
+
+Block: 540890006003030 | 0
+
+Block: 540890006003030
+
+0
+
+Block: 540890006003031 | 0
+
+Block: 540890006003031
+
+0
+
+Block: 540890006003032 | 0
+
+Block: 540890006003032
+
+0
+
+Block: 540890006003034 | 0
+
+Block: 540890006003034
+
+0
+
+Block: 540890006003035 | 0
+
+Block: 540890006003035
+
+0
+
+Block: 540890006003036 | 23
+
+Block: 540890006003036
+
+23
+
+Block: 540890006003037 | 0
+
+Block: 540890006003037
+
+0
+
+Block: 540890006003038 | 28
+
+Block: 540890006003038
+
+28
+
+Block: 540890006003039 | 0
+
+Block: 540890006003039
+
+0
+
+Block: 540890006003040 | 0
+
+Block: 540890006003040
+
+0
+
+Block: 540890006003041 | 50
+
+Block: 540890006003041
+
+50
+
+Block: 540890006003042 | 0
+
+Block: 540890006003042
+
+0
+
+Block: 540890006003043 | 2
+
+Block: 540890006003043
+
+2
+
+Block: 540890006003044 | 0
+
+Block: 540890006003044
+
+0
+
+Block: 540890006003045 | 0
+
+Block: 540890006003045
+
+0
+
+Block: 540890006003046 | 0
+
+Block: 540890006003046
+
+0
+
+Block: 540890006003047 | 0
+
+Block: 540890006003047
+
+0
+
+Block: 540890006003048 | 1
+
+Block: 540890006003048
+
+1
+
+Block: 540890006003049 | 10
+
+Block: 540890006003049
+
+10
+
+Block: 540890006003050 | 0
+
+Block: 540890006003050
+
+0
+
+Block: 540890006003051 | 0
+
+Block: 540890006003051
+
+0
+
+Block: 540890006003093 | 0
+
+Block: 540890006003093
+
+0
+
+Block: 540890006003094 | 0
+
+Block: 540890006003094
+
+0
+
+Block: 540890006003098 | 0
+
+Block: 540890006003098
+
+0
+
+Block: 540890006003099 | 0
+
+Block: 540890006003099
+
+0
+
+Block: 540890006003100 | 0
+
+Block: 540890006003100
+
+0
+
+Block: 540890006003114 | 0
+
+Block: 540890006003114
+
+0
+
+Block: 540890006003162 | 0
+
+Block: 540890006003162
+
+0
+
+Block: 540890006003165 | 0
+
+Block: 540890006003165
+
+0
+
+Block: 540890006003166 | 0
+
+Block: 540890006003166
+
+0
+
+Block: 540890006003167 | 0
+
+Block: 540890006003167
+
+0
+
+Block: 540890006003168 | 0
+
+Block: 540890006003168
+
+0
+
+Block: 540890006003169 | 0
+
+Block: 540890006003169
+
+0
+
+Block: 540890006005000 | 10
+
+Block: 540890006005000
+
+10
+
+Block: 540890006005026 | 0
+
+Block: 540890006005026
+
+0
+
+Block: 540890006005029 | 0
+
+Block: 540890006005029
+
+0
+
+Block: 540890006005031 | 0
+
+Block: 540890006005031
+
+0
+
+Block: 540890006005033 | 0
+
+Block: 540890006005033
+
+0
+
+Block: 540890006005093 | 0
+
+Block: 540890006005093
+
+0
+
+Block: 540890006005094 | 85
+
+Block: 540890006005094
+
+85
+
+Block: 540890006005095 | 24
+
+Block: 540890006005095
+
+24
+
+Block: 540890006005096 | 3
+
+Block: 540890006005096
+
+3
+
+Block: 540890006005097 | 15
+
+Block: 540890006005097
+
+15
+
+Block: 540890006005098 | 2
+
+Block: 540890006005098
+
+2
+
+Block: 540890006005099 | 6
+
+Block: 540890006005099
+
+6
+
+Block: 540890006005100 | 0
+
+Block: 540890006005100
+
+0
+
+Block: 540890006005101 | 141
+
+Block: 540890006005101
+
+141
+
+Block: 540890006005102 | 0
+
+Block: 540890006005102
+
+0
+
+Block: 540890006005103 | 4
+
+Block: 540890006005103
+
+4
+
+Block: 540890006005104 | 11
+
+Block: 540890006005104
+
+11
+
+Block: 540890006005105 | 0
+
+Block: 540890006005105
+
+0
+
+Block: 540890006005106 | 32
+
+Block: 540890006005106
+
+32
+
+Block: 540890006005107 | 23
+
+Block: 540890006005107
+
+23
+
+Block: 540890006005108 | 21
+
+Block: 540890006005108
+
+21
+
+Block: 540890006005109 | 0
+
+Block: 540890006005109
+
+0
+
+Block: 540890006005112 | 0
+
+Block: 540890006005112
+
+0
+
+Block: 540890006005115 | 6
+
+Block: 540890006005115
+
+6
+
+Block: 540890006005116 | 5
+
+Block: 540890006005116
+
+5
+
+VTD 30 Subtotal | 1,377
+
+VTD 30 Subtotal
+
+1,377
+
+VTD: 4 | 1,080
+
+VTD: 4
+
+1,080
+
+VTD: 7 | 401
+
+VTD: 7
+
+401
+
+VTD: 9 | 291
+
+VTD: 9
+
+291
+
+Summers WV County Subtotal | 11,759
+
+Summers WV County Subtotal
+
+11,759
+
+District 28 Subtotal | 38,909
+
+District 28 Subtotal
+
+38,909
+
+District 29 | 
+
+District 29
+
+Raleigh WV County | 
+
+Raleigh WV County
+
+VTD: 17 | 782
+
+VTD: 17
+
+782
+
+VTD: 21 | 1,395
+
+VTD: 21
+
+1,395
+
+VTD: 23 | 348
+
+VTD: 23
+
+348
+
+VTD: 25 | 173
+
+VTD: 25
+
+173
+
+VTD: 27 | 1,303
+
+VTD: 27
+
+1,303
+
+VTD: 30 | 1,125
+
+VTD: 30
+
+1,125
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540810007002001 | 0
+
+Block: 540810007002001
+
+0
+
+Block: 540810007002006 | 328
+
+Block: 540810007002006
+
+328
+
+Block: 540810007002008 | 21
+
+Block: 540810007002008
+
+21
+
+Block: 540810007002011 | 23
+
+Block: 540810007002011
+
+23
+
+Block: 540810010011000 | 92
+
+Block: 540810010011000
+
+92
+
+Block: 540810010011001 | 23
+
+Block: 540810010011001
+
+23
+
+Block: 540810010011002 | 37
+
+Block: 540810010011002
+
+37
+
+Block: 540810010011081 | 0
+
+Block: 540810010011081
+
+0
+
+Block: 540810010013004 | 30
+
+Block: 540810010013004
+
+30
+
+Block: 540810010013005 | 216
+
+Block: 540810010013005
+
+216
+
+Block: 540810010013006 | 20
+
+Block: 540810010013006
+
+20
+
+Block: 540810010013014 | 29
+
+Block: 540810010013014
+
+29
+
+Block: 540810010013015 | 0
+
+Block: 540810010013015
+
+0
+
+VTD 31 Subtotal | 819
+
+VTD 31 Subtotal
+
+819
+
+VTD: 33 | 1,478
+
+VTD: 33
+
+1,478
+
+VTD: 34 | 1,555
+
+VTD: 34
+
+1,555
+
+VTD: 35 | 1,395
+
+VTD: 35
+
+1,395
+
+VTD: 36 | 1,417
+
+VTD: 36
+
+1,417
+
+VTD: 37 | 722
+
+VTD: 37
+
+722
+
+VTD: 38 | 2,054
+
+VTD: 38
+
+2,054
+
+VTD: 40 | 474
+
+VTD: 40
+
+474
+
+VTD: 41 | 549
+
+VTD: 41
+
+549
+
+VTD: 48 | 323
+
+VTD: 48
+
+323
+
+VTD: 49 | 
+
+VTD: 49
+
+Block: 540810009003047 | 0
+
+Block: 540810009003047
+
+0
+
+Block: 540810009003048 | 0
+
+Block: 540810009003048
+
+0
+
+Block: 540810009003049 | 73
+
+Block: 540810009003049
+
+73
+
+Block: 540810009003050 | 14
+
+Block: 540810009003050
+
+14
+
+Block: 540810009003051 | 0
+
+Block: 540810009003051
+
+0
+
+Block: 540810009003052 | 0
+
+Block: 540810009003052
+
+0
+
+Block: 540810009003053 | 7
+
+Block: 540810009003053
+
+7
+
+Block: 540810009003060 | 0
+
+Block: 540810009003060
+
+0
+
+Block: 540810009003064 | 2
+
+Block: 540810009003064
+
+2
+
+Block: 540810009003065 | 0
+
+Block: 540810009003065
+
+0
+
+Block: 540810009003066 | 0
+
+Block: 540810009003066
+
+0
+
+Block: 540810009003067 | 1
+
+Block: 540810009003067
+
+1
+
+Block: 540810009003087 | 72
+
+Block: 540810009003087
+
+72
+
+Block: 540810009003088 | 0
+
+Block: 540810009003088
+
+0
+
+Block: 540810009003089 | 0
+
+Block: 540810009003089
+
+0
+
+Block: 540810009003090 | 24
+
+Block: 540810009003090
+
+24
+
+Block: 540810009003091 | 18
+
+Block: 540810009003091
+
+18
+
+Block: 540810009003092 | 0
+
+Block: 540810009003092
+
+0
+
+Block: 540810009003093 | 0
+
+Block: 540810009003093
+
+0
+
+Block: 540810009003101 | 8
+
+Block: 540810009003101
+
+8
+
+Block: 540810009003103 | 0
+
+Block: 540810009003103
+
+0
+
+Block: 540810009004023 | 21
+
+Block: 540810009004023
+
+21
+
+Block: 540810009004024 | 0
+
+Block: 540810009004024
+
+0
+
+Block: 540810009004027 | 18
+
+Block: 540810009004027
+
+18
+
+Block: 540810009004028 | 0
+
+Block: 540810009004028
+
+0
+
+Block: 540810009004029 | 0
+
+Block: 540810009004029
+
+0
+
+Block: 540810009004030 | 0
+
+Block: 540810009004030
+
+0
+
+Block: 540810009004031 | 11
+
+Block: 540810009004031
+
+11
+
+Block: 540810009004032 | 0
+
+Block: 540810009004032
+
+0
+
+Block: 540810009004033 | 0
+
+Block: 540810009004033
+
+0
+
+Block: 540810009004034 | 0
+
+Block: 540810009004034
+
+0
+
+Block: 540810009004035 | 0
+
+Block: 540810009004035
+
+0
+
+Block: 540810009004036 | 0
+
+Block: 540810009004036
+
+0
+
+Block: 540810009004037 | 62
+
+Block: 540810009004037
+
+62
+
+Block: 540810009004038 | 45
+
+Block: 540810009004038
+
+45
+
+Block: 540810009004039 | 0
+
+Block: 540810009004039
+
+0
+
+Block: 540810009004040 | 0
+
+Block: 540810009004040
+
+0
+
+Block: 540810009004041 | 21
+
+Block: 540810009004041
+
+21
+
+Block: 540810009004042 | 0
+
+Block: 540810009004042
+
+0
+
+Block: 540810009004045 | 4
+
+Block: 540810009004045
+
+4
+
+Block: 540810009004047 | 12
+
+Block: 540810009004047
+
+12
+
+Block: 540810009004048 | 0
+
+Block: 540810009004048
+
+0
+
+Block: 540810009004049 | 10
+
+Block: 540810009004049
+
+10
+
+Block: 540810009004050 | 3
+
+Block: 540810009004050
+
+3
+
+Block: 540810009004051 | 8
+
+Block: 540810009004051
+
+8
+
+Block: 540810009004052 | 38
+
+Block: 540810009004052
+
+38
+
+Block: 540810009004053 | 50
+
+Block: 540810009004053
+
+50
+
+Block: 540810009004054 | 66
+
+Block: 540810009004054
+
+66
+
+Block: 540810009004055 | 27
+
+Block: 540810009004055
+
+27
+
+Block: 540810009004056 | 9
+
+Block: 540810009004056
+
+9
+
+Block: 540810009004057 | 12
+
+Block: 540810009004057
+
+12
+
+Block: 540810009004058 | 0
+
+Block: 540810009004058
+
+0
+
+Block: 540810009004065 | 2
+
+Block: 540810009004065
+
+2
+
+Block: 540810009004066 | 0
+
+Block: 540810009004066
+
+0
+
+Block: 540810009004067 | 0
+
+Block: 540810009004067
+
+0
+
+Block: 540810009004068 | 0
+
+Block: 540810009004068
+
+0
+
+Block: 540810009004069 | 0
+
+Block: 540810009004069
+
+0
+
+Block: 540810009004070 | 0
+
+Block: 540810009004070
+
+0
+
+Block: 540810009004071 | 0
+
+Block: 540810009004071
+
+0
+
+Block: 540810009004072 | 0
+
+Block: 540810009004072
+
+0
+
+Block: 540810009004073 | 0
+
+Block: 540810009004073
+
+0
+
+Block: 540810009004074 | 0
+
+Block: 540810009004074
+
+0
+
+Block: 540810009004075 | 0
+
+Block: 540810009004075
+
+0
+
+Block: 540810009004076 | 0
+
+Block: 540810009004076
+
+0
+
+Block: 540810009004077 | 0
+
+Block: 540810009004077
+
+0
+
+Block: 540810009004081 | 0
+
+Block: 540810009004081
+
+0
+
+Block: 540810009004085 | 3
+
+Block: 540810009004085
+
+3
+
+Block: 540810009004086 | 0
+
+Block: 540810009004086
+
+0
+
+Block: 540810009004087 | 0
+
+Block: 540810009004087
+
+0
+
+Block: 540810009004088 | 0
+
+Block: 540810009004088
+
+0
+
+Block: 540810009004089 | 0
+
+Block: 540810009004089
+
+0
+
+Block: 540810009004090 | 0
+
+Block: 540810009004090
+
+0
+
+Block: 540810009004091 | 0
+
+Block: 540810009004091
+
+0
+
+Block: 540810009004092 | 0
+
+Block: 540810009004092
+
+0
+
+Block: 540810009004096 | 5
+
+Block: 540810009004096
+
+5
+
+Block: 540810009004097 | 0
+
+Block: 540810009004097
+
+0
+
+Block: 540810009004098 | 0
+
+Block: 540810009004098
+
+0
+
+Block: 540810009004099 | 0
+
+Block: 540810009004099
+
+0
+
+Block: 540810009004100 | 0
+
+Block: 540810009004100
+
+0
+
+Block: 540810009004101 | 0
+
+Block: 540810009004101
+
+0
+
+Block: 540810009004102 | 34
+
+Block: 540810009004102
+
+34
+
+Block: 540810009004103 | 0
+
+Block: 540810009004103
+
+0
+
+VTD 49 Subtotal | 680
+
+VTD 49 Subtotal
+
+680
+
+VTD: 71 | 
+
+VTD: 71
+
+Block: 540810002001018 | 0
+
+Block: 540810002001018
+
+0
+
+Block: 540810002001027 | 0
+
+Block: 540810002001027
+
+0
+
+Block: 540810002003001 | 62
+
+Block: 540810002003001
+
+62
+
+Block: 540810002003004 | 0
+
+Block: 540810002003004
+
+0
+
+Block: 540810002003007 | 0
+
+Block: 540810002003007
+
+0
+
+Block: 540810002003014 | 18
+
+Block: 540810002003014
+
+18
+
+Block: 540810002003015 | 7
+
+Block: 540810002003015
+
+7
+
+Block: 540810002003016 | 13
+
+Block: 540810002003016
+
+13
+
+Block: 540810002003017 | 9
+
+Block: 540810002003017
+
+9
+
+Block: 540810002003018 | 0
+
+Block: 540810002003018
+
+0
+
+Block: 540810002003019 | 0
+
+Block: 540810002003019
+
+0
+
+Block: 540810002003020 | 0
+
+Block: 540810002003020
+
+0
+
+Block: 540810002003045 | 0
+
+Block: 540810002003045
+
+0
+
+Block: 540810003001010 | 16
+
+Block: 540810003001010
+
+16
+
+Block: 540810003001011 | 0
+
+Block: 540810003001011
+
+0
+
+Block: 540810003001012 | 18
+
+Block: 540810003001012
+
+18
+
+Block: 540810003001013 | 0
+
+Block: 540810003001013
+
+0
+
+Block: 540810003001014 | 15
+
+Block: 540810003001014
+
+15
+
+Block: 540810003001015 | 0
+
+Block: 540810003001015
+
+0
+
+Block: 540810003001016 | 14
+
+Block: 540810003001016
+
+14
+
+Block: 540810003001017 | 9
+
+Block: 540810003001017
+
+9
+
+Block: 540810003001018 | 129
+
+Block: 540810003001018
+
+129
+
+Block: 540810003001019 | 11
+
+Block: 540810003001019
+
+11
+
+Block: 540810003001020 | 0
+
+Block: 540810003001020
+
+0
+
+Block: 540810003001021 | 0
+
+Block: 540810003001021
+
+0
+
+Block: 540810003001022 | 0
+
+Block: 540810003001022
+
+0
+
+Block: 540810003001023 | 0
+
+Block: 540810003001023
+
+0
+
+Block: 540810003001024 | 6
+
+Block: 540810003001024
+
+6
+
+Block: 540810003001025 | 0
+
+Block: 540810003001025
+
+0
+
+Block: 540810003001027 | 4
+
+Block: 540810003001027
+
+4
+
+Block: 540810003001028 | 28
+
+Block: 540810003001028
+
+28
+
+Block: 540810003001029 | 0
+
+Block: 540810003001029
+
+0
+
+Block: 540810003001030 | 0
+
+Block: 540810003001030
+
+0
+
+Block: 540810003001031 | 0
+
+Block: 540810003001031
+
+0
+
+Block: 540810003001032 | 0
+
+Block: 540810003001032
+
+0
+
+Block: 540810003001033 | 0
+
+Block: 540810003001033
+
+0
+
+Block: 540810003001034 | 0
+
+Block: 540810003001034
+
+0
+
+Block: 540810003001035 | 130
+
+Block: 540810003001035
+
+130
+
+Block: 540810003001036 | 7
+
+Block: 540810003001036
+
+7
+
+Block: 540810003001037 | 0
+
+Block: 540810003001037
+
+0
+
+Block: 540810003001038 | 8
+
+Block: 540810003001038
+
+8
+
+Block: 540810003001039 | 2
+
+Block: 540810003001039
+
+2
+
+Block: 540810003001040 | 0
+
+Block: 540810003001040
+
+0
+
+Block: 540810003001041 | 8
+
+Block: 540810003001041
+
+8
+
+Block: 540810003001042 | 2
+
+Block: 540810003001042
+
+2
+
+Block: 540810003001044 | 0
+
+Block: 540810003001044
+
+0
+
+Block: 540810003001045 | 0
+
+Block: 540810003001045
+
+0
+
+Block: 540810003001046 | 0
+
+Block: 540810003001046
+
+0
+
+Block: 540810003001047 | 0
+
+Block: 540810003001047
+
+0
+
+Block: 540810003001048 | 0
+
+Block: 540810003001048
+
+0
+
+Block: 540810003001049 | 0
+
+Block: 540810003001049
+
+0
+
+Block: 540810003002116 | 0
+
+Block: 540810003002116
+
+0
+
+Block: 540810003002117 | 0
+
+Block: 540810003002117
+
+0
+
+Block: 540810003002118 | 7
+
+Block: 540810003002118
+
+7
+
+Block: 540810003002119 | 0
+
+Block: 540810003002119
+
+0
+
+Block: 540810003002120 | 8
+
+Block: 540810003002120
+
+8
+
+Block: 540810003002121 | 0
+
+Block: 540810003002121
+
+0
+
+Block: 540810007001090 | 31
+
+Block: 540810007001090
+
+31
+
+Block: 540810007001091 | 0
+
+Block: 540810007001091
+
+0
+
+Block: 540810007001092 | 0
+
+Block: 540810007001092
+
+0
+
+Block: 540810007001114 | 158
+
+Block: 540810007001114
+
+158
+
+Block: 540810007001115 | 22
+
+Block: 540810007001115
+
+22
+
+Block: 540810007001116 | 0
+
+Block: 540810007001116
+
+0
+
+Block: 540810007001117 | 12
+
+Block: 540810007001117
+
+12
+
+Block: 540810007001118 | 8
+
+Block: 540810007001118
+
+8
+
+Block: 540810007001119 | 0
+
+Block: 540810007001119
+
+0
+
+Block: 540810007001120 | 0
+
+Block: 540810007001120
+
+0
+
+Block: 540810007001121 | 0
+
+Block: 540810007001121
+
+0
+
+Block: 540810007001122 | 0
+
+Block: 540810007001122
+
+0
+
+Block: 540810007001125 | 0
+
+Block: 540810007001125
+
+0
+
+Block: 540810007001127 | 0
+
+Block: 540810007001127
+
+0
+
+Block: 540810008041008 | 9
+
+Block: 540810008041008
+
+9
+
+Block: 540810008041009 | 0
+
+Block: 540810008041009
+
+0
+
+Block: 540810008041010 | 0
+
+Block: 540810008041010
+
+0
+
+Block: 540810008041011 | 97
+
+Block: 540810008041011
+
+97
+
+Block: 540810008041012 | 4
+
+Block: 540810008041012
+
+4
+
+Block: 540810008041013 | 2
+
+Block: 540810008041013
+
+2
+
+Block: 540810008041014 | 0
+
+Block: 540810008041014
+
+0
+
+Block: 540810008041015 | 3
+
+Block: 540810008041015
+
+3
+
+Block: 540810008041016 | 16
+
+Block: 540810008041016
+
+16
+
+Block: 540810008041017 | 32
+
+Block: 540810008041017
+
+32
+
+Block: 540810008041018 | 0
+
+Block: 540810008041018
+
+0
+
+Block: 540810008041019 | 422
+
+Block: 540810008041019
+
+422
+
+Block: 540810008041020 | 29
+
+Block: 540810008041020
+
+29
+
+Block: 540810008041021 | 20
+
+Block: 540810008041021
+
+20
+
+Block: 540810008041022 | 3
+
+Block: 540810008041022
+
+3
+
+Block: 540810008041046 | 0
+
+Block: 540810008041046
+
+0
+
+Block: 540810008042039 | 5
+
+Block: 540810008042039
+
+5
+
+Block: 540810008042040 | 0
+
+Block: 540810008042040
+
+0
+
+Block: 540810008042045 | 0
+
+Block: 540810008042045
+
+0
+
+Block: 540810008042046 | 0
+
+Block: 540810008042046
+
+0
+
+Block: 540810008042047 | 2
+
+Block: 540810008042047
+
+2
+
+Block: 540810008042048 | 0
+
+Block: 540810008042048
+
+0
+
+Block: 540810009003000 | 74
+
+Block: 540810009003000
+
+74
+
+Block: 540810009003001 | 0
+
+Block: 540810009003001
+
+0
+
+Block: 540810009003002 | 0
+
+Block: 540810009003002
+
+0
+
+Block: 540810010012052 | 0
+
+Block: 540810010012052
+
+0
+
+Block: 540810010012053 | 0
+
+Block: 540810010012053
+
+0
+
+Block: 540810010012054 | 0
+
+Block: 540810010012054
+
+0
+
+Block: 540810010012055 | 0
+
+Block: 540810010012055
+
+0
+
+Block: 540810010012062 | 0
+
+Block: 540810010012062
+
+0
+
+Block: 540810010012063 | 0
+
+Block: 540810010012063
+
+0
+
+Block: 540810010012065 | 0
+
+Block: 540810010012065
+
+0
+
+Block: 540810010012066 | 0
+
+Block: 540810010012066
+
+0
+
+Block: 540810010021000 | 0
+
+Block: 540810010021000
+
+0
+
+Block: 540810010021001 | 24
+
+Block: 540810010021001
+
+24
+
+Block: 540810010021002 | 0
+
+Block: 540810010021002
+
+0
+
+Block: 540810010021003 | 0
+
+Block: 540810010021003
+
+0
+
+Block: 540810010021004 | 0
+
+Block: 540810010021004
+
+0
+
+Block: 540810010021005 | 0
+
+Block: 540810010021005
+
+0
+
+Block: 540810010021006 | 0
+
+Block: 540810010021006
+
+0
+
+Block: 540810010021007 | 0
+
+Block: 540810010021007
+
+0
+
+Block: 540810010021008 | 0
+
+Block: 540810010021008
+
+0
+
+Block: 540810010021009 | 0
+
+Block: 540810010021009
+
+0
+
+Block: 540810010021010 | 0
+
+Block: 540810010021010
+
+0
+
+Block: 540810010021038 | 0
+
+Block: 540810010021038
+
+0
+
+VTD 71 Subtotal | 1,504
+
+VTD 71 Subtotal
+
+1,504
+
+VTD: 72 | 
+
+VTD: 72
+
+Block: 540810008041023 | 1
+
+Block: 540810008041023
+
+1
+
+Block: 540810008041024 | 148
+
+Block: 540810008041024
+
+148
+
+Block: 540810008041025 | 0
+
+Block: 540810008041025
+
+0
+
+Block: 540810008041041 | 89
+
+Block: 540810008041041
+
+89
+
+Block: 540810008041042 | 8
+
+Block: 540810008041042
+
+8
+
+Block: 540810008041045 | 0
+
+Block: 540810008041045
+
+0
+
+Block: 540810008042021 | 110
+
+Block: 540810008042021
+
+110
+
+Block: 540810008042024 | 0
+
+Block: 540810008042024
+
+0
+
+Block: 540810008042025 | 0
+
+Block: 540810008042025
+
+0
+
+Block: 540810008042026 | 9
+
+Block: 540810008042026
+
+9
+
+Block: 540810008042027 | 167
+
+Block: 540810008042027
+
+167
+
+Block: 540810008042028 | 29
+
+Block: 540810008042028
+
+29
+
+Block: 540810008042030 | 286
+
+Block: 540810008042030
+
+286
+
+Block: 540810008042031 | 11
+
+Block: 540810008042031
+
+11
+
+Block: 540810008042038 | 0
+
+Block: 540810008042038
+
+0
+
+Block: 540810008042041 | 6
+
+Block: 540810008042041
+
+6
+
+Block: 540810008042042 | 56
+
+Block: 540810008042042
+
+56
+
+VTD 72 Subtotal | 920
+
+VTD 72 Subtotal
+
+920
+
+VTD: 75 | 
+
+VTD: 75
+
+Block: 540810008042029 | 22
+
+Block: 540810008042029
+
+22
+
+VTD 75 Subtotal | 22
+
+VTD 75 Subtotal
+
+22
+
+VTD: 85 | 
+
+VTD: 85
+
+Block: 540810009003021 | 6
+
+Block: 540810009003021
+
+6
+
+Block: 540810009003022 | 0
+
+Block: 540810009003022
+
+0
+
+Block: 540810009003023 | 3
+
+Block: 540810009003023
+
+3
+
+Block: 540810009003024 | 0
+
+Block: 540810009003024
+
+0
+
+Block: 540810009003033 | 62
+
+Block: 540810009003033
+
+62
+
+Block: 540810009003035 | 0
+
+Block: 540810009003035
+
+0
+
+Block: 540810009003036 | 0
+
+Block: 540810009003036
+
+0
+
+Block: 540810009003038 | 80
+
+Block: 540810009003038
+
+80
+
+Block: 540810009003039 | 0
+
+Block: 540810009003039
+
+0
+
+Block: 540810009003040 | 2
+
+Block: 540810009003040
+
+2
+
+Block: 540810009003041 | 9
+
+Block: 540810009003041
+
+9
+
+Block: 540810009003042 | 3
+
+Block: 540810009003042
+
+3
+
+Block: 540810009003043 | 218
+
+Block: 540810009003043
+
+218
+
+Block: 540810009003044 | 16
+
+Block: 540810009003044
+
+16
+
+Block: 540810009003045 | 16
+
+Block: 540810009003045
+
+16
+
+Block: 540810009003046 | 0
+
+Block: 540810009003046
+
+0
+
+VTD 85 Subtotal | 415
+
+VTD 85 Subtotal
+
+415
+
+Raleigh WV County Subtotal | 19,453
+
+Raleigh WV County Subtotal
+
+19,453
+
+District 29 Subtotal | 19,453
+
+District 29 Subtotal
+
+19,453
+
+District 30 | 
+
+District 30
+
+Raleigh WV County | 
+
+Raleigh WV County
+
+VTD: 1 | 1,010
+
+VTD: 1
+
+1,010
+
+VTD: 10 | 1,087
+
+VTD: 10
+
+1,087
+
+VTD: 11 | 1,155
+
+VTD: 11
+
+1,155
+
+VTD: 12 | 1,197
+
+VTD: 12
+
+1,197
+
+VTD: 15 | 1,264
+
+VTD: 15
+
+1,264
+
+VTD: 18 | 874
+
+VTD: 18
+
+874
+
+VTD: 19 | 1,352
+
+VTD: 19
+
+1,352
+
+VTD: 2 | 1,550
+
+VTD: 2
+
+1,550
+
+VTD: 20 | 
+
+VTD: 20
+
+Block: 540810002004001 | 80
+
+Block: 540810002004001
+
+80
+
+Block: 540810002004002 | 30
+
+Block: 540810002004002
+
+30
+
+Block: 540810002004012 | 12
+
+Block: 540810002004012
+
+12
+
+Block: 540810003002021 | 0
+
+Block: 540810003002021
+
+0
+
+Block: 540810003002022 | 0
+
+Block: 540810003002022
+
+0
+
+Block: 540810003003000 | 0
+
+Block: 540810003003000
+
+0
+
+Block: 540810003003001 | 30
+
+Block: 540810003003001
+
+30
+
+Block: 540810003003002 | 5
+
+Block: 540810003003002
+
+5
+
+Block: 540810003003003 | 24
+
+Block: 540810003003003
+
+24
+
+Block: 540810003003004 | 0
+
+Block: 540810003003004
+
+0
+
+Block: 540810003003005 | 0
+
+Block: 540810003003005
+
+0
+
+Block: 540810003003006 | 37
+
+Block: 540810003003006
+
+37
+
+Block: 540810003003007 | 20
+
+Block: 540810003003007
+
+20
+
+Block: 540810003003008 | 30
+
+Block: 540810003003008
+
+30
+
+Block: 540810003003009 | 16
+
+Block: 540810003003009
+
+16
+
+Block: 540810003003010 | 204
+
+Block: 540810003003010
+
+204
+
+Block: 540810003003011 | 0
+
+Block: 540810003003011
+
+0
+
+Block: 540810003003012 | 14
+
+Block: 540810003003012
+
+14
+
+Block: 540810003003013 | 47
+
+Block: 540810003003013
+
+47
+
+Block: 540810003003016 | 23
+
+Block: 540810003003016
+
+23
+
+Block: 540810003003017 | 13
+
+Block: 540810003003017
+
+13
+
+Block: 540810003003018 | 38
+
+Block: 540810003003018
+
+38
+
+Block: 540810003003019 | 23
+
+Block: 540810003003019
+
+23
+
+Block: 540810003003022 | 37
+
+Block: 540810003003022
+
+37
+
+Block: 540810003003023 | 27
+
+Block: 540810003003023
+
+27
+
+Block: 540810003003024 | 14
+
+Block: 540810003003024
+
+14
+
+Block: 540810003003025 | 41
+
+Block: 540810003003025
+
+41
+
+Block: 540810003003026 | 28
+
+Block: 540810003003026
+
+28
+
+Block: 540810003003027 | 17
+
+Block: 540810003003027
+
+17
+
+Block: 540810003003028 | 8
+
+Block: 540810003003028
+
+8
+
+Block: 540810003003029 | 17
+
+Block: 540810003003029
+
+17
+
+Block: 540810003003030 | 31
+
+Block: 540810003003030
+
+31
+
+Block: 540810003003031 | 14
+
+Block: 540810003003031
+
+14
+
+Block: 540810003003039 | 6
+
+Block: 540810003003039
+
+6
+
+Block: 540810004002000 | 90
+
+Block: 540810004002000
+
+90
+
+Block: 540810004002005 | 0
+
+Block: 540810004002005
+
+0
+
+Block: 540810004002006 | 127
+
+Block: 540810004002006
+
+127
+
+Block: 540810004002007 | 0
+
+Block: 540810004002007
+
+0
+
+Block: 540810004002008 | 0
+
+Block: 540810004002008
+
+0
+
+Block: 540810004002009 | 0
+
+Block: 540810004002009
+
+0
+
+Block: 540810004002012 | 0
+
+Block: 540810004002012
+
+0
+
+Block: 540810004002069 | 0
+
+Block: 540810004002069
+
+0
+
+Block: 540810004002074 | 0
+
+Block: 540810004002074
+
+0
+
+Block: 540810004002076 | 3
+
+Block: 540810004002076
+
+3
+
+Block: 540810004002077 | 12
+
+Block: 540810004002077
+
+12
+
+Block: 540810004002078 | 0
+
+Block: 540810004002078
+
+0
+
+Block: 540810015003017 | 238
+
+Block: 540810015003017
+
+238
+
+Block: 540810015003018 | 98
+
+Block: 540810015003018
+
+98
+
+Block: 540810015003019 | 6
+
+Block: 540810015003019
+
+6
+
+Block: 540810015003020 | 20
+
+Block: 540810015003020
+
+20
+
+Block: 540810015003021 | 0
+
+Block: 540810015003021
+
+0
+
+Block: 540810015003023 | 0
+
+Block: 540810015003023
+
+0
+
+Block: 540810015003085 | 0
+
+Block: 540810015003085
+
+0
+
+Block: 540810015003086 | 0
+
+Block: 540810015003086
+
+0
+
+VTD 20 Subtotal | 1,480
+
+VTD 20 Subtotal
+
+1,480
+
+VTD: 3 | 610
+
+VTD: 3
+
+610
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540810006003005 | 1
+
+Block: 540810006003005
+
+1
+
+Block: 540810006003033 | 0
+
+Block: 540810006003033
+
+0
+
+Block: 540810006003042 | 7
+
+Block: 540810006003042
+
+7
+
+Block: 540810006003043 | 20
+
+Block: 540810006003043
+
+20
+
+Block: 540810006003048 | 17
+
+Block: 540810006003048
+
+17
+
+Block: 540810006003049 | 28
+
+Block: 540810006003049
+
+28
+
+Block: 540810006003050 | 0
+
+Block: 540810006003050
+
+0
+
+Block: 540810006003053 | 5
+
+Block: 540810006003053
+
+5
+
+Block: 540810006003054 | 12
+
+Block: 540810006003054
+
+12
+
+Block: 540810006003055 | 4
+
+Block: 540810006003055
+
+4
+
+Block: 540810010013001 | 0
+
+Block: 540810010013001
+
+0
+
+Block: 540810010013002 | 0
+
+Block: 540810010013002
+
+0
+
+Block: 540810010013003 | 187
+
+Block: 540810010013003
+
+187
+
+Block: 540810010013011 | 6
+
+Block: 540810010013011
+
+6
+
+Block: 540810010013012 | 220
+
+Block: 540810010013012
+
+220
+
+Block: 540810010013013 | 0
+
+Block: 540810010013013
+
+0
+
+Block: 540810010013016 | 0
+
+Block: 540810010013016
+
+0
+
+Block: 540810010013017 | 32
+
+Block: 540810010013017
+
+32
+
+Block: 540810010013018 | 2
+
+Block: 540810010013018
+
+2
+
+Block: 540810013001028 | 0
+
+Block: 540810013001028
+
+0
+
+Block: 540810013001029 | 0
+
+Block: 540810013001029
+
+0
+
+Block: 540810013003051 | 0
+
+Block: 540810013003051
+
+0
+
+Block: 540810013003059 | 0
+
+Block: 540810013003059
+
+0
+
+VTD 31 Subtotal | 541
+
+VTD 31 Subtotal
+
+541
+
+VTD: 44 | 
+
+VTD: 44
+
+Block: 540810010013007 | 230
+
+Block: 540810010013007
+
+230
+
+VTD 44 Subtotal | 230
+
+VTD 44 Subtotal
+
+230
+
+VTD: 5 | 
+
+VTD: 5
+
+Block: 540810005001009 | 114
+
+Block: 540810005001009
+
+114
+
+Block: 540810005001010 | 80
+
+Block: 540810005001010
+
+80
+
+Block: 540810005001011 | 31
+
+Block: 540810005001011
+
+31
+
+Block: 540810005001015 | 214
+
+Block: 540810005001015
+
+214
+
+Block: 540810005001016 | 22
+
+Block: 540810005001016
+
+22
+
+Block: 540810005001017 | 86
+
+Block: 540810005001017
+
+86
+
+Block: 540810005001018 | 18
+
+Block: 540810005001018
+
+18
+
+Block: 540810005001019 | 29
+
+Block: 540810005001019
+
+29
+
+Block: 540810005001021 | 44
+
+Block: 540810005001021
+
+44
+
+Block: 540810005001022 | 0
+
+Block: 540810005001022
+
+0
+
+Block: 540810005002008 | 3
+
+Block: 540810005002008
+
+3
+
+Block: 540810005002009 | 30
+
+Block: 540810005002009
+
+30
+
+Block: 540810005002012 | 36
+
+Block: 540810005002012
+
+36
+
+Block: 540810005002016 | 81
+
+Block: 540810005002016
+
+81
+
+Block: 540810005002018 | 5
+
+Block: 540810005002018
+
+5
+
+Block: 540810005002019 | 0
+
+Block: 540810005002019
+
+0
+
+Block: 540810005002026 | 0
+
+Block: 540810005002026
+
+0
+
+Block: 540810005002027 | 0
+
+Block: 540810005002027
+
+0
+
+Block: 540810005002028 | 0
+
+Block: 540810005002028
+
+0
+
+Block: 540810005002029 | 0
+
+Block: 540810005002029
+
+0
+
+Block: 540810005002031 | 0
+
+Block: 540810005002031
+
+0
+
+Block: 540810005002036 | 84
+
+Block: 540810005002036
+
+84
+
+Block: 540810005002043 | 5
+
+Block: 540810005002043
+
+5
+
+Block: 540810005002076 | 0
+
+Block: 540810005002076
+
+0
+
+Block: 540810005002085 | 0
+
+Block: 540810005002085
+
+0
+
+Block: 540810014002070 | 0
+
+Block: 540810014002070
+
+0
+
+Block: 540810014002071 | 0
+
+Block: 540810014002071
+
+0
+
+Block: 540810014002078 | 0
+
+Block: 540810014002078
+
+0
+
+VTD 5 Subtotal | 882
+
+VTD 5 Subtotal
+
+882
+
+VTD: 50 | 237
+
+VTD: 50
+
+237
+
+VTD: 51 | 2,159
+
+VTD: 51
+
+2,159
+
+VTD: 53 | 
+
+VTD: 53
+
+Block: 540810005002006 | 102
+
+Block: 540810005002006
+
+102
+
+Block: 540810005002007 | 28
+
+Block: 540810005002007
+
+28
+
+Block: 540810005002010 | 0
+
+Block: 540810005002010
+
+0
+
+Block: 540810005002011 | 6
+
+Block: 540810005002011
+
+6
+
+Block: 540810005002020 | 0
+
+Block: 540810005002020
+
+0
+
+Block: 540810005002021 | 8
+
+Block: 540810005002021
+
+8
+
+Block: 540810005002022 | 0
+
+Block: 540810005002022
+
+0
+
+Block: 540810005002023 | 12
+
+Block: 540810005002023
+
+12
+
+Block: 540810005002024 | 17
+
+Block: 540810005002024
+
+17
+
+Block: 540810005002084 | 23
+
+Block: 540810005002084
+
+23
+
+Block: 540810014002055 | 0
+
+Block: 540810014002055
+
+0
+
+Block: 540810014002057 | 6
+
+Block: 540810014002057
+
+6
+
+Block: 540810014002058 | 28
+
+Block: 540810014002058
+
+28
+
+Block: 540810014002059 | 0
+
+Block: 540810014002059
+
+0
+
+Block: 540810014002060 | 0
+
+Block: 540810014002060
+
+0
+
+Block: 540810014002063 | 5
+
+Block: 540810014002063
+
+5
+
+VTD 53 Subtotal | 235
+
+VTD 53 Subtotal
+
+235
+
+VTD: 5A | 
+
+VTD: 5A
+
+Block: 540810004002067 | 0
+
+Block: 540810004002067
+
+0
+
+Block: 540810005003007 | 0
+
+Block: 540810005003007
+
+0
+
+Block: 540810005003010 | 7
+
+Block: 540810005003010
+
+7
+
+Block: 540810005003013 | 0
+
+Block: 540810005003013
+
+0
+
+Block: 540810005003014 | 0
+
+Block: 540810005003014
+
+0
+
+Block: 540810005003015 | 0
+
+Block: 540810005003015
+
+0
+
+Block: 540810005003016 | 0
+
+Block: 540810005003016
+
+0
+
+Block: 540810005003019 | 6
+
+Block: 540810005003019
+
+6
+
+Block: 540810005003020 | 4
+
+Block: 540810005003020
+
+4
+
+Block: 540810005003021 | 16
+
+Block: 540810005003021
+
+16
+
+Block: 540810005003030 | 28
+
+Block: 540810005003030
+
+28
+
+Block: 540810005003031 | 1
+
+Block: 540810005003031
+
+1
+
+Block: 540810005003034 | 0
+
+Block: 540810005003034
+
+0
+
+Block: 540810005003037 | 1
+
+Block: 540810005003037
+
+1
+
+Block: 540810005003038 | 0
+
+Block: 540810005003038
+
+0
+
+Block: 540810005003039 | 0
+
+Block: 540810005003039
+
+0
+
+Block: 540810005003043 | 0
+
+Block: 540810005003043
+
+0
+
+Block: 540810005003044 | 0
+
+Block: 540810005003044
+
+0
+
+Block: 540810005003047 | 0
+
+Block: 540810005003047
+
+0
+
+Block: 540810005003048 | 0
+
+Block: 540810005003048
+
+0
+
+Block: 540810005003049 | 0
+
+Block: 540810005003049
+
+0
+
+Block: 540810005003059 | 0
+
+Block: 540810005003059
+
+0
+
+Block: 540810014002061 | 76
+
+Block: 540810014002061
+
+76
+
+Block: 540810014002062 | 0
+
+Block: 540810014002062
+
+0
+
+Block: 540810014002064 | 0
+
+Block: 540810014002064
+
+0
+
+Block: 540810014002065 | 117
+
+Block: 540810014002065
+
+117
+
+Block: 540810014002066 | 0
+
+Block: 540810014002066
+
+0
+
+Block: 540810014002067 | 4
+
+Block: 540810014002067
+
+4
+
+Block: 540810014002069 | 4
+
+Block: 540810014002069
+
+4
+
+Block: 540810014002072 | 0
+
+Block: 540810014002072
+
+0
+
+Block: 540810014002073 | 0
+
+Block: 540810014002073
+
+0
+
+Block: 540810014002074 | 0
+
+Block: 540810014002074
+
+0
+
+Block: 540810014002075 | 0
+
+Block: 540810014002075
+
+0
+
+Block: 540810014002076 | 0
+
+Block: 540810014002076
+
+0
+
+Block: 540810014002077 | 0
+
+Block: 540810014002077
+
+0
+
+Block: 540810014002080 | 0
+
+Block: 540810014002080
+
+0
+
+Block: 540810015001032 | 0
+
+Block: 540810015001032
+
+0
+
+Block: 540810015001035 | 0
+
+Block: 540810015001035
+
+0
+
+Block: 540810015001036 | 0
+
+Block: 540810015001036
+
+0
+
+Block: 540810015003003 | 0
+
+Block: 540810015003003
+
+0
+
+Block: 540810015003034 | 0
+
+Block: 540810015003034
+
+0
+
+Block: 540810015003035 | 0
+
+Block: 540810015003035
+
+0
+
+Block: 540810015003036 | 0
+
+Block: 540810015003036
+
+0
+
+Block: 540810015003037 | 0
+
+Block: 540810015003037
+
+0
+
+Block: 540810015003039 | 2
+
+Block: 540810015003039
+
+2
+
+Block: 540810015003040 | 0
+
+Block: 540810015003040
+
+0
+
+Block: 540810015003041 | 0
+
+Block: 540810015003041
+
+0
+
+Block: 540810015003042 | 0
+
+Block: 540810015003042
+
+0
+
+Block: 540810015003043 | 0
+
+Block: 540810015003043
+
+0
+
+Block: 540810015003044 | 0
+
+Block: 540810015003044
+
+0
+
+Block: 540810015003046 | 0
+
+Block: 540810015003046
+
+0
+
+Block: 540810015003047 | 0
+
+Block: 540810015003047
+
+0
+
+Block: 540810015003048 | 0
+
+Block: 540810015003048
+
+0
+
+Block: 540810015003049 | 0
+
+Block: 540810015003049
+
+0
+
+Block: 540810015003057 | 0
+
+Block: 540810015003057
+
+0
+
+Block: 540810015003058 | 0
+
+Block: 540810015003058
+
+0
+
+Block: 540810015003059 | 0
+
+Block: 540810015003059
+
+0
+
+Block: 540810015003065 | 0
+
+Block: 540810015003065
+
+0
+
+Block: 540810015003069 | 0
+
+Block: 540810015003069
+
+0
+
+Block: 540810015003070 | 0
+
+Block: 540810015003070
+
+0
+
+Block: 540810015003087 | 0
+
+Block: 540810015003087
+
+0
+
+Block: 540810015003088 | 0
+
+Block: 540810015003088
+
+0
+
+VTD 5A Subtotal | 266
+
+VTD 5A Subtotal
+
+266
+
+VTD: 6 | 1,315
+
+VTD: 6
+
+1,315
+
+VTD: 7 | 1,328
+
+VTD: 7
+
+1,328
+
+VTD: 71 | 
+
+VTD: 71
+
+Block: 540810003002023 | 7
+
+Block: 540810003002023
+
+7
+
+Block: 540810003002025 | 40
+
+Block: 540810003002025
+
+40
+
+Block: 540810003002026 | 24
+
+Block: 540810003002026
+
+24
+
+Block: 540810003002042 | 0
+
+Block: 540810003002042
+
+0
+
+VTD 71 Subtotal | 71
+
+VTD 71 Subtotal
+
+71
+
+VTD: 8 | 604
+
+VTD: 8
+
+604
+
+Raleigh WV County Subtotal | 19,447
+
+Raleigh WV County Subtotal
+
+19,447
+
+District 30 Subtotal | 19,447
+
+District 30 Subtotal
+
+19,447
+
+District 31 | 
+
+District 31
+
+Raleigh WV County | 
+
+Raleigh WV County
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540810010013008 | 54
+
+Block: 540810010013008
+
+54
+
+Block: 540810010013009 | 84
+
+Block: 540810010013009
+
+84
+
+Block: 540810010013010 | 16
+
+Block: 540810010013010
+
+16
+
+VTD 31 Subtotal | 154
+
+VTD 31 Subtotal
+
+154
+
+VTD: 32 | 1,379
+
+VTD: 32
+
+1,379
+
+VTD: 44 | 
+
+VTD: 44
+
+Block: 540810010011010 | 79
+
+Block: 540810010011010
+
+79
+
+Block: 540810010011011 | 7
+
+Block: 540810010011011
+
+7
+
+Block: 540810010011018 | 102
+
+Block: 540810010011018
+
+102
+
+Block: 540810010011019 | 90
+
+Block: 540810010011019
+
+90
+
+Block: 540810010011020 | 0
+
+Block: 540810010011020
+
+0
+
+Block: 540810011004027 | 0
+
+Block: 540810011004027
+
+0
+
+Block: 540810011004028 | 0
+
+Block: 540810011004028
+
+0
+
+Block: 540810011004029 | 0
+
+Block: 540810011004029
+
+0
+
+Block: 540810011004030 | 0
+
+Block: 540810011004030
+
+0
+
+Block: 540810011004031 | 0
+
+Block: 540810011004031
+
+0
+
+Block: 540810011004032 | 0
+
+Block: 540810011004032
+
+0
+
+Block: 540810011004033 | 0
+
+Block: 540810011004033
+
+0
+
+Block: 540810011004034 | 0
+
+Block: 540810011004034
+
+0
+
+Block: 540810011004035 | 0
+
+Block: 540810011004035
+
+0
+
+Block: 540810011004059 | 0
+
+Block: 540810011004059
+
+0
+
+Block: 540810011004060 | 0
+
+Block: 540810011004060
+
+0
+
+Block: 540810011004061 | 0
+
+Block: 540810011004061
+
+0
+
+Block: 540810013001017 | 53
+
+Block: 540810013001017
+
+53
+
+Block: 540810013001018 | 0
+
+Block: 540810013001018
+
+0
+
+Block: 540810013001030 | 104
+
+Block: 540810013001030
+
+104
+
+Block: 540810013001031 | 13
+
+Block: 540810013001031
+
+13
+
+Block: 540810013001032 | 12
+
+Block: 540810013001032
+
+12
+
+Block: 540810013001033 | 42
+
+Block: 540810013001033
+
+42
+
+Block: 540810013001034 | 45
+
+Block: 540810013001034
+
+45
+
+Block: 540810013002037 | 6
+
+Block: 540810013002037
+
+6
+
+Block: 540810013002038 | 0
+
+Block: 540810013002038
+
+0
+
+Block: 540810013002039 | 20
+
+Block: 540810013002039
+
+20
+
+Block: 540810013002040 | 37
+
+Block: 540810013002040
+
+37
+
+Block: 540810013002041 | 0
+
+Block: 540810013002041
+
+0
+
+Block: 540810013002042 | 0
+
+Block: 540810013002042
+
+0
+
+Block: 540810013002043 | 0
+
+Block: 540810013002043
+
+0
+
+Block: 540810013002044 | 64
+
+Block: 540810013002044
+
+64
+
+Block: 540810013002045 | 0
+
+Block: 540810013002045
+
+0
+
+Block: 540810013002046 | 57
+
+Block: 540810013002046
+
+57
+
+Block: 540810013002047 | 9
+
+Block: 540810013002047
+
+9
+
+Block: 540810013002048 | 12
+
+Block: 540810013002048
+
+12
+
+Block: 540810013002049 | 0
+
+Block: 540810013002049
+
+0
+
+Block: 540810013002050 | 21
+
+Block: 540810013002050
+
+21
+
+Block: 540810013002051 | 9
+
+Block: 540810013002051
+
+9
+
+Block: 540810013002052 | 0
+
+Block: 540810013002052
+
+0
+
+Block: 540810013002053 | 24
+
+Block: 540810013002053
+
+24
+
+Block: 540810013002054 | 8
+
+Block: 540810013002054
+
+8
+
+Block: 540810013002055 | 0
+
+Block: 540810013002055
+
+0
+
+Block: 540810013002056 | 13
+
+Block: 540810013002056
+
+13
+
+Block: 540810013002057 | 31
+
+Block: 540810013002057
+
+31
+
+Block: 540810013002058 | 52
+
+Block: 540810013002058
+
+52
+
+Block: 540810013002059 | 6
+
+Block: 540810013002059
+
+6
+
+Block: 540810013002060 | 3
+
+Block: 540810013002060
+
+3
+
+Block: 540810013002061 | 8
+
+Block: 540810013002061
+
+8
+
+Block: 540810013002062 | 153
+
+Block: 540810013002062
+
+153
+
+Block: 540810013002063 | 0
+
+Block: 540810013002063
+
+0
+
+Block: 540810013002064 | 0
+
+Block: 540810013002064
+
+0
+
+Block: 540810013002065 | 8
+
+Block: 540810013002065
+
+8
+
+Block: 540810013002066 | 16
+
+Block: 540810013002066
+
+16
+
+Block: 540810013002067 | 10
+
+Block: 540810013002067
+
+10
+
+Block: 540810013002068 | 46
+
+Block: 540810013002068
+
+46
+
+Block: 540810013002069 | 11
+
+Block: 540810013002069
+
+11
+
+Block: 540810013002070 | 0
+
+Block: 540810013002070
+
+0
+
+Block: 540810013002071 | 0
+
+Block: 540810013002071
+
+0
+
+Block: 540810013002072 | 0
+
+Block: 540810013002072
+
+0
+
+Block: 540810013002073 | 0
+
+Block: 540810013002073
+
+0
+
+Block: 540810013002074 | 14
+
+Block: 540810013002074
+
+14
+
+Block: 540810013002075 | 39
+
+Block: 540810013002075
+
+39
+
+Block: 540810013002076 | 131
+
+Block: 540810013002076
+
+131
+
+Block: 540810013002077 | 39
+
+Block: 540810013002077
+
+39
+
+Block: 540810013002078 | 5
+
+Block: 540810013002078
+
+5
+
+Block: 540810013002079 | 0
+
+Block: 540810013002079
+
+0
+
+Block: 540810013002080 | 3
+
+Block: 540810013002080
+
+3
+
+Block: 540810013002082 | 14
+
+Block: 540810013002082
+
+14
+
+Block: 540810013002083 | 12
+
+Block: 540810013002083
+
+12
+
+Block: 540810013002084 | 12
+
+Block: 540810013002084
+
+12
+
+Block: 540810013002086 | 0
+
+Block: 540810013002086
+
+0
+
+Block: 540810013002087 | 0
+
+Block: 540810013002087
+
+0
+
+Block: 540810013002088 | 0
+
+Block: 540810013002088
+
+0
+
+Block: 540810013002089 | 31
+
+Block: 540810013002089
+
+31
+
+Block: 540810013002090 | 0
+
+Block: 540810013002090
+
+0
+
+Block: 540810013002091 | 0
+
+Block: 540810013002091
+
+0
+
+Block: 540810013002092 | 0
+
+Block: 540810013002092
+
+0
+
+Block: 540810013002093 | 0
+
+Block: 540810013002093
+
+0
+
+Block: 540810013002094 | 0
+
+Block: 540810013002094
+
+0
+
+Block: 540810013002095 | 0
+
+Block: 540810013002095
+
+0
+
+Block: 540810013002098 | 0
+
+Block: 540810013002098
+
+0
+
+Block: 540810013002099 | 0
+
+Block: 540810013002099
+
+0
+
+Block: 540810013002100 | 0
+
+Block: 540810013002100
+
+0
+
+Block: 540810013002101 | 0
+
+Block: 540810013002101
+
+0
+
+Block: 540810013002102 | 4
+
+Block: 540810013002102
+
+4
+
+Block: 540810013002103 | 58
+
+Block: 540810013002103
+
+58
+
+Block: 540810013002104 | 0
+
+Block: 540810013002104
+
+0
+
+Block: 540810013002105 | 0
+
+Block: 540810013002105
+
+0
+
+Block: 540810013002106 | 0
+
+Block: 540810013002106
+
+0
+
+VTD 44 Subtotal | 1,533
+
+VTD 44 Subtotal
+
+1,533
+
+VTD: 45 (5408145) | 2,065
+
+VTD: 45 (5408145)
+
+2,065
+
+VTD: 46 | 1,040
+
+VTD: 46
+
+1,040
+
+VTD: 47 | 1,029
+
+VTD: 47
+
+1,029
+
+VTD: 5 | 
+
+VTD: 5
+
+Block: 540810005001004 | 0
+
+Block: 540810005001004
+
+0
+
+Block: 540810005001005 | 0
+
+Block: 540810005001005
+
+0
+
+Block: 540810005001006 | 40
+
+Block: 540810005001006
+
+40
+
+Block: 540810005001007 | 0
+
+Block: 540810005001007
+
+0
+
+Block: 540810005001025 | 0
+
+Block: 540810005001025
+
+0
+
+VTD 5 Subtotal | 40
+
+VTD 5 Subtotal
+
+40
+
+VTD: 53 | 
+
+VTD: 53
+
+Block: 540810005001000 | 0
+
+Block: 540810005001000
+
+0
+
+Block: 540810005001001 | 5
+
+Block: 540810005001001
+
+5
+
+Block: 540810005001002 | 45
+
+Block: 540810005001002
+
+45
+
+Block: 540810005001003 | 0
+
+Block: 540810005001003
+
+0
+
+Block: 540810005001008 | 25
+
+Block: 540810005001008
+
+25
+
+Block: 540810005002000 | 114
+
+Block: 540810005002000
+
+114
+
+Block: 540810005002001 | 0
+
+Block: 540810005002001
+
+0
+
+Block: 540810005002002 | 5
+
+Block: 540810005002002
+
+5
+
+Block: 540810005002003 | 202
+
+Block: 540810005002003
+
+202
+
+Block: 540810005002004 | 17
+
+Block: 540810005002004
+
+17
+
+Block: 540810005002005 | 9
+
+Block: 540810005002005
+
+9
+
+Block: 540810005002013 | 0
+
+Block: 540810005002013
+
+0
+
+Block: 540810005002014 | 0
+
+Block: 540810005002014
+
+0
+
+Block: 540810005002015 | 0
+
+Block: 540810005002015
+
+0
+
+Block: 540810005002025 | 7
+
+Block: 540810005002025
+
+7
+
+Block: 540810014002050 | 281
+
+Block: 540810014002050
+
+281
+
+Block: 540810014002051 | 97
+
+Block: 540810014002051
+
+97
+
+Block: 540810014002052 | 48
+
+Block: 540810014002052
+
+48
+
+Block: 540810014002053 | 20
+
+Block: 540810014002053
+
+20
+
+Block: 540810014002056 | 13
+
+Block: 540810014002056
+
+13
+
+Block: 540810014004010 | 0
+
+Block: 540810014004010
+
+0
+
+Block: 540810014004023 | 12
+
+Block: 540810014004023
+
+12
+
+Block: 540810014004024 | 77
+
+Block: 540810014004024
+
+77
+
+Block: 540810014004025 | 124
+
+Block: 540810014004025
+
+124
+
+Block: 540810014004026 | 0
+
+Block: 540810014004026
+
+0
+
+Block: 540810014004027 | 129
+
+Block: 540810014004027
+
+129
+
+Block: 540810014004029 | 0
+
+Block: 540810014004029
+
+0
+
+Block: 540810014004031 | 0
+
+Block: 540810014004031
+
+0
+
+Block: 540810014004032 | 2
+
+Block: 540810014004032
+
+2
+
+VTD 53 Subtotal | 1,232
+
+VTD 53 Subtotal
+
+1,232
+
+VTD: 56 | 2,037
+
+VTD: 56
+
+2,037
+
+VTD: 60 | 1,962
+
+VTD: 60
+
+1,962
+
+VTD: 61 | 428
+
+VTD: 61
+
+428
+
+VTD: 62 | 679
+
+VTD: 62
+
+679
+
+VTD: 63 | 350
+
+VTD: 63
+
+350
+
+VTD: 64 | 869
+
+VTD: 64
+
+869
+
+VTD: 65 | 496
+
+VTD: 65
+
+496
+
+VTD: 66 | 142
+
+VTD: 66
+
+142
+
+Raleigh WV County Subtotal | 15,435
+
+Raleigh WV County Subtotal
+
+15,435
+
+Wyoming WV County | 
+
+Wyoming WV County
+
+VTD: 27 | 905
+
+VTD: 27
+
+905
+
+VTD: 28 | 1,534
+
+VTD: 28
+
+1,534
+
+VTD: 31 | 824
+
+VTD: 31
+
+824
+
+VTD: 45 | 753
+
+VTD: 45
+
+753
+
+Wyoming WV County Subtotal | 4,016
+
+Wyoming WV County Subtotal
+
+4,016
+
+District 31 Subtotal | 19,451
+
+District 31 Subtotal
+
+19,451
+
+District 32 | 
+
+District 32
+
+Clay WV County | 
+
+Clay WV County
+
+VTD: 29 | 742
+
+VTD: 29
+
+742
+
+VTD: 30 | 663
+
+VTD: 30
+
+663
+
+Clay WV County Subtotal | 1,405
+
+Clay WV County Subtotal
+
+1,405
+
+Fayette WV County | 46,039
+
+Fayette WV County
+
+46,039
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 103 | 
+
+VTD: 103
+
+Block: 540390118003038 | 0
+
+Block: 540390118003038
+
+0
+
+Block: 540390118003089 | 0
+
+Block: 540390118003089
+
+0
+
+Block: 540390118003093 | 0
+
+Block: 540390118003093
+
+0
+
+Block: 540390118003094 | 0
+
+Block: 540390118003094
+
+0
+
+Block: 540390118003095 | 0
+
+Block: 540390118003095
+
+0
+
+Block: 540390118003096 | 3
+
+Block: 540390118003096
+
+3
+
+Block: 540390118003097 | 0
+
+Block: 540390118003097
+
+0
+
+Block: 540390118003098 | 0
+
+Block: 540390118003098
+
+0
+
+Block: 540390118003102 | 0
+
+Block: 540390118003102
+
+0
+
+Block: 540390118003103 | 0
+
+Block: 540390118003103
+
+0
+
+Block: 540390118003104 | 0
+
+Block: 540390118003104
+
+0
+
+Block: 540390118003105 | 2
+
+Block: 540390118003105
+
+2
+
+Block: 540390118003106 | 0
+
+Block: 540390118003106
+
+0
+
+Block: 540390118003111 | 0
+
+Block: 540390118003111
+
+0
+
+VTD 103 Subtotal | 5
+
+VTD 103 Subtotal
+
+5
+
+VTD: 131 | 
+
+VTD: 131
+
+Block: 540390121003059 | 27
+
+Block: 540390121003059
+
+27
+
+Block: 540390121003070 | 23
+
+Block: 540390121003070
+
+23
+
+Block: 540390121003071 | 28
+
+Block: 540390121003071
+
+28
+
+Block: 540390121003072 | 8
+
+Block: 540390121003072
+
+8
+
+Block: 540390121003078 | 0
+
+Block: 540390121003078
+
+0
+
+Block: 540390121003079 | 157
+
+Block: 540390121003079
+
+157
+
+Block: 540390121003080 | 19
+
+Block: 540390121003080
+
+19
+
+Block: 540390121003081 | 41
+
+Block: 540390121003081
+
+41
+
+Block: 540390121003082 | 12
+
+Block: 540390121003082
+
+12
+
+Block: 540390121003083 | 0
+
+Block: 540390121003083
+
+0
+
+Block: 540390121003084 | 42
+
+Block: 540390121003084
+
+42
+
+Block: 540390121003085 | 17
+
+Block: 540390121003085
+
+17
+
+Block: 540390121003086 | 12
+
+Block: 540390121003086
+
+12
+
+Block: 540390121003087 | 9
+
+Block: 540390121003087
+
+9
+
+Block: 540390121003088 | 2
+
+Block: 540390121003088
+
+2
+
+Block: 540390121003089 | 2
+
+Block: 540390121003089
+
+2
+
+Block: 540390121003090 | 0
+
+Block: 540390121003090
+
+0
+
+Block: 540390121003091 | 0
+
+Block: 540390121003091
+
+0
+
+Block: 540390121003092 | 26
+
+Block: 540390121003092
+
+26
+
+Block: 540390121003093 | 0
+
+Block: 540390121003093
+
+0
+
+Block: 540390121003094 | 0
+
+Block: 540390121003094
+
+0
+
+Block: 540390121003095 | 22
+
+Block: 540390121003095
+
+22
+
+Block: 540390121003096 | 0
+
+Block: 540390121003096
+
+0
+
+Block: 540390121003097 | 9
+
+Block: 540390121003097
+
+9
+
+Block: 540390121003098 | 0
+
+Block: 540390121003098
+
+0
+
+Block: 540390121003099 | 0
+
+Block: 540390121003099
+
+0
+
+Block: 540390121003100 | 0
+
+Block: 540390121003100
+
+0
+
+Block: 540390121003101 | 12
+
+Block: 540390121003101
+
+12
+
+Block: 540390121003102 | 2
+
+Block: 540390121003102
+
+2
+
+Block: 540390121003103 | 0
+
+Block: 540390121003103
+
+0
+
+Block: 540390121003104 | 28
+
+Block: 540390121003104
+
+28
+
+Block: 540390121003105 | 12
+
+Block: 540390121003105
+
+12
+
+Block: 540390121003106 | 8
+
+Block: 540390121003106
+
+8
+
+Block: 540390121003107 | 21
+
+Block: 540390121003107
+
+21
+
+Block: 540390121003108 | 13
+
+Block: 540390121003108
+
+13
+
+Block: 540390121003109 | 17
+
+Block: 540390121003109
+
+17
+
+Block: 540390121003110 | 36
+
+Block: 540390121003110
+
+36
+
+Block: 540390121003111 | 52
+
+Block: 540390121003111
+
+52
+
+Block: 540390121003112 | 0
+
+Block: 540390121003112
+
+0
+
+Block: 540390121003114 | 1
+
+Block: 540390121003114
+
+1
+
+Block: 540390121003115 | 0
+
+Block: 540390121003115
+
+0
+
+Block: 540390121003116 | 8
+
+Block: 540390121003116
+
+8
+
+VTD 131 Subtotal | 666
+
+VTD 131 Subtotal
+
+666
+
+Kanawha WV County Subtotal | 671
+
+Kanawha WV County Subtotal
+
+671
+
+Nicholas WV County | 
+
+Nicholas WV County
+
+VTD: 23 | 655
+
+VTD: 23
+
+655
+
+VTD: 25 | 618
+
+VTD: 25
+
+618
+
+VTD: 27 | 504
+
+VTD: 27
+
+504
+
+Nicholas WV County Subtotal | 1,777
+
+Nicholas WV County Subtotal
+
+1,777
+
+Raleigh WV County | 
+
+Raleigh WV County
+
+VTD: 20 | 
+
+VTD: 20
+
+Block: 540810015003004 | 0
+
+Block: 540810015003004
+
+0
+
+Block: 540810015003028 | 0
+
+Block: 540810015003028
+
+0
+
+Block: 540810015003029 | 0
+
+Block: 540810015003029
+
+0
+
+Block: 540810015003031 | 2
+
+Block: 540810015003031
+
+2
+
+Block: 540810015003064 | 0
+
+Block: 540810015003064
+
+0
+
+Block: 540810015003066 | 0
+
+Block: 540810015003066
+
+0
+
+Block: 540810015003067 | 0
+
+Block: 540810015003067
+
+0
+
+Block: 540810015003068 | 0
+
+Block: 540810015003068
+
+0
+
+Block: 540810015003077 | 0
+
+Block: 540810015003077
+
+0
+
+VTD 20 Subtotal | 2
+
+VTD 20 Subtotal
+
+2
+
+VTD: 52 | 1,759
+
+VTD: 52
+
+1,759
+
+VTD: 53 | 
+
+VTD: 53
+
+Block: 540810014001046 | 6
+
+Block: 540810014001046
+
+6
+
+Block: 540810014001047 | 0
+
+Block: 540810014001047
+
+0
+
+Block: 540810014001049 | 58
+
+Block: 540810014001049
+
+58
+
+Block: 540810014002047 | 148
+
+Block: 540810014002047
+
+148
+
+Block: 540810014002048 | 2
+
+Block: 540810014002048
+
+2
+
+Block: 540810014002049 | 19
+
+Block: 540810014002049
+
+19
+
+Block: 540810014002054 | 33
+
+Block: 540810014002054
+
+33
+
+Block: 540810014004005 | 0
+
+Block: 540810014004005
+
+0
+
+Block: 540810014004006 | 0
+
+Block: 540810014004006
+
+0
+
+Block: 540810014004007 | 174
+
+Block: 540810014004007
+
+174
+
+Block: 540810014004008 | 0
+
+Block: 540810014004008
+
+0
+
+Block: 540810014004009 | 56
+
+Block: 540810014004009
+
+56
+
+Block: 540810014004011 | 5
+
+Block: 540810014004011
+
+5
+
+Block: 540810014004012 | 7
+
+Block: 540810014004012
+
+7
+
+Block: 540810014004013 | 0
+
+Block: 540810014004013
+
+0
+
+Block: 540810014004014 | 1
+
+Block: 540810014004014
+
+1
+
+Block: 540810014004015 | 0
+
+Block: 540810014004015
+
+0
+
+Block: 540810014004016 | 0
+
+Block: 540810014004016
+
+0
+
+Block: 540810014004017 | 0
+
+Block: 540810014004017
+
+0
+
+Block: 540810014004018 | 0
+
+Block: 540810014004018
+
+0
+
+Block: 540810014004019 | 0
+
+Block: 540810014004019
+
+0
+
+Block: 540810014004020 | 0
+
+Block: 540810014004020
+
+0
+
+Block: 540810014004021 | 63
+
+Block: 540810014004021
+
+63
+
+Block: 540810014004022 | 144
+
+Block: 540810014004022
+
+144
+
+Block: 540810014004030 | 0
+
+Block: 540810014004030
+
+0
+
+Block: 540810014004033 | 0
+
+Block: 540810014004033
+
+0
+
+VTD 53 Subtotal | 716
+
+VTD 53 Subtotal
+
+716
+
+VTD: 54 | 1,438
+
+VTD: 54
+
+1,438
+
+VTD: 55 | 677
+
+VTD: 55
+
+677
+
+VTD: 57 | 1,736
+
+VTD: 57
+
+1,736
+
+VTD: 5A | 
+
+VTD: 5A
+
+Block: 540810015003032 | 0
+
+Block: 540810015003032
+
+0
+
+Block: 540810015003033 | 116
+
+Block: 540810015003033
+
+116
+
+Block: 540810015003061 | 128
+
+Block: 540810015003061
+
+128
+
+Block: 540810015003062 | 0
+
+Block: 540810015003062
+
+0
+
+VTD 5A Subtotal | 244
+
+VTD 5A Subtotal
+
+244
+
+VTD: 70 | 
+
+VTD: 70
+
+Block: 540810015002000 | 0
+
+Block: 540810015002000
+
+0
+
+Block: 540810015002001 | 536
+
+Block: 540810015002001
+
+536
+
+Block: 540810015002002 | 108
+
+Block: 540810015002002
+
+108
+
+Block: 540810015002003 | 0
+
+Block: 540810015002003
+
+0
+
+Block: 540810015002004 | 0
+
+Block: 540810015002004
+
+0
+
+Block: 540810015002006 | 16
+
+Block: 540810015002006
+
+16
+
+Block: 540810015002007 | 51
+
+Block: 540810015002007
+
+51
+
+Block: 540810015002013 | 0
+
+Block: 540810015002013
+
+0
+
+Block: 540810015002014 | 0
+
+Block: 540810015002014
+
+0
+
+Block: 540810015002015 | 0
+
+Block: 540810015002015
+
+0
+
+Block: 540810015003002 | 2
+
+Block: 540810015003002
+
+2
+
+Block: 540810015003006 | 12
+
+Block: 540810015003006
+
+12
+
+Block: 540810015003007 | 73
+
+Block: 540810015003007
+
+73
+
+Block: 540810015003009 | 123
+
+Block: 540810015003009
+
+123
+
+Block: 540810015003010 | 67
+
+Block: 540810015003010
+
+67
+
+Block: 540810015003011 | 2
+
+Block: 540810015003011
+
+2
+
+Block: 540810015003024 | 49
+
+Block: 540810015003024
+
+49
+
+Block: 540810015003025 | 2
+
+Block: 540810015003025
+
+2
+
+Block: 540810015003026 | 32
+
+Block: 540810015003026
+
+32
+
+Block: 540810015003027 | 20
+
+Block: 540810015003027
+
+20
+
+Block: 540810015003080 | 29
+
+Block: 540810015003080
+
+29
+
+VTD 70 Subtotal | 1,122
+
+VTD 70 Subtotal
+
+1,122
+
+Raleigh WV County Subtotal | 7,694
+
+Raleigh WV County Subtotal
+
+7,694
+
+District 32 Subtotal | 57,586
+
+District 32 Subtotal
+
+57,586
+
+District 33 | 
+
+District 33
+
+Calhoun WV County | 7,627
+
+Calhoun WV County
+
+7,627
+
+Clay WV County | 
+
+Clay WV County
+
+VTD: 1 (540151) | 375
+
+VTD: 1 (540151)
+
+375
+
+VTD: 12 (5401512) | 491
+
+VTD: 12 (5401512)
+
+491
+
+VTD: 15 | 448
+
+VTD: 15
+
+448
+
+VTD: 16 | 842
+
+VTD: 16
+
+842
+
+VTD: 17 | 1,147
+
+VTD: 17
+
+1,147
+
+VTD: 24 (5401524) | 731
+
+VTD: 24 (5401524)
+
+731
+
+VTD: 25 | 945
+
+VTD: 25
+
+945
+
+VTD: 33 | 965
+
+VTD: 33
+
+965
+
+VTD: 36 | 952
+
+VTD: 36
+
+952
+
+VTD: 37 | 611
+
+VTD: 37
+
+611
+
+VTD: 4 | 474
+
+VTD: 4
+
+474
+
+Clay WV County Subtotal | 7,981
+
+Clay WV County Subtotal
+
+7,981
+
+Gilmer WV County | 
+
+Gilmer WV County
+
+VTD: 1 | 771
+
+VTD: 1
+
+771
+
+VTD: 12 | 526
+
+VTD: 12
+
+526
+
+VTD: 13 | 342
+
+VTD: 13
+
+342
+
+VTD: 17 | 
+
+VTD: 17
+
+Block: 540219677004029 | 17
+
+Block: 540219677004029
+
+17
+
+Block: 540219677004030 | 14
+
+Block: 540219677004030
+
+14
+
+Block: 540219677004031 | 59
+
+Block: 540219677004031
+
+59
+
+Block: 540219677004033 | 0
+
+Block: 540219677004033
+
+0
+
+VTD 17 Subtotal | 90
+
+VTD 17 Subtotal
+
+90
+
+VTD: 24 | 776
+
+VTD: 24
+
+776
+
+VTD: 27 | 504
+
+VTD: 27
+
+504
+
+VTD: 31 | 338
+
+VTD: 31
+
+338
+
+VTD: 6 | 423
+
+VTD: 6
+
+423
+
+Gilmer WV County Subtotal | 3,770
+
+Gilmer WV County Subtotal
+
+3,770
+
+District 33 Subtotal | 19,378
+
+District 33 Subtotal
+
+19,378
+
+District 34 | 
+
+District 34
+
+Braxton WV County | 14,523
+
+Braxton WV County
+
+14,523
+
+Gilmer WV County | 
+
+Gilmer WV County
+
+VTD: 16 | 606
+
+VTD: 16
+
+606
+
+VTD: 17 | 
+
+VTD: 17
+
+Block: 540219677004023 | 3
+
+Block: 540219677004023
+
+3
+
+Block: 540219677004024 | 59
+
+Block: 540219677004024
+
+59
+
+Block: 540219677004025 | 0
+
+Block: 540219677004025
+
+0
+
+Block: 540219677004026 | 0
+
+Block: 540219677004026
+
+0
+
+Block: 540219677004027 | 4
+
+Block: 540219677004027
+
+4
+
+Block: 540219677004028 | 0
+
+Block: 540219677004028
+
+0
+
+Block: 540219677004034 | 0
+
+Block: 540219677004034
+
+0
+
+Block: 540219677004035 | 28
+
+Block: 540219677004035
+
+28
+
+Block: 540219677004036 | 0
+
+Block: 540219677004036
+
+0
+
+Block: 540219677004037 | 0
+
+Block: 540219677004037
+
+0
+
+Block: 540219677004038 | 4
+
+Block: 540219677004038
+
+4
+
+Block: 540219677004039 | 0
+
+Block: 540219677004039
+
+0
+
+Block: 540219677004040 | 0
+
+Block: 540219677004040
+
+0
+
+Block: 540219677004041 | 59
+
+Block: 540219677004041
+
+59
+
+Block: 540219677004042 | 0
+
+Block: 540219677004042
+
+0
+
+Block: 540219677004043 | 0
+
+Block: 540219677004043
+
+0
+
+Block: 540219677004044 | 0
+
+Block: 540219677004044
+
+0
+
+Block: 540219677004045 | 0
+
+Block: 540219677004045
+
+0
+
+Block: 540219677004046 | 2
+
+Block: 540219677004046
+
+2
+
+Block: 540219677004047 | 1
+
+Block: 540219677004047
+
+1
+
+Block: 540219677004048 | 0
+
+Block: 540219677004048
+
+0
+
+Block: 540219677004055 | 5
+
+Block: 540219677004055
+
+5
+
+Block: 540219677004056 | 0
+
+Block: 540219677004056
+
+0
+
+Block: 540219677004057 | 0
+
+Block: 540219677004057
+
+0
+
+Block: 540219677004058 | 0
+
+Block: 540219677004058
+
+0
+
+Block: 540219677004059 | 0
+
+Block: 540219677004059
+
+0
+
+Block: 540219677004060 | 10
+
+Block: 540219677004060
+
+10
+
+Block: 540219677004061 | 0
+
+Block: 540219677004061
+
+0
+
+Block: 540219677004062 | 20
+
+Block: 540219677004062
+
+20
+
+Block: 540219677004063 | 2
+
+Block: 540219677004063
+
+2
+
+Block: 540219677004064 | 0
+
+Block: 540219677004064
+
+0
+
+Block: 540219677004065 | 3
+
+Block: 540219677004065
+
+3
+
+Block: 540219677004066 | 0
+
+Block: 540219677004066
+
+0
+
+Block: 540219677004067 | 0
+
+Block: 540219677004067
+
+0
+
+Block: 540219677004068 | 2
+
+Block: 540219677004068
+
+2
+
+Block: 540219677004069 | 7
+
+Block: 540219677004069
+
+7
+
+Block: 540219677004070 | 0
+
+Block: 540219677004070
+
+0
+
+Block: 540219677004071 | 0
+
+Block: 540219677004071
+
+0
+
+Block: 540219677004072 | 0
+
+Block: 540219677004072
+
+0
+
+Block: 540219677004073 | 0
+
+Block: 540219677004073
+
+0
+
+Block: 540219677004074 | 3
+
+Block: 540219677004074
+
+3
+
+Block: 540219677004075 | 12
+
+Block: 540219677004075
+
+12
+
+Block: 540219677004076 | 35
+
+Block: 540219677004076
+
+35
+
+Block: 540219677004077 | 0
+
+Block: 540219677004077
+
+0
+
+Block: 540219677004078 | 0
+
+Block: 540219677004078
+
+0
+
+Block: 540219677004079 | 2
+
+Block: 540219677004079
+
+2
+
+Block: 540219677004080 | 9
+
+Block: 540219677004080
+
+9
+
+Block: 540219677004081 | 15
+
+Block: 540219677004081
+
+15
+
+Block: 540219677004082 | 19
+
+Block: 540219677004082
+
+19
+
+Block: 540219677004083 | 0
+
+Block: 540219677004083
+
+0
+
+Block: 540219677004084 | 4
+
+Block: 540219677004084
+
+4
+
+Block: 540219677004085 | 7
+
+Block: 540219677004085
+
+7
+
+Block: 540219677004086 | 0
+
+Block: 540219677004086
+
+0
+
+Block: 540219677004087 | 0
+
+Block: 540219677004087
+
+0
+
+Block: 540219677004088 | 0
+
+Block: 540219677004088
+
+0
+
+Block: 540219677004089 | 0
+
+Block: 540219677004089
+
+0
+
+Block: 540219677004090 | 2
+
+Block: 540219677004090
+
+2
+
+Block: 540219677004091 | 0
+
+Block: 540219677004091
+
+0
+
+Block: 540219677004093 | 0
+
+Block: 540219677004093
+
+0
+
+Block: 540219677004094 | 0
+
+Block: 540219677004094
+
+0
+
+Block: 540219677004095 | 0
+
+Block: 540219677004095
+
+0
+
+Block: 540219677004096 | 0
+
+Block: 540219677004096
+
+0
+
+Block: 540219677004097 | 0
+
+Block: 540219677004097
+
+0
+
+Block: 540219677004099 | 0
+
+Block: 540219677004099
+
+0
+
+Block: 540219677004101 | 0
+
+Block: 540219677004101
+
+0
+
+Block: 540219677004102 | 0
+
+Block: 540219677004102
+
+0
+
+Block: 540219677004103 | 20
+
+Block: 540219677004103
+
+20
+
+Block: 540219677004104 | 0
+
+Block: 540219677004104
+
+0
+
+Block: 540219677004105 | 0
+
+Block: 540219677004105
+
+0
+
+Block: 540219677004106 | 11
+
+Block: 540219677004106
+
+11
+
+Block: 540219677004107 | 0
+
+Block: 540219677004107
+
+0
+
+Block: 540219677004108 | 0
+
+Block: 540219677004108
+
+0
+
+Block: 540219677004109 | 0
+
+Block: 540219677004109
+
+0
+
+Block: 540219677004110 | 15
+
+Block: 540219677004110
+
+15
+
+Block: 540219677004111 | 0
+
+Block: 540219677004111
+
+0
+
+Block: 540219677004112 | 36
+
+Block: 540219677004112
+
+36
+
+Block: 540219677004113 | 8
+
+Block: 540219677004113
+
+8
+
+Block: 540219677004114 | 0
+
+Block: 540219677004114
+
+0
+
+Block: 540219677004115 | 7
+
+Block: 540219677004115
+
+7
+
+Block: 540219677004116 | 4
+
+Block: 540219677004116
+
+4
+
+Block: 540219677004117 | 0
+
+Block: 540219677004117
+
+0
+
+Block: 540219677004118 | 3
+
+Block: 540219677004118
+
+3
+
+Block: 540219677004119 | 11
+
+Block: 540219677004119
+
+11
+
+Block: 540219677004120 | 1
+
+Block: 540219677004120
+
+1
+
+Block: 540219677004121 | 0
+
+Block: 540219677004121
+
+0
+
+Block: 540219677005000 | 1
+
+Block: 540219677005000
+
+1
+
+Block: 540219677005001 | 0
+
+Block: 540219677005001
+
+0
+
+Block: 540219677005002 | 0
+
+Block: 540219677005002
+
+0
+
+Block: 540219677005003 | 0
+
+Block: 540219677005003
+
+0
+
+Block: 540219677005004 | 2
+
+Block: 540219677005004
+
+2
+
+Block: 540219677005005 | 0
+
+Block: 540219677005005
+
+0
+
+Block: 540219677005017 | 33
+
+Block: 540219677005017
+
+33
+
+Block: 540219677005018 | 4
+
+Block: 540219677005018
+
+4
+
+Block: 540219677005019 | 17
+
+Block: 540219677005019
+
+17
+
+Block: 540219677005020 | 4
+
+Block: 540219677005020
+
+4
+
+Block: 540219677005021 | 0
+
+Block: 540219677005021
+
+0
+
+Block: 540219677005022 | 0
+
+Block: 540219677005022
+
+0
+
+Block: 540219677005023 | 0
+
+Block: 540219677005023
+
+0
+
+Block: 540219677005024 | 0
+
+Block: 540219677005024
+
+0
+
+Block: 540219677005025 | 26
+
+Block: 540219677005025
+
+26
+
+Block: 540219677005026 | 6
+
+Block: 540219677005026
+
+6
+
+Block: 540219677005027 | 0
+
+Block: 540219677005027
+
+0
+
+Block: 540219677005028 | 0
+
+Block: 540219677005028
+
+0
+
+Block: 540219677005029 | 0
+
+Block: 540219677005029
+
+0
+
+Block: 540219677005030 | 3
+
+Block: 540219677005030
+
+3
+
+Block: 540219677005031 | 3
+
+Block: 540219677005031
+
+3
+
+Block: 540219677005032 | 11
+
+Block: 540219677005032
+
+11
+
+Block: 540219677005033 | 43
+
+Block: 540219677005033
+
+43
+
+Block: 540219677005034 | 0
+
+Block: 540219677005034
+
+0
+
+Block: 540219677005035 | 0
+
+Block: 540219677005035
+
+0
+
+Block: 540219677005063 | 3
+
+Block: 540219677005063
+
+3
+
+VTD 17 Subtotal | 589
+
+VTD 17 Subtotal
+
+589
+
+VTD: 18 | 371
+
+VTD: 18
+
+371
+
+VTD: 20 | 2,861
+
+VTD: 20
+
+2,861
+
+VTD: 5 | 496
+
+VTD: 5
+
+496
+
+Gilmer WV County Subtotal | 4,923
+
+Gilmer WV County Subtotal
+
+4,923
+
+District 34 Subtotal | 19,446
+
+District 34 Subtotal
+
+19,446
+
+District 35 | 
+
+District 35
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 160 | 1,408
+
+VTD: 160
+
+1,408
+
+VTD: 208 | 878
+
+VTD: 208
+
+878
+
+VTD: 209 | 
+
+VTD: 209
+
+Block: 540390019013006 | 23
+
+Block: 540390019013006
+
+23
+
+Block: 540390019013007 | 17
+
+Block: 540390019013007
+
+17
+
+Block: 540390019021016 | 72
+
+Block: 540390019021016
+
+72
+
+Block: 540390019021018 | 0
+
+Block: 540390019021018
+
+0
+
+Block: 540390019021020 | 0
+
+Block: 540390019021020
+
+0
+
+Block: 540390019021021 | 2
+
+Block: 540390019021021
+
+2
+
+Block: 540390019021022 | 0
+
+Block: 540390019021022
+
+0
+
+Block: 540390019021026 | 0
+
+Block: 540390019021026
+
+0
+
+VTD 209 Subtotal | 114
+
+VTD 209 Subtotal
+
+114
+
+VTD: 213 | 727
+
+VTD: 213
+
+727
+
+VTD: 217 | 718
+
+VTD: 217
+
+718
+
+VTD: 223 | 1,664
+
+VTD: 223
+
+1,664
+
+VTD: 224 | 430
+
+VTD: 224
+
+430
+
+VTD: 226 | 544
+
+VTD: 226
+
+544
+
+VTD: 227 | 927
+
+VTD: 227
+
+927
+
+VTD: 228 | 548
+
+VTD: 228
+
+548
+
+VTD: 233 | 1,546
+
+VTD: 233
+
+1,546
+
+VTD: 234 | 997
+
+VTD: 234
+
+997
+
+VTD: 238 | 1,216
+
+VTD: 238
+
+1,216
+
+VTD: 239 | 1,012
+
+VTD: 239
+
+1,012
+
+VTD: 240 | 1,387
+
+VTD: 240
+
+1,387
+
+VTD: 241 | 1,246
+
+VTD: 241
+
+1,246
+
+VTD: 244 | 868
+
+VTD: 244
+
+868
+
+VTD: 246 | 782
+
+VTD: 246
+
+782
+
+VTD: 247 | 768
+
+VTD: 247
+
+768
+
+VTD: 250 | 97
+
+VTD: 250
+
+97
+
+VTD: 253 | 1,299
+
+VTD: 253
+
+1,299
+
+VTD: 254 | 1,220
+
+VTD: 254
+
+1,220
+
+VTD: 258 | 1,338
+
+VTD: 258
+
+1,338
+
+VTD: 260 | 1,280
+
+VTD: 260
+
+1,280
+
+VTD: 275 | 
+
+VTD: 275
+
+Block: 540390019012012 | 4
+
+Block: 540390019012012
+
+4
+
+VTD 275 Subtotal | 4
+
+VTD 275 Subtotal
+
+4
+
+VTD: 276 | 479
+
+VTD: 276
+
+479
+
+VTD: 277 | 
+
+VTD: 277
+
+Block: 540390019011000 | 357
+
+Block: 540390019011000
+
+357
+
+Block: 540390019011002 | 68
+
+Block: 540390019011002
+
+68
+
+Block: 540390019011004 | 43
+
+Block: 540390019011004
+
+43
+
+Block: 540390019011006 | 0
+
+Block: 540390019011006
+
+0
+
+Block: 540390019011008 | 122
+
+Block: 540390019011008
+
+122
+
+Block: 540390019011010 | 12
+
+Block: 540390019011010
+
+12
+
+Block: 540390019011011 | 0
+
+Block: 540390019011011
+
+0
+
+Block: 540390019011015 | 0
+
+Block: 540390019011015
+
+0
+
+Block: 540390019012008 | 31
+
+Block: 540390019012008
+
+31
+
+Block: 540390019012009 | 2
+
+Block: 540390019012009
+
+2
+
+Block: 540390019012010 | 30
+
+Block: 540390019012010
+
+30
+
+Block: 540390019012011 | 0
+
+Block: 540390019012011
+
+0
+
+Block: 540390019012013 | 0
+
+Block: 540390019012013
+
+0
+
+Block: 540390019013015 | 131
+
+Block: 540390019013015
+
+131
+
+Block: 540390019013016 | 3
+
+Block: 540390019013016
+
+3
+
+Block: 540390019013017 | 56
+
+Block: 540390019013017
+
+56
+
+Block: 540390019013018 | 0
+
+Block: 540390019013018
+
+0
+
+Block: 540390019013019 | 0
+
+Block: 540390019013019
+
+0
+
+Block: 540390019013020 | 0
+
+Block: 540390019013020
+
+0
+
+Block: 540390019013024 | 6
+
+Block: 540390019013024
+
+6
+
+Block: 540390128004076 | 4
+
+Block: 540390128004076
+
+4
+
+Block: 540390128004077 | 11
+
+Block: 540390128004077
+
+11
+
+Block: 540390128004080 | 13
+
+Block: 540390128004080
+
+13
+
+Block: 540390128004100 | 0
+
+Block: 540390128004100
+
+0
+
+Block: 540390128004101 | 0
+
+Block: 540390128004101
+
+0
+
+Block: 540390128004102 | 0
+
+Block: 540390128004102
+
+0
+
+Block: 540390128004103 | 0
+
+Block: 540390128004103
+
+0
+
+Block: 540390128004104 | 0
+
+Block: 540390128004104
+
+0
+
+Block: 540390128004105 | 0
+
+Block: 540390128004105
+
+0
+
+Block: 540390128004106 | 3
+
+Block: 540390128004106
+
+3
+
+Block: 540390128004107 | 3
+
+Block: 540390128004107
+
+3
+
+Block: 540390128004108 | 1
+
+Block: 540390128004108
+
+1
+
+Block: 540390128004109 | 0
+
+Block: 540390128004109
+
+0
+
+Block: 540390128004110 | 9
+
+Block: 540390128004110
+
+9
+
+Block: 540390128004111 | 18
+
+Block: 540390128004111
+
+18
+
+Block: 540390128004112 | 4
+
+Block: 540390128004112
+
+4
+
+Block: 540390128004113 | 0
+
+Block: 540390128004113
+
+0
+
+Block: 540390128004114 | 3
+
+Block: 540390128004114
+
+3
+
+Block: 540390128004115 | 0
+
+Block: 540390128004115
+
+0
+
+Block: 540390128004116 | 0
+
+Block: 540390128004116
+
+0
+
+Block: 540390128004117 | 0
+
+Block: 540390128004117
+
+0
+
+Block: 540390128004118 | 0
+
+Block: 540390128004118
+
+0
+
+Block: 540390128004119 | 10
+
+Block: 540390128004119
+
+10
+
+Block: 540390128004120 | 0
+
+Block: 540390128004120
+
+0
+
+Block: 540390128004121 | 7
+
+Block: 540390128004121
+
+7
+
+Block: 540390128004122 | 0
+
+Block: 540390128004122
+
+0
+
+Block: 540390128004125 | 0
+
+Block: 540390128004125
+
+0
+
+Block: 540390130003080 | 0
+
+Block: 540390130003080
+
+0
+
+Block: 540390130003081 | 0
+
+Block: 540390130003081
+
+0
+
+Block: 540390130003087 | 0
+
+Block: 540390130003087
+
+0
+
+Block: 540390130003144 | 0
+
+Block: 540390130003144
+
+0
+
+VTD 277 Subtotal | 947
+
+VTD 277 Subtotal
+
+947
+
+VTD: 278 | 1,012
+
+VTD: 278
+
+1,012
+
+VTD: 279 | 685
+
+VTD: 279
+
+685
+
+VTD: 281 | 896
+
+VTD: 281
+
+896
+
+VTD: 282 | 512
+
+VTD: 282
+
+512
+
+VTD: 283 | 588
+
+VTD: 283
+
+588
+
+VTD: 284 | 397
+
+VTD: 284
+
+397
+
+VTD: 285 | 232
+
+VTD: 285
+
+232
+
+VTD: 286 | 2,475
+
+VTD: 286
+
+2,475
+
+VTD: 287 | 546
+
+VTD: 287
+
+546
+
+VTD: 288 | 846
+
+VTD: 288
+
+846
+
+VTD: 289 | 1,166
+
+VTD: 289
+
+1,166
+
+VTD: 290 | 1,009
+
+VTD: 290
+
+1,009
+
+VTD: 291 | 552
+
+VTD: 291
+
+552
+
+VTD: 292 | 688
+
+VTD: 292
+
+688
+
+VTD: 293 | 1,099
+
+VTD: 293
+
+1,099
+
+VTD: 294 | 892
+
+VTD: 294
+
+892
+
+VTD: 295 | 697
+
+VTD: 295
+
+697
+
+VTD: 296 | 1,732
+
+VTD: 296
+
+1,732
+
+VTD: 302 | 2,059
+
+VTD: 302
+
+2,059
+
+VTD: 304 | 993
+
+VTD: 304
+
+993
+
+VTD: 305 | 1,969
+
+VTD: 305
+
+1,969
+
+VTD: 307 | 2,386
+
+VTD: 307
+
+2,386
+
+VTD: 308 | 786
+
+VTD: 308
+
+786
+
+VTD: 309 | 1,115
+
+VTD: 309
+
+1,115
+
+VTD: 310 | 1,587
+
+VTD: 310
+
+1,587
+
+VTD: 311 | 631
+
+VTD: 311
+
+631
+
+VTD: 317 | 1,285
+
+VTD: 317
+
+1,285
+
+VTD: 321 | 1,222
+
+VTD: 321
+
+1,222
+
+VTD: 326 | 1,362
+
+VTD: 326
+
+1,362
+
+VTD: 329 | 569
+
+VTD: 329
+
+569
+
+VTD: 332 | 625
+
+VTD: 332
+
+625
+
+VTD: 333 | 1,273
+
+VTD: 333
+
+1,273
+
+VTD: 337 | 1,232
+
+VTD: 337
+
+1,232
+
+VTD: 340 | 1,055
+
+VTD: 340
+
+1,055
+
+VTD: 347 | 1,270
+
+VTD: 347
+
+1,270
+
+VTD: 351 | 952
+
+VTD: 351
+
+952
+
+VTD: 352 | 722
+
+VTD: 352
+
+722
+
+VTD: 353 | 940
+
+VTD: 353
+
+940
+
+VTD: 354 | 826
+
+VTD: 354
+
+826
+
+VTD: 355 | 1,044
+
+VTD: 355
+
+1,044
+
+VTD: 357 | 1,886
+
+VTD: 357
+
+1,886
+
+VTD: 366 | 1,138
+
+VTD: 366
+
+1,138
+
+VTD: 375 | 204
+
+VTD: 375
+
+204
+
+VTD: 376 | 469
+
+VTD: 376
+
+469
+
+VTD: 378 | 562
+
+VTD: 378
+
+562
+
+Kanawha WV County Subtotal | 70,630
+
+Kanawha WV County Subtotal
+
+70,630
+
+District 35 Subtotal | 70,630
+
+District 35 Subtotal
+
+70,630
+
+District 36 | 
+
+District 36
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 103 | 
+
+VTD: 103
+
+Block: 540390118001113 | 0
+
+Block: 540390118001113
+
+0
+
+Block: 540390118001117 | 0
+
+Block: 540390118001117
+
+0
+
+Block: 540390118001122 | 3
+
+Block: 540390118001122
+
+3
+
+Block: 540390118001123 | 0
+
+Block: 540390118001123
+
+0
+
+Block: 540390118001127 | 0
+
+Block: 540390118001127
+
+0
+
+Block: 540390118001129 | 0
+
+Block: 540390118001129
+
+0
+
+Block: 540390118001130 | 0
+
+Block: 540390118001130
+
+0
+
+Block: 540390118001134 | 0
+
+Block: 540390118001134
+
+0
+
+Block: 540390118001135 | 0
+
+Block: 540390118001135
+
+0
+
+Block: 540390118001136 | 10
+
+Block: 540390118001136
+
+10
+
+Block: 540390118001137 | 41
+
+Block: 540390118001137
+
+41
+
+Block: 540390118001138 | 0
+
+Block: 540390118001138
+
+0
+
+Block: 540390118001140 | 0
+
+Block: 540390118001140
+
+0
+
+Block: 540390118001141 | 0
+
+Block: 540390118001141
+
+0
+
+Block: 540390118001143 | 0
+
+Block: 540390118001143
+
+0
+
+Block: 540390118001146 | 0
+
+Block: 540390118001146
+
+0
+
+Block: 540390118001147 | 0
+
+Block: 540390118001147
+
+0
+
+Block: 540390118001148 | 0
+
+Block: 540390118001148
+
+0
+
+Block: 540390118001149 | 0
+
+Block: 540390118001149
+
+0
+
+Block: 540390118001150 | 6
+
+Block: 540390118001150
+
+6
+
+Block: 540390118001152 | 0
+
+Block: 540390118001152
+
+0
+
+Block: 540390118001153 | 0
+
+Block: 540390118001153
+
+0
+
+Block: 540390118001154 | 59
+
+Block: 540390118001154
+
+59
+
+Block: 540390118001155 | 8
+
+Block: 540390118001155
+
+8
+
+Block: 540390118001156 | 9
+
+Block: 540390118001156
+
+9
+
+Block: 540390118001157 | 35
+
+Block: 540390118001157
+
+35
+
+Block: 540390118001158 | 4
+
+Block: 540390118001158
+
+4
+
+Block: 540390118001159 | 4
+
+Block: 540390118001159
+
+4
+
+Block: 540390118001161 | 0
+
+Block: 540390118001161
+
+0
+
+Block: 540390118001162 | 4
+
+Block: 540390118001162
+
+4
+
+Block: 540390118001163 | 4
+
+Block: 540390118001163
+
+4
+
+Block: 540390118001164 | 0
+
+Block: 540390118001164
+
+0
+
+Block: 540390118001186 | 0
+
+Block: 540390118001186
+
+0
+
+Block: 540390118001187 | 172
+
+Block: 540390118001187
+
+172
+
+Block: 540390118001188 | 7
+
+Block: 540390118001188
+
+7
+
+Block: 540390118001189 | 12
+
+Block: 540390118001189
+
+12
+
+Block: 540390118001190 | 24
+
+Block: 540390118001190
+
+24
+
+Block: 540390118001191 | 6
+
+Block: 540390118001191
+
+6
+
+Block: 540390118001192 | 0
+
+Block: 540390118001192
+
+0
+
+Block: 540390118001204 | 32
+
+Block: 540390118001204
+
+32
+
+Block: 540390118001205 | 10
+
+Block: 540390118001205
+
+10
+
+Block: 540390118001206 | 0
+
+Block: 540390118001206
+
+0
+
+Block: 540390118001207 | 0
+
+Block: 540390118001207
+
+0
+
+Block: 540390118001212 | 1
+
+Block: 540390118001212
+
+1
+
+Block: 540390118001213 | 0
+
+Block: 540390118001213
+
+0
+
+Block: 540390118001217 | 0
+
+Block: 540390118001217
+
+0
+
+Block: 540390118001218 | 0
+
+Block: 540390118001218
+
+0
+
+Block: 540390118001219 | 1
+
+Block: 540390118001219
+
+1
+
+Block: 540390118002123 | 0
+
+Block: 540390118002123
+
+0
+
+Block: 540390118002128 | 0
+
+Block: 540390118002128
+
+0
+
+Block: 540390118002146 | 0
+
+Block: 540390118002146
+
+0
+
+Block: 540390118002147 | 0
+
+Block: 540390118002147
+
+0
+
+Block: 540390118003002 | 0
+
+Block: 540390118003002
+
+0
+
+Block: 540390118003004 | 0
+
+Block: 540390118003004
+
+0
+
+Block: 540390118003005 | 0
+
+Block: 540390118003005
+
+0
+
+Block: 540390118003006 | 0
+
+Block: 540390118003006
+
+0
+
+Block: 540390118003007 | 4
+
+Block: 540390118003007
+
+4
+
+Block: 540390118003008 | 0
+
+Block: 540390118003008
+
+0
+
+Block: 540390118003009 | 0
+
+Block: 540390118003009
+
+0
+
+Block: 540390118003010 | 0
+
+Block: 540390118003010
+
+0
+
+Block: 540390118003011 | 0
+
+Block: 540390118003011
+
+0
+
+Block: 540390118003012 | 0
+
+Block: 540390118003012
+
+0
+
+Block: 540390118003013 | 0
+
+Block: 540390118003013
+
+0
+
+Block: 540390118003014 | 0
+
+Block: 540390118003014
+
+0
+
+Block: 540390118003015 | 0
+
+Block: 540390118003015
+
+0
+
+Block: 540390118003016 | 0
+
+Block: 540390118003016
+
+0
+
+Block: 540390118003017 | 0
+
+Block: 540390118003017
+
+0
+
+Block: 540390118003018 | 0
+
+Block: 540390118003018
+
+0
+
+Block: 540390118003019 | 53
+
+Block: 540390118003019
+
+53
+
+Block: 540390118003020 | 2
+
+Block: 540390118003020
+
+2
+
+Block: 540390118003021 | 0
+
+Block: 540390118003021
+
+0
+
+Block: 540390118003022 | 0
+
+Block: 540390118003022
+
+0
+
+Block: 540390118003023 | 99
+
+Block: 540390118003023
+
+99
+
+Block: 540390118003024 | 0
+
+Block: 540390118003024
+
+0
+
+Block: 540390118003025 | 0
+
+Block: 540390118003025
+
+0
+
+Block: 540390118003026 | 0
+
+Block: 540390118003026
+
+0
+
+Block: 540390118003027 | 9
+
+Block: 540390118003027
+
+9
+
+Block: 540390118003028 | 0
+
+Block: 540390118003028
+
+0
+
+Block: 540390118003029 | 0
+
+Block: 540390118003029
+
+0
+
+Block: 540390118003030 | 0
+
+Block: 540390118003030
+
+0
+
+Block: 540390118003031 | 38
+
+Block: 540390118003031
+
+38
+
+Block: 540390118003032 | 0
+
+Block: 540390118003032
+
+0
+
+Block: 540390118003033 | 0
+
+Block: 540390118003033
+
+0
+
+Block: 540390118003034 | 7
+
+Block: 540390118003034
+
+7
+
+Block: 540390118003035 | 0
+
+Block: 540390118003035
+
+0
+
+Block: 540390118003036 | 0
+
+Block: 540390118003036
+
+0
+
+Block: 540390118003037 | 0
+
+Block: 540390118003037
+
+0
+
+Block: 540390118003039 | 0
+
+Block: 540390118003039
+
+0
+
+Block: 540390118003040 | 0
+
+Block: 540390118003040
+
+0
+
+Block: 540390118003041 | 0
+
+Block: 540390118003041
+
+0
+
+Block: 540390118003042 | 0
+
+Block: 540390118003042
+
+0
+
+Block: 540390118003043 | 12
+
+Block: 540390118003043
+
+12
+
+Block: 540390118003044 | 1
+
+Block: 540390118003044
+
+1
+
+Block: 540390118003045 | 0
+
+Block: 540390118003045
+
+0
+
+Block: 540390118003046 | 0
+
+Block: 540390118003046
+
+0
+
+Block: 540390118003047 | 24
+
+Block: 540390118003047
+
+24
+
+Block: 540390118003048 | 0
+
+Block: 540390118003048
+
+0
+
+Block: 540390118003049 | 37
+
+Block: 540390118003049
+
+37
+
+Block: 540390118003050 | 0
+
+Block: 540390118003050
+
+0
+
+Block: 540390118003051 | 0
+
+Block: 540390118003051
+
+0
+
+Block: 540390118003052 | 0
+
+Block: 540390118003052
+
+0
+
+Block: 540390118003053 | 0
+
+Block: 540390118003053
+
+0
+
+Block: 540390118003054 | 0
+
+Block: 540390118003054
+
+0
+
+Block: 540390118003055 | 16
+
+Block: 540390118003055
+
+16
+
+Block: 540390118003056 | 26
+
+Block: 540390118003056
+
+26
+
+Block: 540390118003057 | 0
+
+Block: 540390118003057
+
+0
+
+Block: 540390118003058 | 0
+
+Block: 540390118003058
+
+0
+
+Block: 540390118003059 | 0
+
+Block: 540390118003059
+
+0
+
+Block: 540390118003060 | 0
+
+Block: 540390118003060
+
+0
+
+Block: 540390118003061 | 4
+
+Block: 540390118003061
+
+4
+
+Block: 540390118003062 | 0
+
+Block: 540390118003062
+
+0
+
+Block: 540390118003063 | 0
+
+Block: 540390118003063
+
+0
+
+Block: 540390118003064 | 28
+
+Block: 540390118003064
+
+28
+
+Block: 540390118003065 | 0
+
+Block: 540390118003065
+
+0
+
+Block: 540390118003068 | 0
+
+Block: 540390118003068
+
+0
+
+Block: 540390118003069 | 5
+
+Block: 540390118003069
+
+5
+
+Block: 540390118003070 | 70
+
+Block: 540390118003070
+
+70
+
+Block: 540390118003071 | 0
+
+Block: 540390118003071
+
+0
+
+Block: 540390118003072 | 0
+
+Block: 540390118003072
+
+0
+
+Block: 540390118003073 | 0
+
+Block: 540390118003073
+
+0
+
+Block: 540390118003074 | 0
+
+Block: 540390118003074
+
+0
+
+Block: 540390118003075 | 0
+
+Block: 540390118003075
+
+0
+
+Block: 540390118003076 | 0
+
+Block: 540390118003076
+
+0
+
+Block: 540390118003077 | 0
+
+Block: 540390118003077
+
+0
+
+Block: 540390118003078 | 0
+
+Block: 540390118003078
+
+0
+
+Block: 540390118003079 | 0
+
+Block: 540390118003079
+
+0
+
+Block: 540390118003080 | 0
+
+Block: 540390118003080
+
+0
+
+Block: 540390118003081 | 0
+
+Block: 540390118003081
+
+0
+
+Block: 540390118003082 | 2
+
+Block: 540390118003082
+
+2
+
+Block: 540390118003083 | 0
+
+Block: 540390118003083
+
+0
+
+Block: 540390118003084 | 0
+
+Block: 540390118003084
+
+0
+
+Block: 540390118003085 | 1
+
+Block: 540390118003085
+
+1
+
+Block: 540390118003086 | 0
+
+Block: 540390118003086
+
+0
+
+Block: 540390118003087 | 0
+
+Block: 540390118003087
+
+0
+
+Block: 540390118003088 | 0
+
+Block: 540390118003088
+
+0
+
+Block: 540390118003090 | 0
+
+Block: 540390118003090
+
+0
+
+Block: 540390118003091 | 0
+
+Block: 540390118003091
+
+0
+
+Block: 540390118003092 | 0
+
+Block: 540390118003092
+
+0
+
+Block: 540390118003099 | 0
+
+Block: 540390118003099
+
+0
+
+Block: 540390118003100 | 0
+
+Block: 540390118003100
+
+0
+
+Block: 540390118003101 | 0
+
+Block: 540390118003101
+
+0
+
+Block: 540390118003107 | 14
+
+Block: 540390118003107
+
+14
+
+Block: 540390118003108 | 21
+
+Block: 540390118003108
+
+21
+
+Block: 540390118003109 | 0
+
+Block: 540390118003109
+
+0
+
+Block: 540390118003110 | 0
+
+Block: 540390118003110
+
+0
+
+Block: 540390118003112 | 4
+
+Block: 540390118003112
+
+4
+
+Block: 540390118003113 | 0
+
+Block: 540390118003113
+
+0
+
+Block: 540390118003114 | 0
+
+Block: 540390118003114
+
+0
+
+Block: 540390118005000 | 12
+
+Block: 540390118005000
+
+12
+
+Block: 540390118005001 | 7
+
+Block: 540390118005001
+
+7
+
+Block: 540390118005002 | 28
+
+Block: 540390118005002
+
+28
+
+Block: 540390118005003 | 0
+
+Block: 540390118005003
+
+0
+
+Block: 540390118005004 | 2
+
+Block: 540390118005004
+
+2
+
+Block: 540390118005005 | 0
+
+Block: 540390118005005
+
+0
+
+Block: 540390118005006 | 0
+
+Block: 540390118005006
+
+0
+
+Block: 540390118005007 | 0
+
+Block: 540390118005007
+
+0
+
+Block: 540390118005008 | 15
+
+Block: 540390118005008
+
+15
+
+Block: 540390118005009 | 0
+
+Block: 540390118005009
+
+0
+
+Block: 540390118005010 | 0
+
+Block: 540390118005010
+
+0
+
+Block: 540390118005011 | 0
+
+Block: 540390118005011
+
+0
+
+Block: 540390118005012 | 2
+
+Block: 540390118005012
+
+2
+
+Block: 540390118005013 | 0
+
+Block: 540390118005013
+
+0
+
+Block: 540390118005014 | 7
+
+Block: 540390118005014
+
+7
+
+Block: 540390118005015 | 15
+
+Block: 540390118005015
+
+15
+
+Block: 540390118005016 | 0
+
+Block: 540390118005016
+
+0
+
+Block: 540390118005017 | 5
+
+Block: 540390118005017
+
+5
+
+Block: 540390118005018 | 0
+
+Block: 540390118005018
+
+0
+
+Block: 540390118005019 | 0
+
+Block: 540390118005019
+
+0
+
+Block: 540390118005020 | 0
+
+Block: 540390118005020
+
+0
+
+Block: 540390118005021 | 0
+
+Block: 540390118005021
+
+0
+
+Block: 540390118005022 | 0
+
+Block: 540390118005022
+
+0
+
+Block: 540390118005035 | 0
+
+Block: 540390118005035
+
+0
+
+Block: 540390118005060 | 0
+
+Block: 540390118005060
+
+0
+
+Block: 540390118006004 | 0
+
+Block: 540390118006004
+
+0
+
+Block: 540390118006006 | 0
+
+Block: 540390118006006
+
+0
+
+Block: 540390118006038 | 0
+
+Block: 540390118006038
+
+0
+
+Block: 540390121003016 | 0
+
+Block: 540390121003016
+
+0
+
+Block: 540390121003019 | 0
+
+Block: 540390121003019
+
+0
+
+Block: 540390121003020 | 0
+
+Block: 540390121003020
+
+0
+
+Block: 540390121003022 | 0
+
+Block: 540390121003022
+
+0
+
+Block: 540390121003068 | 0
+
+Block: 540390121003068
+
+0
+
+Block: 540390121003069 | 0
+
+Block: 540390121003069
+
+0
+
+Block: 540390121003073 | 0
+
+Block: 540390121003073
+
+0
+
+Block: 540390121003074 | 0
+
+Block: 540390121003074
+
+0
+
+Block: 540390121003075 | 0
+
+Block: 540390121003075
+
+0
+
+Block: 540390121003076 | 0
+
+Block: 540390121003076
+
+0
+
+Block: 540390121003077 | 0
+
+Block: 540390121003077
+
+0
+
+VTD 103 Subtotal | 1,022
+
+VTD 103 Subtotal
+
+1,022
+
+VTD: 105 | 905
+
+VTD: 105
+
+905
+
+VTD: 106 | 997
+
+VTD: 106
+
+997
+
+VTD: 108 | 769
+
+VTD: 108
+
+769
+
+VTD: 110 | 1,839
+
+VTD: 110
+
+1,839
+
+VTD: 111 | 609
+
+VTD: 111
+
+609
+
+VTD: 112 | 597
+
+VTD: 112
+
+597
+
+VTD: 113 | 663
+
+VTD: 113
+
+663
+
+VTD: 114 | 798
+
+VTD: 114
+
+798
+
+VTD: 115 | 1,223
+
+VTD: 115
+
+1,223
+
+VTD: 116 | 578
+
+VTD: 116
+
+578
+
+VTD: 117 | 831
+
+VTD: 117
+
+831
+
+VTD: 118 | 
+
+VTD: 118
+
+Block: 540390113011013 | 0
+
+Block: 540390113011013
+
+0
+
+Block: 540390113011023 | 0
+
+Block: 540390113011023
+
+0
+
+Block: 540390113011042 | 3
+
+Block: 540390113011042
+
+3
+
+Block: 540390113011043 | 0
+
+Block: 540390113011043
+
+0
+
+Block: 540390113011044 | 0
+
+Block: 540390113011044
+
+0
+
+Block: 540390113011050 | 24
+
+Block: 540390113011050
+
+24
+
+Block: 540390113011051 | 0
+
+Block: 540390113011051
+
+0
+
+Block: 540390113011052 | 0
+
+Block: 540390113011052
+
+0
+
+Block: 540390113011053 | 49
+
+Block: 540390113011053
+
+49
+
+Block: 540390113011054 | 7
+
+Block: 540390113011054
+
+7
+
+Block: 540390113011058 | 36
+
+Block: 540390113011058
+
+36
+
+Block: 540390113011064 | 3
+
+Block: 540390113011064
+
+3
+
+Block: 540390113011065 | 4
+
+Block: 540390113011065
+
+4
+
+Block: 540390113011066 | 6
+
+Block: 540390113011066
+
+6
+
+Block: 540390113011067 | 0
+
+Block: 540390113011067
+
+0
+
+Block: 540390113011068 | 0
+
+Block: 540390113011068
+
+0
+
+Block: 540390113011069 | 0
+
+Block: 540390113011069
+
+0
+
+Block: 540390113011070 | 0
+
+Block: 540390113011070
+
+0
+
+Block: 540390113011071 | 55
+
+Block: 540390113011071
+
+55
+
+Block: 540390113011072 | 2
+
+Block: 540390113011072
+
+2
+
+Block: 540390113011073 | 7
+
+Block: 540390113011073
+
+7
+
+Block: 540390113011074 | 0
+
+Block: 540390113011074
+
+0
+
+Block: 540390113011075 | 49
+
+Block: 540390113011075
+
+49
+
+Block: 540390113011076 | 4
+
+Block: 540390113011076
+
+4
+
+Block: 540390113011077 | 2
+
+Block: 540390113011077
+
+2
+
+Block: 540390113011078 | 16
+
+Block: 540390113011078
+
+16
+
+Block: 540390113011079 | 0
+
+Block: 540390113011079
+
+0
+
+Block: 540390113011080 | 0
+
+Block: 540390113011080
+
+0
+
+Block: 540390113011081 | 0
+
+Block: 540390113011081
+
+0
+
+Block: 540390113011082 | 0
+
+Block: 540390113011082
+
+0
+
+Block: 540390113011083 | 0
+
+Block: 540390113011083
+
+0
+
+Block: 540390113011084 | 0
+
+Block: 540390113011084
+
+0
+
+Block: 540390113011085 | 0
+
+Block: 540390113011085
+
+0
+
+Block: 540390113011086 | 2
+
+Block: 540390113011086
+
+2
+
+Block: 540390113011087 | 0
+
+Block: 540390113011087
+
+0
+
+Block: 540390113011088 | 2
+
+Block: 540390113011088
+
+2
+
+Block: 540390113011099 | 6
+
+Block: 540390113011099
+
+6
+
+Block: 540390113011104 | 0
+
+Block: 540390113011104
+
+0
+
+Block: 540390113011112 | 21
+
+Block: 540390113011112
+
+21
+
+Block: 540390113011113 | 202
+
+Block: 540390113011113
+
+202
+
+Block: 540390113011114 | 1
+
+Block: 540390113011114
+
+1
+
+Block: 540390113011116 | 0
+
+Block: 540390113011116
+
+0
+
+Block: 540390113011117 | 0
+
+Block: 540390113011117
+
+0
+
+Block: 540390113011119 | 0
+
+Block: 540390113011119
+
+0
+
+Block: 540390113011120 | 65
+
+Block: 540390113011120
+
+65
+
+Block: 540390113011121 | 0
+
+Block: 540390113011121
+
+0
+
+Block: 540390113011122 | 0
+
+Block: 540390113011122
+
+0
+
+Block: 540390114012004 | 1
+
+Block: 540390114012004
+
+1
+
+Block: 540390114012005 | 10
+
+Block: 540390114012005
+
+10
+
+Block: 540390114022062 | 12
+
+Block: 540390114022062
+
+12
+
+Block: 540390114022063 | 16
+
+Block: 540390114022063
+
+16
+
+Block: 540390114022066 | 41
+
+Block: 540390114022066
+
+41
+
+Block: 540390114022067 | 0
+
+Block: 540390114022067
+
+0
+
+Block: 540390114022070 | 0
+
+Block: 540390114022070
+
+0
+
+Block: 540390114022072 | 0
+
+Block: 540390114022072
+
+0
+
+Block: 540390118002011 | 0
+
+Block: 540390118002011
+
+0
+
+Block: 540390118002012 | 0
+
+Block: 540390118002012
+
+0
+
+Block: 540390118002013 | 0
+
+Block: 540390118002013
+
+0
+
+Block: 540390118002014 | 0
+
+Block: 540390118002014
+
+0
+
+Block: 540390118002015 | 0
+
+Block: 540390118002015
+
+0
+
+Block: 540390118002016 | 0
+
+Block: 540390118002016
+
+0
+
+Block: 540390118002017 | 105
+
+Block: 540390118002017
+
+105
+
+Block: 540390118002018 | 2
+
+Block: 540390118002018
+
+2
+
+Block: 540390118002019 | 0
+
+Block: 540390118002019
+
+0
+
+Block: 540390118002020 | 0
+
+Block: 540390118002020
+
+0
+
+Block: 540390118002021 | 0
+
+Block: 540390118002021
+
+0
+
+Block: 540390118002022 | 50
+
+Block: 540390118002022
+
+50
+
+Block: 540390118002023 | 0
+
+Block: 540390118002023
+
+0
+
+Block: 540390118002024 | 0
+
+Block: 540390118002024
+
+0
+
+Block: 540390118002025 | 44
+
+Block: 540390118002025
+
+44
+
+Block: 540390118002026 | 0
+
+Block: 540390118002026
+
+0
+
+Block: 540390118002027 | 17
+
+Block: 540390118002027
+
+17
+
+Block: 540390118002028 | 0
+
+Block: 540390118002028
+
+0
+
+Block: 540390118002029 | 63
+
+Block: 540390118002029
+
+63
+
+Block: 540390118002030 | 0
+
+Block: 540390118002030
+
+0
+
+Block: 540390118002031 | 5
+
+Block: 540390118002031
+
+5
+
+Block: 540390118002032 | 0
+
+Block: 540390118002032
+
+0
+
+Block: 540390118002033 | 3
+
+Block: 540390118002033
+
+3
+
+Block: 540390118002034 | 0
+
+Block: 540390118002034
+
+0
+
+Block: 540390118002035 | 0
+
+Block: 540390118002035
+
+0
+
+Block: 540390118002036 | 11
+
+Block: 540390118002036
+
+11
+
+Block: 540390118002037 | 0
+
+Block: 540390118002037
+
+0
+
+Block: 540390118002038 | 38
+
+Block: 540390118002038
+
+38
+
+Block: 540390118002039 | 3
+
+Block: 540390118002039
+
+3
+
+Block: 540390118002040 | 0
+
+Block: 540390118002040
+
+0
+
+Block: 540390118002041 | 0
+
+Block: 540390118002041
+
+0
+
+Block: 540390118002044 | 0
+
+Block: 540390118002044
+
+0
+
+Block: 540390118002045 | 0
+
+Block: 540390118002045
+
+0
+
+Block: 540390118002046 | 0
+
+Block: 540390118002046
+
+0
+
+Block: 540390118002047 | 0
+
+Block: 540390118002047
+
+0
+
+Block: 540390118002048 | 0
+
+Block: 540390118002048
+
+0
+
+Block: 540390118002049 | 0
+
+Block: 540390118002049
+
+0
+
+Block: 540390118002050 | 0
+
+Block: 540390118002050
+
+0
+
+Block: 540390118002051 | 0
+
+Block: 540390118002051
+
+0
+
+Block: 540390118002052 | 0
+
+Block: 540390118002052
+
+0
+
+Block: 540390118002097 | 0
+
+Block: 540390118002097
+
+0
+
+Block: 540390118002098 | 0
+
+Block: 540390118002098
+
+0
+
+Block: 540390118002120 | 0
+
+Block: 540390118002120
+
+0
+
+Block: 540390118002121 | 0
+
+Block: 540390118002121
+
+0
+
+Block: 540390118002152 | 0
+
+Block: 540390118002152
+
+0
+
+Block: 540390118002153 | 0
+
+Block: 540390118002153
+
+0
+
+VTD 118 Subtotal | 987
+
+VTD 118 Subtotal
+
+987
+
+VTD: 119 | 1,254
+
+VTD: 119
+
+1,254
+
+VTD: 120 | 1,487
+
+VTD: 120
+
+1,487
+
+VTD: 123 | 834
+
+VTD: 123
+
+834
+
+VTD: 131 | 
+
+VTD: 131
+
+Block: 540390121003058 | 57
+
+Block: 540390121003058
+
+57
+
+Block: 540390121003060 | 0
+
+Block: 540390121003060
+
+0
+
+Block: 540390121003061 | 0
+
+Block: 540390121003061
+
+0
+
+Block: 540390121003062 | 7
+
+Block: 540390121003062
+
+7
+
+Block: 540390121003063 | 0
+
+Block: 540390121003063
+
+0
+
+Block: 540390121003064 | 0
+
+Block: 540390121003064
+
+0
+
+Block: 540390121003113 | 6
+
+Block: 540390121003113
+
+6
+
+Block: 540390121003117 | 3
+
+Block: 540390121003117
+
+3
+
+Block: 540390121003118 | 4
+
+Block: 540390121003118
+
+4
+
+Block: 540390121003119 | 0
+
+Block: 540390121003119
+
+0
+
+Block: 540390121003127 | 0
+
+Block: 540390121003127
+
+0
+
+Block: 540390121003128 | 0
+
+Block: 540390121003128
+
+0
+
+VTD 131 Subtotal | 77
+
+VTD 131 Subtotal
+
+77
+
+VTD: 133 | 409
+
+VTD: 133
+
+409
+
+VTD: 134 | 602
+
+VTD: 134
+
+602
+
+VTD: 136 | 1,217
+
+VTD: 136
+
+1,217
+
+VTD: 138 | 959
+
+VTD: 138
+
+959
+
+VTD: 140 | 498
+
+VTD: 140
+
+498
+
+VTD: 142 | 490
+
+VTD: 142
+
+490
+
+VTD: 145 | 1,091
+
+VTD: 145
+
+1,091
+
+VTD: 147 | 1,389
+
+VTD: 147
+
+1,389
+
+VTD: 148 | 704
+
+VTD: 148
+
+704
+
+VTD: 149 | 613
+
+VTD: 149
+
+613
+
+VTD: 150 | 510
+
+VTD: 150
+
+510
+
+VTD: 151 | 431
+
+VTD: 151
+
+431
+
+VTD: 152 | 312
+
+VTD: 152
+
+312
+
+VTD: 153 | 622
+
+VTD: 153
+
+622
+
+VTD: 154 | 569
+
+VTD: 154
+
+569
+
+VTD: 158 | 903
+
+VTD: 158
+
+903
+
+VTD: 161 | 1,219
+
+VTD: 161
+
+1,219
+
+VTD: 163 | 1,149
+
+VTD: 163
+
+1,149
+
+VTD: 164 | 1,268
+
+VTD: 164
+
+1,268
+
+VTD: 165 | 1,100
+
+VTD: 165
+
+1,100
+
+VTD: 166 | 704
+
+VTD: 166
+
+704
+
+VTD: 175 | 760
+
+VTD: 175
+
+760
+
+VTD: 177 | 878
+
+VTD: 177
+
+878
+
+VTD: 202 | 2,564
+
+VTD: 202
+
+2,564
+
+VTD: 205 | 2,033
+
+VTD: 205
+
+2,033
+
+VTD: 209 | 
+
+VTD: 209
+
+Block: 540390018002021 | 0
+
+Block: 540390018002021
+
+0
+
+Block: 540390018002024 | 0
+
+Block: 540390018002024
+
+0
+
+Block: 540390018002026 | 64
+
+Block: 540390018002026
+
+64
+
+Block: 540390018002028 | 8
+
+Block: 540390018002028
+
+8
+
+Block: 540390018002031 | 0
+
+Block: 540390018002031
+
+0
+
+Block: 540390018002033 | 0
+
+Block: 540390018002033
+
+0
+
+Block: 540390018002034 | 0
+
+Block: 540390018002034
+
+0
+
+Block: 540390018002038 | 3
+
+Block: 540390018002038
+
+3
+
+Block: 540390018002039 | 2
+
+Block: 540390018002039
+
+2
+
+Block: 540390018002040 | 2
+
+Block: 540390018002040
+
+2
+
+Block: 540390018002046 | 0
+
+Block: 540390018002046
+
+0
+
+Block: 540390018002052 | 0
+
+Block: 540390018002052
+
+0
+
+Block: 540390018003021 | 0
+
+Block: 540390018003021
+
+0
+
+Block: 540390018003026 | 2
+
+Block: 540390018003026
+
+2
+
+Block: 540390018003027 | 0
+
+Block: 540390018003027
+
+0
+
+Block: 540390018003028 | 0
+
+Block: 540390018003028
+
+0
+
+Block: 540390018003029 | 0
+
+Block: 540390018003029
+
+0
+
+Block: 540390018003031 | 0
+
+Block: 540390018003031
+
+0
+
+Block: 540390018003032 | 17
+
+Block: 540390018003032
+
+17
+
+Block: 540390018003034 | 0
+
+Block: 540390018003034
+
+0
+
+Block: 540390018003036 | 0
+
+Block: 540390018003036
+
+0
+
+Block: 540390018003039 | 0
+
+Block: 540390018003039
+
+0
+
+Block: 540390018003040 | 0
+
+Block: 540390018003040
+
+0
+
+Block: 540390018003041 | 67
+
+Block: 540390018003041
+
+67
+
+Block: 540390018003047 | 0
+
+Block: 540390018003047
+
+0
+
+Block: 540390019021017 | 6
+
+Block: 540390019021017
+
+6
+
+Block: 540390019021019 | 5
+
+Block: 540390019021019
+
+5
+
+Block: 540390019021031 | 7
+
+Block: 540390019021031
+
+7
+
+Block: 540390019021032 | 0
+
+Block: 540390019021032
+
+0
+
+Block: 540390019021033 | 138
+
+Block: 540390019021033
+
+138
+
+Block: 540390019021034 | 2
+
+Block: 540390019021034
+
+2
+
+Block: 540390019021035 | 0
+
+Block: 540390019021035
+
+0
+
+Block: 540390019021036 | 0
+
+Block: 540390019021036
+
+0
+
+Block: 540390019021037 | 2
+
+Block: 540390019021037
+
+2
+
+Block: 540390019021038 | 176
+
+Block: 540390019021038
+
+176
+
+Block: 540390019021039 | 3
+
+Block: 540390019021039
+
+3
+
+Block: 540390019021040 | 7
+
+Block: 540390019021040
+
+7
+
+Block: 540390019022039 | 27
+
+Block: 540390019022039
+
+27
+
+Block: 540390019022041 | 6
+
+Block: 540390019022041
+
+6
+
+Block: 540390123002076 | 0
+
+Block: 540390123002076
+
+0
+
+Block: 540390123002077 | 0
+
+Block: 540390123002077
+
+0
+
+Block: 540390123002078 | 0
+
+Block: 540390123002078
+
+0
+
+Block: 540390123002079 | 0
+
+Block: 540390123002079
+
+0
+
+Block: 540390123002080 | 0
+
+Block: 540390123002080
+
+0
+
+Block: 540390123002081 | 0
+
+Block: 540390123002081
+
+0
+
+Block: 540390123002082 | 0
+
+Block: 540390123002082
+
+0
+
+Block: 540390123002083 | 0
+
+Block: 540390123002083
+
+0
+
+Block: 540390123002084 | 0
+
+Block: 540390123002084
+
+0
+
+Block: 540390123002085 | 0
+
+Block: 540390123002085
+
+0
+
+Block: 540390123002086 | 0
+
+Block: 540390123002086
+
+0
+
+Block: 540390123002087 | 0
+
+Block: 540390123002087
+
+0
+
+Block: 540390123002088 | 0
+
+Block: 540390123002088
+
+0
+
+Block: 540390123002089 | 0
+
+Block: 540390123002089
+
+0
+
+Block: 540390123002090 | 0
+
+Block: 540390123002090
+
+0
+
+Block: 540390123003000 | 32
+
+Block: 540390123003000
+
+32
+
+Block: 540390123003004 | 0
+
+Block: 540390123003004
+
+0
+
+Block: 540390123003005 | 0
+
+Block: 540390123003005
+
+0
+
+Block: 540390123003006 | 0
+
+Block: 540390123003006
+
+0
+
+Block: 540390123003011 | 5
+
+Block: 540390123003011
+
+5
+
+Block: 540390123003012 | 148
+
+Block: 540390123003012
+
+148
+
+Block: 540390123003013 | 0
+
+Block: 540390123003013
+
+0
+
+Block: 540390123003016 | 2
+
+Block: 540390123003016
+
+2
+
+Block: 540390123003018 | 30
+
+Block: 540390123003018
+
+30
+
+Block: 540390123003019 | 0
+
+Block: 540390123003019
+
+0
+
+Block: 540390123003021 | 7
+
+Block: 540390123003021
+
+7
+
+Block: 540390123003022 | 0
+
+Block: 540390123003022
+
+0
+
+Block: 540390123003023 | 3
+
+Block: 540390123003023
+
+3
+
+Block: 540390123003026 | 0
+
+Block: 540390123003026
+
+0
+
+Block: 540390123003027 | 215
+
+Block: 540390123003027
+
+215
+
+Block: 540390123003028 | 2
+
+Block: 540390123003028
+
+2
+
+Block: 540390123003029 | 0
+
+Block: 540390123003029
+
+0
+
+Block: 540390123003030 | 10
+
+Block: 540390123003030
+
+10
+
+Block: 540390123003031 | 0
+
+Block: 540390123003031
+
+0
+
+Block: 540390123003032 | 0
+
+Block: 540390123003032
+
+0
+
+Block: 540390123003033 | 18
+
+Block: 540390123003033
+
+18
+
+Block: 540390123003122 | 0
+
+Block: 540390123003122
+
+0
+
+Block: 540390123003123 | 0
+
+Block: 540390123003123
+
+0
+
+Block: 540390123003124 | 0
+
+Block: 540390123003124
+
+0
+
+Block: 540390123003139 | 0
+
+Block: 540390123003139
+
+0
+
+Block: 540390123003140 | 1
+
+Block: 540390123003140
+
+1
+
+Block: 540390123003147 | 0
+
+Block: 540390123003147
+
+0
+
+Block: 540390123003152 | 0
+
+Block: 540390123003152
+
+0
+
+Block: 540390123004088 | 0
+
+Block: 540390123004088
+
+0
+
+Block: 540390123004098 | 0
+
+Block: 540390123004098
+
+0
+
+Block: 540390123004099 | 0
+
+Block: 540390123004099
+
+0
+
+Block: 540390123004100 | 0
+
+Block: 540390123004100
+
+0
+
+Block: 540390123004101 | 0
+
+Block: 540390123004101
+
+0
+
+Block: 540390123004102 | 0
+
+Block: 540390123004102
+
+0
+
+Block: 540390123004103 | 0
+
+Block: 540390123004103
+
+0
+
+Block: 540390123004114 | 0
+
+Block: 540390123004114
+
+0
+
+VTD 209 Subtotal | 1,017
+
+VTD 209 Subtotal
+
+1,017
+
+VTD: 275 | 
+
+VTD: 275
+
+Block: 540390019011001 | 40
+
+Block: 540390019011001
+
+40
+
+Block: 540390019011003 | 0
+
+Block: 540390019011003
+
+0
+
+Block: 540390019011005 | 3
+
+Block: 540390019011005
+
+3
+
+Block: 540390019011007 | 0
+
+Block: 540390019011007
+
+0
+
+Block: 540390019011009 | 13
+
+Block: 540390019011009
+
+13
+
+Block: 540390019011012 | 25
+
+Block: 540390019011012
+
+25
+
+Block: 540390019011016 | 20
+
+Block: 540390019011016
+
+20
+
+Block: 540390019011017 | 70
+
+Block: 540390019011017
+
+70
+
+Block: 540390019011019 | 6
+
+Block: 540390019011019
+
+6
+
+Block: 540390019011020 | 8
+
+Block: 540390019011020
+
+8
+
+Block: 540390019011021 | 58
+
+Block: 540390019011021
+
+58
+
+Block: 540390019011022 | 0
+
+Block: 540390019011022
+
+0
+
+Block: 540390019011023 | 28
+
+Block: 540390019011023
+
+28
+
+Block: 540390019013012 | 2
+
+Block: 540390019013012
+
+2
+
+Block: 540390019013021 | 41
+
+Block: 540390019013021
+
+41
+
+Block: 540390019013022 | 79
+
+Block: 540390019013022
+
+79
+
+Block: 540390019013025 | 0
+
+Block: 540390019013025
+
+0
+
+Block: 540390019013026 | 30
+
+Block: 540390019013026
+
+30
+
+Block: 540390019013029 | 16
+
+Block: 540390019013029
+
+16
+
+Block: 540390019013030 | 6
+
+Block: 540390019013030
+
+6
+
+Block: 540390019013031 | 51
+
+Block: 540390019013031
+
+51
+
+VTD 275 Subtotal | 496
+
+VTD 275 Subtotal
+
+496
+
+VTD: 277 | 
+
+VTD: 277
+
+Block: 540390019011013 | 174
+
+Block: 540390019011013
+
+174
+
+Block: 540390019011014 | 0
+
+Block: 540390019011014
+
+0
+
+Block: 540390019011018 | 81
+
+Block: 540390019011018
+
+81
+
+Block: 540390123003046 | 2
+
+Block: 540390123003046
+
+2
+
+Block: 540390123003055 | 0
+
+Block: 540390123003055
+
+0
+
+Block: 540390123003056 | 472
+
+Block: 540390123003056
+
+472
+
+Block: 540390123003058 | 0
+
+Block: 540390123003058
+
+0
+
+Block: 540390123003059 | 4
+
+Block: 540390123003059
+
+4
+
+Block: 540390123003061 | 0
+
+Block: 540390123003061
+
+0
+
+Block: 540390123003062 | 0
+
+Block: 540390123003062
+
+0
+
+Block: 540390123003066 | 0
+
+Block: 540390123003066
+
+0
+
+Block: 540390123003067 | 0
+
+Block: 540390123003067
+
+0
+
+Block: 540390123003068 | 0
+
+Block: 540390123003068
+
+0
+
+Block: 540390123003070 | 0
+
+Block: 540390123003070
+
+0
+
+Block: 540390123003071 | 84
+
+Block: 540390123003071
+
+84
+
+Block: 540390123003074 | 0
+
+Block: 540390123003074
+
+0
+
+Block: 540390123003076 | 0
+
+Block: 540390123003076
+
+0
+
+Block: 540390123003077 | 0
+
+Block: 540390123003077
+
+0
+
+Block: 540390123003078 | 0
+
+Block: 540390123003078
+
+0
+
+Block: 540390123003081 | 0
+
+Block: 540390123003081
+
+0
+
+Block: 540390123003082 | 0
+
+Block: 540390123003082
+
+0
+
+Block: 540390123003086 | 0
+
+Block: 540390123003086
+
+0
+
+Block: 540390123003089 | 0
+
+Block: 540390123003089
+
+0
+
+Block: 540390123003105 | 0
+
+Block: 540390123003105
+
+0
+
+Block: 540390123004005 | 5
+
+Block: 540390123004005
+
+5
+
+Block: 540390130003062 | 0
+
+Block: 540390130003062
+
+0
+
+Block: 540390130003063 | 0
+
+Block: 540390130003063
+
+0
+
+Block: 540390130003064 | 0
+
+Block: 540390130003064
+
+0
+
+Block: 540390130003065 | 0
+
+Block: 540390130003065
+
+0
+
+Block: 540390130003066 | 0
+
+Block: 540390130003066
+
+0
+
+Block: 540390130003068 | 0
+
+Block: 540390130003068
+
+0
+
+Block: 540390130003069 | 0
+
+Block: 540390130003069
+
+0
+
+Block: 540390130003073 | 0
+
+Block: 540390130003073
+
+0
+
+Block: 540390130003079 | 0
+
+Block: 540390130003079
+
+0
+
+Block: 540390130003082 | 3
+
+Block: 540390130003082
+
+3
+
+Block: 540390130003083 | 2
+
+Block: 540390130003083
+
+2
+
+Block: 540390130003084 | 0
+
+Block: 540390130003084
+
+0
+
+Block: 540390130003085 | 0
+
+Block: 540390130003085
+
+0
+
+Block: 540390130003091 | 7
+
+Block: 540390130003091
+
+7
+
+Block: 540390130003092 | 0
+
+Block: 540390130003092
+
+0
+
+Block: 540390130003102 | 0
+
+Block: 540390130003102
+
+0
+
+Block: 540390130003103 | 0
+
+Block: 540390130003103
+
+0
+
+Block: 540390130003104 | 0
+
+Block: 540390130003104
+
+0
+
+Block: 540390130003105 | 0
+
+Block: 540390130003105
+
+0
+
+Block: 540390130003106 | 0
+
+Block: 540390130003106
+
+0
+
+Block: 540390130003107 | 1
+
+Block: 540390130003107
+
+1
+
+VTD 277 Subtotal | 835
+
+VTD 277 Subtotal
+
+835
+
+VTD: 280 | 1,722
+
+VTD: 280
+
+1,722
+
+VTD: 379 | 1,534
+
+VTD: 379
+
+1,534
+
+VTD: 401 | 899
+
+VTD: 401
+
+899
+
+VTD: 403 | 1,154
+
+VTD: 403
+
+1,154
+
+VTD: 408 | 1,441
+
+VTD: 408
+
+1,441
+
+VTD: 410 | 530
+
+VTD: 410
+
+530
+
+VTD: 414 | 785
+
+VTD: 414
+
+785
+
+VTD: 415 | 1,429
+
+VTD: 415
+
+1,429
+
+VTD: 416 | 938
+
+VTD: 416
+
+938
+
+VTD: 417 | 821
+
+VTD: 417
+
+821
+
+VTD: 435 | 841
+
+VTD: 435
+
+841
+
+Kanawha WV County Subtotal | 52,906
+
+Kanawha WV County Subtotal
+
+52,906
+
+District 36 Subtotal | 52,906
+
+District 36 Subtotal
+
+52,906
+
+District 37 | 
+
+District 37
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 167 | 791
+
+VTD: 167
+
+791
+
+VTD: 168 | 893
+
+VTD: 168
+
+893
+
+VTD: 169 | 1,467
+
+VTD: 169
+
+1,467
+
+VTD: 170 | 715
+
+VTD: 170
+
+715
+
+VTD: 172 | 688
+
+VTD: 172
+
+688
+
+VTD: 174 | 1,315
+
+VTD: 174
+
+1,315
+
+VTD: 178 | 1,364
+
+VTD: 178
+
+1,364
+
+VTD: 179 | 1,096
+
+VTD: 179
+
+1,096
+
+VTD: 297 | 1,370
+
+VTD: 297
+
+1,370
+
+VTD: 298 | 1,165
+
+VTD: 298
+
+1,165
+
+VTD: 402 | 671
+
+VTD: 402
+
+671
+
+VTD: 404 | 1,114
+
+VTD: 404
+
+1,114
+
+VTD: 406 | 1,209
+
+VTD: 406
+
+1,209
+
+VTD: 407 | 1,013
+
+VTD: 407
+
+1,013
+
+VTD: 411 | 1,324
+
+VTD: 411
+
+1,324
+
+VTD: 412 | 1,144
+
+VTD: 412
+
+1,144
+
+VTD: 413 | 578
+
+VTD: 413
+
+578
+
+Kanawha WV County Subtotal | 17,917
+
+Kanawha WV County Subtotal
+
+17,917
+
+District 37 Subtotal | 17,917
+
+District 37 Subtotal
+
+17,917
+
+District 38 | 
+
+District 38
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 349 | 405
+
+VTD: 349
+
+405
+
+VTD: 350 | 1,000
+
+VTD: 350
+
+1,000
+
+VTD: 358 | 
+
+VTD: 358
+
+Block: 540390107022000 | 35
+
+Block: 540390107022000
+
+35
+
+Block: 540390107022001 | 0
+
+Block: 540390107022001
+
+0
+
+Block: 540390107022002 | 0
+
+Block: 540390107022002
+
+0
+
+Block: 540390107022003 | 0
+
+Block: 540390107022003
+
+0
+
+Block: 540390107022007 | 3
+
+Block: 540390107022007
+
+3
+
+Block: 540390107022008 | 17
+
+Block: 540390107022008
+
+17
+
+Block: 540390107022032 | 7
+
+Block: 540390107022032
+
+7
+
+Block: 540390107022033 | 11
+
+Block: 540390107022033
+
+11
+
+Block: 540390107023037 | 0
+
+Block: 540390107023037
+
+0
+
+Block: 540390108012098 | 0
+
+Block: 540390108012098
+
+0
+
+Block: 540390108012099 | 12
+
+Block: 540390108012099
+
+12
+
+Block: 540390108012100 | 0
+
+Block: 540390108012100
+
+0
+
+Block: 540390108012102 | 0
+
+Block: 540390108012102
+
+0
+
+Block: 540390108012103 | 0
+
+Block: 540390108012103
+
+0
+
+Block: 540390108012104 | 0
+
+Block: 540390108012104
+
+0
+
+Block: 540390108012105 | 5
+
+Block: 540390108012105
+
+5
+
+Block: 540390108012106 | 0
+
+Block: 540390108012106
+
+0
+
+Block: 540390108015047 | 245
+
+Block: 540390108015047
+
+245
+
+Block: 540390108015048 | 0
+
+Block: 540390108015048
+
+0
+
+Block: 540390108015052 | 0
+
+Block: 540390108015052
+
+0
+
+Block: 540390108015054 | 7
+
+Block: 540390108015054
+
+7
+
+Block: 540390108015056 | 0
+
+Block: 540390108015056
+
+0
+
+Block: 540390108015057 | 0
+
+Block: 540390108015057
+
+0
+
+Block: 540390108015058 | 0
+
+Block: 540390108015058
+
+0
+
+Block: 540390108015059 | 0
+
+Block: 540390108015059
+
+0
+
+Block: 540390108015060 | 5
+
+Block: 540390108015060
+
+5
+
+Block: 540390108015061 | 5
+
+Block: 540390108015061
+
+5
+
+VTD 358 Subtotal | 352
+
+VTD 358 Subtotal
+
+352
+
+VTD: 359 | 1,005
+
+VTD: 359
+
+1,005
+
+VTD: 360 | 1,508
+
+VTD: 360
+
+1,508
+
+VTD: 361 | 2,045
+
+VTD: 361
+
+2,045
+
+VTD: 362 | 2,187
+
+VTD: 362
+
+2,187
+
+VTD: 364 | 641
+
+VTD: 364
+
+641
+
+VTD: 368 | 1,140
+
+VTD: 368
+
+1,140
+
+VTD: 371 | 1,770
+
+VTD: 371
+
+1,770
+
+Kanawha WV County Subtotal | 12,053
+
+Kanawha WV County Subtotal
+
+12,053
+
+Putnam WV County | 
+
+Putnam WV County
+
+VTD: 22 | 981
+
+VTD: 22
+
+981
+
+VTD: 26 | 
+
+VTD: 26
+
+Block: 540790204001037 | 5
+
+Block: 540790204001037
+
+5
+
+VTD 26 Subtotal | 5
+
+VTD 26 Subtotal
+
+5
+
+VTD: 27 | 2,602
+
+VTD: 27
+
+2,602
+
+VTD: 28 | 2,372
+
+VTD: 28
+
+2,372
+
+VTD: 47 | 1,139
+
+VTD: 47
+
+1,139
+
+VTD: 48 | 286
+
+VTD: 48
+
+286
+
+Putnam WV County Subtotal | 7,385
+
+Putnam WV County Subtotal
+
+7,385
+
+District 38 Subtotal | 19,438
+
+District 38 Subtotal
+
+19,438
+
+District 39 | 
+
+District 39
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 358 | 
+
+VTD: 358
+
+Block: 540390108012015 | 2
+
+Block: 540390108012015
+
+2
+
+Block: 540390108012022 | 103
+
+Block: 540390108012022
+
+103
+
+Block: 540390108012023 | 0
+
+Block: 540390108012023
+
+0
+
+Block: 540390108012024 | 190
+
+Block: 540390108012024
+
+190
+
+Block: 540390108012025 | 9
+
+Block: 540390108012025
+
+9
+
+Block: 540390108012030 | 2
+
+Block: 540390108012030
+
+2
+
+Block: 540390108012031 | 0
+
+Block: 540390108012031
+
+0
+
+Block: 540390108012032 | 0
+
+Block: 540390108012032
+
+0
+
+Block: 540390108012033 | 0
+
+Block: 540390108012033
+
+0
+
+Block: 540390108012036 | 108
+
+Block: 540390108012036
+
+108
+
+Block: 540390108012037 | 4
+
+Block: 540390108012037
+
+4
+
+Block: 540390108012038 | 3
+
+Block: 540390108012038
+
+3
+
+Block: 540390108012039 | 13
+
+Block: 540390108012039
+
+13
+
+Block: 540390108012040 | 0
+
+Block: 540390108012040
+
+0
+
+Block: 540390108012041 | 0
+
+Block: 540390108012041
+
+0
+
+Block: 540390108012042 | 4
+
+Block: 540390108012042
+
+4
+
+Block: 540390108012043 | 11
+
+Block: 540390108012043
+
+11
+
+Block: 540390108012044 | 0
+
+Block: 540390108012044
+
+0
+
+Block: 540390108012045 | 1
+
+Block: 540390108012045
+
+1
+
+Block: 540390108012046 | 0
+
+Block: 540390108012046
+
+0
+
+Block: 540390108012047 | 6
+
+Block: 540390108012047
+
+6
+
+Block: 540390108012048 | 0
+
+Block: 540390108012048
+
+0
+
+Block: 540390108012049 | 0
+
+Block: 540390108012049
+
+0
+
+Block: 540390108012050 | 9
+
+Block: 540390108012050
+
+9
+
+Block: 540390108012051 | 17
+
+Block: 540390108012051
+
+17
+
+Block: 540390108012052 | 3
+
+Block: 540390108012052
+
+3
+
+Block: 540390108012053 | 63
+
+Block: 540390108012053
+
+63
+
+Block: 540390108012054 | 0
+
+Block: 540390108012054
+
+0
+
+Block: 540390108012056 | 2
+
+Block: 540390108012056
+
+2
+
+Block: 540390108012057 | 2
+
+Block: 540390108012057
+
+2
+
+Block: 540390108012063 | 1
+
+Block: 540390108012063
+
+1
+
+Block: 540390108012064 | 0
+
+Block: 540390108012064
+
+0
+
+Block: 540390108012068 | 0
+
+Block: 540390108012068
+
+0
+
+Block: 540390108012069 | 9
+
+Block: 540390108012069
+
+9
+
+Block: 540390108012070 | 0
+
+Block: 540390108012070
+
+0
+
+Block: 540390108012071 | 194
+
+Block: 540390108012071
+
+194
+
+Block: 540390108012072 | 18
+
+Block: 540390108012072
+
+18
+
+Block: 540390108012073 | 0
+
+Block: 540390108012073
+
+0
+
+Block: 540390108012074 | 7
+
+Block: 540390108012074
+
+7
+
+Block: 540390108012075 | 0
+
+Block: 540390108012075
+
+0
+
+Block: 540390108012076 | 26
+
+Block: 540390108012076
+
+26
+
+Block: 540390108012077 | 10
+
+Block: 540390108012077
+
+10
+
+Block: 540390108012078 | 2
+
+Block: 540390108012078
+
+2
+
+Block: 540390108012079 | 2
+
+Block: 540390108012079
+
+2
+
+Block: 540390108012080 | 2
+
+Block: 540390108012080
+
+2
+
+Block: 540390108012081 | 0
+
+Block: 540390108012081
+
+0
+
+Block: 540390108012082 | 0
+
+Block: 540390108012082
+
+0
+
+Block: 540390108012084 | 9
+
+Block: 540390108012084
+
+9
+
+Block: 540390108012085 | 0
+
+Block: 540390108012085
+
+0
+
+Block: 540390108012086 | 0
+
+Block: 540390108012086
+
+0
+
+Block: 540390108012087 | 17
+
+Block: 540390108012087
+
+17
+
+Block: 540390108012088 | 6
+
+Block: 540390108012088
+
+6
+
+Block: 540390108012089 | 0
+
+Block: 540390108012089
+
+0
+
+Block: 540390108012090 | 0
+
+Block: 540390108012090
+
+0
+
+Block: 540390108012091 | 0
+
+Block: 540390108012091
+
+0
+
+Block: 540390108012092 | 0
+
+Block: 540390108012092
+
+0
+
+Block: 540390108012093 | 4
+
+Block: 540390108012093
+
+4
+
+Block: 540390108012094 | 0
+
+Block: 540390108012094
+
+0
+
+Block: 540390108012095 | 23
+
+Block: 540390108012095
+
+23
+
+Block: 540390108012096 | 25
+
+Block: 540390108012096
+
+25
+
+Block: 540390108012097 | 10
+
+Block: 540390108012097
+
+10
+
+Block: 540390108012101 | 0
+
+Block: 540390108012101
+
+0
+
+Block: 540390108015000 | 26
+
+Block: 540390108015000
+
+26
+
+Block: 540390108015001 | 10
+
+Block: 540390108015001
+
+10
+
+Block: 540390108015002 | 0
+
+Block: 540390108015002
+
+0
+
+Block: 540390108015003 | 0
+
+Block: 540390108015003
+
+0
+
+Block: 540390108015017 | 89
+
+Block: 540390108015017
+
+89
+
+Block: 540390108015018 | 0
+
+Block: 540390108015018
+
+0
+
+Block: 540390108015019 | 0
+
+Block: 540390108015019
+
+0
+
+Block: 540390108015020 | 8
+
+Block: 540390108015020
+
+8
+
+Block: 540390108015021 | 0
+
+Block: 540390108015021
+
+0
+
+Block: 540390108015040 | 0
+
+Block: 540390108015040
+
+0
+
+Block: 540390108015046 | 0
+
+Block: 540390108015046
+
+0
+
+Block: 540390108015049 | 0
+
+Block: 540390108015049
+
+0
+
+Block: 540390108015050 | 0
+
+Block: 540390108015050
+
+0
+
+Block: 540390108015051 | 6
+
+Block: 540390108015051
+
+6
+
+Block: 540390108015053 | 1
+
+Block: 540390108015053
+
+1
+
+Block: 540390108015055 | 0
+
+Block: 540390108015055
+
+0
+
+Block: 540390108015062 | 4
+
+Block: 540390108015062
+
+4
+
+Block: 540390108015063 | 0
+
+Block: 540390108015063
+
+0
+
+Block: 540390108015064 | 5
+
+Block: 540390108015064
+
+5
+
+Block: 540390108015065 | 0
+
+Block: 540390108015065
+
+0
+
+Block: 540390108015066 | 0
+
+Block: 540390108015066
+
+0
+
+Block: 540390108015067 | 2
+
+Block: 540390108015067
+
+2
+
+Block: 540390108015068 | 0
+
+Block: 540390108015068
+
+0
+
+Block: 540390108015073 | 0
+
+Block: 540390108015073
+
+0
+
+VTD 358 Subtotal | 1,068
+
+VTD 358 Subtotal
+
+1,068
+
+VTD: 365 | 1,368
+
+VTD: 365
+
+1,368
+
+VTD: 370 | 2,208
+
+VTD: 370
+
+2,208
+
+VTD: 373 | 267
+
+VTD: 373
+
+267
+
+VTD: 374 | 1,831
+
+VTD: 374
+
+1,831
+
+VTD: 423 | 
+
+VTD: 423
+
+Block: 540390111001044 | 3
+
+Block: 540390111001044
+
+3
+
+VTD 423 Subtotal | 3
+
+VTD 423 Subtotal
+
+3
+
+VTD: 424 | 
+
+VTD: 424
+
+Block: 540390108022036 | 0
+
+Block: 540390108022036
+
+0
+
+Block: 540390109002000 | 27
+
+Block: 540390109002000
+
+27
+
+Block: 540390109002001 | 169
+
+Block: 540390109002001
+
+169
+
+Block: 540390109002003 | 5
+
+Block: 540390109002003
+
+5
+
+Block: 540390109002004 | 7
+
+Block: 540390109002004
+
+7
+
+Block: 540390109002005 | 4
+
+Block: 540390109002005
+
+4
+
+Block: 540390109002009 | 0
+
+Block: 540390109002009
+
+0
+
+Block: 540390109002011 | 0
+
+Block: 540390109002011
+
+0
+
+Block: 540390109002059 | 2
+
+Block: 540390109002059
+
+2
+
+VTD 424 Subtotal | 214
+
+VTD 424 Subtotal
+
+214
+
+VTD: 426 | 858
+
+VTD: 426
+
+858
+
+VTD: 427 | 1,579
+
+VTD: 427
+
+1,579
+
+VTD: 428 | 1,891
+
+VTD: 428
+
+1,891
+
+VTD: 429 | 2,502
+
+VTD: 429
+
+2,502
+
+VTD: 431 | 1,256
+
+VTD: 431
+
+1,256
+
+VTD: 432 | 1,973
+
+VTD: 432
+
+1,973
+
+VTD: 433 | 890
+
+VTD: 433
+
+890
+
+VTD: 434 | 
+
+VTD: 434
+
+Block: 540390108011052 | 75
+
+Block: 540390108011052
+
+75
+
+Block: 540390108011053 | 0
+
+Block: 540390108011053
+
+0
+
+Block: 540390108011054 | 9
+
+Block: 540390108011054
+
+9
+
+Block: 540390108011055 | 4
+
+Block: 540390108011055
+
+4
+
+Block: 540390108011056 | 0
+
+Block: 540390108011056
+
+0
+
+Block: 540390108011057 | 4
+
+Block: 540390108011057
+
+4
+
+Block: 540390108011058 | 0
+
+Block: 540390108011058
+
+0
+
+Block: 540390108011064 | 0
+
+Block: 540390108011064
+
+0
+
+Block: 540390108011066 | 46
+
+Block: 540390108011066
+
+46
+
+Block: 540390108011067 | 22
+
+Block: 540390108011067
+
+22
+
+Block: 540390108011068 | 18
+
+Block: 540390108011068
+
+18
+
+Block: 540390108011071 | 0
+
+Block: 540390108011071
+
+0
+
+Block: 540390108011074 | 4
+
+Block: 540390108011074
+
+4
+
+Block: 540390108011076 | 0
+
+Block: 540390108011076
+
+0
+
+Block: 540390108011093 | 0
+
+Block: 540390108011093
+
+0
+
+Block: 540390108011094 | 0
+
+Block: 540390108011094
+
+0
+
+Block: 540390108011095 | 8
+
+Block: 540390108011095
+
+8
+
+Block: 540390108011097 | 3
+
+Block: 540390108011097
+
+3
+
+Block: 540390108011098 | 9
+
+Block: 540390108011098
+
+9
+
+Block: 540390108011099 | 0
+
+Block: 540390108011099
+
+0
+
+Block: 540390108011101 | 20
+
+Block: 540390108011101
+
+20
+
+Block: 540390108011102 | 5
+
+Block: 540390108011102
+
+5
+
+Block: 540390108011103 | 2
+
+Block: 540390108011103
+
+2
+
+Block: 540390108011104 | 0
+
+Block: 540390108011104
+
+0
+
+Block: 540390108011105 | 6
+
+Block: 540390108011105
+
+6
+
+Block: 540390108011106 | 0
+
+Block: 540390108011106
+
+0
+
+Block: 540390108011108 | 0
+
+Block: 540390108011108
+
+0
+
+Block: 540390108011119 | 3
+
+Block: 540390108011119
+
+3
+
+Block: 540390108011124 | 3
+
+Block: 540390108011124
+
+3
+
+Block: 540390108021000 | 0
+
+Block: 540390108021000
+
+0
+
+Block: 540390108021001 | 9
+
+Block: 540390108021001
+
+9
+
+Block: 540390108021002 | 0
+
+Block: 540390108021002
+
+0
+
+Block: 540390108021003 | 0
+
+Block: 540390108021003
+
+0
+
+Block: 540390108021004 | 0
+
+Block: 540390108021004
+
+0
+
+Block: 540390108021005 | 0
+
+Block: 540390108021005
+
+0
+
+Block: 540390108021006 | 1
+
+Block: 540390108021006
+
+1
+
+Block: 540390108021007 | 11
+
+Block: 540390108021007
+
+11
+
+Block: 540390108021008 | 0
+
+Block: 540390108021008
+
+0
+
+Block: 540390108021009 | 0
+
+Block: 540390108021009
+
+0
+
+Block: 540390108021010 | 60
+
+Block: 540390108021010
+
+60
+
+Block: 540390108021011 | 0
+
+Block: 540390108021011
+
+0
+
+Block: 540390108021012 | 13
+
+Block: 540390108021012
+
+13
+
+Block: 540390108021013 | 10
+
+Block: 540390108021013
+
+10
+
+Block: 540390108021014 | 9
+
+Block: 540390108021014
+
+9
+
+Block: 540390108021015 | 0
+
+Block: 540390108021015
+
+0
+
+Block: 540390108021016 | 0
+
+Block: 540390108021016
+
+0
+
+Block: 540390108021017 | 2
+
+Block: 540390108021017
+
+2
+
+Block: 540390108021018 | 19
+
+Block: 540390108021018
+
+19
+
+Block: 540390108021019 | 75
+
+Block: 540390108021019
+
+75
+
+Block: 540390108021020 | 0
+
+Block: 540390108021020
+
+0
+
+Block: 540390108021021 | 2
+
+Block: 540390108021021
+
+2
+
+Block: 540390108021022 | 0
+
+Block: 540390108021022
+
+0
+
+Block: 540390108021023 | 0
+
+Block: 540390108021023
+
+0
+
+Block: 540390108021024 | 5
+
+Block: 540390108021024
+
+5
+
+Block: 540390108021025 | 0
+
+Block: 540390108021025
+
+0
+
+Block: 540390108021026 | 4
+
+Block: 540390108021026
+
+4
+
+Block: 540390108021027 | 0
+
+Block: 540390108021027
+
+0
+
+Block: 540390108021028 | 94
+
+Block: 540390108021028
+
+94
+
+Block: 540390108021029 | 4
+
+Block: 540390108021029
+
+4
+
+Block: 540390108021030 | 2
+
+Block: 540390108021030
+
+2
+
+Block: 540390108021031 | 2
+
+Block: 540390108021031
+
+2
+
+Block: 540390108021032 | 2
+
+Block: 540390108021032
+
+2
+
+Block: 540390108021033 | 0
+
+Block: 540390108021033
+
+0
+
+Block: 540390108021034 | 0
+
+Block: 540390108021034
+
+0
+
+Block: 540390108021035 | 6
+
+Block: 540390108021035
+
+6
+
+Block: 540390108021036 | 0
+
+Block: 540390108021036
+
+0
+
+Block: 540390108021037 | 5
+
+Block: 540390108021037
+
+5
+
+Block: 540390108021038 | 0
+
+Block: 540390108021038
+
+0
+
+Block: 540390108021039 | 0
+
+Block: 540390108021039
+
+0
+
+Block: 540390108021040 | 0
+
+Block: 540390108021040
+
+0
+
+Block: 540390108021041 | 0
+
+Block: 540390108021041
+
+0
+
+Block: 540390108021042 | 0
+
+Block: 540390108021042
+
+0
+
+Block: 540390108021043 | 0
+
+Block: 540390108021043
+
+0
+
+Block: 540390108021044 | 2
+
+Block: 540390108021044
+
+2
+
+Block: 540390108021045 | 0
+
+Block: 540390108021045
+
+0
+
+Block: 540390108021046 | 19
+
+Block: 540390108021046
+
+19
+
+Block: 540390108021047 | 0
+
+Block: 540390108021047
+
+0
+
+Block: 540390108021050 | 3
+
+Block: 540390108021050
+
+3
+
+Block: 540390108021051 | 1
+
+Block: 540390108021051
+
+1
+
+Block: 540390108021052 | 0
+
+Block: 540390108021052
+
+0
+
+Block: 540390108021053 | 0
+
+Block: 540390108021053
+
+0
+
+Block: 540390108021060 | 0
+
+Block: 540390108021060
+
+0
+
+Block: 540390108021061 | 0
+
+Block: 540390108021061
+
+0
+
+Block: 540390108021062 | 0
+
+Block: 540390108021062
+
+0
+
+Block: 540390108021067 | 0
+
+Block: 540390108021067
+
+0
+
+Block: 540390108021069 | 0
+
+Block: 540390108021069
+
+0
+
+Block: 540390108021070 | 0
+
+Block: 540390108021070
+
+0
+
+Block: 540390108021071 | 50
+
+Block: 540390108021071
+
+50
+
+Block: 540390108021077 | 9
+
+Block: 540390108021077
+
+9
+
+Block: 540390108021078 | 2
+
+Block: 540390108021078
+
+2
+
+Block: 540390108021079 | 1
+
+Block: 540390108021079
+
+1
+
+Block: 540390108021080 | 0
+
+Block: 540390108021080
+
+0
+
+Block: 540390108021081 | 0
+
+Block: 540390108021081
+
+0
+
+Block: 540390108021082 | 29
+
+Block: 540390108021082
+
+29
+
+Block: 540390108021083 | 0
+
+Block: 540390108021083
+
+0
+
+Block: 540390108021084 | 2
+
+Block: 540390108021084
+
+2
+
+Block: 540390108021085 | 5
+
+Block: 540390108021085
+
+5
+
+Block: 540390108021090 | 9
+
+Block: 540390108021090
+
+9
+
+Block: 540390108021091 | 15
+
+Block: 540390108021091
+
+15
+
+Block: 540390108021092 | 0
+
+Block: 540390108021092
+
+0
+
+Block: 540390108021093 | 0
+
+Block: 540390108021093
+
+0
+
+Block: 540390108021094 | 0
+
+Block: 540390108021094
+
+0
+
+Block: 540390108021095 | 41
+
+Block: 540390108021095
+
+41
+
+Block: 540390108021096 | 0
+
+Block: 540390108021096
+
+0
+
+Block: 540390108021097 | 0
+
+Block: 540390108021097
+
+0
+
+Block: 540390108021098 | 0
+
+Block: 540390108021098
+
+0
+
+Block: 540390108021103 | 1
+
+Block: 540390108021103
+
+1
+
+Block: 540390108021106 | 0
+
+Block: 540390108021106
+
+0
+
+Block: 540390108021107 | 12
+
+Block: 540390108021107
+
+12
+
+Block: 540390108021108 | 2
+
+Block: 540390108021108
+
+2
+
+Block: 540390108021109 | 0
+
+Block: 540390108021109
+
+0
+
+Block: 540390108021110 | 0
+
+Block: 540390108021110
+
+0
+
+Block: 540390108021111 | 2
+
+Block: 540390108021111
+
+2
+
+Block: 540390108021112 | 0
+
+Block: 540390108021112
+
+0
+
+Block: 540390108021113 | 0
+
+Block: 540390108021113
+
+0
+
+Block: 540390108021114 | 0
+
+Block: 540390108021114
+
+0
+
+Block: 540390108021118 | 0
+
+Block: 540390108021118
+
+0
+
+Block: 540390108021123 | 5
+
+Block: 540390108021123
+
+5
+
+Block: 540390108021124 | 0
+
+Block: 540390108021124
+
+0
+
+Block: 540390108021125 | 0
+
+Block: 540390108021125
+
+0
+
+Block: 540390108021163 | 0
+
+Block: 540390108021163
+
+0
+
+Block: 540390108021164 | 42
+
+Block: 540390108021164
+
+42
+
+Block: 540390108021176 | 0
+
+Block: 540390108021176
+
+0
+
+Block: 540390108021177 | 0
+
+Block: 540390108021177
+
+0
+
+Block: 540390108021182 | 0
+
+Block: 540390108021182
+
+0
+
+Block: 540390108021183 | 1
+
+Block: 540390108021183
+
+1
+
+Block: 540390108021184 | 0
+
+Block: 540390108021184
+
+0
+
+Block: 540390108021185 | 0
+
+Block: 540390108021185
+
+0
+
+Block: 540390108021187 | 0
+
+Block: 540390108021187
+
+0
+
+Block: 540390108021188 | 0
+
+Block: 540390108021188
+
+0
+
+Block: 540390108021193 | 47
+
+Block: 540390108021193
+
+47
+
+Block: 540390108021194 | 0
+
+Block: 540390108021194
+
+0
+
+Block: 540390108021198 | 0
+
+Block: 540390108021198
+
+0
+
+Block: 540390108021199 | 0
+
+Block: 540390108021199
+
+0
+
+Block: 540390108021200 | 0
+
+Block: 540390108021200
+
+0
+
+Block: 540390108021201 | 0
+
+Block: 540390108021201
+
+0
+
+Block: 540390108021202 | 31
+
+Block: 540390108021202
+
+31
+
+Block: 540390108021203 | 16
+
+Block: 540390108021203
+
+16
+
+Block: 540390108021204 | 3
+
+Block: 540390108021204
+
+3
+
+Block: 540390108021205 | 0
+
+Block: 540390108021205
+
+0
+
+Block: 540390108021206 | 0
+
+Block: 540390108021206
+
+0
+
+Block: 540390108021207 | 10
+
+Block: 540390108021207
+
+10
+
+Block: 540390108021208 | 4
+
+Block: 540390108021208
+
+4
+
+Block: 540390108021209 | 0
+
+Block: 540390108021209
+
+0
+
+Block: 540390108021210 | 2
+
+Block: 540390108021210
+
+2
+
+Block: 540390108021211 | 69
+
+Block: 540390108021211
+
+69
+
+Block: 540390108021212 | 0
+
+Block: 540390108021212
+
+0
+
+Block: 540390108021213 | 4
+
+Block: 540390108021213
+
+4
+
+Block: 540390108021214 | 0
+
+Block: 540390108021214
+
+0
+
+Block: 540390108021215 | 0
+
+Block: 540390108021215
+
+0
+
+Block: 540390108021216 | 0
+
+Block: 540390108021216
+
+0
+
+Block: 540390108021217 | 0
+
+Block: 540390108021217
+
+0
+
+Block: 540390108021218 | 0
+
+Block: 540390108021218
+
+0
+
+Block: 540390108021219 | 0
+
+Block: 540390108021219
+
+0
+
+Block: 540390108021220 | 0
+
+Block: 540390108021220
+
+0
+
+Block: 540390108021221 | 0
+
+Block: 540390108021221
+
+0
+
+Block: 540390108021222 | 91
+
+Block: 540390108021222
+
+91
+
+Block: 540390108021223 | 0
+
+Block: 540390108021223
+
+0
+
+Block: 540390108021224 | 0
+
+Block: 540390108021224
+
+0
+
+Block: 540390108021225 | 0
+
+Block: 540390108021225
+
+0
+
+Block: 540390108021226 | 0
+
+Block: 540390108021226
+
+0
+
+Block: 540390108021227 | 4
+
+Block: 540390108021227
+
+4
+
+Block: 540390108021228 | 0
+
+Block: 540390108021228
+
+0
+
+Block: 540390108021229 | 0
+
+Block: 540390108021229
+
+0
+
+Block: 540390108021230 | 0
+
+Block: 540390108021230
+
+0
+
+Block: 540390108021231 | 9
+
+Block: 540390108021231
+
+9
+
+Block: 540390108021232 | 0
+
+Block: 540390108021232
+
+0
+
+Block: 540390108021233 | 0
+
+Block: 540390108021233
+
+0
+
+Block: 540390108021234 | 33
+
+Block: 540390108021234
+
+33
+
+Block: 540390108021236 | 0
+
+Block: 540390108021236
+
+0
+
+Block: 540390108021237 | 0
+
+Block: 540390108021237
+
+0
+
+Block: 540390108021239 | 0
+
+Block: 540390108021239
+
+0
+
+Block: 540390108021240 | 3
+
+Block: 540390108021240
+
+3
+
+Block: 540390108021241 | 0
+
+Block: 540390108021241
+
+0
+
+Block: 540390108021242 | 0
+
+Block: 540390108021242
+
+0
+
+Block: 540390108021243 | 20
+
+Block: 540390108021243
+
+20
+
+Block: 540390108021244 | 0
+
+Block: 540390108021244
+
+0
+
+Block: 540390108021245 | 0
+
+Block: 540390108021245
+
+0
+
+Block: 540390108021246 | 0
+
+Block: 540390108021246
+
+0
+
+Block: 540390108021247 | 0
+
+Block: 540390108021247
+
+0
+
+Block: 540390108021248 | 27
+
+Block: 540390108021248
+
+27
+
+Block: 540390108021249 | 0
+
+Block: 540390108021249
+
+0
+
+Block: 540390108021250 | 0
+
+Block: 540390108021250
+
+0
+
+Block: 540390108021251 | 0
+
+Block: 540390108021251
+
+0
+
+Block: 540390108021252 | 3
+
+Block: 540390108021252
+
+3
+
+Block: 540390108021254 | 0
+
+Block: 540390108021254
+
+0
+
+Block: 540390108021255 | 1
+
+Block: 540390108021255
+
+1
+
+Block: 540390108021259 | 2
+
+Block: 540390108021259
+
+2
+
+Block: 540390108021260 | 0
+
+Block: 540390108021260
+
+0
+
+Block: 540390108021261 | 5
+
+Block: 540390108021261
+
+5
+
+Block: 540390108021262 | 0
+
+Block: 540390108021262
+
+0
+
+Block: 540390108021263 | 1
+
+Block: 540390108021263
+
+1
+
+Block: 540390111001021 | 0
+
+Block: 540390111001021
+
+0
+
+Block: 540390111001023 | 31
+
+Block: 540390111001023
+
+31
+
+Block: 540390111001024 | 0
+
+Block: 540390111001024
+
+0
+
+Block: 540390111001025 | 0
+
+Block: 540390111001025
+
+0
+
+Block: 540390111001026 | 0
+
+Block: 540390111001026
+
+0
+
+Block: 540390111001027 | 0
+
+Block: 540390111001027
+
+0
+
+Block: 540390111001028 | 5
+
+Block: 540390111001028
+
+5
+
+Block: 540390111001029 | 0
+
+Block: 540390111001029
+
+0
+
+Block: 540390111001030 | 0
+
+Block: 540390111001030
+
+0
+
+Block: 540390111001031 | 0
+
+Block: 540390111001031
+
+0
+
+Block: 540390111001032 | 0
+
+Block: 540390111001032
+
+0
+
+Block: 540390111001033 | 0
+
+Block: 540390111001033
+
+0
+
+Block: 540390111001034 | 4
+
+Block: 540390111001034
+
+4
+
+Block: 540390111001035 | 0
+
+Block: 540390111001035
+
+0
+
+Block: 540390111001036 | 0
+
+Block: 540390111001036
+
+0
+
+Block: 540390111001037 | 0
+
+Block: 540390111001037
+
+0
+
+Block: 540390111001038 | 0
+
+Block: 540390111001038
+
+0
+
+Block: 540390111001039 | 6
+
+Block: 540390111001039
+
+6
+
+Block: 540390111001040 | 4
+
+Block: 540390111001040
+
+4
+
+Block: 540390111001041 | 0
+
+Block: 540390111001041
+
+0
+
+Block: 540390111001141 | 0
+
+Block: 540390111001141
+
+0
+
+Block: 540390111001142 | 0
+
+Block: 540390111001142
+
+0
+
+Block: 540390111001143 | 3
+
+Block: 540390111001143
+
+3
+
+Block: 540390111001152 | 0
+
+Block: 540390111001152
+
+0
+
+Block: 540390111001153 | 0
+
+Block: 540390111001153
+
+0
+
+VTD 434 Subtotal | 1,267
+
+VTD 434 Subtotal
+
+1,267
+
+VTD: 436 | 
+
+VTD: 436
+
+Block: 540390011001011 | 0
+
+Block: 540390011001011
+
+0
+
+Block: 540390011002000 | 24
+
+Block: 540390011002000
+
+24
+
+Block: 540390011002001 | 0
+
+Block: 540390011002001
+
+0
+
+Block: 540390011002002 | 15
+
+Block: 540390011002002
+
+15
+
+Block: 540390011002012 | 8
+
+Block: 540390011002012
+
+8
+
+Block: 540390011002025 | 10
+
+Block: 540390011002025
+
+10
+
+Block: 540390011002026 | 22
+
+Block: 540390011002026
+
+22
+
+Block: 540390011002027 | 3
+
+Block: 540390011002027
+
+3
+
+Block: 540390011002028 | 11
+
+Block: 540390011002028
+
+11
+
+Block: 540390011002069 | 0
+
+Block: 540390011002069
+
+0
+
+Block: 540390113012056 | 0
+
+Block: 540390113012056
+
+0
+
+Block: 540390113012087 | 0
+
+Block: 540390113012087
+
+0
+
+Block: 540390113012090 | 0
+
+Block: 540390113012090
+
+0
+
+Block: 540390113012092 | 105
+
+Block: 540390113012092
+
+105
+
+Block: 540390113012093 | 0
+
+Block: 540390113012093
+
+0
+
+Block: 540390113012094 | 0
+
+Block: 540390113012094
+
+0
+
+Block: 540390113012095 | 0
+
+Block: 540390113012095
+
+0
+
+Block: 540390113012096 | 0
+
+Block: 540390113012096
+
+0
+
+Block: 540390113012097 | 0
+
+Block: 540390113012097
+
+0
+
+Block: 540390113012099 | 0
+
+Block: 540390113012099
+
+0
+
+Block: 540390113012100 | 0
+
+Block: 540390113012100
+
+0
+
+Block: 540390113012102 | 0
+
+Block: 540390113012102
+
+0
+
+Block: 540390113012103 | 0
+
+Block: 540390113012103
+
+0
+
+Block: 540390113012104 | 0
+
+Block: 540390113012104
+
+0
+
+Block: 540390113012105 | 0
+
+Block: 540390113012105
+
+0
+
+Block: 540390113012106 | 0
+
+Block: 540390113012106
+
+0
+
+Block: 540390113012107 | 0
+
+Block: 540390113012107
+
+0
+
+Block: 540390113012108 | 0
+
+Block: 540390113012108
+
+0
+
+Block: 540390113012109 | 0
+
+Block: 540390113012109
+
+0
+
+Block: 540390113012110 | 0
+
+Block: 540390113012110
+
+0
+
+Block: 540390113012111 | 11
+
+Block: 540390113012111
+
+11
+
+Block: 540390113012113 | 39
+
+Block: 540390113012113
+
+39
+
+Block: 540390113012114 | 0
+
+Block: 540390113012114
+
+0
+
+Block: 540390113012115 | 0
+
+Block: 540390113012115
+
+0
+
+Block: 540390113012116 | 0
+
+Block: 540390113012116
+
+0
+
+Block: 540390113012117 | 0
+
+Block: 540390113012117
+
+0
+
+Block: 540390113012118 | 0
+
+Block: 540390113012118
+
+0
+
+Block: 540390113012119 | 0
+
+Block: 540390113012119
+
+0
+
+Block: 540390113012120 | 0
+
+Block: 540390113012120
+
+0
+
+Block: 540390113012122 | 0
+
+Block: 540390113012122
+
+0
+
+Block: 540390113012123 | 0
+
+Block: 540390113012123
+
+0
+
+Block: 540390113012125 | 8
+
+Block: 540390113012125
+
+8
+
+Block: 540390113012126 | 0
+
+Block: 540390113012126
+
+0
+
+Block: 540390113012127 | 0
+
+Block: 540390113012127
+
+0
+
+Block: 540390113012128 | 0
+
+Block: 540390113012128
+
+0
+
+Block: 540390113012129 | 0
+
+Block: 540390113012129
+
+0
+
+Block: 540390113012152 | 0
+
+Block: 540390113012152
+
+0
+
+VTD 436 Subtotal | 256
+
+VTD 436 Subtotal
+
+256
+
+Kanawha WV County Subtotal | 19,431
+
+Kanawha WV County Subtotal
+
+19,431
+
+District 39 Subtotal | 19,431
+
+District 39 Subtotal
+
+19,431
+
+District 40 | 
+
+District 40
+
+Kanawha WV County | 
+
+Kanawha WV County
+
+VTD: 118 | 
+
+VTD: 118
+
+Block: 540390113011100 | 0
+
+Block: 540390113011100
+
+0
+
+Block: 540390113011102 | 0
+
+Block: 540390113011102
+
+0
+
+VTD 118 Subtotal | 0
+
+VTD 118 Subtotal
+
+0
+
+VTD: 418 | 1,194
+
+VTD: 418
+
+1,194
+
+VTD: 419 | 1,686
+
+VTD: 419
+
+1,686
+
+VTD: 420 | 845
+
+VTD: 420
+
+845
+
+VTD: 421 | 653
+
+VTD: 421
+
+653
+
+VTD: 422 | 825
+
+VTD: 422
+
+825
+
+VTD: 423 | 
+
+VTD: 423
+
+Block: 540390111001000 | 37
+
+Block: 540390111001000
+
+37
+
+Block: 540390111001001 | 0
+
+Block: 540390111001001
+
+0
+
+Block: 540390111001002 | 7
+
+Block: 540390111001002
+
+7
+
+Block: 540390111001003 | 5
+
+Block: 540390111001003
+
+5
+
+Block: 540390111001004 | 0
+
+Block: 540390111001004
+
+0
+
+Block: 540390111001005 | 140
+
+Block: 540390111001005
+
+140
+
+Block: 540390111001006 | 13
+
+Block: 540390111001006
+
+13
+
+Block: 540390111001007 | 2
+
+Block: 540390111001007
+
+2
+
+Block: 540390111001008 | 11
+
+Block: 540390111001008
+
+11
+
+Block: 540390111001009 | 2
+
+Block: 540390111001009
+
+2
+
+Block: 540390111001010 | 10
+
+Block: 540390111001010
+
+10
+
+Block: 540390111001011 | 0
+
+Block: 540390111001011
+
+0
+
+Block: 540390111001013 | 0
+
+Block: 540390111001013
+
+0
+
+Block: 540390111001014 | 0
+
+Block: 540390111001014
+
+0
+
+Block: 540390111001015 | 0
+
+Block: 540390111001015
+
+0
+
+Block: 540390111001016 | 2
+
+Block: 540390111001016
+
+2
+
+Block: 540390111001017 | 1
+
+Block: 540390111001017
+
+1
+
+Block: 540390111001018 | 0
+
+Block: 540390111001018
+
+0
+
+Block: 540390111001022 | 0
+
+Block: 540390111001022
+
+0
+
+Block: 540390111001042 | 417
+
+Block: 540390111001042
+
+417
+
+Block: 540390111001043 | 0
+
+Block: 540390111001043
+
+0
+
+Block: 540390111001045 | 0
+
+Block: 540390111001045
+
+0
+
+Block: 540390111001046 | 0
+
+Block: 540390111001046
+
+0
+
+Block: 540390111001047 | 11
+
+Block: 540390111001047
+
+11
+
+Block: 540390111001048 | 0
+
+Block: 540390111001048
+
+0
+
+Block: 540390111001049 | 2
+
+Block: 540390111001049
+
+2
+
+Block: 540390111001050 | 3
+
+Block: 540390111001050
+
+3
+
+Block: 540390111001051 | 0
+
+Block: 540390111001051
+
+0
+
+Block: 540390111001052 | 0
+
+Block: 540390111001052
+
+0
+
+Block: 540390111001053 | 0
+
+Block: 540390111001053
+
+0
+
+Block: 540390111001054 | 2
+
+Block: 540390111001054
+
+2
+
+Block: 540390111001055 | 0
+
+Block: 540390111001055
+
+0
+
+Block: 540390111001056 | 0
+
+Block: 540390111001056
+
+0
+
+Block: 540390111001057 | 3
+
+Block: 540390111001057
+
+3
+
+Block: 540390111001058 | 0
+
+Block: 540390111001058
+
+0
+
+Block: 540390111001059 | 49
+
+Block: 540390111001059
+
+49
+
+Block: 540390111001060 | 21
+
+Block: 540390111001060
+
+21
+
+Block: 540390111001061 | 1
+
+Block: 540390111001061
+
+1
+
+Block: 540390111001062 | 0
+
+Block: 540390111001062
+
+0
+
+Block: 540390111001063 | 0
+
+Block: 540390111001063
+
+0
+
+Block: 540390111001064 | 0
+
+Block: 540390111001064
+
+0
+
+Block: 540390111001065 | 0
+
+Block: 540390111001065
+
+0
+
+Block: 540390111001066 | 5
+
+Block: 540390111001066
+
+5
+
+Block: 540390111001067 | 0
+
+Block: 540390111001067
+
+0
+
+Block: 540390111001068 | 2
+
+Block: 540390111001068
+
+2
+
+Block: 540390111001069 | 0
+
+Block: 540390111001069
+
+0
+
+Block: 540390111001070 | 4
+
+Block: 540390111001070
+
+4
+
+Block: 540390111001071 | 3
+
+Block: 540390111001071
+
+3
+
+Block: 540390111001072 | 0
+
+Block: 540390111001072
+
+0
+
+Block: 540390111001073 | 0
+
+Block: 540390111001073
+
+0
+
+Block: 540390111001074 | 0
+
+Block: 540390111001074
+
+0
+
+Block: 540390111001075 | 16
+
+Block: 540390111001075
+
+16
+
+Block: 540390111001076 | 3
+
+Block: 540390111001076
+
+3
+
+Block: 540390111001077 | 0
+
+Block: 540390111001077
+
+0
+
+Block: 540390111001078 | 0
+
+Block: 540390111001078
+
+0
+
+Block: 540390111001079 | 7
+
+Block: 540390111001079
+
+7
+
+Block: 540390111001080 | 0
+
+Block: 540390111001080
+
+0
+
+Block: 540390111001081 | 0
+
+Block: 540390111001081
+
+0
+
+Block: 540390111001082 | 0
+
+Block: 540390111001082
+
+0
+
+Block: 540390111001083 | 2
+
+Block: 540390111001083
+
+2
+
+Block: 540390111001084 | 20
+
+Block: 540390111001084
+
+20
+
+Block: 540390111001086 | 3
+
+Block: 540390111001086
+
+3
+
+Block: 540390111001087 | 0
+
+Block: 540390111001087
+
+0
+
+Block: 540390111001088 | 8
+
+Block: 540390111001088
+
+8
+
+Block: 540390111001089 | 2
+
+Block: 540390111001089
+
+2
+
+Block: 540390111001090 | 0
+
+Block: 540390111001090
+
+0
+
+Block: 540390111001091 | 2
+
+Block: 540390111001091
+
+2
+
+Block: 540390111001092 | 13
+
+Block: 540390111001092
+
+13
+
+Block: 540390111001093 | 203
+
+Block: 540390111001093
+
+203
+
+Block: 540390111001094 | 0
+
+Block: 540390111001094
+
+0
+
+Block: 540390111001095 | 0
+
+Block: 540390111001095
+
+0
+
+Block: 540390111001096 | 3
+
+Block: 540390111001096
+
+3
+
+Block: 540390111001097 | 2
+
+Block: 540390111001097
+
+2
+
+Block: 540390111001098 | 11
+
+Block: 540390111001098
+
+11
+
+Block: 540390111001099 | 10
+
+Block: 540390111001099
+
+10
+
+Block: 540390111001100 | 176
+
+Block: 540390111001100
+
+176
+
+Block: 540390111001101 | 4
+
+Block: 540390111001101
+
+4
+
+Block: 540390111001102 | 0
+
+Block: 540390111001102
+
+0
+
+Block: 540390111001103 | 0
+
+Block: 540390111001103
+
+0
+
+Block: 540390111001104 | 0
+
+Block: 540390111001104
+
+0
+
+Block: 540390111001105 | 11
+
+Block: 540390111001105
+
+11
+
+Block: 540390111001106 | 5
+
+Block: 540390111001106
+
+5
+
+Block: 540390111001107 | 7
+
+Block: 540390111001107
+
+7
+
+Block: 540390111001108 | 0
+
+Block: 540390111001108
+
+0
+
+Block: 540390111001109 | 0
+
+Block: 540390111001109
+
+0
+
+Block: 540390111001110 | 0
+
+Block: 540390111001110
+
+0
+
+Block: 540390111001111 | 4
+
+Block: 540390111001111
+
+4
+
+Block: 540390111001112 | 0
+
+Block: 540390111001112
+
+0
+
+Block: 540390111001113 | 7
+
+Block: 540390111001113
+
+7
+
+Block: 540390111001114 | 0
+
+Block: 540390111001114
+
+0
+
+Block: 540390111001115 | 147
+
+Block: 540390111001115
+
+147
+
+Block: 540390111001116 | 21
+
+Block: 540390111001116
+
+21
+
+Block: 540390111001117 | 0
+
+Block: 540390111001117
+
+0
+
+Block: 540390111001118 | 0
+
+Block: 540390111001118
+
+0
+
+Block: 540390111001119 | 0
+
+Block: 540390111001119
+
+0
+
+Block: 540390111001120 | 0
+
+Block: 540390111001120
+
+0
+
+Block: 540390111001121 | 0
+
+Block: 540390111001121
+
+0
+
+Block: 540390111001122 | 0
+
+Block: 540390111001122
+
+0
+
+Block: 540390111001123 | 0
+
+Block: 540390111001123
+
+0
+
+Block: 540390111001124 | 0
+
+Block: 540390111001124
+
+0
+
+Block: 540390111001125 | 4
+
+Block: 540390111001125
+
+4
+
+Block: 540390111001126 | 0
+
+Block: 540390111001126
+
+0
+
+Block: 540390111001127 | 11
+
+Block: 540390111001127
+
+11
+
+Block: 540390111001128 | 2
+
+Block: 540390111001128
+
+2
+
+Block: 540390111001129 | 0
+
+Block: 540390111001129
+
+0
+
+Block: 540390111001130 | 0
+
+Block: 540390111001130
+
+0
+
+Block: 540390111001131 | 0
+
+Block: 540390111001131
+
+0
+
+Block: 540390111001132 | 0
+
+Block: 540390111001132
+
+0
+
+Block: 540390111001133 | 48
+
+Block: 540390111001133
+
+48
+
+Block: 540390111001134 | 10
+
+Block: 540390111001134
+
+10
+
+Block: 540390111001135 | 17
+
+Block: 540390111001135
+
+17
+
+Block: 540390111001136 | 0
+
+Block: 540390111001136
+
+0
+
+Block: 540390111001137 | 0
+
+Block: 540390111001137
+
+0
+
+Block: 540390111001138 | 0
+
+Block: 540390111001138
+
+0
+
+Block: 540390111001139 | 17
+
+Block: 540390111001139
+
+17
+
+Block: 540390111001140 | 0
+
+Block: 540390111001140
+
+0
+
+Block: 540390111001144 | 0
+
+Block: 540390111001144
+
+0
+
+Block: 540390111001145 | 0
+
+Block: 540390111001145
+
+0
+
+Block: 540390111001146 | 0
+
+Block: 540390111001146
+
+0
+
+Block: 540390111001149 | 0
+
+Block: 540390111001149
+
+0
+
+Block: 540390111001150 | 0
+
+Block: 540390111001150
+
+0
+
+Block: 540390111001151 | 5
+
+Block: 540390111001151
+
+5
+
+Block: 540390111001154 | 0
+
+Block: 540390111001154
+
+0
+
+Block: 540390111001155 | 0
+
+Block: 540390111001155
+
+0
+
+Block: 540390111001156 | 0
+
+Block: 540390111001156
+
+0
+
+Block: 540390111001157 | 0
+
+Block: 540390111001157
+
+0
+
+Block: 540390111001158 | 0
+
+Block: 540390111001158
+
+0
+
+Block: 540390111002000 | 85
+
+Block: 540390111002000
+
+85
+
+Block: 540390111002001 | 0
+
+Block: 540390111002001
+
+0
+
+Block: 540390111002002 | 0
+
+Block: 540390111002002
+
+0
+
+Block: 540390111002003 | 0
+
+Block: 540390111002003
+
+0
+
+Block: 540390111002004 | 4
+
+Block: 540390111002004
+
+4
+
+Block: 540390111002005 | 1
+
+Block: 540390111002005
+
+1
+
+Block: 540390111002006 | 0
+
+Block: 540390111002006
+
+0
+
+Block: 540390111002007 | 0
+
+Block: 540390111002007
+
+0
+
+Block: 540390111002008 | 14
+
+Block: 540390111002008
+
+14
+
+Block: 540390111002009 | 0
+
+Block: 540390111002009
+
+0
+
+Block: 540390111002010 | 0
+
+Block: 540390111002010
+
+0
+
+Block: 540390111002011 | 0
+
+Block: 540390111002011
+
+0
+
+Block: 540390111002012 | 0
+
+Block: 540390111002012
+
+0
+
+Block: 540390111002013 | 0
+
+Block: 540390111002013
+
+0
+
+Block: 540390111002015 | 0
+
+Block: 540390111002015
+
+0
+
+Block: 540390111002016 | 5
+
+Block: 540390111002016
+
+5
+
+Block: 540390111002017 | 0
+
+Block: 540390111002017
+
+0
+
+Block: 540390111002018 | 0
+
+Block: 540390111002018
+
+0
+
+Block: 540390111002019 | 0
+
+Block: 540390111002019
+
+0
+
+Block: 540390111002020 | 1
+
+Block: 540390111002020
+
+1
+
+Block: 540390111002021 | 0
+
+Block: 540390111002021
+
+0
+
+Block: 540390111002023 | 0
+
+Block: 540390111002023
+
+0
+
+Block: 540390111002024 | 8
+
+Block: 540390111002024
+
+8
+
+Block: 540390111002025 | 0
+
+Block: 540390111002025
+
+0
+
+Block: 540390111002026 | 0
+
+Block: 540390111002026
+
+0
+
+Block: 540390111002027 | 2
+
+Block: 540390111002027
+
+2
+
+Block: 540390111002028 | 1
+
+Block: 540390111002028
+
+1
+
+Block: 540390111002029 | 1
+
+Block: 540390111002029
+
+1
+
+Block: 540390111002030 | 1
+
+Block: 540390111002030
+
+1
+
+Block: 540390111002031 | 0
+
+Block: 540390111002031
+
+0
+
+Block: 540390111002032 | 0
+
+Block: 540390111002032
+
+0
+
+Block: 540390111002034 | 9
+
+Block: 540390111002034
+
+9
+
+Block: 540390111002039 | 7
+
+Block: 540390111002039
+
+7
+
+Block: 540390111002061 | 10
+
+Block: 540390111002061
+
+10
+
+Block: 540390111002062 | 0
+
+Block: 540390111002062
+
+0
+
+Block: 540390111002063 | 0
+
+Block: 540390111002063
+
+0
+
+Block: 540390111002064 | 0
+
+Block: 540390111002064
+
+0
+
+Block: 540390111002065 | 10
+
+Block: 540390111002065
+
+10
+
+Block: 540390111002066 | 0
+
+Block: 540390111002066
+
+0
+
+Block: 540390111002067 | 0
+
+Block: 540390111002067
+
+0
+
+Block: 540390111002068 | 0
+
+Block: 540390111002068
+
+0
+
+Block: 540390111002069 | 0
+
+Block: 540390111002069
+
+0
+
+Block: 540390111002070 | 0
+
+Block: 540390111002070
+
+0
+
+Block: 540390111002071 | 8
+
+Block: 540390111002071
+
+8
+
+Block: 540390111002077 | 0
+
+Block: 540390111002077
+
+0
+
+Block: 540390111002078 | 0
+
+Block: 540390111002078
+
+0
+
+Block: 540390111002079 | 0
+
+Block: 540390111002079
+
+0
+
+Block: 540390111002090 | 0
+
+Block: 540390111002090
+
+0
+
+Block: 540390111002091 | 0
+
+Block: 540390111002091
+
+0
+
+Block: 540390111002092 | 0
+
+Block: 540390111002092
+
+0
+
+Block: 540390111002093 | 0
+
+Block: 540390111002093
+
+0
+
+Block: 540390111002094 | 0
+
+Block: 540390111002094
+
+0
+
+Block: 540390111002095 | 0
+
+Block: 540390111002095
+
+0
+
+Block: 540390111002097 | 0
+
+Block: 540390111002097
+
+0
+
+Block: 540390111002098 | 0
+
+Block: 540390111002098
+
+0
+
+Block: 540390111002099 | 8
+
+Block: 540390111002099
+
+8
+
+Block: 540390112001020 | 4
+
+Block: 540390112001020
+
+4
+
+Block: 540390112001024 | 1
+
+Block: 540390112001024
+
+1
+
+Block: 540390112001027 | 1
+
+Block: 540390112001027
+
+1
+
+Block: 540390112001032 | 2
+
+Block: 540390112001032
+
+2
+
+Block: 540390112001033 | 0
+
+Block: 540390112001033
+
+0
+
+Block: 540390112001034 | 12
+
+Block: 540390112001034
+
+12
+
+Block: 540390112001035 | 10
+
+Block: 540390112001035
+
+10
+
+Block: 540390112001036 | 11
+
+Block: 540390112001036
+
+11
+
+Block: 540390112001037 | 4
+
+Block: 540390112001037
+
+4
+
+Block: 540390112001038 | 86
+
+Block: 540390112001038
+
+86
+
+Block: 540390112001039 | 3
+
+Block: 540390112001039
+
+3
+
+VTD 423 Subtotal | 1,863
+
+VTD 423 Subtotal
+
+1,863
+
+VTD: 424 | 
+
+VTD: 424
+
+Block: 540390109002010 | 9
+
+Block: 540390109002010
+
+9
+
+Block: 540390109002054 | 0
+
+Block: 540390109002054
+
+0
+
+Block: 540390109002066 | 8
+
+Block: 540390109002066
+
+8
+
+Block: 540390109002067 | 5
+
+Block: 540390109002067
+
+5
+
+Block: 540390110001001 | 115
+
+Block: 540390110001001
+
+115
+
+Block: 540390110001002 | 1
+
+Block: 540390110001002
+
+1
+
+Block: 540390110001003 | 0
+
+Block: 540390110001003
+
+0
+
+Block: 540390110001004 | 13
+
+Block: 540390110001004
+
+13
+
+Block: 540390110001005 | 4
+
+Block: 540390110001005
+
+4
+
+Block: 540390110001007 | 0
+
+Block: 540390110001007
+
+0
+
+Block: 540390110001008 | 13
+
+Block: 540390110001008
+
+13
+
+Block: 540390110001009 | 37
+
+Block: 540390110001009
+
+37
+
+Block: 540390110001010 | 7
+
+Block: 540390110001010
+
+7
+
+Block: 540390110001011 | 0
+
+Block: 540390110001011
+
+0
+
+Block: 540390110001012 | 20
+
+Block: 540390110001012
+
+20
+
+Block: 540390110001013 | 27
+
+Block: 540390110001013
+
+27
+
+Block: 540390110001014 | 63
+
+Block: 540390110001014
+
+63
+
+Block: 540390110001015 | 13
+
+Block: 540390110001015
+
+13
+
+Block: 540390110001016 | 0
+
+Block: 540390110001016
+
+0
+
+Block: 540390110001017 | 7
+
+Block: 540390110001017
+
+7
+
+Block: 540390110001018 | 241
+
+Block: 540390110001018
+
+241
+
+Block: 540390110001019 | 0
+
+Block: 540390110001019
+
+0
+
+Block: 540390110001020 | 14
+
+Block: 540390110001020
+
+14
+
+Block: 540390110001021 | 14
+
+Block: 540390110001021
+
+14
+
+Block: 540390110001022 | 0
+
+Block: 540390110001022
+
+0
+
+Block: 540390110001023 | 2
+
+Block: 540390110001023
+
+2
+
+Block: 540390110001024 | 0
+
+Block: 540390110001024
+
+0
+
+Block: 540390110001025 | 17
+
+Block: 540390110001025
+
+17
+
+Block: 540390110001026 | 10
+
+Block: 540390110001026
+
+10
+
+Block: 540390110001027 | 2
+
+Block: 540390110001027
+
+2
+
+Block: 540390110001028 | 2
+
+Block: 540390110001028
+
+2
+
+Block: 540390110001029 | 13
+
+Block: 540390110001029
+
+13
+
+Block: 540390110001030 | 11
+
+Block: 540390110001030
+
+11
+
+Block: 540390110001031 | 0
+
+Block: 540390110001031
+
+0
+
+Block: 540390110001032 | 3
+
+Block: 540390110001032
+
+3
+
+Block: 540390110001033 | 8
+
+Block: 540390110001033
+
+8
+
+Block: 540390110001034 | 21
+
+Block: 540390110001034
+
+21
+
+Block: 540390110001035 | 1
+
+Block: 540390110001035
+
+1
+
+Block: 540390110001036 | 4
+
+Block: 540390110001036
+
+4
+
+Block: 540390110001037 | 0
+
+Block: 540390110001037
+
+0
+
+Block: 540390110001038 | 0
+
+Block: 540390110001038
+
+0
+
+Block: 540390110001039 | 0
+
+Block: 540390110001039
+
+0
+
+Block: 540390110001040 | 22
+
+Block: 540390110001040
+
+22
+
+Block: 540390110001041 | 0
+
+Block: 540390110001041
+
+0
+
+Block: 540390110001042 | 0
+
+Block: 540390110001042
+
+0
+
+Block: 540390110001043 | 0
+
+Block: 540390110001043
+
+0
+
+Block: 540390110001044 | 0
+
+Block: 540390110001044
+
+0
+
+Block: 540390110001045 | 0
+
+Block: 540390110001045
+
+0
+
+Block: 540390110001046 | 0
+
+Block: 540390110001046
+
+0
+
+Block: 540390110001047 | 0
+
+Block: 540390110001047
+
+0
+
+Block: 540390110001048 | 0
+
+Block: 540390110001048
+
+0
+
+Block: 540390110001049 | 0
+
+Block: 540390110001049
+
+0
+
+Block: 540390110001050 | 0
+
+Block: 540390110001050
+
+0
+
+Block: 540390110001051 | 0
+
+Block: 540390110001051
+
+0
+
+Block: 540390110001052 | 12
+
+Block: 540390110001052
+
+12
+
+Block: 540390110001053 | 13
+
+Block: 540390110001053
+
+13
+
+Block: 540390110001054 | 31
+
+Block: 540390110001054
+
+31
+
+Block: 540390110001055 | 16
+
+Block: 540390110001055
+
+16
+
+Block: 540390110001056 | 2
+
+Block: 540390110001056
+
+2
+
+Block: 540390110001057 | 15
+
+Block: 540390110001057
+
+15
+
+Block: 540390110001058 | 0
+
+Block: 540390110001058
+
+0
+
+Block: 540390110001059 | 0
+
+Block: 540390110001059
+
+0
+
+Block: 540390110001060 | 0
+
+Block: 540390110001060
+
+0
+
+Block: 540390110001061 | 0
+
+Block: 540390110001061
+
+0
+
+Block: 540390110001062 | 0
+
+Block: 540390110001062
+
+0
+
+Block: 540390110001063 | 0
+
+Block: 540390110001063
+
+0
+
+Block: 540390110001064 | 0
+
+Block: 540390110001064
+
+0
+
+Block: 540390111002014 | 3
+
+Block: 540390111002014
+
+3
+
+Block: 540390111002022 | 0
+
+Block: 540390111002022
+
+0
+
+Block: 540390111002033 | 0
+
+Block: 540390111002033
+
+0
+
+Block: 540390111002035 | 21
+
+Block: 540390111002035
+
+21
+
+Block: 540390111002036 | 0
+
+Block: 540390111002036
+
+0
+
+Block: 540390111002037 | 286
+
+Block: 540390111002037
+
+286
+
+Block: 540390111002038 | 0
+
+Block: 540390111002038
+
+0
+
+Block: 540390111002040 | 2
+
+Block: 540390111002040
+
+2
+
+Block: 540390111002041 | 0
+
+Block: 540390111002041
+
+0
+
+Block: 540390111002042 | 0
+
+Block: 540390111002042
+
+0
+
+Block: 540390111002043 | 0
+
+Block: 540390111002043
+
+0
+
+Block: 540390111002044 | 5
+
+Block: 540390111002044
+
+5
+
+Block: 540390111002045 | 0
+
+Block: 540390111002045
+
+0
+
+Block: 540390111002046 | 3
+
+Block: 540390111002046
+
+3
+
+Block: 540390111002047 | 0
+
+Block: 540390111002047
+
+0
+
+Block: 540390111002048 | 0
+
+Block: 540390111002048
+
+0
+
+Block: 540390111002049 | 0
+
+Block: 540390111002049
+
+0
+
+Block: 540390111002050 | 5
+
+Block: 540390111002050
+
+5
+
+Block: 540390111002051 | 0
+
+Block: 540390111002051
+
+0
+
+Block: 540390111002052 | 0
+
+Block: 540390111002052
+
+0
+
+Block: 540390111002053 | 0
+
+Block: 540390111002053
+
+0
+
+Block: 540390111002054 | 0
+
+Block: 540390111002054
+
+0
+
+Block: 540390111002055 | 0
+
+Block: 540390111002055
+
+0
+
+Block: 540390111002056 | 2
+
+Block: 540390111002056
+
+2
+
+Block: 540390111002057 | 4
+
+Block: 540390111002057
+
+4
+
+Block: 540390111002058 | 2
+
+Block: 540390111002058
+
+2
+
+Block: 540390111002059 | 0
+
+Block: 540390111002059
+
+0
+
+Block: 540390111002060 | 3
+
+Block: 540390111002060
+
+3
+
+Block: 540390111002072 | 0
+
+Block: 540390111002072
+
+0
+
+Block: 540390111002073 | 0
+
+Block: 540390111002073
+
+0
+
+Block: 540390111002074 | 0
+
+Block: 540390111002074
+
+0
+
+Block: 540390111002075 | 0
+
+Block: 540390111002075
+
+0
+
+Block: 540390111002076 | 0
+
+Block: 540390111002076
+
+0
+
+Block: 540390111002080 | 0
+
+Block: 540390111002080
+
+0
+
+Block: 540390111002081 | 0
+
+Block: 540390111002081
+
+0
+
+Block: 540390111002082 | 353
+
+Block: 540390111002082
+
+353
+
+Block: 540390111002083 | 5
+
+Block: 540390111002083
+
+5
+
+Block: 540390111002084 | 0
+
+Block: 540390111002084
+
+0
+
+Block: 540390111002085 | 0
+
+Block: 540390111002085
+
+0
+
+Block: 540390111002086 | 0
+
+Block: 540390111002086
+
+0
+
+Block: 540390111002087 | 0
+
+Block: 540390111002087
+
+0
+
+Block: 540390111002088 | 8
+
+Block: 540390111002088
+
+8
+
+Block: 540390111002089 | 3
+
+Block: 540390111002089
+
+3
+
+Block: 540390111002096 | 6
+
+Block: 540390111002096
+
+6
+
+VTD 424 Subtotal | 1,527
+
+VTD 424 Subtotal
+
+1,527
+
+VTD: 425 | 1,011
+
+VTD: 425
+
+1,011
+
+VTD: 434 | 
+
+VTD: 434
+
+Block: 540390111001012 | 4
+
+Block: 540390111001012
+
+4
+
+Block: 540390111001019 | 0
+
+Block: 540390111001019
+
+0
+
+Block: 540390111001020 | 64
+
+Block: 540390111001020
+
+64
+
+Block: 540390111001085 | 0
+
+Block: 540390111001085
+
+0
+
+VTD 434 Subtotal | 68
+
+VTD 434 Subtotal
+
+68
+
+VTD: 436 | 
+
+VTD: 436
+
+Block: 540390110004031 | 0
+
+Block: 540390110004031
+
+0
+
+Block: 540390110004068 | 0
+
+Block: 540390110004068
+
+0
+
+Block: 540390110004079 | 0
+
+Block: 540390110004079
+
+0
+
+Block: 540390113011045 | 0
+
+Block: 540390113011045
+
+0
+
+Block: 540390113011046 | 0
+
+Block: 540390113011046
+
+0
+
+Block: 540390113011047 | 0
+
+Block: 540390113011047
+
+0
+
+Block: 540390113011048 | 0
+
+Block: 540390113011048
+
+0
+
+Block: 540390113011055 | 0
+
+Block: 540390113011055
+
+0
+
+Block: 540390113011056 | 1
+
+Block: 540390113011056
+
+1
+
+Block: 540390113011057 | 0
+
+Block: 540390113011057
+
+0
+
+Block: 540390113012000 | 53
+
+Block: 540390113012000
+
+53
+
+Block: 540390113012001 | 3
+
+Block: 540390113012001
+
+3
+
+Block: 540390113012002 | 0
+
+Block: 540390113012002
+
+0
+
+Block: 540390113012003 | 0
+
+Block: 540390113012003
+
+0
+
+Block: 540390113012004 | 0
+
+Block: 540390113012004
+
+0
+
+Block: 540390113012005 | 3
+
+Block: 540390113012005
+
+3
+
+Block: 540390113012006 | 0
+
+Block: 540390113012006
+
+0
+
+Block: 540390113012007 | 0
+
+Block: 540390113012007
+
+0
+
+Block: 540390113012008 | 0
+
+Block: 540390113012008
+
+0
+
+Block: 540390113012009 | 5
+
+Block: 540390113012009
+
+5
+
+Block: 540390113012010 | 211
+
+Block: 540390113012010
+
+211
+
+Block: 540390113012011 | 4
+
+Block: 540390113012011
+
+4
+
+Block: 540390113012012 | 4
+
+Block: 540390113012012
+
+4
+
+Block: 540390113012013 | 0
+
+Block: 540390113012013
+
+0
+
+Block: 540390113012014 | 0
+
+Block: 540390113012014
+
+0
+
+Block: 540390113012015 | 0
+
+Block: 540390113012015
+
+0
+
+Block: 540390113012016 | 10
+
+Block: 540390113012016
+
+10
+
+Block: 540390113012017 | 13
+
+Block: 540390113012017
+
+13
+
+Block: 540390113012018 | 0
+
+Block: 540390113012018
+
+0
+
+Block: 540390113012019 | 0
+
+Block: 540390113012019
+
+0
+
+Block: 540390113012020 | 2
+
+Block: 540390113012020
+
+2
+
+Block: 540390113012021 | 120
+
+Block: 540390113012021
+
+120
+
+Block: 540390113012022 | 1
+
+Block: 540390113012022
+
+1
+
+Block: 540390113012023 | 0
+
+Block: 540390113012023
+
+0
+
+Block: 540390113012024 | 0
+
+Block: 540390113012024
+
+0
+
+Block: 540390113012025 | 0
+
+Block: 540390113012025
+
+0
+
+Block: 540390113012026 | 0
+
+Block: 540390113012026
+
+0
+
+Block: 540390113012027 | 6
+
+Block: 540390113012027
+
+6
+
+Block: 540390113012028 | 11
+
+Block: 540390113012028
+
+11
+
+Block: 540390113012029 | 0
+
+Block: 540390113012029
+
+0
+
+Block: 540390113012030 | 34
+
+Block: 540390113012030
+
+34
+
+Block: 540390113012031 | 236
+
+Block: 540390113012031
+
+236
+
+Block: 540390113012032 | 0
+
+Block: 540390113012032
+
+0
+
+Block: 540390113012033 | 28
+
+Block: 540390113012033
+
+28
+
+Block: 540390113012034 | 77
+
+Block: 540390113012034
+
+77
+
+Block: 540390113012035 | 5
+
+Block: 540390113012035
+
+5
+
+Block: 540390113012036 | 89
+
+Block: 540390113012036
+
+89
+
+Block: 540390113012037 | 0
+
+Block: 540390113012037
+
+0
+
+Block: 540390113012038 | 2
+
+Block: 540390113012038
+
+2
+
+Block: 540390113012039 | 0
+
+Block: 540390113012039
+
+0
+
+Block: 540390113012040 | 0
+
+Block: 540390113012040
+
+0
+
+Block: 540390113012041 | 126
+
+Block: 540390113012041
+
+126
+
+Block: 540390113012042 | 0
+
+Block: 540390113012042
+
+0
+
+Block: 540390113012043 | 0
+
+Block: 540390113012043
+
+0
+
+Block: 540390113012044 | 0
+
+Block: 540390113012044
+
+0
+
+Block: 540390113012045 | 5
+
+Block: 540390113012045
+
+5
+
+Block: 540390113012046 | 0
+
+Block: 540390113012046
+
+0
+
+Block: 540390113012047 | 0
+
+Block: 540390113012047
+
+0
+
+Block: 540390113012048 | 0
+
+Block: 540390113012048
+
+0
+
+Block: 540390113012049 | 0
+
+Block: 540390113012049
+
+0
+
+Block: 540390113012050 | 0
+
+Block: 540390113012050
+
+0
+
+Block: 540390113012051 | 0
+
+Block: 540390113012051
+
+0
+
+Block: 540390113012052 | 0
+
+Block: 540390113012052
+
+0
+
+Block: 540390113012053 | 0
+
+Block: 540390113012053
+
+0
+
+Block: 540390113012054 | 0
+
+Block: 540390113012054
+
+0
+
+Block: 540390113012055 | 0
+
+Block: 540390113012055
+
+0
+
+Block: 540390113012057 | 0
+
+Block: 540390113012057
+
+0
+
+Block: 540390113012058 | 0
+
+Block: 540390113012058
+
+0
+
+Block: 540390113012059 | 0
+
+Block: 540390113012059
+
+0
+
+Block: 540390113012060 | 0
+
+Block: 540390113012060
+
+0
+
+Block: 540390113012061 | 0
+
+Block: 540390113012061
+
+0
+
+Block: 540390113012062 | 2
+
+Block: 540390113012062
+
+2
+
+Block: 540390113012063 | 209
+
+Block: 540390113012063
+
+209
+
+Block: 540390113012064 | 1
+
+Block: 540390113012064
+
+1
+
+Block: 540390113012065 | 0
+
+Block: 540390113012065
+
+0
+
+Block: 540390113012066 | 1
+
+Block: 540390113012066
+
+1
+
+Block: 540390113012067 | 9
+
+Block: 540390113012067
+
+9
+
+Block: 540390113012068 | 0
+
+Block: 540390113012068
+
+0
+
+Block: 540390113012069 | 12
+
+Block: 540390113012069
+
+12
+
+Block: 540390113012070 | 0
+
+Block: 540390113012070
+
+0
+
+Block: 540390113012071 | 12
+
+Block: 540390113012071
+
+12
+
+Block: 540390113012072 | 27
+
+Block: 540390113012072
+
+27
+
+Block: 540390113012073 | 22
+
+Block: 540390113012073
+
+22
+
+Block: 540390113012074 | 0
+
+Block: 540390113012074
+
+0
+
+Block: 540390113012075 | 201
+
+Block: 540390113012075
+
+201
+
+Block: 540390113012076 | 0
+
+Block: 540390113012076
+
+0
+
+Block: 540390113012077 | 0
+
+Block: 540390113012077
+
+0
+
+Block: 540390113012078 | 0
+
+Block: 540390113012078
+
+0
+
+Block: 540390113012079 | 19
+
+Block: 540390113012079
+
+19
+
+Block: 540390113012080 | 0
+
+Block: 540390113012080
+
+0
+
+Block: 540390113012081 | 0
+
+Block: 540390113012081
+
+0
+
+Block: 540390113012082 | 67
+
+Block: 540390113012082
+
+67
+
+Block: 540390113012083 | 0
+
+Block: 540390113012083
+
+0
+
+Block: 540390113012084 | 0
+
+Block: 540390113012084
+
+0
+
+Block: 540390113012085 | 68
+
+Block: 540390113012085
+
+68
+
+Block: 540390113012086 | 7
+
+Block: 540390113012086
+
+7
+
+Block: 540390113012088 | 0
+
+Block: 540390113012088
+
+0
+
+Block: 540390113012089 | 0
+
+Block: 540390113012089
+
+0
+
+Block: 540390113012091 | 0
+
+Block: 540390113012091
+
+0
+
+Block: 540390113012098 | 10
+
+Block: 540390113012098
+
+10
+
+Block: 540390113012130 | 7
+
+Block: 540390113012130
+
+7
+
+Block: 540390113012131 | 0
+
+Block: 540390113012131
+
+0
+
+Block: 540390113012132 | 4
+
+Block: 540390113012132
+
+4
+
+Block: 540390113012139 | 0
+
+Block: 540390113012139
+
+0
+
+Block: 540390113012153 | 0
+
+Block: 540390113012153
+
+0
+
+Block: 540390113024005 | 89
+
+Block: 540390113024005
+
+89
+
+Block: 540390113024006 | 27
+
+Block: 540390113024006
+
+27
+
+Block: 540390113024007 | 33
+
+Block: 540390113024007
+
+33
+
+Block: 540390113024008 | 0
+
+Block: 540390113024008
+
+0
+
+Block: 540390113024009 | 0
+
+Block: 540390113024009
+
+0
+
+Block: 540390113024011 | 3
+
+Block: 540390113024011
+
+3
+
+Block: 540390113024012 | 0
+
+Block: 540390113024012
+
+0
+
+Block: 540390113024013 | 0
+
+Block: 540390113024013
+
+0
+
+Block: 540390113024014 | 16
+
+Block: 540390113024014
+
+16
+
+Block: 540390113024015 | 0
+
+Block: 540390113024015
+
+0
+
+Block: 540390113024016 | 24
+
+Block: 540390113024016
+
+24
+
+Block: 540390113024017 | 0
+
+Block: 540390113024017
+
+0
+
+Block: 540390113024018 | 28
+
+Block: 540390113024018
+
+28
+
+Block: 540390113024019 | 11
+
+Block: 540390113024019
+
+11
+
+Block: 540390113024020 | 0
+
+Block: 540390113024020
+
+0
+
+Block: 540390113024045 | 12
+
+Block: 540390113024045
+
+12
+
+Block: 540390113024046 | 11
+
+Block: 540390113024046
+
+11
+
+Block: 540390113024047 | 4
+
+Block: 540390113024047
+
+4
+
+Block: 540390113024048 | 0
+
+Block: 540390113024048
+
+0
+
+Block: 540390113024049 | 0
+
+Block: 540390113024049
+
+0
+
+Block: 540390113024050 | 0
+
+Block: 540390113024050
+
+0
+
+Block: 540390113024051 | 3
+
+Block: 540390113024051
+
+3
+
+Block: 540390113024052 | 0
+
+Block: 540390113024052
+
+0
+
+VTD 436 Subtotal | 1,988
+
+VTD 436 Subtotal
+
+1,988
+
+VTD: 437 | 1,800
+
+VTD: 437
+
+1,800
+
+VTD: 438 | 1,702
+
+VTD: 438
+
+1,702
+
+VTD: 439 | 1,703
+
+VTD: 439
+
+1,703
+
+VTD: 440 | 1,363
+
+VTD: 440
+
+1,363
+
+VTD: 441 | 1,227
+
+VTD: 441
+
+1,227
+
+Kanawha WV County Subtotal | 19,455
+
+Kanawha WV County Subtotal
+
+19,455
+
+District 40 Subtotal | 19,455
+
+District 40 Subtotal
+
+19,455
+
+District 41 | 
+
+District 41
+
+Greenbrier WV County | 
+
+Greenbrier WV County
+
+VTD: 54 | 298
+
+VTD: 54
+
+298
+
+VTD: 56 | 821
+
+VTD: 56
+
+821
+
+Greenbrier WV County
+Subtotal | 1,119
+
+Greenbrier WV County Subtotal
+
+1,119
+
+Nicholas WV County | 
+
+Nicholas WV County
+
+VTD: 13 | 637
+
+VTD: 13
+
+637
+
+VTD: 14 | 1,244
+
+VTD: 14
+
+1,244
+
+VTD: 15 | 925
+
+VTD: 15
+
+925
+
+VTD: 16 | 1,386
+
+VTD: 16
+
+1,386
+
+VTD: 18 | 1,651
+
+VTD: 18
+
+1,651
+
+VTD: 19 | 767
+
+VTD: 19
+
+767
+
+VTD: 20 | 1,295
+
+VTD: 20
+
+1,295
+
+VTD: 21 | 1,644
+
+VTD: 21
+
+1,644
+
+VTD: 28 | 1,576
+
+VTD: 28
+
+1,576
+
+VTD: 29 | 1,129
+
+VTD: 29
+
+1,129
+
+VTD: 30 | 1,026
+
+VTD: 30
+
+1,026
+
+VTD: 31 | 601
+
+VTD: 31
+
+601
+
+VTD: 32 | 620
+
+VTD: 32
+
+620
+
+VTD: 33 | 1,821
+
+VTD: 33
+
+1,821
+
+VTD: 35 | 1,357
+
+VTD: 35
+
+1,357
+
+Nicholas WV County Subtotal | 17,679
+
+Nicholas WV County Subtotal
+
+17,679
+
+District 41 Subtotal | 18,798
+
+District 41 Subtotal
+
+18,798
+
+District 42 | 
+
+District 42
+
+Greenbrier WV County | 
+
+Greenbrier WV County
+
+VTD: 1 | 1,075
+
+VTD: 1
+
+1,075
+
+VTD: 10 | 604
+
+VTD: 10
+
+604
+
+VTD: 11 | 804
+
+VTD: 11
+
+804
+
+VTD: 14 | 894
+
+VTD: 14
+
+894
+
+VTD: 21 | 1,431
+
+VTD: 21
+
+1,431
+
+VTD: 23 | 1,795
+
+VTD: 23
+
+1,795
+
+VTD: 24 | 1,163
+
+VTD: 24
+
+1,163
+
+VTD: 27 | 966
+
+VTD: 27
+
+966
+
+VTD: 29 | 1,063
+
+VTD: 29
+
+1,063
+
+VTD: 31 | 1,255
+
+VTD: 31
+
+1,255
+
+VTD: 34 | 942
+
+VTD: 34
+
+942
+
+VTD: 37 | 1,218
+
+VTD: 37
+
+1,218
+
+VTD: 41 | 1,640
+
+VTD: 41
+
+1,640
+
+VTD: 42 | 513
+
+VTD: 42
+
+513
+
+VTD: 43 | 1,872
+
+VTD: 43
+
+1,872
+
+VTD: 45 | 835
+
+VTD: 45
+
+835
+
+VTD: 46 | 1,840
+
+VTD: 46
+
+1,840
+
+VTD: 47 | 857
+
+VTD: 47
+
+857
+
+VTD: 48 | 963
+
+VTD: 48
+
+963
+
+VTD: 50 | 261
+
+VTD: 50
+
+261
+
+VTD: 51 | 412
+
+VTD: 51
+
+412
+
+VTD: 52 | 404
+
+VTD: 52
+
+404
+
+VTD: 61 | 1,555
+
+VTD: 61
+
+1,555
+
+VTD: 63 | 705
+
+VTD: 63
+
+705
+
+VTD: 64 | 1,123
+
+VTD: 64
+
+1,123
+
+VTD: 65 | 758
+
+VTD: 65
+
+758
+
+VTD: 7 (540257) | 882
+
+VTD: 7 (540257)
+
+882
+
+VTD: 72 | 933
+
+VTD: 72
+
+933
+
+VTD: 73 | 576
+
+VTD: 73
+
+576
+
+VTD: 74 | 695
+
+VTD: 74
+
+695
+
+VTD: 75 | 1,917
+
+VTD: 75
+
+1,917
+
+VTD: 78 | 304
+
+VTD: 78
+
+304
+
+VTD: 79 | 1,011
+
+VTD: 79
+
+1,011
+
+VTD: 8 (540258) | 1,095
+
+VTD: 8 (540258)
+
+1,095
+
+Greenbrier WV County
+Subtotal | 34,361
+
+Greenbrier WV County Subtotal
+
+34,361
+
+Monroe WV County | 
+
+Monroe WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540639502001000 | 38
+
+Block: 540639502001000
+
+38
+
+Block: 540639502001001 | 0
+
+Block: 540639502001001
+
+0
+
+Block: 540639502001002 | 12
+
+Block: 540639502001002
+
+12
+
+Block: 540639502001003 | 0
+
+Block: 540639502001003
+
+0
+
+Block: 540639502001004 | 10
+
+Block: 540639502001004
+
+10
+
+Block: 540639502001005 | 6
+
+Block: 540639502001005
+
+6
+
+Block: 540639502001006 | 0
+
+Block: 540639502001006
+
+0
+
+Block: 540639502001007 | 3
+
+Block: 540639502001007
+
+3
+
+Block: 540639502001008 | 2
+
+Block: 540639502001008
+
+2
+
+Block: 540639502001009 | 17
+
+Block: 540639502001009
+
+17
+
+Block: 540639502001010 | 0
+
+Block: 540639502001010
+
+0
+
+Block: 540639502001011 | 0
+
+Block: 540639502001011
+
+0
+
+Block: 540639502001012 | 14
+
+Block: 540639502001012
+
+14
+
+Block: 540639502001013 | 0
+
+Block: 540639502001013
+
+0
+
+Block: 540639502001014 | 0
+
+Block: 540639502001014
+
+0
+
+Block: 540639502001015 | 0
+
+Block: 540639502001015
+
+0
+
+Block: 540639502001016 | 0
+
+Block: 540639502001016
+
+0
+
+Block: 540639502001017 | 0
+
+Block: 540639502001017
+
+0
+
+Block: 540639502001018 | 0
+
+Block: 540639502001018
+
+0
+
+Block: 540639502001019 | 0
+
+Block: 540639502001019
+
+0
+
+Block: 540639502001020 | 21
+
+Block: 540639502001020
+
+21
+
+Block: 540639502001021 | 0
+
+Block: 540639502001021
+
+0
+
+Block: 540639502001022 | 6
+
+Block: 540639502001022
+
+6
+
+Block: 540639502001023 | 4
+
+Block: 540639502001023
+
+4
+
+Block: 540639502001024 | 62
+
+Block: 540639502001024
+
+62
+
+Block: 540639502001025 | 0
+
+Block: 540639502001025
+
+0
+
+Block: 540639502001026 | 2
+
+Block: 540639502001026
+
+2
+
+Block: 540639502001027 | 75
+
+Block: 540639502001027
+
+75
+
+Block: 540639502001028 | 0
+
+Block: 540639502001028
+
+0
+
+Block: 540639502001029 | 8
+
+Block: 540639502001029
+
+8
+
+Block: 540639502001030 | 9
+
+Block: 540639502001030
+
+9
+
+Block: 540639502001031 | 5
+
+Block: 540639502001031
+
+5
+
+Block: 540639502001032 | 0
+
+Block: 540639502001032
+
+0
+
+Block: 540639502001033 | 10
+
+Block: 540639502001033
+
+10
+
+Block: 540639502001034 | 99
+
+Block: 540639502001034
+
+99
+
+Block: 540639502001035 | 6
+
+Block: 540639502001035
+
+6
+
+Block: 540639502001036 | 0
+
+Block: 540639502001036
+
+0
+
+Block: 540639502001037 | 0
+
+Block: 540639502001037
+
+0
+
+Block: 540639502001038 | 0
+
+Block: 540639502001038
+
+0
+
+Block: 540639502001039 | 0
+
+Block: 540639502001039
+
+0
+
+Block: 540639502001040 | 58
+
+Block: 540639502001040
+
+58
+
+Block: 540639502001041 | 0
+
+Block: 540639502001041
+
+0
+
+Block: 540639502001042 | 0
+
+Block: 540639502001042
+
+0
+
+Block: 540639502001043 | 25
+
+Block: 540639502001043
+
+25
+
+Block: 540639502001044 | 32
+
+Block: 540639502001044
+
+32
+
+Block: 540639502001045 | 6
+
+Block: 540639502001045
+
+6
+
+Block: 540639502001046 | 11
+
+Block: 540639502001046
+
+11
+
+Block: 540639502001047 | 0
+
+Block: 540639502001047
+
+0
+
+Block: 540639502001048 | 6
+
+Block: 540639502001048
+
+6
+
+Block: 540639502001049 | 2
+
+Block: 540639502001049
+
+2
+
+Block: 540639502001050 | 3
+
+Block: 540639502001050
+
+3
+
+Block: 540639502001051 | 0
+
+Block: 540639502001051
+
+0
+
+Block: 540639502001052 | 0
+
+Block: 540639502001052
+
+0
+
+Block: 540639502001053 | 12
+
+Block: 540639502001053
+
+12
+
+Block: 540639502001054 | 0
+
+Block: 540639502001054
+
+0
+
+Block: 540639502001055 | 4
+
+Block: 540639502001055
+
+4
+
+Block: 540639502001056 | 0
+
+Block: 540639502001056
+
+0
+
+Block: 540639502001057 | 0
+
+Block: 540639502001057
+
+0
+
+Block: 540639502001058 | 0
+
+Block: 540639502001058
+
+0
+
+Block: 540639502001059 | 0
+
+Block: 540639502001059
+
+0
+
+Block: 540639502001060 | 0
+
+Block: 540639502001060
+
+0
+
+Block: 540639502001061 | 0
+
+Block: 540639502001061
+
+0
+
+Block: 540639502001062 | 0
+
+Block: 540639502001062
+
+0
+
+Block: 540639502001063 | 0
+
+Block: 540639502001063
+
+0
+
+Block: 540639502001064 | 24
+
+Block: 540639502001064
+
+24
+
+Block: 540639502001065 | 1
+
+Block: 540639502001065
+
+1
+
+Block: 540639502001066 | 0
+
+Block: 540639502001066
+
+0
+
+Block: 540639502001067 | 3
+
+Block: 540639502001067
+
+3
+
+Block: 540639502001068 | 0
+
+Block: 540639502001068
+
+0
+
+Block: 540639502001069 | 0
+
+Block: 540639502001069
+
+0
+
+Block: 540639502001070 | 0
+
+Block: 540639502001070
+
+0
+
+Block: 540639502001071 | 0
+
+Block: 540639502001071
+
+0
+
+Block: 540639502001072 | 0
+
+Block: 540639502001072
+
+0
+
+Block: 540639502001073 | 0
+
+Block: 540639502001073
+
+0
+
+Block: 540639502001074 | 0
+
+Block: 540639502001074
+
+0
+
+Block: 540639502001075 | 0
+
+Block: 540639502001075
+
+0
+
+Block: 540639502001076 | 0
+
+Block: 540639502001076
+
+0
+
+Block: 540639502001077 | 0
+
+Block: 540639502001077
+
+0
+
+Block: 540639502001080 | 3
+
+Block: 540639502001080
+
+3
+
+Block: 540639502001081 | 1
+
+Block: 540639502001081
+
+1
+
+Block: 540639502001082 | 2
+
+Block: 540639502001082
+
+2
+
+Block: 540639502001083 | 0
+
+Block: 540639502001083
+
+0
+
+Block: 540639502001084 | 0
+
+Block: 540639502001084
+
+0
+
+Block: 540639502001085 | 58
+
+Block: 540639502001085
+
+58
+
+Block: 540639502001086 | 2
+
+Block: 540639502001086
+
+2
+
+Block: 540639502001087 | 2
+
+Block: 540639502001087
+
+2
+
+Block: 540639502001088 | 0
+
+Block: 540639502001088
+
+0
+
+Block: 540639502001089 | 2
+
+Block: 540639502001089
+
+2
+
+Block: 540639502001097 | 0
+
+Block: 540639502001097
+
+0
+
+Block: 540639502001110 | 2
+
+Block: 540639502001110
+
+2
+
+Block: 540639502001111 | 79
+
+Block: 540639502001111
+
+79
+
+Block: 540639502001112 | 0
+
+Block: 540639502001112
+
+0
+
+Block: 540639502001113 | 0
+
+Block: 540639502001113
+
+0
+
+Block: 540639502001114 | 0
+
+Block: 540639502001114
+
+0
+
+Block: 540639502001115 | 0
+
+Block: 540639502001115
+
+0
+
+Block: 540639502001119 | 0
+
+Block: 540639502001119
+
+0
+
+Block: 540639502001122 | 2
+
+Block: 540639502001122
+
+2
+
+Block: 540639502001123 | 0
+
+Block: 540639502001123
+
+0
+
+Block: 540639502001124 | 0
+
+Block: 540639502001124
+
+0
+
+Block: 540639502001132 | 0
+
+Block: 540639502001132
+
+0
+
+Block: 540639502001134 | 0
+
+Block: 540639502001134
+
+0
+
+Block: 540639502001135 | 0
+
+Block: 540639502001135
+
+0
+
+Block: 540639502001155 | 0
+
+Block: 540639502001155
+
+0
+
+VTD 1 Subtotal | 749
+
+VTD 1 Subtotal
+
+749
+
+VTD: 7 | 806
+
+VTD: 7
+
+806
+
+VTD: 8 | 787
+
+VTD: 8
+
+787
+
+Monroe WV County Subtotal | 2,342
+
+Monroe WV County Subtotal
+
+2,342
+
+Summers WV County | 
+
+Summers WV County
+
+VTD: 30 | 
+
+VTD: 30
+
+Block: 540890006002009 | 22
+
+Block: 540890006002009
+
+22
+
+Block: 540890006002036 | 0
+
+Block: 540890006002036
+
+0
+
+Block: 540890006002037 | 0
+
+Block: 540890006002037
+
+0
+
+Block: 540890006002038 | 0
+
+Block: 540890006002038
+
+0
+
+Block: 540890006002039 | 0
+
+Block: 540890006002039
+
+0
+
+Block: 540890006002040 | 0
+
+Block: 540890006002040
+
+0
+
+Block: 540890006002044 | 0
+
+Block: 540890006002044
+
+0
+
+Block: 540890006002045 | 0
+
+Block: 540890006002045
+
+0
+
+Block: 540890006002047 | 0
+
+Block: 540890006002047
+
+0
+
+Block: 540890006002048 | 0
+
+Block: 540890006002048
+
+0
+
+Block: 540890006002049 | 0
+
+Block: 540890006002049
+
+0
+
+Block: 540890006002051 | 0
+
+Block: 540890006002051
+
+0
+
+Block: 540890006002052 | 0
+
+Block: 540890006002052
+
+0
+
+Block: 540890006002053 | 4
+
+Block: 540890006002053
+
+4
+
+Block: 540890006002054 | 0
+
+Block: 540890006002054
+
+0
+
+Block: 540890006002055 | 0
+
+Block: 540890006002055
+
+0
+
+Block: 540890006002056 | 0
+
+Block: 540890006002056
+
+0
+
+Block: 540890006002057 | 0
+
+Block: 540890006002057
+
+0
+
+Block: 540890006002058 | 0
+
+Block: 540890006002058
+
+0
+
+Block: 540890006002059 | 1,144
+
+Block: 540890006002059
+
+1,144
+
+Block: 540890006002060 | 0
+
+Block: 540890006002060
+
+0
+
+Block: 540890006002061 | 0
+
+Block: 540890006002061
+
+0
+
+Block: 540890006002062 | 0
+
+Block: 540890006002062
+
+0
+
+Block: 540890006002063 | 0
+
+Block: 540890006002063
+
+0
+
+Block: 540890006002064 | 0
+
+Block: 540890006002064
+
+0
+
+Block: 540890006002067 | 0
+
+Block: 540890006002067
+
+0
+
+Block: 540890006002068 | 0
+
+Block: 540890006002068
+
+0
+
+Block: 540890006002069 | 0
+
+Block: 540890006002069
+
+0
+
+Block: 540890006002070 | 0
+
+Block: 540890006002070
+
+0
+
+Block: 540890006002071 | 0
+
+Block: 540890006002071
+
+0
+
+Block: 540890006002072 | 0
+
+Block: 540890006002072
+
+0
+
+Block: 540890006002073 | 0
+
+Block: 540890006002073
+
+0
+
+Block: 540890006002077 | 0
+
+Block: 540890006002077
+
+0
+
+Block: 540890006002113 | 0
+
+Block: 540890006002113
+
+0
+
+Block: 540890006002114 | 0
+
+Block: 540890006002114
+
+0
+
+Block: 540890006002115 | 0
+
+Block: 540890006002115
+
+0
+
+Block: 540890006002116 | 2
+
+Block: 540890006002116
+
+2
+
+Block: 540890006002117 | 7
+
+Block: 540890006002117
+
+7
+
+Block: 540890006002118 | 0
+
+Block: 540890006002118
+
+0
+
+Block: 540890006002127 | 4
+
+Block: 540890006002127
+
+4
+
+Block: 540890006002130 | 4
+
+Block: 540890006002130
+
+4
+
+Block: 540890006002131 | 0
+
+Block: 540890006002131
+
+0
+
+Block: 540890006002132 | 0
+
+Block: 540890006002132
+
+0
+
+Block: 540890006002133 | 0
+
+Block: 540890006002133
+
+0
+
+Block: 540890006002134 | 2
+
+Block: 540890006002134
+
+2
+
+Block: 540890006002169 | 0
+
+Block: 540890006002169
+
+0
+
+Block: 540890006002170 | 0
+
+Block: 540890006002170
+
+0
+
+Block: 540890006002171 | 1
+
+Block: 540890006002171
+
+1
+
+Block: 540890006002172 | 6
+
+Block: 540890006002172
+
+6
+
+Block: 540890006002173 | 0
+
+Block: 540890006002173
+
+0
+
+Block: 540890006002174 | 2
+
+Block: 540890006002174
+
+2
+
+Block: 540890006002175 | 0
+
+Block: 540890006002175
+
+0
+
+Block: 540890006002176 | 0
+
+Block: 540890006002176
+
+0
+
+Block: 540890006002177 | 7
+
+Block: 540890006002177
+
+7
+
+Block: 540890006002179 | 0
+
+Block: 540890006002179
+
+0
+
+Block: 540890006002180 | 0
+
+Block: 540890006002180
+
+0
+
+Block: 540890006002236 | 0
+
+Block: 540890006002236
+
+0
+
+Block: 540890006002237 | 0
+
+Block: 540890006002237
+
+0
+
+Block: 540890006002238 | 0
+
+Block: 540890006002238
+
+0
+
+Block: 540890006002239 | 0
+
+Block: 540890006002239
+
+0
+
+Block: 540890006002271 | 0
+
+Block: 540890006002271
+
+0
+
+Block: 540890006002272 | 0
+
+Block: 540890006002272
+
+0
+
+Block: 540890006002273 | 0
+
+Block: 540890006002273
+
+0
+
+Block: 540890006002278 | 0
+
+Block: 540890006002278
+
+0
+
+Block: 540890006002279 | 0
+
+Block: 540890006002279
+
+0
+
+VTD 30 Subtotal | 1,205
+
+VTD 30 Subtotal
+
+1,205
+
+VTD: 32 | 963
+
+VTD: 32
+
+963
+
+Summers WV County Subtotal | 2,168
+
+Summers WV County Subtotal
+
+2,168
+
+District 42 Subtotal | 38,871
+
+District 42 Subtotal
+
+38,871
+
+District 43 | 
+
+District 43
+
+Pocahontas WV County | 8,719
+
+Pocahontas WV County
+
+8,719
+
+Randolph WV County | 
+
+Randolph WV County
+
+VTD: 150 | 2,625
+
+VTD: 150
+
+2,625
+
+VTD: 155 | 1,837
+
+VTD: 155
+
+1,837
+
+VTD: 160 | 914
+
+VTD: 160
+
+914
+
+VTD: 165 | 1,547
+
+VTD: 165
+
+1,547
+
+VTD: 170 | 1,113
+
+VTD: 170
+
+1,113
+
+VTD: 180 | 870
+
+VTD: 180
+
+870
+
+VTD: 185 | 851
+
+VTD: 185
+
+851
+
+VTD: 190 | 263
+
+VTD: 190
+
+263
+
+VTD: 200 | 1,091
+
+VTD: 200
+
+1,091
+
+VTD: 205 | 5,557
+
+VTD: 205
+
+5,557
+
+VTD: 215 | 789
+
+VTD: 215
+
+789
+
+VTD: 225 | 1,536
+
+VTD: 225
+
+1,536
+
+VTD: 23 | 1,489
+
+VTD: 23
+
+1,489
+
+VTD: 24 | 595
+
+VTD: 24
+
+595
+
+VTD: 25 | 915
+
+VTD: 25
+
+915
+
+VTD: 27 | 911
+
+VTD: 27
+
+911
+
+VTD: 28 | 960
+
+VTD: 28
+
+960
+
+VTD: 28A | 281
+
+VTD: 28A
+
+281
+
+VTD: 30 | 992
+
+VTD: 30
+
+992
+
+VTD: 31 | 891
+
+VTD: 31
+
+891
+
+VTD: 75 | 308
+
+VTD: 75
+
+308
+
+VTD: 80 | 1,049
+
+VTD: 80
+
+1,049
+
+VTD: 85 | 1,716
+
+VTD: 85
+
+1,716
+
+Randolph WV County Subtotal | 29,100
+
+Randolph WV County Subtotal
+
+29,100
+
+District 43 Subtotal | 37,819
+
+District 43 Subtotal
+
+37,819
+
+District 44 | 
+
+District 44
+
+Nicholas WV County | 
+
+Nicholas WV County
+
+VTD: 1 | 1,166
+
+VTD: 1
+
+1,166
+
+VTD: 17 | 1,104
+
+VTD: 17
+
+1,104
+
+VTD: 2 | 1,210
+
+VTD: 2
+
+1,210
+
+VTD: 3 | 544
+
+VTD: 3
+
+544
+
+VTD: 5 | 828
+
+VTD: 5
+
+828
+
+VTD: 7 (540677) | 789
+
+VTD: 7 (540677)
+
+789
+
+VTD: 8 | 672
+
+VTD: 8
+
+672
+
+VTD: 9 | 464
+
+VTD: 9
+
+464
+
+Nicholas WV County Subtotal | 6,777
+
+Nicholas WV County Subtotal
+
+6,777
+
+Randolph WV County | 
+
+Randolph WV County
+
+VTD: 220 | 305
+
+VTD: 220
+
+305
+
+Randolph WV County Subtotal | 305
+
+Randolph WV County Subtotal
+
+305
+
+Upshur WV County | 
+
+Upshur WV County
+
+VTD: 4 | 921
+
+VTD: 4
+
+921
+
+VTD: 47 | 1,677
+
+VTD: 47
+
+1,677
+
+VTD: 7 | 299
+
+VTD: 7
+
+299
+
+Upshur WV County Subtotal | 2,897
+
+Upshur WV County Subtotal
+
+2,897
+
+Webster WV County | 9,154
+
+Webster WV County
+
+9,154
+
+District 44 Subtotal | 19,133
+
+District 44 Subtotal
+
+19,133
+
+District 45 | 
+
+District 45
+
+Upshur WV County | 
+
+Upshur WV County
+
+VTD: 12 | 815
+
+VTD: 12
+
+815
+
+VTD: 13 | 691
+
+VTD: 13
+
+691
+
+VTD: 14 | 885
+
+VTD: 14
+
+885
+
+VTD: 15 | 1,540
+
+VTD: 15
+
+1,540
+
+VTD: 19 | 975
+
+VTD: 19
+
+975
+
+VTD: 20 | 1,365
+
+VTD: 20
+
+1,365
+
+VTD: 25 | 826
+
+VTD: 25
+
+826
+
+VTD: 27 | 1,885
+
+VTD: 27
+
+1,885
+
+VTD: 33 | 1,498
+
+VTD: 33
+
+1,498
+
+VTD: 35 | 595
+
+VTD: 35
+
+595
+
+VTD: 37 | 1,991
+
+VTD: 37
+
+1,991
+
+VTD: 38 | 919
+
+VTD: 38
+
+919
+
+VTD: 39 | 1,313
+
+VTD: 39
+
+1,313
+
+VTD: 44 | 1,271
+
+VTD: 44
+
+1,271
+
+VTD: 6 | 1,102
+
+VTD: 6
+
+1,102
+
+VTD: 8 | 651
+
+VTD: 8
+
+651
+
+VTD: 9 | 1,010
+
+VTD: 9
+
+1,010
+
+Upshur WV County Subtotal | 19,332
+
+Upshur WV County Subtotal
+
+19,332
+
+District 45 Subtotal | 19,332
+
+District 45 Subtotal
+
+19,332
+
+District 46 | 
+
+District 46
+
+Lewis WV County | 16,372
+
+Lewis WV County
+
+16,372
+
+Upshur WV County | 
+
+Upshur WV County
+
+VTD: 16 | 845
+
+VTD: 16
+
+845
+
+VTD: 18 | 1,180
+
+VTD: 18
+
+1,180
+
+Upshur WV County Subtotal | 2,025
+
+Upshur WV County Subtotal
+
+2,025
+
+District 46 Subtotal | 18,397
+
+District 46 Subtotal
+
+18,397
+
+District 47 | 
+
+District 47
+
+Barbour WV County | 16,589
+
+Barbour WV County
+
+16,589
+
+Tucker WV County | 
+
+Tucker WV County
+
+VTD: 10 | 222
+
+VTD: 10
+
+222
+
+VTD: 3 | 849
+
+VTD: 3
+
+849
+
+VTD: 4 | 642
+
+VTD: 4
+
+642
+
+VTD: 5 | 976
+
+VTD: 5
+
+976
+
+Tucker WV County Subtotal | 2,689
+
+Tucker WV County Subtotal
+
+2,689
+
+District 47 Subtotal | 19,278
+
+District 47 Subtotal
+
+19,278
+
+District 48 | 
+
+District 48
+
+Harrison WV County | 69,099
+
+Harrison WV County
+
+69,099
+
+Taylor WV County | 
+
+Taylor WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540919647001029 | 6
+
+Block: 540919647001029
+
+6
+
+Block: 540919647002000 | 12
+
+Block: 540919647002000
+
+12
+
+Block: 540919647002001 | 126
+
+Block: 540919647002001
+
+126
+
+Block: 540919647002002 | 1
+
+Block: 540919647002002
+
+1
+
+Block: 540919647002003 | 0
+
+Block: 540919647002003
+
+0
+
+Block: 540919647002004 | 0
+
+Block: 540919647002004
+
+0
+
+Block: 540919647002005 | 37
+
+Block: 540919647002005
+
+37
+
+Block: 540919647002006 | 64
+
+Block: 540919647002006
+
+64
+
+Block: 540919647002007 | 0
+
+Block: 540919647002007
+
+0
+
+Block: 540919647002008 | 25
+
+Block: 540919647002008
+
+25
+
+Block: 540919647002009 | 3
+
+Block: 540919647002009
+
+3
+
+Block: 540919647002010 | 0
+
+Block: 540919647002010
+
+0
+
+Block: 540919647002011 | 6
+
+Block: 540919647002011
+
+6
+
+Block: 540919647002012 | 277
+
+Block: 540919647002012
+
+277
+
+Block: 540919647002013 | 12
+
+Block: 540919647002013
+
+12
+
+Block: 540919647002014 | 20
+
+Block: 540919647002014
+
+20
+
+Block: 540919647002015 | 0
+
+Block: 540919647002015
+
+0
+
+Block: 540919647002016 | 3
+
+Block: 540919647002016
+
+3
+
+Block: 540919647002017 | 48
+
+Block: 540919647002017
+
+48
+
+Block: 540919647002018 | 103
+
+Block: 540919647002018
+
+103
+
+Block: 540919647002019 | 48
+
+Block: 540919647002019
+
+48
+
+Block: 540919647002020 | 0
+
+Block: 540919647002020
+
+0
+
+Block: 540919647002022 | 43
+
+Block: 540919647002022
+
+43
+
+Block: 540919647004000 | 64
+
+Block: 540919647004000
+
+64
+
+Block: 540919647004001 | 87
+
+Block: 540919647004001
+
+87
+
+Block: 540919647004002 | 11
+
+Block: 540919647004002
+
+11
+
+Block: 540919647004003 | 6
+
+Block: 540919647004003
+
+6
+
+Block: 540919647004004 | 0
+
+Block: 540919647004004
+
+0
+
+Block: 540919647004005 | 0
+
+Block: 540919647004005
+
+0
+
+Block: 540919647004006 | 66
+
+Block: 540919647004006
+
+66
+
+Block: 540919647004007 | 0
+
+Block: 540919647004007
+
+0
+
+Block: 540919647004008 | 12
+
+Block: 540919647004008
+
+12
+
+Block: 540919647004009 | 60
+
+Block: 540919647004009
+
+60
+
+Block: 540919647004010 | 14
+
+Block: 540919647004010
+
+14
+
+Block: 540919647004011 | 3
+
+Block: 540919647004011
+
+3
+
+Block: 540919647004012 | 73
+
+Block: 540919647004012
+
+73
+
+Block: 540919647004013 | 0
+
+Block: 540919647004013
+
+0
+
+Block: 540919647004014 | 35
+
+Block: 540919647004014
+
+35
+
+Block: 540919647004015 | 20
+
+Block: 540919647004015
+
+20
+
+Block: 540919647004016 | 12
+
+Block: 540919647004016
+
+12
+
+Block: 540919647004017 | 3
+
+Block: 540919647004017
+
+3
+
+Block: 540919647004019 | 0
+
+Block: 540919647004019
+
+0
+
+Block: 540919647004020 | 0
+
+Block: 540919647004020
+
+0
+
+Block: 540919647004021 | 13
+
+Block: 540919647004021
+
+13
+
+Block: 540919647004028 | 0
+
+Block: 540919647004028
+
+0
+
+Block: 540919647004030 | 0
+
+Block: 540919647004030
+
+0
+
+Block: 540919647004031 | 8
+
+Block: 540919647004031
+
+8
+
+Block: 540919647004043 | 4
+
+Block: 540919647004043
+
+4
+
+VTD 1 Subtotal | 1,325
+
+VTD 1 Subtotal
+
+1,325
+
+Taylor WV County Subtotal | 1,325
+
+Taylor WV County Subtotal
+
+1,325
+
+District 48 Subtotal | 70,424
+
+District 48 Subtotal
+
+70,424
+
+District 49 | 
+
+District 49
+
+Marion WV County | 
+
+Marion WV County
+
+VTD: 115 | 
+
+VTD: 115
+
+Block: 540490210003027 | 6
+
+Block: 540490210003027
+
+6
+
+Block: 540490210003029 | 7
+
+Block: 540490210003029
+
+7
+
+Block: 540490210003030 | 0
+
+Block: 540490210003030
+
+0
+
+VTD 115 Subtotal | 13
+
+VTD 115 Subtotal
+
+13
+
+VTD: 125 | 
+
+VTD: 125
+
+Block: 540490210002005 | 0
+
+Block: 540490210002005
+
+0
+
+Block: 540490210002006 | 20
+
+Block: 540490210002006
+
+20
+
+Block: 540490210002007 | 25
+
+Block: 540490210002007
+
+25
+
+Block: 540490210002008 | 2
+
+Block: 540490210002008
+
+2
+
+Block: 540490210002039 | 53
+
+Block: 540490210002039
+
+53
+
+Block: 540490210002040 | 0
+
+Block: 540490210002040
+
+0
+
+Block: 540490210002041 | 14
+
+Block: 540490210002041
+
+14
+
+Block: 540490210002042 | 6
+
+Block: 540490210002042
+
+6
+
+Block: 540490210002043 | 146
+
+Block: 540490210002043
+
+146
+
+Block: 540490210003000 | 67
+
+Block: 540490210003000
+
+67
+
+Block: 540490210003001 | 0
+
+Block: 540490210003001
+
+0
+
+Block: 540490210003002 | 0
+
+Block: 540490210003002
+
+0
+
+Block: 540490210003003 | 0
+
+Block: 540490210003003
+
+0
+
+Block: 540490210003004 | 0
+
+Block: 540490210003004
+
+0
+
+Block: 540490210003005 | 4
+
+Block: 540490210003005
+
+4
+
+Block: 540490210003006 | 1
+
+Block: 540490210003006
+
+1
+
+Block: 540490210003007 | 102
+
+Block: 540490210003007
+
+102
+
+Block: 540490210003008 | 0
+
+Block: 540490210003008
+
+0
+
+Block: 540490210003009 | 42
+
+Block: 540490210003009
+
+42
+
+Block: 540490210003010 | 0
+
+Block: 540490210003010
+
+0
+
+Block: 540490210003011 | 0
+
+Block: 540490210003011
+
+0
+
+Block: 540490210003012 | 7
+
+Block: 540490210003012
+
+7
+
+Block: 540490210003013 | 3
+
+Block: 540490210003013
+
+3
+
+Block: 540490210003014 | 89
+
+Block: 540490210003014
+
+89
+
+Block: 540490210003015 | 0
+
+Block: 540490210003015
+
+0
+
+Block: 540490210003016 | 7
+
+Block: 540490210003016
+
+7
+
+Block: 540490210003017 | 8
+
+Block: 540490210003017
+
+8
+
+Block: 540490210003018 | 9
+
+Block: 540490210003018
+
+9
+
+Block: 540490210003019 | 0
+
+Block: 540490210003019
+
+0
+
+Block: 540490210003020 | 0
+
+Block: 540490210003020
+
+0
+
+Block: 540490210003021 | 35
+
+Block: 540490210003021
+
+35
+
+Block: 540490210003022 | 52
+
+Block: 540490210003022
+
+52
+
+Block: 540490210003023 | 0
+
+Block: 540490210003023
+
+0
+
+Block: 540490210003024 | 0
+
+Block: 540490210003024
+
+0
+
+Block: 540490210003025 | 0
+
+Block: 540490210003025
+
+0
+
+Block: 540490210003026 | 132
+
+Block: 540490210003026
+
+132
+
+Block: 540490210003028 | 36
+
+Block: 540490210003028
+
+36
+
+Block: 540490210003032 | 8
+
+Block: 540490210003032
+
+8
+
+Block: 540490210003037 | 0
+
+Block: 540490210003037
+
+0
+
+Block: 540490210003046 | 19
+
+Block: 540490210003046
+
+19
+
+Block: 540490210003047 | 0
+
+Block: 540490210003047
+
+0
+
+Block: 540490210003057 | 38
+
+Block: 540490210003057
+
+38
+
+Block: 540490210003060 | 0
+
+Block: 540490210003060
+
+0
+
+Block: 540490210003061 | 10
+
+Block: 540490210003061
+
+10
+
+Block: 540490210003062 | 0
+
+Block: 540490210003062
+
+0
+
+Block: 540490210003063 | 1
+
+Block: 540490210003063
+
+1
+
+Block: 540490210003064 | 28
+
+Block: 540490210003064
+
+28
+
+Block: 540490210003065 | 0
+
+Block: 540490210003065
+
+0
+
+Block: 540490210003066 | 3
+
+Block: 540490210003066
+
+3
+
+Block: 540490210003067 | 0
+
+Block: 540490210003067
+
+0
+
+Block: 540490210003068 | 27
+
+Block: 540490210003068
+
+27
+
+Block: 540490210003069 | 2
+
+Block: 540490210003069
+
+2
+
+Block: 540490210003070 | 29
+
+Block: 540490210003070
+
+29
+
+Block: 540490210003071 | 0
+
+Block: 540490210003071
+
+0
+
+Block: 540490210003072 | 0
+
+Block: 540490210003072
+
+0
+
+Block: 540490210003074 | 0
+
+Block: 540490210003074
+
+0
+
+Block: 540490210003075 | 0
+
+Block: 540490210003075
+
+0
+
+Block: 540490210003076 | 0
+
+Block: 540490210003076
+
+0
+
+VTD 125 Subtotal | 1,025
+
+VTD 125 Subtotal
+
+1,025
+
+Marion WV County Subtotal | 1,038
+
+Marion WV County Subtotal
+
+1,038
+
+Monongalia WV County | 
+
+Monongalia WV County
+
+VTD: 62 | 2,021
+
+VTD: 62
+
+2,021
+
+Monongalia WV County
+Subtotal | 2,021
+
+Monongalia WV County Subtotal
+
+2,021
+
+Taylor WV County | 
+
+Taylor WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540919647001026 | 33
+
+Block: 540919647001026
+
+33
+
+Block: 540919647001027 | 0
+
+Block: 540919647001027
+
+0
+
+Block: 540919647001028 | 13
+
+Block: 540919647001028
+
+13
+
+Block: 540919647001030 | 105
+
+Block: 540919647001030
+
+105
+
+Block: 540919647001031 | 0
+
+Block: 540919647001031
+
+0
+
+Block: 540919647001032 | 40
+
+Block: 540919647001032
+
+40
+
+Block: 540919647001033 | 0
+
+Block: 540919647001033
+
+0
+
+Block: 540919647001034 | 4
+
+Block: 540919647001034
+
+4
+
+Block: 540919647001035 | 39
+
+Block: 540919647001035
+
+39
+
+Block: 540919647001036 | 0
+
+Block: 540919647001036
+
+0
+
+Block: 540919647001038 | 0
+
+Block: 540919647001038
+
+0
+
+Block: 540919647001049 | 0
+
+Block: 540919647001049
+
+0
+
+Block: 540919647001050 | 30
+
+Block: 540919647001050
+
+30
+
+Block: 540919647001051 | 0
+
+Block: 540919647001051
+
+0
+
+Block: 540919647002023 | 0
+
+Block: 540919647002023
+
+0
+
+Block: 540919647002024 | 3
+
+Block: 540919647002024
+
+3
+
+Block: 540919647003017 | 5
+
+Block: 540919647003017
+
+5
+
+Block: 540919647003019 | 3
+
+Block: 540919647003019
+
+3
+
+Block: 540919647003020 | 12
+
+Block: 540919647003020
+
+12
+
+Block: 540919647004018 | 61
+
+Block: 540919647004018
+
+61
+
+Block: 540919647004022 | 13
+
+Block: 540919647004022
+
+13
+
+Block: 540919647004023 | 71
+
+Block: 540919647004023
+
+71
+
+Block: 540919647004024 | 0
+
+Block: 540919647004024
+
+0
+
+Block: 540919647004025 | 3
+
+Block: 540919647004025
+
+3
+
+Block: 540919647004026 | 1
+
+Block: 540919647004026
+
+1
+
+Block: 540919647004027 | 2
+
+Block: 540919647004027
+
+2
+
+Block: 540919647004029 | 44
+
+Block: 540919647004029
+
+44
+
+Block: 540919647004032 | 174
+
+Block: 540919647004032
+
+174
+
+Block: 540919647004033 | 0
+
+Block: 540919647004033
+
+0
+
+Block: 540919647004034 | 0
+
+Block: 540919647004034
+
+0
+
+Block: 540919647004035 | 0
+
+Block: 540919647004035
+
+0
+
+Block: 540919647004036 | 81
+
+Block: 540919647004036
+
+81
+
+Block: 540919647004037 | 0
+
+Block: 540919647004037
+
+0
+
+Block: 540919647004038 | 34
+
+Block: 540919647004038
+
+34
+
+Block: 540919647004039 | 3
+
+Block: 540919647004039
+
+3
+
+Block: 540919647004040 | 0
+
+Block: 540919647004040
+
+0
+
+Block: 540919647004041 | 110
+
+Block: 540919647004041
+
+110
+
+Block: 540919647004042 | 0
+
+Block: 540919647004042
+
+0
+
+Block: 540919647004044 | 0
+
+Block: 540919647004044
+
+0
+
+Block: 540919647004045 | 0
+
+Block: 540919647004045
+
+0
+
+Block: 540919647004046 | 0
+
+Block: 540919647004046
+
+0
+
+Block: 540919647004047 | 5
+
+Block: 540919647004047
+
+5
+
+VTD 1 Subtotal | 889
+
+VTD 1 Subtotal
+
+889
+
+VTD: 10 | 1,411
+
+VTD: 10
+
+1,411
+
+VTD: 11 | 266
+
+VTD: 11
+
+266
+
+VTD: 12 | 956
+
+VTD: 12
+
+956
+
+VTD: 14 | 1,079
+
+VTD: 14
+
+1,079
+
+VTD: 17 | 1,084
+
+VTD: 17
+
+1,084
+
+VTD: 19 | 1,201
+
+VTD: 19
+
+1,201
+
+VTD: 2 | 1,202
+
+VTD: 2
+
+1,202
+
+VTD: 23 | 570
+
+VTD: 23
+
+570
+
+VTD: 25 | 726
+
+VTD: 25
+
+726
+
+VTD: 26 | 502
+
+VTD: 26
+
+502
+
+VTD: 29 | 314
+
+VTD: 29
+
+314
+
+VTD: 3 | 1,108
+
+VTD: 3
+
+1,108
+
+VTD: 31 | 1,051
+
+VTD: 31
+
+1,051
+
+VTD: 36 | 1,278
+
+VTD: 36
+
+1,278
+
+VTD: 4 | 968
+
+VTD: 4
+
+968
+
+VTD: 6 | 427
+
+VTD: 6
+
+427
+
+VTD: 9 | 538
+
+VTD: 9
+
+538
+
+Taylor WV County Subtotal | 15,570
+
+Taylor WV County Subtotal
+
+15,570
+
+District 49 Subtotal | 18,629
+
+District 49 Subtotal
+
+18,629
+
+District 50 | 
+
+District 50
+
+Marion WV County | 
+
+Marion WV County
+
+VTD: 1 | 800
+
+VTD: 1
+
+800
+
+VTD: 100 | 538
+
+VTD: 100
+
+538
+
+VTD: 101 | 629
+
+VTD: 101
+
+629
+
+VTD: 102 | 571
+
+VTD: 102
+
+571
+
+VTD: 104 | 611
+
+VTD: 104
+
+611
+
+VTD: 111 | 999
+
+VTD: 111
+
+999
+
+VTD: 112 | 1,001
+
+VTD: 112
+
+1,001
+
+VTD: 113 | 855
+
+VTD: 113
+
+855
+
+VTD: 114 | 675
+
+VTD: 114
+
+675
+
+VTD: 115 | 
+
+VTD: 115
+
+Block: 540490210003031 | 93
+
+Block: 540490210003031
+
+93
+
+Block: 540490210003033 | 0
+
+Block: 540490210003033
+
+0
+
+Block: 540490210003034 | 10
+
+Block: 540490210003034
+
+10
+
+Block: 540490210003035 | 3
+
+Block: 540490210003035
+
+3
+
+Block: 540490210003036 | 4
+
+Block: 540490210003036
+
+4
+
+Block: 540490210003038 | 25
+
+Block: 540490210003038
+
+25
+
+Block: 540490210003039 | 0
+
+Block: 540490210003039
+
+0
+
+Block: 540490210003040 | 0
+
+Block: 540490210003040
+
+0
+
+Block: 540490210003041 | 1
+
+Block: 540490210003041
+
+1
+
+Block: 540490210003045 | 0
+
+Block: 540490210003045
+
+0
+
+Block: 540490210003048 | 12
+
+Block: 540490210003048
+
+12
+
+Block: 540490210003049 | 46
+
+Block: 540490210003049
+
+46
+
+Block: 540490210003050 | 0
+
+Block: 540490210003050
+
+0
+
+Block: 540490210003051 | 0
+
+Block: 540490210003051
+
+0
+
+Block: 540490210003052 | 2
+
+Block: 540490210003052
+
+2
+
+Block: 540490210003053 | 12
+
+Block: 540490210003053
+
+12
+
+Block: 540490210003054 | 7
+
+Block: 540490210003054
+
+7
+
+Block: 540490210003055 | 0
+
+Block: 540490210003055
+
+0
+
+Block: 540490210003056 | 0
+
+Block: 540490210003056
+
+0
+
+Block: 540490210003058 | 0
+
+Block: 540490210003058
+
+0
+
+Block: 540490210003059 | 8
+
+Block: 540490210003059
+
+8
+
+Block: 540490210004012 | 4
+
+Block: 540490210004012
+
+4
+
+Block: 540490210004013 | 50
+
+Block: 540490210004013
+
+50
+
+Block: 540490210004014 | 0
+
+Block: 540490210004014
+
+0
+
+Block: 540490210004015 | 11
+
+Block: 540490210004015
+
+11
+
+Block: 540490210004016 | 1
+
+Block: 540490210004016
+
+1
+
+Block: 540490210004017 | 2
+
+Block: 540490210004017
+
+2
+
+Block: 540490210004019 | 100
+
+Block: 540490210004019
+
+100
+
+Block: 540490210004020 | 6
+
+Block: 540490210004020
+
+6
+
+Block: 540490210004022 | 8
+
+Block: 540490210004022
+
+8
+
+Block: 540490210004023 | 6
+
+Block: 540490210004023
+
+6
+
+Block: 540490210004024 | 19
+
+Block: 540490210004024
+
+19
+
+Block: 540490210004025 | 70
+
+Block: 540490210004025
+
+70
+
+Block: 540490210004026 | 59
+
+Block: 540490210004026
+
+59
+
+Block: 540490210004027 | 85
+
+Block: 540490210004027
+
+85
+
+Block: 540490210004028 | 0
+
+Block: 540490210004028
+
+0
+
+Block: 540490210004029 | 12
+
+Block: 540490210004029
+
+12
+
+Block: 540490210004030 | 229
+
+Block: 540490210004030
+
+229
+
+Block: 540490210004031 | 60
+
+Block: 540490210004031
+
+60
+
+Block: 540490210004032 | 28
+
+Block: 540490210004032
+
+28
+
+Block: 540490210004033 | 3
+
+Block: 540490210004033
+
+3
+
+Block: 540490210004034 | 0
+
+Block: 540490210004034
+
+0
+
+Block: 540490210004035 | 0
+
+Block: 540490210004035
+
+0
+
+Block: 540490210004036 | 0
+
+Block: 540490210004036
+
+0
+
+Block: 540490210004037 | 0
+
+Block: 540490210004037
+
+0
+
+Block: 540490210004038 | 0
+
+Block: 540490210004038
+
+0
+
+Block: 540490210004039 | 64
+
+Block: 540490210004039
+
+64
+
+Block: 540490210004040 | 0
+
+Block: 540490210004040
+
+0
+
+Block: 540490210004041 | 0
+
+Block: 540490210004041
+
+0
+
+Block: 540490210004042 | 6
+
+Block: 540490210004042
+
+6
+
+Block: 540490210004043 | 0
+
+Block: 540490210004043
+
+0
+
+Block: 540490210004044 | 0
+
+Block: 540490210004044
+
+0
+
+Block: 540490210004045 | 0
+
+Block: 540490210004045
+
+0
+
+Block: 540490210004046 | 0
+
+Block: 540490210004046
+
+0
+
+Block: 540490210005016 | 11
+
+Block: 540490210005016
+
+11
+
+Block: 540490210005017 | 157
+
+Block: 540490210005017
+
+157
+
+Block: 540490210005018 | 0
+
+Block: 540490210005018
+
+0
+
+Block: 540490210005019 | 0
+
+Block: 540490210005019
+
+0
+
+Block: 540490210005021 | 0
+
+Block: 540490210005021
+
+0
+
+Block: 540490210005022 | 5
+
+Block: 540490210005022
+
+5
+
+Block: 540490210005023 | 118
+
+Block: 540490210005023
+
+118
+
+Block: 540490210005024 | 0
+
+Block: 540490210005024
+
+0
+
+Block: 540490210005025 | 28
+
+Block: 540490210005025
+
+28
+
+Block: 540490210005026 | 16
+
+Block: 540490210005026
+
+16
+
+Block: 540490210005027 | 0
+
+Block: 540490210005027
+
+0
+
+Block: 540490210005049 | 0
+
+Block: 540490210005049
+
+0
+
+Block: 540490210005051 | 0
+
+Block: 540490210005051
+
+0
+
+Block: 540490210005052 | 0
+
+Block: 540490210005052
+
+0
+
+Block: 540490210005053 | 0
+
+Block: 540490210005053
+
+0
+
+Block: 540490210005054 | 0
+
+Block: 540490210005054
+
+0
+
+Block: 540490210005055 | 0
+
+Block: 540490210005055
+
+0
+
+Block: 540490210005056 | 39
+
+Block: 540490210005056
+
+39
+
+Block: 540490210005057 | 0
+
+Block: 540490210005057
+
+0
+
+Block: 540490210005058 | 1
+
+Block: 540490210005058
+
+1
+
+Block: 540490210005059 | 0
+
+Block: 540490210005059
+
+0
+
+Block: 540490210005060 | 0
+
+Block: 540490210005060
+
+0
+
+Block: 540490210005061 | 0
+
+Block: 540490210005061
+
+0
+
+Block: 540490210005062 | 0
+
+Block: 540490210005062
+
+0
+
+Block: 540490210005063 | 0
+
+Block: 540490210005063
+
+0
+
+Block: 540490210005064 | 0
+
+Block: 540490210005064
+
+0
+
+Block: 540490210005065 | 0
+
+Block: 540490210005065
+
+0
+
+Block: 540490210005067 | 0
+
+Block: 540490210005067
+
+0
+
+Block: 540490210005071 | 0
+
+Block: 540490210005071
+
+0
+
+Block: 540490210005072 | 0
+
+Block: 540490210005072
+
+0
+
+VTD 115 Subtotal | 1,421
+
+VTD 115 Subtotal
+
+1,421
+
+VTD: 116 | 801
+
+VTD: 116
+
+801
+
+VTD: 117 | 774
+
+VTD: 117
+
+774
+
+VTD: 118 | 11
+
+VTD: 118
+
+11
+
+VTD: 119 | 651
+
+VTD: 119
+
+651
+
+VTD: 120 | 1,118
+
+VTD: 120
+
+1,118
+
+VTD: 121 | 423
+
+VTD: 121
+
+423
+
+VTD: 122 | 975
+
+VTD: 122
+
+975
+
+VTD: 123 | 772
+
+VTD: 123
+
+772
+
+VTD: 124 | 856
+
+VTD: 124
+
+856
+
+VTD: 125 | 
+
+VTD: 125
+
+Block: 540490210003042 | 21
+
+Block: 540490210003042
+
+21
+
+Block: 540490210003043 | 0
+
+Block: 540490210003043
+
+0
+
+Block: 540490210003044 | 4
+
+Block: 540490210003044
+
+4
+
+Block: 540490210003073 | 6
+
+Block: 540490210003073
+
+6
+
+VTD 125 Subtotal | 31
+
+VTD 125 Subtotal
+
+31
+
+VTD: 13 | 839
+
+VTD: 13
+
+839
+
+VTD: 16 | 920
+
+VTD: 16
+
+920
+
+VTD: 18 | 1,523
+
+VTD: 18
+
+1,523
+
+VTD: 2 | 1,103
+
+VTD: 2
+
+1,103
+
+VTD: 20 | 1,405
+
+VTD: 20
+
+1,405
+
+VTD: 27 | 659
+
+VTD: 27
+
+659
+
+VTD: 28 | 937
+
+VTD: 28
+
+937
+
+VTD: 29 | 562
+
+VTD: 29
+
+562
+
+VTD: 30 | 625
+
+VTD: 30
+
+625
+
+VTD: 31 | 1,092
+
+VTD: 31
+
+1,092
+
+VTD: 32 | 550
+
+VTD: 32
+
+550
+
+VTD: 33 | 607
+
+VTD: 33
+
+607
+
+VTD: 34 | 616
+
+VTD: 34
+
+616
+
+VTD: 35 | 745
+
+VTD: 35
+
+745
+
+VTD: 36 | 428
+
+VTD: 36
+
+428
+
+VTD: 38 | 1,316
+
+VTD: 38
+
+1,316
+
+VTD: 39 | 936
+
+VTD: 39
+
+936
+
+VTD: 40 | 562
+
+VTD: 40
+
+562
+
+VTD: 41 | 690
+
+VTD: 41
+
+690
+
+VTD: 42 | 1,291
+
+VTD: 42
+
+1,291
+
+VTD: 43 | 677
+
+VTD: 43
+
+677
+
+VTD: 44 | 451
+
+VTD: 44
+
+451
+
+VTD: 45 | 1,002
+
+VTD: 45
+
+1,002
+
+VTD: 47 | 527
+
+VTD: 47
+
+527
+
+VTD: 48 | 548
+
+VTD: 48
+
+548
+
+VTD: 5 | 915
+
+VTD: 5
+
+915
+
+VTD: 50 | 1,042
+
+VTD: 50
+
+1,042
+
+VTD: 51 | 427
+
+VTD: 51
+
+427
+
+VTD: 52 | 611
+
+VTD: 52
+
+611
+
+VTD: 53 | 904
+
+VTD: 53
+
+904
+
+VTD: 55 | 651
+
+VTD: 55
+
+651
+
+VTD: 56 | 734
+
+VTD: 56
+
+734
+
+VTD: 57 | 566
+
+VTD: 57
+
+566
+
+VTD: 58 | 447
+
+VTD: 58
+
+447
+
+VTD: 59 | 745
+
+VTD: 59
+
+745
+
+VTD: 6 | 665
+
+VTD: 6
+
+665
+
+VTD: 61 | 748
+
+VTD: 61
+
+748
+
+VTD: 62 | 370
+
+VTD: 62
+
+370
+
+VTD: 66 | 684
+
+VTD: 66
+
+684
+
+VTD: 67 | 474
+
+VTD: 67
+
+474
+
+VTD: 68 | 370
+
+VTD: 68
+
+370
+
+VTD: 69 | 535
+
+VTD: 69
+
+535
+
+VTD: 7 | 692
+
+VTD: 7
+
+692
+
+VTD: 70 | 650
+
+VTD: 70
+
+650
+
+VTD: 72 | 823
+
+VTD: 72
+
+823
+
+VTD: 74 | 715
+
+VTD: 74
+
+715
+
+VTD: 78 | 582
+
+VTD: 78
+
+582
+
+VTD: 82 | 786
+
+VTD: 82
+
+786
+
+VTD: 83 | 476
+
+VTD: 83
+
+476
+
+VTD: 86 | 613
+
+VTD: 86
+
+613
+
+VTD: 87 | 407
+
+VTD: 87
+
+407
+
+VTD: 88 | 678
+
+VTD: 88
+
+678
+
+VTD: 89 | 784
+
+VTD: 89
+
+784
+
+VTD: 90 | 387
+
+VTD: 90
+
+387
+
+VTD: 92 | 564
+
+VTD: 92
+
+564
+
+VTD: 96 | 713
+
+VTD: 96
+
+713
+
+VTD: 98 | 499
+
+VTD: 98
+
+499
+
+Marion WV County Subtotal | 55,380
+
+Marion WV County Subtotal
+
+55,380
+
+District 50 Subtotal | 55,380
+
+District 50 Subtotal
+
+55,380
+
+District 51 | 
+
+District 51
+
+Monongalia WV County | 
+
+Monongalia WV County
+
+VTD: 1 | 700
+
+VTD: 1
+
+700
+
+VTD: 10 | 917
+
+VTD: 10
+
+917
+
+VTD: 12 | 2,540
+
+VTD: 12
+
+2,540
+
+VTD: 13 | 1,882
+
+VTD: 13
+
+1,882
+
+VTD: 14 | 838
+
+VTD: 14
+
+838
+
+VTD: 15 | 398
+
+VTD: 15
+
+398
+
+VTD: 16 | 858
+
+VTD: 16
+
+858
+
+VTD: 17 | 1,393
+
+VTD: 17
+
+1,393
+
+VTD: 18 | 2,403
+
+VTD: 18
+
+2,403
+
+VTD: 2 | 897
+
+VTD: 2
+
+897
+
+VTD: 20 | 1,163
+
+VTD: 20
+
+1,163
+
+VTD: 21 | 2,394
+
+VTD: 21
+
+2,394
+
+VTD: 22 | 1,879
+
+VTD: 22
+
+1,879
+
+VTD: 23 | 661
+
+VTD: 23
+
+661
+
+VTD: 24 | 830
+
+VTD: 24
+
+830
+
+VTD: 25 | 1,170
+
+VTD: 25
+
+1,170
+
+VTD: 26 | 460
+
+VTD: 26
+
+460
+
+VTD: 27 | 415
+
+VTD: 27
+
+415
+
+VTD: 28 | 415
+
+VTD: 28
+
+415
+
+VTD: 29 | 707
+
+VTD: 29
+
+707
+
+VTD: 3 | 705
+
+VTD: 3
+
+705
+
+VTD: 30 | 405
+
+VTD: 30
+
+405
+
+VTD: 31 | 1,202
+
+VTD: 31
+
+1,202
+
+VTD: 32 | 1,821
+
+VTD: 32
+
+1,821
+
+VTD: 33 | 1,212
+
+VTD: 33
+
+1,212
+
+VTD: 34 | 1,973
+
+VTD: 34
+
+1,973
+
+VTD: 35 | 1,796
+
+VTD: 35
+
+1,796
+
+VTD: 36A | 461
+
+VTD: 36A
+
+461
+
+VTD: 36B | 493
+
+VTD: 36B
+
+493
+
+VTD: 37 | 1,181
+
+VTD: 37
+
+1,181
+
+VTD: 38 | 3,167
+
+VTD: 38
+
+3,167
+
+VTD: 39 | 1,266
+
+VTD: 39
+
+1,266
+
+VTD: 4 | 747
+
+VTD: 4
+
+747
+
+VTD: 41 | 316
+
+VTD: 41
+
+316
+
+VTD: 44 | 1,267
+
+VTD: 44
+
+1,267
+
+VTD: 46 | 394
+
+VTD: 46
+
+394
+
+VTD: 47 | 1,164
+
+VTD: 47
+
+1,164
+
+VTD: 48 | 525
+
+VTD: 48
+
+525
+
+VTD: 49 | 215
+
+VTD: 49
+
+215
+
+VTD: 5 | 661
+
+VTD: 5
+
+661
+
+VTD: 51 | 593
+
+VTD: 51
+
+593
+
+VTD: 52 | 697
+
+VTD: 52
+
+697
+
+VTD: 53 | 501
+
+VTD: 53
+
+501
+
+VTD: 54 | 840
+
+VTD: 54
+
+840
+
+VTD: 55 | 727
+
+VTD: 55
+
+727
+
+VTD: 56 | 166
+
+VTD: 56
+
+166
+
+VTD: 58 | 485
+
+VTD: 58
+
+485
+
+VTD: 59 | 1,543
+
+VTD: 59
+
+1,543
+
+VTD: 6 | 514
+
+VTD: 6
+
+514
+
+VTD: 60 | 1,567
+
+VTD: 60
+
+1,567
+
+VTD: 61 | 2,170
+
+VTD: 61
+
+2,170
+
+VTD: 63 | 766
+
+VTD: 63
+
+766
+
+VTD: 64 | 714
+
+VTD: 64
+
+714
+
+VTD: 67 | 1,076
+
+VTD: 67
+
+1,076
+
+VTD: 68 | 1,220
+
+VTD: 68
+
+1,220
+
+VTD: 69 | 699
+
+VTD: 69
+
+699
+
+VTD: 7 | 733
+
+VTD: 7
+
+733
+
+VTD: 70 | 786
+
+VTD: 70
+
+786
+
+VTD: 71 | 907
+
+VTD: 71
+
+907
+
+VTD: 72 | 541
+
+VTD: 72
+
+541
+
+VTD: 73 | 951
+
+VTD: 73
+
+951
+
+VTD: 74 | 781
+
+VTD: 74
+
+781
+
+VTD: 75 | 301
+
+VTD: 75
+
+301
+
+VTD: 76 | 542
+
+VTD: 76
+
+542
+
+VTD: 77 | 3,998
+
+VTD: 77
+
+3,998
+
+VTD: 78 | 681
+
+VTD: 78
+
+681
+
+VTD: 79 | 2,907
+
+VTD: 79
+
+2,907
+
+VTD: 8 | 1,378
+
+VTD: 8
+
+1,378
+
+VTD: 80 | 1,886
+
+VTD: 80
+
+1,886
+
+VTD: 81 | 1,107
+
+VTD: 81
+
+1,107
+
+VTD: 82 | 441
+
+VTD: 82
+
+441
+
+VTD: 83 | 2,619
+
+VTD: 83
+
+2,619
+
+VTD: 84 | 2,174
+
+VTD: 84
+
+2,174
+
+VTD: 85 | 1,436
+
+VTD: 85
+
+1,436
+
+VTD: 86 | 1,687
+
+VTD: 86
+
+1,687
+
+VTD: 87 | 3,184
+
+VTD: 87
+
+3,184
+
+VTD: 88 | 2,418
+
+VTD: 88
+
+2,418
+
+VTD: 9 | 260
+
+VTD: 9
+
+260
+
+VTD: 90 | 475
+
+VTD: 90
+
+475
+
+VTD: 91 | 1,904
+
+VTD: 91
+
+1,904
+
+VTD: 92 | 869
+
+VTD: 92
+
+869
+
+Monongalia WV County
+Subtotal | 93,135
+
+Monongalia WV County Subtotal
+
+93,135
+
+District 51 Subtotal | 93,135
+
+District 51 Subtotal
+
+93,135
+
+District 52 | 
+
+District 52
+
+Preston WV County | 
+
+Preston WV County
+
+VTD: 1 | 1,187
+
+VTD: 1
+
+1,187
+
+VTD: 10 | 1,147
+
+VTD: 10
+
+1,147
+
+VTD: 12 | 1,173
+
+VTD: 12
+
+1,173
+
+VTD: 13 | 1,651
+
+VTD: 13
+
+1,651
+
+VTD: 14 | 787
+
+VTD: 14
+
+787
+
+VTD: 15 | 1,399
+
+VTD: 15
+
+1,399
+
+VTD: 16 | 418
+
+VTD: 16
+
+418
+
+VTD: 2 | 1,486
+
+VTD: 2
+
+1,486
+
+VTD: 25 | 
+
+VTD: 25
+
+Block: 540779643001076 | 0
+
+Block: 540779643001076
+
+0
+
+Block: 540779643004070 | 11
+
+Block: 540779643004070
+
+11
+
+Block: 540779643004071 | 6
+
+Block: 540779643004071
+
+6
+
+Block: 540779643004072 | 0
+
+Block: 540779643004072
+
+0
+
+Block: 540779643004073 | 2
+
+Block: 540779643004073
+
+2
+
+Block: 540779643004074 | 62
+
+Block: 540779643004074
+
+62
+
+Block: 540779643004075 | 4
+
+Block: 540779643004075
+
+4
+
+Block: 540779643004076 | 0
+
+Block: 540779643004076
+
+0
+
+Block: 540779643004077 | 1
+
+Block: 540779643004077
+
+1
+
+Block: 540779644004000 | 0
+
+Block: 540779644004000
+
+0
+
+Block: 540779644004001 | 0
+
+Block: 540779644004001
+
+0
+
+Block: 540779644004002 | 0
+
+Block: 540779644004002
+
+0
+
+Block: 540779644004003 | 0
+
+Block: 540779644004003
+
+0
+
+Block: 540779644004004 | 0
+
+Block: 540779644004004
+
+0
+
+Block: 540779644004005 | 4
+
+Block: 540779644004005
+
+4
+
+Block: 540779644004006 | 0
+
+Block: 540779644004006
+
+0
+
+Block: 540779644004007 | 0
+
+Block: 540779644004007
+
+0
+
+Block: 540779644004008 | 15
+
+Block: 540779644004008
+
+15
+
+Block: 540779644004009 | 57
+
+Block: 540779644004009
+
+57
+
+Block: 540779644004010 | 0
+
+Block: 540779644004010
+
+0
+
+Block: 540779644004011 | 2
+
+Block: 540779644004011
+
+2
+
+Block: 540779644004012 | 17
+
+Block: 540779644004012
+
+17
+
+Block: 540779644004013 | 36
+
+Block: 540779644004013
+
+36
+
+Block: 540779644004014 | 1
+
+Block: 540779644004014
+
+1
+
+Block: 540779644004015 | 15
+
+Block: 540779644004015
+
+15
+
+Block: 540779644004016 | 0
+
+Block: 540779644004016
+
+0
+
+Block: 540779644004017 | 9
+
+Block: 540779644004017
+
+9
+
+Block: 540779644004018 | 0
+
+Block: 540779644004018
+
+0
+
+Block: 540779644004019 | 0
+
+Block: 540779644004019
+
+0
+
+Block: 540779644004020 | 0
+
+Block: 540779644004020
+
+0
+
+Block: 540779644004021 | 16
+
+Block: 540779644004021
+
+16
+
+Block: 540779644004022 | 26
+
+Block: 540779644004022
+
+26
+
+Block: 540779644004023 | 0
+
+Block: 540779644004023
+
+0
+
+Block: 540779644004024 | 0
+
+Block: 540779644004024
+
+0
+
+Block: 540779644004025 | 5
+
+Block: 540779644004025
+
+5
+
+Block: 540779644004026 | 5
+
+Block: 540779644004026
+
+5
+
+Block: 540779644004027 | 0
+
+Block: 540779644004027
+
+0
+
+Block: 540779644004028 | 1
+
+Block: 540779644004028
+
+1
+
+Block: 540779644004029 | 1
+
+Block: 540779644004029
+
+1
+
+Block: 540779644004030 | 3
+
+Block: 540779644004030
+
+3
+
+Block: 540779644004031 | 15
+
+Block: 540779644004031
+
+15
+
+Block: 540779644004032 | 0
+
+Block: 540779644004032
+
+0
+
+Block: 540779644004033 | 6
+
+Block: 540779644004033
+
+6
+
+Block: 540779644004034 | 0
+
+Block: 540779644004034
+
+0
+
+Block: 540779644004035 | 0
+
+Block: 540779644004035
+
+0
+
+Block: 540779644004036 | 0
+
+Block: 540779644004036
+
+0
+
+Block: 540779644004037 | 6
+
+Block: 540779644004037
+
+6
+
+Block: 540779644004038 | 54
+
+Block: 540779644004038
+
+54
+
+Block: 540779644004039 | 9
+
+Block: 540779644004039
+
+9
+
+Block: 540779644004040 | 6
+
+Block: 540779644004040
+
+6
+
+Block: 540779644004041 | 0
+
+Block: 540779644004041
+
+0
+
+Block: 540779644004042 | 8
+
+Block: 540779644004042
+
+8
+
+Block: 540779644004043 | 0
+
+Block: 540779644004043
+
+0
+
+Block: 540779644004044 | 0
+
+Block: 540779644004044
+
+0
+
+Block: 540779644004045 | 0
+
+Block: 540779644004045
+
+0
+
+Block: 540779644004046 | 0
+
+Block: 540779644004046
+
+0
+
+Block: 540779644004047 | 0
+
+Block: 540779644004047
+
+0
+
+Block: 540779644004048 | 0
+
+Block: 540779644004048
+
+0
+
+Block: 540779644004049 | 0
+
+Block: 540779644004049
+
+0
+
+Block: 540779644004050 | 11
+
+Block: 540779644004050
+
+11
+
+Block: 540779644004051 | 4
+
+Block: 540779644004051
+
+4
+
+Block: 540779644004052 | 5
+
+Block: 540779644004052
+
+5
+
+Block: 540779644004053 | 20
+
+Block: 540779644004053
+
+20
+
+Block: 540779644004054 | 11
+
+Block: 540779644004054
+
+11
+
+Block: 540779644004055 | 19
+
+Block: 540779644004055
+
+19
+
+Block: 540779644004072 | 23
+
+Block: 540779644004072
+
+23
+
+Block: 540779644004073 | 7
+
+Block: 540779644004073
+
+7
+
+Block: 540779644004074 | 11
+
+Block: 540779644004074
+
+11
+
+Block: 540779644004075 | 13
+
+Block: 540779644004075
+
+13
+
+Block: 540779644004078 | 0
+
+Block: 540779644004078
+
+0
+
+Block: 540779644004079 | 0
+
+Block: 540779644004079
+
+0
+
+Block: 540779644004080 | 83
+
+Block: 540779644004080
+
+83
+
+Block: 540779644004081 | 39
+
+Block: 540779644004081
+
+39
+
+Block: 540779644004082 | 7
+
+Block: 540779644004082
+
+7
+
+Block: 540779644004083 | 19
+
+Block: 540779644004083
+
+19
+
+Block: 540779644004085 | 25
+
+Block: 540779644004085
+
+25
+
+Block: 540779644004089 | 31
+
+Block: 540779644004089
+
+31
+
+Block: 540779644004090 | 0
+
+Block: 540779644004090
+
+0
+
+Block: 540779644004094 | 4
+
+Block: 540779644004094
+
+4
+
+Block: 540779645002000 | 5
+
+Block: 540779645002000
+
+5
+
+Block: 540779645002001 | 14
+
+Block: 540779645002001
+
+14
+
+Block: 540779645002002 | 0
+
+Block: 540779645002002
+
+0
+
+Block: 540779645002003 | 32
+
+Block: 540779645002003
+
+32
+
+Block: 540779645002006 | 0
+
+Block: 540779645002006
+
+0
+
+Block: 540779645002010 | 76
+
+Block: 540779645002010
+
+76
+
+Block: 540779645002012 | 17
+
+Block: 540779645002012
+
+17
+
+Block: 540779645002013 | 0
+
+Block: 540779645002013
+
+0
+
+Block: 540779645002014 | 4
+
+Block: 540779645002014
+
+4
+
+Block: 540779645002015 | 0
+
+Block: 540779645002015
+
+0
+
+Block: 540779645002017 | 0
+
+Block: 540779645002017
+
+0
+
+Block: 540779645002018 | 5
+
+Block: 540779645002018
+
+5
+
+Block: 540779645002019 | 46
+
+Block: 540779645002019
+
+46
+
+Block: 540779645002052 | 0
+
+Block: 540779645002052
+
+0
+
+VTD 25 Subtotal | 934
+
+VTD 25 Subtotal
+
+934
+
+VTD: 26 | 
+
+VTD: 26
+
+Block: 540779645002028 | 4
+
+Block: 540779645002028
+
+4
+
+VTD 26 Subtotal | 4
+
+VTD 26 Subtotal
+
+4
+
+VTD: 3 | 3,392
+
+VTD: 3
+
+3,392
+
+VTD: 4 | 1,516
+
+VTD: 4
+
+1,516
+
+VTD: 5 | 894
+
+VTD: 5
+
+894
+
+VTD: 7 | 1,048
+
+VTD: 7
+
+1,048
+
+VTD: 8 | 1,493
+
+VTD: 8
+
+1,493
+
+VTD: 9 | 546
+
+VTD: 9
+
+546
+
+Preston WV County Subtotal | 19,075
+
+Preston WV County Subtotal
+
+19,075
+
+District 52 Subtotal | 19,075
+
+District 52 Subtotal
+
+19,075
+
+District 53 | 
+
+District 53
+
+Preston WV County | 
+
+Preston WV County
+
+VTD: 11 | 791
+
+VTD: 11
+
+791
+
+VTD: 11A | 275
+
+VTD: 11A
+
+275
+
+VTD: 17 | 959
+
+VTD: 17
+
+959
+
+VTD: 18 | 1,714
+
+VTD: 18
+
+1,714
+
+VTD: 19 | 553
+
+VTD: 19
+
+553
+
+VTD: 20 | 752
+
+VTD: 20
+
+752
+
+VTD: 21 | 1,039
+
+VTD: 21
+
+1,039
+
+VTD: 22 | 692
+
+VTD: 22
+
+692
+
+VTD: 23 | 510
+
+VTD: 23
+
+510
+
+VTD: 24 | 992
+
+VTD: 24
+
+992
+
+VTD: 25 | 
+
+VTD: 25
+
+Block: 540779645002011 | 0
+
+Block: 540779645002011
+
+0
+
+Block: 540779645002016 | 3
+
+Block: 540779645002016
+
+3
+
+VTD 25 Subtotal | 3
+
+VTD 25 Subtotal
+
+3
+
+VTD: 26 | 
+
+VTD: 26
+
+Block: 540779644001058 | 0
+
+Block: 540779644001058
+
+0
+
+Block: 540779644001059 | 5
+
+Block: 540779644001059
+
+5
+
+Block: 540779644001073 | 0
+
+Block: 540779644001073
+
+0
+
+Block: 540779644004064 | 0
+
+Block: 540779644004064
+
+0
+
+Block: 540779644004065 | 5
+
+Block: 540779644004065
+
+5
+
+Block: 540779644004066 | 24
+
+Block: 540779644004066
+
+24
+
+Block: 540779644004067 | 11
+
+Block: 540779644004067
+
+11
+
+Block: 540779644004068 | 85
+
+Block: 540779644004068
+
+85
+
+Block: 540779644004069 | 4
+
+Block: 540779644004069
+
+4
+
+Block: 540779644004076 | 0
+
+Block: 540779644004076
+
+0
+
+Block: 540779644004077 | 15
+
+Block: 540779644004077
+
+15
+
+Block: 540779644004084 | 0
+
+Block: 540779644004084
+
+0
+
+Block: 540779644004086 | 2
+
+Block: 540779644004086
+
+2
+
+Block: 540779644004087 | 0
+
+Block: 540779644004087
+
+0
+
+Block: 540779644004088 | 0
+
+Block: 540779644004088
+
+0
+
+Block: 540779644004091 | 0
+
+Block: 540779644004091
+
+0
+
+Block: 540779644004092 | 7
+
+Block: 540779644004092
+
+7
+
+Block: 540779644004093 | 30
+
+Block: 540779644004093
+
+30
+
+Block: 540779644004095 | 0
+
+Block: 540779644004095
+
+0
+
+Block: 540779645002004 | 83
+
+Block: 540779645002004
+
+83
+
+Block: 540779645002005 | 0
+
+Block: 540779645002005
+
+0
+
+Block: 540779645002007 | 46
+
+Block: 540779645002007
+
+46
+
+Block: 540779645002008 | 0
+
+Block: 540779645002008
+
+0
+
+Block: 540779645002009 | 11
+
+Block: 540779645002009
+
+11
+
+Block: 540779645002020 | 49
+
+Block: 540779645002020
+
+49
+
+Block: 540779645002021 | 0
+
+Block: 540779645002021
+
+0
+
+Block: 540779645002022 | 3
+
+Block: 540779645002022
+
+3
+
+Block: 540779645002023 | 170
+
+Block: 540779645002023
+
+170
+
+Block: 540779645002024 | 0
+
+Block: 540779645002024
+
+0
+
+Block: 540779645002025 | 0
+
+Block: 540779645002025
+
+0
+
+Block: 540779645002026 | 0
+
+Block: 540779645002026
+
+0
+
+Block: 540779645002027 | 27
+
+Block: 540779645002027
+
+27
+
+Block: 540779645002029 | 59
+
+Block: 540779645002029
+
+59
+
+Block: 540779645002030 | 0
+
+Block: 540779645002030
+
+0
+
+Block: 540779645002031 | 23
+
+Block: 540779645002031
+
+23
+
+Block: 540779645002032 | 34
+
+Block: 540779645002032
+
+34
+
+Block: 540779645002033 | 1
+
+Block: 540779645002033
+
+1
+
+Block: 540779645002034 | 0
+
+Block: 540779645002034
+
+0
+
+Block: 540779645002035 | 105
+
+Block: 540779645002035
+
+105
+
+Block: 540779645002036 | 7
+
+Block: 540779645002036
+
+7
+
+Block: 540779645002037 | 0
+
+Block: 540779645002037
+
+0
+
+Block: 540779645002043 | 10
+
+Block: 540779645002043
+
+10
+
+Block: 540779645002044 | 0
+
+Block: 540779645002044
+
+0
+
+Block: 540779645002045 | 1
+
+Block: 540779645002045
+
+1
+
+Block: 540779645002046 | 2
+
+Block: 540779645002046
+
+2
+
+Block: 540779645002047 | 0
+
+Block: 540779645002047
+
+0
+
+Block: 540779645002048 | 0
+
+Block: 540779645002048
+
+0
+
+Block: 540779645002049 | 3
+
+Block: 540779645002049
+
+3
+
+Block: 540779645002050 | 0
+
+Block: 540779645002050
+
+0
+
+Block: 540779645003000 | 36
+
+Block: 540779645003000
+
+36
+
+Block: 540779645003001 | 0
+
+Block: 540779645003001
+
+0
+
+Block: 540779645003002 | 6
+
+Block: 540779645003002
+
+6
+
+Block: 540779645003003 | 14
+
+Block: 540779645003003
+
+14
+
+Block: 540779645003185 | 2
+
+Block: 540779645003185
+
+2
+
+VTD 26 Subtotal | 880
+
+VTD 26 Subtotal
+
+880
+
+VTD: 27 | 662
+
+VTD: 27
+
+662
+
+VTD: 28 | 479
+
+VTD: 28
+
+479
+
+VTD: 29 | 421
+
+VTD: 29
+
+421
+
+VTD: 30 | 642
+
+VTD: 30
+
+642
+
+VTD: 31 | 528
+
+VTD: 31
+
+528
+
+VTD: 32 | 770
+
+VTD: 32
+
+770
+
+VTD: 33 | 540
+
+VTD: 33
+
+540
+
+VTD: 6 | 1,243
+
+VTD: 6
+
+1,243
+
+Preston WV County Subtotal | 14,445
+
+Preston WV County Subtotal
+
+14,445
+
+Tucker WV County | 
+
+Tucker WV County
+
+VTD: 1 | 90
+
+VTD: 1
+
+90
+
+VTD: 12 | 784
+
+VTD: 12
+
+784
+
+VTD: 14 | 279
+
+VTD: 14
+
+279
+
+VTD: 15 | 551
+
+VTD: 15
+
+551
+
+VTD: 16 | 836
+
+VTD: 16
+
+836
+
+VTD: 2 | 1,196
+
+VTD: 2
+
+1,196
+
+VTD: 24 (5409324) | 716
+
+VTD: 24 (5409324)
+
+716
+
+Tucker WV County Subtotal | 4,452
+
+Tucker WV County Subtotal
+
+4,452
+
+District 53 Subtotal | 18,897
+
+District 53 Subtotal
+
+18,897
+
+District 54 | 
+
+District 54
+
+Grant WV County | 11,937
+
+Grant WV County
+
+11,937
+
+Mineral WV County | 
+
+Mineral WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540570104002095 | 61
+
+Block: 540570104002095
+
+61
+
+Block: 540570104002096 | 12
+
+Block: 540570104002096
+
+12
+
+Block: 540570104002097 | 1
+
+Block: 540570104002097
+
+1
+
+Block: 540570104002099 | 2
+
+Block: 540570104002099
+
+2
+
+Block: 540570104002100 | 0
+
+Block: 540570104002100
+
+0
+
+Block: 540570104002132 | 0
+
+Block: 540570104002132
+
+0
+
+Block: 540570104002133 | 0
+
+Block: 540570104002133
+
+0
+
+VTD 1 Subtotal | 76
+
+VTD 1 Subtotal
+
+76
+
+VTD: 26 | 
+
+VTD: 26
+
+Block: 540570105003026 | 0
+
+Block: 540570105003026
+
+0
+
+Block: 540570105003058 | 266
+
+Block: 540570105003058
+
+266
+
+Block: 540570105003060 | 0
+
+Block: 540570105003060
+
+0
+
+Block: 540570105003061 | 0
+
+Block: 540570105003061
+
+0
+
+Block: 540570105003062 | 32
+
+Block: 540570105003062
+
+32
+
+Block: 540570105003063 | 4
+
+Block: 540570105003063
+
+4
+
+Block: 540570105003064 | 1
+
+Block: 540570105003064
+
+1
+
+Block: 540570105003065 | 3
+
+Block: 540570105003065
+
+3
+
+Block: 540570105003066 | 2
+
+Block: 540570105003066
+
+2
+
+Block: 540570105003067 | 0
+
+Block: 540570105003067
+
+0
+
+VTD 26 Subtotal | 308
+
+VTD 26 Subtotal
+
+308
+
+VTD: 27 | 
+
+VTD: 27
+
+Block: 540570105003068 | 24
+
+Block: 540570105003068
+
+24
+
+Block: 540570105003069 | 86
+
+Block: 540570105003069
+
+86
+
+Block: 540570105003070 | 0
+
+Block: 540570105003070
+
+0
+
+Block: 540570105003071 | 14
+
+Block: 540570105003071
+
+14
+
+Block: 540570105003072 | 0
+
+Block: 540570105003072
+
+0
+
+Block: 540570105003073 | 15
+
+Block: 540570105003073
+
+15
+
+Block: 540570105003074 | 0
+
+Block: 540570105003074
+
+0
+
+Block: 540570105003075 | 3
+
+Block: 540570105003075
+
+3
+
+Block: 540570105003076 | 43
+
+Block: 540570105003076
+
+43
+
+Block: 540570105003077 | 12
+
+Block: 540570105003077
+
+12
+
+Block: 540570105003078 | 2
+
+Block: 540570105003078
+
+2
+
+Block: 540570105003079 | 0
+
+Block: 540570105003079
+
+0
+
+Block: 540570105003080 | 9
+
+Block: 540570105003080
+
+9
+
+Block: 540570105003081 | 9
+
+Block: 540570105003081
+
+9
+
+Block: 540570105003082 | 30
+
+Block: 540570105003082
+
+30
+
+Block: 540570105003083 | 0
+
+Block: 540570105003083
+
+0
+
+Block: 540570105003088 | 0
+
+Block: 540570105003088
+
+0
+
+Block: 540570105003091 | 3
+
+Block: 540570105003091
+
+3
+
+Block: 540570105004000 | 55
+
+Block: 540570105004000
+
+55
+
+Block: 540570105004001 | 239
+
+Block: 540570105004001
+
+239
+
+Block: 540570105004002 | 32
+
+Block: 540570105004002
+
+32
+
+Block: 540570105004003 | 0
+
+Block: 540570105004003
+
+0
+
+Block: 540570105004004 | 0
+
+Block: 540570105004004
+
+0
+
+Block: 540570105004005 | 70
+
+Block: 540570105004005
+
+70
+
+Block: 540570105004007 | 4
+
+Block: 540570105004007
+
+4
+
+Block: 540570105004008 | 0
+
+Block: 540570105004008
+
+0
+
+Block: 540570105004009 | 8
+
+Block: 540570105004009
+
+8
+
+Block: 540570105004010 | 5
+
+Block: 540570105004010
+
+5
+
+Block: 540570105004011 | 0
+
+Block: 540570105004011
+
+0
+
+Block: 540570105004012 | 1
+
+Block: 540570105004012
+
+1
+
+Block: 540570105004013 | 13
+
+Block: 540570105004013
+
+13
+
+Block: 540570105004014 | 0
+
+Block: 540570105004014
+
+0
+
+Block: 540570105004016 | 0
+
+Block: 540570105004016
+
+0
+
+Block: 540570105004017 | 0
+
+Block: 540570105004017
+
+0
+
+Block: 540570105004018 | 0
+
+Block: 540570105004018
+
+0
+
+Block: 540570105004019 | 0
+
+Block: 540570105004019
+
+0
+
+Block: 540570105004020 | 0
+
+Block: 540570105004020
+
+0
+
+Block: 540570105004021 | 0
+
+Block: 540570105004021
+
+0
+
+Block: 540570105004022 | 0
+
+Block: 540570105004022
+
+0
+
+Block: 540570105004023 | 0
+
+Block: 540570105004023
+
+0
+
+Block: 540570105004024 | 54
+
+Block: 540570105004024
+
+54
+
+Block: 540570105004025 | 15
+
+Block: 540570105004025
+
+15
+
+Block: 540570105004026 | 152
+
+Block: 540570105004026
+
+152
+
+Block: 540570105004027 | 8
+
+Block: 540570105004027
+
+8
+
+Block: 540570105004028 | 0
+
+Block: 540570105004028
+
+0
+
+Block: 540570105004029 | 8
+
+Block: 540570105004029
+
+8
+
+Block: 540570105004030 | 2
+
+Block: 540570105004030
+
+2
+
+Block: 540570105004031 | 13
+
+Block: 540570105004031
+
+13
+
+Block: 540570105004032 | 11
+
+Block: 540570105004032
+
+11
+
+Block: 540570105004033 | 6
+
+Block: 540570105004033
+
+6
+
+Block: 540570105004034 | 0
+
+Block: 540570105004034
+
+0
+
+Block: 540570105004035 | 0
+
+Block: 540570105004035
+
+0
+
+Block: 540570105004036 | 17
+
+Block: 540570105004036
+
+17
+
+Block: 540570105004037 | 0
+
+Block: 540570105004037
+
+0
+
+Block: 540570105004038 | 43
+
+Block: 540570105004038
+
+43
+
+Block: 540570105004039 | 13
+
+Block: 540570105004039
+
+13
+
+Block: 540570105004040 | 0
+
+Block: 540570105004040
+
+0
+
+Block: 540570105004042 | 0
+
+Block: 540570105004042
+
+0
+
+Block: 540570105004045 | 0
+
+Block: 540570105004045
+
+0
+
+Block: 540570105004049 | 0
+
+Block: 540570105004049
+
+0
+
+Block: 540570105004050 | 0
+
+Block: 540570105004050
+
+0
+
+VTD 27 Subtotal | 1,019
+
+VTD 27 Subtotal
+
+1,019
+
+VTD: 28 | 863
+
+VTD: 28
+
+863
+
+VTD: 3 (540573) | 177
+
+VTD: 3 (540573)
+
+177
+
+VTD: 30 | 
+
+VTD: 30
+
+Block: 540570107002025 | 22
+
+Block: 540570107002025
+
+22
+
+Block: 540570107002067 | 0
+
+Block: 540570107002067
+
+0
+
+Block: 540570107002075 | 0
+
+Block: 540570107002075
+
+0
+
+Block: 540570107002080 | 0
+
+Block: 540570107002080
+
+0
+
+VTD 30 Subtotal | 22
+
+VTD 30 Subtotal
+
+22
+
+VTD: 33 | 49
+
+VTD: 33
+
+49
+
+VTD: 34 | 1,013
+
+VTD: 34
+
+1,013
+
+VTD: 35 | 545
+
+VTD: 35
+
+545
+
+VTD: 6 | 386
+
+VTD: 6
+
+386
+
+VTD: 8 | 651
+
+VTD: 8
+
+651
+
+Mineral WV County Subtotal | 5,109
+
+Mineral WV County Subtotal
+
+5,109
+
+Pendleton WV County | 
+
+Pendleton WV County
+
+VTD: 13 | 233
+
+VTD: 13
+
+233
+
+VTD: 14 | 561
+
+VTD: 14
+
+561
+
+VTD: 15 | 197
+
+VTD: 15
+
+197
+
+VTD: 3 | 796
+
+VTD: 3
+
+796
+
+VTD: 8 | 
+
+VTD: 8
+
+Block: 540719705001000 | 17
+
+Block: 540719705001000
+
+17
+
+Block: 540719705001001 | 3
+
+Block: 540719705001001
+
+3
+
+Block: 540719705001002 | 0
+
+Block: 540719705001002
+
+0
+
+Block: 540719705001003 | 0
+
+Block: 540719705001003
+
+0
+
+Block: 540719705001006 | 0
+
+Block: 540719705001006
+
+0
+
+Block: 540719705001008 | 0
+
+Block: 540719705001008
+
+0
+
+Block: 540719705001010 | 4
+
+Block: 540719705001010
+
+4
+
+Block: 540719705001016 | 0
+
+Block: 540719705001016
+
+0
+
+Block: 540719705001017 | 0
+
+Block: 540719705001017
+
+0
+
+Block: 540719705001018 | 0
+
+Block: 540719705001018
+
+0
+
+Block: 540719705001019 | 0
+
+Block: 540719705001019
+
+0
+
+Block: 540719705001020 | 0
+
+Block: 540719705001020
+
+0
+
+Block: 540719705001021 | 2
+
+Block: 540719705001021
+
+2
+
+Block: 540719705001025 | 2
+
+Block: 540719705001025
+
+2
+
+Block: 540719705001026 | 0
+
+Block: 540719705001026
+
+0
+
+Block: 540719705001027 | 0
+
+Block: 540719705001027
+
+0
+
+Block: 540719705001028 | 0
+
+Block: 540719705001028
+
+0
+
+Block: 540719705001029 | 0
+
+Block: 540719705001029
+
+0
+
+Block: 540719705001030 | 0
+
+Block: 540719705001030
+
+0
+
+Block: 540719705001031 | 0
+
+Block: 540719705001031
+
+0
+
+Block: 540719705001032 | 0
+
+Block: 540719705001032
+
+0
+
+Block: 540719705001033 | 0
+
+Block: 540719705001033
+
+0
+
+Block: 540719705001034 | 0
+
+Block: 540719705001034
+
+0
+
+Block: 540719705001035 | 0
+
+Block: 540719705001035
+
+0
+
+Block: 540719705001036 | 0
+
+Block: 540719705001036
+
+0
+
+Block: 540719705001037 | 100
+
+Block: 540719705001037
+
+100
+
+Block: 540719705001038 | 0
+
+Block: 540719705001038
+
+0
+
+Block: 540719705001039 | 0
+
+Block: 540719705001039
+
+0
+
+Block: 540719705001040 | 0
+
+Block: 540719705001040
+
+0
+
+Block: 540719705001041 | 0
+
+Block: 540719705001041
+
+0
+
+Block: 540719705001042 | 7
+
+Block: 540719705001042
+
+7
+
+Block: 540719705001043 | 0
+
+Block: 540719705001043
+
+0
+
+Block: 540719705001044 | 0
+
+Block: 540719705001044
+
+0
+
+Block: 540719705001045 | 2
+
+Block: 540719705001045
+
+2
+
+Block: 540719705001046 | 0
+
+Block: 540719705001046
+
+0
+
+Block: 540719705001047 | 2
+
+Block: 540719705001047
+
+2
+
+Block: 540719705001048 | 0
+
+Block: 540719705001048
+
+0
+
+Block: 540719705001049 | 0
+
+Block: 540719705001049
+
+0
+
+Block: 540719705001050 | 0
+
+Block: 540719705001050
+
+0
+
+Block: 540719705001051 | 5
+
+Block: 540719705001051
+
+5
+
+Block: 540719705001052 | 15
+
+Block: 540719705001052
+
+15
+
+Block: 540719705001053 | 0
+
+Block: 540719705001053
+
+0
+
+Block: 540719705001054 | 0
+
+Block: 540719705001054
+
+0
+
+Block: 540719705001055 | 0
+
+Block: 540719705001055
+
+0
+
+Block: 540719705001056 | 0
+
+Block: 540719705001056
+
+0
+
+Block: 540719705001057 | 0
+
+Block: 540719705001057
+
+0
+
+Block: 540719705001058 | 2
+
+Block: 540719705001058
+
+2
+
+Block: 540719705001059 | 0
+
+Block: 540719705001059
+
+0
+
+Block: 540719705001060 | 2
+
+Block: 540719705001060
+
+2
+
+Block: 540719705001061 | 0
+
+Block: 540719705001061
+
+0
+
+Block: 540719705001062 | 0
+
+Block: 540719705001062
+
+0
+
+Block: 540719705001063 | 0
+
+Block: 540719705001063
+
+0
+
+Block: 540719705001064 | 2
+
+Block: 540719705001064
+
+2
+
+Block: 540719705001065 | 0
+
+Block: 540719705001065
+
+0
+
+Block: 540719705001066 | 8
+
+Block: 540719705001066
+
+8
+
+Block: 540719705001067 | 2
+
+Block: 540719705001067
+
+2
+
+Block: 540719705001077 | 43
+
+Block: 540719705001077
+
+43
+
+Block: 540719705001078 | 0
+
+Block: 540719705001078
+
+0
+
+Block: 540719705001079 | 0
+
+Block: 540719705001079
+
+0
+
+Block: 540719705001083 | 0
+
+Block: 540719705001083
+
+0
+
+Block: 540719705001084 | 0
+
+Block: 540719705001084
+
+0
+
+Block: 540719705001085 | 40
+
+Block: 540719705001085
+
+40
+
+Block: 540719705001086 | 0
+
+Block: 540719705001086
+
+0
+
+Block: 540719705001087 | 4
+
+Block: 540719705001087
+
+4
+
+Block: 540719705001088 | 0
+
+Block: 540719705001088
+
+0
+
+Block: 540719705001089 | 0
+
+Block: 540719705001089
+
+0
+
+Block: 540719705001090 | 0
+
+Block: 540719705001090
+
+0
+
+Block: 540719705001091 | 7
+
+Block: 540719705001091
+
+7
+
+Block: 540719705001093 | 0
+
+Block: 540719705001093
+
+0
+
+Block: 540719705001094 | 0
+
+Block: 540719705001094
+
+0
+
+Block: 540719705001095 | 0
+
+Block: 540719705001095
+
+0
+
+Block: 540719705001097 | 0
+
+Block: 540719705001097
+
+0
+
+Block: 540719705001099 | 1
+
+Block: 540719705001099
+
+1
+
+Block: 540719705001100 | 0
+
+Block: 540719705001100
+
+0
+
+Block: 540719705001101 | 0
+
+Block: 540719705001101
+
+0
+
+Block: 540719705001102 | 139
+
+Block: 540719705001102
+
+139
+
+Block: 540719705001103 | 14
+
+Block: 540719705001103
+
+14
+
+Block: 540719705001104 | 6
+
+Block: 540719705001104
+
+6
+
+Block: 540719705001105 | 0
+
+Block: 540719705001105
+
+0
+
+Block: 540719705001106 | 2
+
+Block: 540719705001106
+
+2
+
+Block: 540719705001107 | 0
+
+Block: 540719705001107
+
+0
+
+Block: 540719705001108 | 0
+
+Block: 540719705001108
+
+0
+
+Block: 540719705001110 | 0
+
+Block: 540719705001110
+
+0
+
+Block: 540719705001111 | 77
+
+Block: 540719705001111
+
+77
+
+Block: 540719705001112 | 1
+
+Block: 540719705001112
+
+1
+
+Block: 540719705001113 | 3
+
+Block: 540719705001113
+
+3
+
+Block: 540719705001114 | 1
+
+Block: 540719705001114
+
+1
+
+Block: 540719705001115 | 0
+
+Block: 540719705001115
+
+0
+
+Block: 540719705001118 | 0
+
+Block: 540719705001118
+
+0
+
+Block: 540719705001119 | 0
+
+Block: 540719705001119
+
+0
+
+Block: 540719705001120 | 0
+
+Block: 540719705001120
+
+0
+
+Block: 540719705001121 | 0
+
+Block: 540719705001121
+
+0
+
+Block: 540719705001122 | 0
+
+Block: 540719705001122
+
+0
+
+Block: 540719705001179 | 0
+
+Block: 540719705001179
+
+0
+
+Block: 540719705001249 | 0
+
+Block: 540719705001249
+
+0
+
+Block: 540719705001315 | 0
+
+Block: 540719705001315
+
+0
+
+Block: 540719705001317 | 0
+
+Block: 540719705001317
+
+0
+
+Block: 540719705001318 | 0
+
+Block: 540719705001318
+
+0
+
+Block: 540719705001324 | 6
+
+Block: 540719705001324
+
+6
+
+Block: 540719705001325 | 0
+
+Block: 540719705001325
+
+0
+
+Block: 540719705001326 | 0
+
+Block: 540719705001326
+
+0
+
+Block: 540719705001327 | 0
+
+Block: 540719705001327
+
+0
+
+Block: 540719705001328 | 0
+
+Block: 540719705001328
+
+0
+
+Block: 540719705001329 | 0
+
+Block: 540719705001329
+
+0
+
+Block: 540719705001333 | 0
+
+Block: 540719705001333
+
+0
+
+VTD 8 Subtotal | 519
+
+VTD 8 Subtotal
+
+519
+
+Pendleton WV County
+Subtotal | 2,306
+
+Pendleton WV County Subtotal
+
+2,306
+
+District 54 Subtotal | 19,352
+
+District 54 Subtotal
+
+19,352
+
+District 55 | 
+
+District 55
+
+Hardy WV County | 14,025
+
+Hardy WV County
+
+14,025
+
+Pendleton WV County | 
+
+Pendleton WV County
+
+VTD: 1 | 185
+
+VTD: 1
+
+185
+
+VTD: 11 | 628
+
+VTD: 11
+
+628
+
+VTD: 12 | 761
+
+VTD: 12
+
+761
+
+VTD: 2 | 528
+
+VTD: 2
+
+528
+
+VTD: 5 | 483
+
+VTD: 5
+
+483
+
+VTD: 6 | 1,458
+
+VTD: 6
+
+1,458
+
+VTD: 7 | 725
+
+VTD: 7
+
+725
+
+VTD: 8 | 
+
+VTD: 8
+
+Block: 540719705001004 | 0
+
+Block: 540719705001004
+
+0
+
+Block: 540719705001005 | 0
+
+Block: 540719705001005
+
+0
+
+Block: 540719705001007 | 0
+
+Block: 540719705001007
+
+0
+
+Block: 540719705001009 | 0
+
+Block: 540719705001009
+
+0
+
+Block: 540719705001011 | 0
+
+Block: 540719705001011
+
+0
+
+Block: 540719705001012 | 0
+
+Block: 540719705001012
+
+0
+
+Block: 540719705001013 | 0
+
+Block: 540719705001013
+
+0
+
+Block: 540719705001014 | 0
+
+Block: 540719705001014
+
+0
+
+Block: 540719705001015 | 0
+
+Block: 540719705001015
+
+0
+
+Block: 540719705001022 | 53
+
+Block: 540719705001022
+
+53
+
+Block: 540719705001023 | 0
+
+Block: 540719705001023
+
+0
+
+Block: 540719705001024 | 0
+
+Block: 540719705001024
+
+0
+
+Block: 540719705001068 | 0
+
+Block: 540719705001068
+
+0
+
+Block: 540719705001069 | 0
+
+Block: 540719705001069
+
+0
+
+Block: 540719705001071 | 3
+
+Block: 540719705001071
+
+3
+
+Block: 540719705001075 | 9
+
+Block: 540719705001075
+
+9
+
+Block: 540719705001076 | 0
+
+Block: 540719705001076
+
+0
+
+Block: 540719705001080 | 2
+
+Block: 540719705001080
+
+2
+
+Block: 540719705001081 | 7
+
+Block: 540719705001081
+
+7
+
+Block: 540719705001082 | 0
+
+Block: 540719705001082
+
+0
+
+Block: 540719705001092 | 0
+
+Block: 540719705001092
+
+0
+
+Block: 540719705001096 | 0
+
+Block: 540719705001096
+
+0
+
+Block: 540719705001098 | 0
+
+Block: 540719705001098
+
+0
+
+Block: 540719705001109 | 6
+
+Block: 540719705001109
+
+6
+
+Block: 540719705001116 | 0
+
+Block: 540719705001116
+
+0
+
+Block: 540719705001117 | 0
+
+Block: 540719705001117
+
+0
+
+Block: 540719705001123 | 0
+
+Block: 540719705001123
+
+0
+
+Block: 540719705001124 | 7
+
+Block: 540719705001124
+
+7
+
+Block: 540719705001125 | 0
+
+Block: 540719705001125
+
+0
+
+Block: 540719705001126 | 1
+
+Block: 540719705001126
+
+1
+
+Block: 540719705001127 | 1
+
+Block: 540719705001127
+
+1
+
+Block: 540719705001128 | 0
+
+Block: 540719705001128
+
+0
+
+Block: 540719705001129 | 0
+
+Block: 540719705001129
+
+0
+
+Block: 540719705001130 | 4
+
+Block: 540719705001130
+
+4
+
+Block: 540719705001131 | 2
+
+Block: 540719705001131
+
+2
+
+Block: 540719705001132 | 1
+
+Block: 540719705001132
+
+1
+
+Block: 540719705001135 | 0
+
+Block: 540719705001135
+
+0
+
+Block: 540719705001157 | 3
+
+Block: 540719705001157
+
+3
+
+Block: 540719705001158 | 0
+
+Block: 540719705001158
+
+0
+
+Block: 540719705001159 | 0
+
+Block: 540719705001159
+
+0
+
+Block: 540719705001160 | 2
+
+Block: 540719705001160
+
+2
+
+Block: 540719705001161 | 0
+
+Block: 540719705001161
+
+0
+
+Block: 540719705001162 | 0
+
+Block: 540719705001162
+
+0
+
+Block: 540719705001168 | 0
+
+Block: 540719705001168
+
+0
+
+Block: 540719705001169 | 2
+
+Block: 540719705001169
+
+2
+
+Block: 540719705001170 | 5
+
+Block: 540719705001170
+
+5
+
+Block: 540719705001171 | 0
+
+Block: 540719705001171
+
+0
+
+Block: 540719705001172 | 0
+
+Block: 540719705001172
+
+0
+
+Block: 540719705001173 | 0
+
+Block: 540719705001173
+
+0
+
+Block: 540719705001174 | 0
+
+Block: 540719705001174
+
+0
+
+Block: 540719705001175 | 0
+
+Block: 540719705001175
+
+0
+
+Block: 540719705001176 | 0
+
+Block: 540719705001176
+
+0
+
+Block: 540719705001177 | 0
+
+Block: 540719705001177
+
+0
+
+Block: 540719705001178 | 0
+
+Block: 540719705001178
+
+0
+
+Block: 540719705001180 | 0
+
+Block: 540719705001180
+
+0
+
+Block: 540719705001181 | 0
+
+Block: 540719705001181
+
+0
+
+Block: 540719705001182 | 0
+
+Block: 540719705001182
+
+0
+
+Block: 540719705001183 | 0
+
+Block: 540719705001183
+
+0
+
+Block: 540719705001184 | 0
+
+Block: 540719705001184
+
+0
+
+Block: 540719705001185 | 33
+
+Block: 540719705001185
+
+33
+
+Block: 540719705001186 | 4
+
+Block: 540719705001186
+
+4
+
+Block: 540719705001187 | 0
+
+Block: 540719705001187
+
+0
+
+Block: 540719705001188 | 0
+
+Block: 540719705001188
+
+0
+
+Block: 540719705001189 | 0
+
+Block: 540719705001189
+
+0
+
+Block: 540719705001190 | 0
+
+Block: 540719705001190
+
+0
+
+Block: 540719705001191 | 0
+
+Block: 540719705001191
+
+0
+
+Block: 540719705001192 | 3
+
+Block: 540719705001192
+
+3
+
+Block: 540719705001193 | 0
+
+Block: 540719705001193
+
+0
+
+Block: 540719705001194 | 0
+
+Block: 540719705001194
+
+0
+
+Block: 540719705001195 | 0
+
+Block: 540719705001195
+
+0
+
+Block: 540719705001196 | 3
+
+Block: 540719705001196
+
+3
+
+Block: 540719705001197 | 13
+
+Block: 540719705001197
+
+13
+
+Block: 540719705001198 | 0
+
+Block: 540719705001198
+
+0
+
+Block: 540719705001199 | 26
+
+Block: 540719705001199
+
+26
+
+Block: 540719705001200 | 0
+
+Block: 540719705001200
+
+0
+
+Block: 540719705001203 | 0
+
+Block: 540719705001203
+
+0
+
+Block: 540719705001205 | 0
+
+Block: 540719705001205
+
+0
+
+Block: 540719705001209 | 0
+
+Block: 540719705001209
+
+0
+
+Block: 540719705001210 | 0
+
+Block: 540719705001210
+
+0
+
+Block: 540719705001211 | 0
+
+Block: 540719705001211
+
+0
+
+Block: 540719705001212 | 43
+
+Block: 540719705001212
+
+43
+
+Block: 540719705001213 | 0
+
+Block: 540719705001213
+
+0
+
+Block: 540719705001220 | 0
+
+Block: 540719705001220
+
+0
+
+Block: 540719705001221 | 0
+
+Block: 540719705001221
+
+0
+
+Block: 540719705001225 | 5
+
+Block: 540719705001225
+
+5
+
+Block: 540719705001228 | 0
+
+Block: 540719705001228
+
+0
+
+Block: 540719705001229 | 5
+
+Block: 540719705001229
+
+5
+
+Block: 540719705001230 | 0
+
+Block: 540719705001230
+
+0
+
+Block: 540719705001231 | 0
+
+Block: 540719705001231
+
+0
+
+Block: 540719705001234 | 0
+
+Block: 540719705001234
+
+0
+
+Block: 540719705001235 | 0
+
+Block: 540719705001235
+
+0
+
+Block: 540719705001236 | 11
+
+Block: 540719705001236
+
+11
+
+Block: 540719705001239 | 0
+
+Block: 540719705001239
+
+0
+
+Block: 540719705001240 | 0
+
+Block: 540719705001240
+
+0
+
+Block: 540719705001241 | 6
+
+Block: 540719705001241
+
+6
+
+Block: 540719705001242 | 0
+
+Block: 540719705001242
+
+0
+
+Block: 540719705001243 | 0
+
+Block: 540719705001243
+
+0
+
+Block: 540719705001244 | 0
+
+Block: 540719705001244
+
+0
+
+Block: 540719705001245 | 0
+
+Block: 540719705001245
+
+0
+
+Block: 540719705001246 | 0
+
+Block: 540719705001246
+
+0
+
+Block: 540719705001295 | 0
+
+Block: 540719705001295
+
+0
+
+Block: 540719705001313 | 0
+
+Block: 540719705001313
+
+0
+
+Block: 540719705001314 | 0
+
+Block: 540719705001314
+
+0
+
+Block: 540719705001319 | 0
+
+Block: 540719705001319
+
+0
+
+Block: 540719705001330 | 0
+
+Block: 540719705001330
+
+0
+
+Block: 540719705001331 | 0
+
+Block: 540719705001331
+
+0
+
+Block: 540719705001332 | 0
+
+Block: 540719705001332
+
+0
+
+VTD 8 Subtotal | 260
+
+VTD 8 Subtotal
+
+260
+
+VTD: 9 | 361
+
+VTD: 9
+
+361
+
+Pendleton WV County
+Subtotal | 5,389
+
+Pendleton WV County Subtotal
+
+5,389
+
+District 55 Subtotal | 19,414
+
+District 55 Subtotal
+
+19,414
+
+District 56 | 
+
+District 56
+
+Mineral WV County | 
+
+Mineral WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540570104001067 | 14
+
+Block: 540570104001067
+
+14
+
+Block: 540570104001078 | 0
+
+Block: 540570104001078
+
+0
+
+Block: 540570104001090 | 0
+
+Block: 540570104001090
+
+0
+
+Block: 540570104001091 | 23
+
+Block: 540570104001091
+
+23
+
+Block: 540570104001092 | 0
+
+Block: 540570104001092
+
+0
+
+Block: 540570104001093 | 0
+
+Block: 540570104001093
+
+0
+
+Block: 540570104001094 | 0
+
+Block: 540570104001094
+
+0
+
+Block: 540570104001095 | 1
+
+Block: 540570104001095
+
+1
+
+Block: 540570104001096 | 1
+
+Block: 540570104001096
+
+1
+
+Block: 540570104001097 | 0
+
+Block: 540570104001097
+
+0
+
+Block: 540570104001098 | 5
+
+Block: 540570104001098
+
+5
+
+Block: 540570104001099 | 1
+
+Block: 540570104001099
+
+1
+
+Block: 540570104001100 | 1
+
+Block: 540570104001100
+
+1
+
+Block: 540570104001101 | 0
+
+Block: 540570104001101
+
+0
+
+Block: 540570104001102 | 0
+
+Block: 540570104001102
+
+0
+
+Block: 540570104001103 | 0
+
+Block: 540570104001103
+
+0
+
+Block: 540570104001104 | 0
+
+Block: 540570104001104
+
+0
+
+Block: 540570104001106 | 0
+
+Block: 540570104001106
+
+0
+
+Block: 540570104001107 | 0
+
+Block: 540570104001107
+
+0
+
+Block: 540570104001108 | 17
+
+Block: 540570104001108
+
+17
+
+Block: 540570104001109 | 0
+
+Block: 540570104001109
+
+0
+
+Block: 540570104001110 | 10
+
+Block: 540570104001110
+
+10
+
+Block: 540570104001111 | 0
+
+Block: 540570104001111
+
+0
+
+Block: 540570104001112 | 100
+
+Block: 540570104001112
+
+100
+
+Block: 540570104001113 | 0
+
+Block: 540570104001113
+
+0
+
+Block: 540570104001114 | 0
+
+Block: 540570104001114
+
+0
+
+Block: 540570104001116 | 0
+
+Block: 540570104001116
+
+0
+
+Block: 540570104001118 | 0
+
+Block: 540570104001118
+
+0
+
+Block: 540570104001119 | 0
+
+Block: 540570104001119
+
+0
+
+Block: 540570104001121 | 1
+
+Block: 540570104001121
+
+1
+
+Block: 540570104001122 | 2
+
+Block: 540570104001122
+
+2
+
+Block: 540570104001123 | 0
+
+Block: 540570104001123
+
+0
+
+Block: 540570104001124 | 0
+
+Block: 540570104001124
+
+0
+
+Block: 540570104001125 | 4
+
+Block: 540570104001125
+
+4
+
+Block: 540570104001126 | 95
+
+Block: 540570104001126
+
+95
+
+Block: 540570104001127 | 0
+
+Block: 540570104001127
+
+0
+
+Block: 540570104001128 | 3
+
+Block: 540570104001128
+
+3
+
+Block: 540570104001129 | 6
+
+Block: 540570104001129
+
+6
+
+Block: 540570104001130 | 16
+
+Block: 540570104001130
+
+16
+
+Block: 540570104001131 | 0
+
+Block: 540570104001131
+
+0
+
+Block: 540570104001132 | 0
+
+Block: 540570104001132
+
+0
+
+Block: 540570104001133 | 0
+
+Block: 540570104001133
+
+0
+
+Block: 540570104001134 | 0
+
+Block: 540570104001134
+
+0
+
+Block: 540570104001143 | 0
+
+Block: 540570104001143
+
+0
+
+Block: 540570104001144 | 0
+
+Block: 540570104001144
+
+0
+
+Block: 540570104001148 | 0
+
+Block: 540570104001148
+
+0
+
+Block: 540570104001159 | 2
+
+Block: 540570104001159
+
+2
+
+Block: 540570104002000 | 0
+
+Block: 540570104002000
+
+0
+
+Block: 540570104002001 | 100
+
+Block: 540570104002001
+
+100
+
+Block: 540570104002002 | 0
+
+Block: 540570104002002
+
+0
+
+Block: 540570104002003 | 3
+
+Block: 540570104002003
+
+3
+
+Block: 540570104002004 | 0
+
+Block: 540570104002004
+
+0
+
+Block: 540570104002005 | 1
+
+Block: 540570104002005
+
+1
+
+Block: 540570104002006 | 0
+
+Block: 540570104002006
+
+0
+
+Block: 540570104002007 | 0
+
+Block: 540570104002007
+
+0
+
+Block: 540570104002008 | 0
+
+Block: 540570104002008
+
+0
+
+Block: 540570104002009 | 0
+
+Block: 540570104002009
+
+0
+
+Block: 540570104002010 | 4
+
+Block: 540570104002010
+
+4
+
+Block: 540570104002011 | 2
+
+Block: 540570104002011
+
+2
+
+Block: 540570104002012 | 0
+
+Block: 540570104002012
+
+0
+
+Block: 540570104002013 | 3
+
+Block: 540570104002013
+
+3
+
+Block: 540570104002014 | 17
+
+Block: 540570104002014
+
+17
+
+Block: 540570104002015 | 0
+
+Block: 540570104002015
+
+0
+
+Block: 540570104002016 | 0
+
+Block: 540570104002016
+
+0
+
+Block: 540570104002017 | 0
+
+Block: 540570104002017
+
+0
+
+Block: 540570104002018 | 58
+
+Block: 540570104002018
+
+58
+
+Block: 540570104002019 | 0
+
+Block: 540570104002019
+
+0
+
+Block: 540570104002020 | 0
+
+Block: 540570104002020
+
+0
+
+Block: 540570104002021 | 0
+
+Block: 540570104002021
+
+0
+
+Block: 540570104002022 | 0
+
+Block: 540570104002022
+
+0
+
+Block: 540570104002023 | 0
+
+Block: 540570104002023
+
+0
+
+Block: 540570104002024 | 1
+
+Block: 540570104002024
+
+1
+
+Block: 540570104002025 | 37
+
+Block: 540570104002025
+
+37
+
+Block: 540570104002026 | 4
+
+Block: 540570104002026
+
+4
+
+Block: 540570104002027 | 34
+
+Block: 540570104002027
+
+34
+
+Block: 540570104002028 | 0
+
+Block: 540570104002028
+
+0
+
+Block: 540570104002029 | 13
+
+Block: 540570104002029
+
+13
+
+Block: 540570104002030 | 0
+
+Block: 540570104002030
+
+0
+
+Block: 540570104002031 | 3
+
+Block: 540570104002031
+
+3
+
+Block: 540570104002032 | 1
+
+Block: 540570104002032
+
+1
+
+Block: 540570104002033 | 2
+
+Block: 540570104002033
+
+2
+
+Block: 540570104002034 | 19
+
+Block: 540570104002034
+
+19
+
+Block: 540570104002035 | 0
+
+Block: 540570104002035
+
+0
+
+Block: 540570104002036 | 0
+
+Block: 540570104002036
+
+0
+
+Block: 540570104002037 | 0
+
+Block: 540570104002037
+
+0
+
+Block: 540570104002038 | 45
+
+Block: 540570104002038
+
+45
+
+Block: 540570104002039 | 0
+
+Block: 540570104002039
+
+0
+
+Block: 540570104002040 | 6
+
+Block: 540570104002040
+
+6
+
+Block: 540570104002041 | 13
+
+Block: 540570104002041
+
+13
+
+Block: 540570104002042 | 17
+
+Block: 540570104002042
+
+17
+
+Block: 540570104002043 | 0
+
+Block: 540570104002043
+
+0
+
+Block: 540570104002044 | 3
+
+Block: 540570104002044
+
+3
+
+Block: 540570104002045 | 11
+
+Block: 540570104002045
+
+11
+
+Block: 540570104002046 | 0
+
+Block: 540570104002046
+
+0
+
+Block: 540570104002047 | 0
+
+Block: 540570104002047
+
+0
+
+Block: 540570104002048 | 23
+
+Block: 540570104002048
+
+23
+
+Block: 540570104002074 | 0
+
+Block: 540570104002074
+
+0
+
+Block: 540570104002082 | 3
+
+Block: 540570104002082
+
+3
+
+Block: 540570104002083 | 0
+
+Block: 540570104002083
+
+0
+
+Block: 540570104002084 | 4
+
+Block: 540570104002084
+
+4
+
+Block: 540570104002085 | 24
+
+Block: 540570104002085
+
+24
+
+Block: 540570104002086 | 0
+
+Block: 540570104002086
+
+0
+
+Block: 540570104002087 | 93
+
+Block: 540570104002087
+
+93
+
+Block: 540570104002089 | 0
+
+Block: 540570104002089
+
+0
+
+Block: 540570104002090 | 4
+
+Block: 540570104002090
+
+4
+
+Block: 540570104002091 | 1
+
+Block: 540570104002091
+
+1
+
+Block: 540570104002092 | 0
+
+Block: 540570104002092
+
+0
+
+Block: 540570104002093 | 1
+
+Block: 540570104002093
+
+1
+
+Block: 540570104002094 | 0
+
+Block: 540570104002094
+
+0
+
+Block: 540570104002098 | 0
+
+Block: 540570104002098
+
+0
+
+Block: 540570104002101 | 59
+
+Block: 540570104002101
+
+59
+
+Block: 540570104002102 | 6
+
+Block: 540570104002102
+
+6
+
+Block: 540570104002103 | 15
+
+Block: 540570104002103
+
+15
+
+Block: 540570104002104 | 0
+
+Block: 540570104002104
+
+0
+
+Block: 540570104002105 | 0
+
+Block: 540570104002105
+
+0
+
+Block: 540570104002113 | 6
+
+Block: 540570104002113
+
+6
+
+Block: 540570104002114 | 0
+
+Block: 540570104002114
+
+0
+
+Block: 540570104002115 | 36
+
+Block: 540570104002115
+
+36
+
+Block: 540570104002116 | 5
+
+Block: 540570104002116
+
+5
+
+Block: 540570104002117 | 0
+
+Block: 540570104002117
+
+0
+
+Block: 540570104002118 | 0
+
+Block: 540570104002118
+
+0
+
+Block: 540570104002119 | 0
+
+Block: 540570104002119
+
+0
+
+Block: 540570104002120 | 5
+
+Block: 540570104002120
+
+5
+
+Block: 540570104002121 | 2
+
+Block: 540570104002121
+
+2
+
+Block: 540570104002122 | 9
+
+Block: 540570104002122
+
+9
+
+Block: 540570104002123 | 33
+
+Block: 540570104002123
+
+33
+
+Block: 540570104002124 | 4
+
+Block: 540570104002124
+
+4
+
+Block: 540570104002125 | 28
+
+Block: 540570104002125
+
+28
+
+Block: 540570104002126 | 0
+
+Block: 540570104002126
+
+0
+
+Block: 540570104002127 | 0
+
+Block: 540570104002127
+
+0
+
+Block: 540570104002128 | 11
+
+Block: 540570104002128
+
+11
+
+Block: 540570104002129 | 1
+
+Block: 540570104002129
+
+1
+
+Block: 540570104002134 | 8
+
+Block: 540570104002134
+
+8
+
+Block: 540570104002135 | 3
+
+Block: 540570104002135
+
+3
+
+Block: 540570104002136 | 3
+
+Block: 540570104002136
+
+3
+
+Block: 540570104002139 | 0
+
+Block: 540570104002139
+
+0
+
+Block: 540570104002142 | 3
+
+Block: 540570104002142
+
+3
+
+VTD 1 Subtotal | 1,089
+
+VTD 1 Subtotal
+
+1,089
+
+VTD: 10 | 999
+
+VTD: 10
+
+999
+
+VTD: 11 | 811
+
+VTD: 11
+
+811
+
+VTD: 12 | 644
+
+VTD: 12
+
+644
+
+VTD: 13 | 399
+
+VTD: 13
+
+399
+
+VTD: 14 | 276
+
+VTD: 14
+
+276
+
+VTD: 15 | 1,572
+
+VTD: 15
+
+1,572
+
+VTD: 16 | 585
+
+VTD: 16
+
+585
+
+VTD: 17 | 289
+
+VTD: 17
+
+289
+
+VTD: 18 | 263
+
+VTD: 18
+
+263
+
+VTD: 19 | 828
+
+VTD: 19
+
+828
+
+VTD: 2 | 1,084
+
+VTD: 2
+
+1,084
+
+VTD: 20 | 1,401
+
+VTD: 20
+
+1,401
+
+VTD: 21 | 506
+
+VTD: 21
+
+506
+
+VTD: 22 | 353
+
+VTD: 22
+
+353
+
+VTD: 23 | 833
+
+VTD: 23
+
+833
+
+VTD: 24 | 473
+
+VTD: 24
+
+473
+
+VTD: 25 | 1,403
+
+VTD: 25
+
+1,403
+
+VTD: 26 | 
+
+VTD: 26
+
+Block: 540570105001001 | 14
+
+Block: 540570105001001
+
+14
+
+Block: 540570105001002 | 0
+
+Block: 540570105001002
+
+0
+
+Block: 540570105001003 | 0
+
+Block: 540570105001003
+
+0
+
+Block: 540570105001004 | 30
+
+Block: 540570105001004
+
+30
+
+Block: 540570105001005 | 0
+
+Block: 540570105001005
+
+0
+
+Block: 540570105001006 | 0
+
+Block: 540570105001006
+
+0
+
+Block: 540570105001007 | 0
+
+Block: 540570105001007
+
+0
+
+Block: 540570105001008 | 8
+
+Block: 540570105001008
+
+8
+
+Block: 540570105001009 | 22
+
+Block: 540570105001009
+
+22
+
+Block: 540570105001010 | 0
+
+Block: 540570105001010
+
+0
+
+Block: 540570105001011 | 1
+
+Block: 540570105001011
+
+1
+
+Block: 540570105001012 | 15
+
+Block: 540570105001012
+
+15
+
+Block: 540570105001013 | 5
+
+Block: 540570105001013
+
+5
+
+Block: 540570105001014 | 3
+
+Block: 540570105001014
+
+3
+
+Block: 540570105001015 | 0
+
+Block: 540570105001015
+
+0
+
+Block: 540570105001016 | 0
+
+Block: 540570105001016
+
+0
+
+Block: 540570105001017 | 4
+
+Block: 540570105001017
+
+4
+
+Block: 540570105001018 | 16
+
+Block: 540570105001018
+
+16
+
+Block: 540570105001019 | 0
+
+Block: 540570105001019
+
+0
+
+Block: 540570105001021 | 1
+
+Block: 540570105001021
+
+1
+
+Block: 540570105001048 | 0
+
+Block: 540570105001048
+
+0
+
+Block: 540570105001049 | 2
+
+Block: 540570105001049
+
+2
+
+Block: 540570105001050 | 0
+
+Block: 540570105001050
+
+0
+
+Block: 540570105001051 | 0
+
+Block: 540570105001051
+
+0
+
+Block: 540570105002075 | 8
+
+Block: 540570105002075
+
+8
+
+Block: 540570105003000 | 0
+
+Block: 540570105003000
+
+0
+
+Block: 540570105003001 | 0
+
+Block: 540570105003001
+
+0
+
+Block: 540570105003006 | 8
+
+Block: 540570105003006
+
+8
+
+Block: 540570105003007 | 13
+
+Block: 540570105003007
+
+13
+
+Block: 540570105003008 | 0
+
+Block: 540570105003008
+
+0
+
+Block: 540570105003009 | 15
+
+Block: 540570105003009
+
+15
+
+Block: 540570105003010 | 0
+
+Block: 540570105003010
+
+0
+
+Block: 540570105003011 | 10
+
+Block: 540570105003011
+
+10
+
+Block: 540570105003012 | 47
+
+Block: 540570105003012
+
+47
+
+Block: 540570105003013 | 0
+
+Block: 540570105003013
+
+0
+
+Block: 540570105003014 | 26
+
+Block: 540570105003014
+
+26
+
+Block: 540570105003015 | 71
+
+Block: 540570105003015
+
+71
+
+Block: 540570105003016 | 14
+
+Block: 540570105003016
+
+14
+
+Block: 540570105003023 | 278
+
+Block: 540570105003023
+
+278
+
+Block: 540570105003024 | 9
+
+Block: 540570105003024
+
+9
+
+Block: 540570105003025 | 0
+
+Block: 540570105003025
+
+0
+
+Block: 540570105003027 | 0
+
+Block: 540570105003027
+
+0
+
+Block: 540570105003028 | 4
+
+Block: 540570105003028
+
+4
+
+Block: 540570105003029 | 0
+
+Block: 540570105003029
+
+0
+
+Block: 540570105003030 | 0
+
+Block: 540570105003030
+
+0
+
+Block: 540570105003031 | 1
+
+Block: 540570105003031
+
+1
+
+Block: 540570105003032 | 1
+
+Block: 540570105003032
+
+1
+
+Block: 540570105003033 | 0
+
+Block: 540570105003033
+
+0
+
+Block: 540570105003034 | 17
+
+Block: 540570105003034
+
+17
+
+Block: 540570105003035 | 0
+
+Block: 540570105003035
+
+0
+
+Block: 540570105003036 | 10
+
+Block: 540570105003036
+
+10
+
+Block: 540570105003037 | 8
+
+Block: 540570105003037
+
+8
+
+Block: 540570105003038 | 0
+
+Block: 540570105003038
+
+0
+
+Block: 540570105003039 | 94
+
+Block: 540570105003039
+
+94
+
+Block: 540570105003040 | 0
+
+Block: 540570105003040
+
+0
+
+Block: 540570105003041 | 0
+
+Block: 540570105003041
+
+0
+
+Block: 540570105003042 | 1
+
+Block: 540570105003042
+
+1
+
+Block: 540570105003043 | 0
+
+Block: 540570105003043
+
+0
+
+Block: 540570105003044 | 3
+
+Block: 540570105003044
+
+3
+
+Block: 540570105003045 | 46
+
+Block: 540570105003045
+
+46
+
+Block: 540570105003046 | 45
+
+Block: 540570105003046
+
+45
+
+Block: 540570105003047 | 0
+
+Block: 540570105003047
+
+0
+
+Block: 540570105003048 | 9
+
+Block: 540570105003048
+
+9
+
+Block: 540570105003049 | 58
+
+Block: 540570105003049
+
+58
+
+Block: 540570105003050 | 4
+
+Block: 540570105003050
+
+4
+
+Block: 540570105003051 | 2
+
+Block: 540570105003051
+
+2
+
+Block: 540570105003052 | 9
+
+Block: 540570105003052
+
+9
+
+Block: 540570105003053 | 13
+
+Block: 540570105003053
+
+13
+
+Block: 540570105003054 | 9
+
+Block: 540570105003054
+
+9
+
+Block: 540570105003055 | 0
+
+Block: 540570105003055
+
+0
+
+Block: 540570105003056 | 0
+
+Block: 540570105003056
+
+0
+
+Block: 540570105003057 | 0
+
+Block: 540570105003057
+
+0
+
+Block: 540570105003059 | 37
+
+Block: 540570105003059
+
+37
+
+Block: 540570105003084 | 2
+
+Block: 540570105003084
+
+2
+
+Block: 540570105003085 | 13
+
+Block: 540570105003085
+
+13
+
+Block: 540570105003086 | 0
+
+Block: 540570105003086
+
+0
+
+Block: 540570105003089 | 0
+
+Block: 540570105003089
+
+0
+
+Block: 540570105003090 | 0
+
+Block: 540570105003090
+
+0
+
+Block: 540570105003092 | 0
+
+Block: 540570105003092
+
+0
+
+Block: 540570106001010 | 0
+
+Block: 540570106001010
+
+0
+
+VTD 26 Subtotal | 1,006
+
+VTD 26 Subtotal
+
+1,006
+
+VTD: 27 | 
+
+VTD: 27
+
+Block: 540570105004006 | 6
+
+Block: 540570105004006
+
+6
+
+VTD 27 Subtotal | 6
+
+VTD 27 Subtotal
+
+6
+
+VTD: 29 | 876
+
+VTD: 29
+
+876
+
+VTD: 30 | 
+
+VTD: 30
+
+Block: 540570107002022 | 5
+
+Block: 540570107002022
+
+5
+
+Block: 540570107002023 | 0
+
+Block: 540570107002023
+
+0
+
+Block: 540570107002024 | 8
+
+Block: 540570107002024
+
+8
+
+Block: 540570107002076 | 8
+
+Block: 540570107002076
+
+8
+
+VTD 30 Subtotal | 21
+
+VTD 30 Subtotal
+
+21
+
+VTD: 31 | 1,480
+
+VTD: 31
+
+1,480
+
+VTD: 4 | 823
+
+VTD: 4
+
+823
+
+VTD: 5 | 1,376
+
+VTD: 5
+
+1,376
+
+Mineral WV County Subtotal | 19,396
+
+Mineral WV County Subtotal
+
+19,396
+
+District 56 Subtotal | 19,396
+
+District 56 Subtotal
+
+19,396
+
+District 57 | 
+
+District 57
+
+Hampshire WV County | 
+
+Hampshire WV County
+
+VTD: 10 | 1,088
+
+VTD: 10
+
+1,088
+
+VTD: 11 | 1,075
+
+VTD: 11
+
+1,075
+
+VTD: 12 | 1,072
+
+VTD: 12
+
+1,072
+
+VTD: 14 | 436
+
+VTD: 14
+
+436
+
+VTD: 15 | 1,023
+
+VTD: 15
+
+1,023
+
+VTD: 16 | 411
+
+VTD: 16
+
+411
+
+VTD: 17 | 1,027
+
+VTD: 17
+
+1,027
+
+VTD: 18 | 1,486
+
+VTD: 18
+
+1,486
+
+VTD: 19 | 658
+
+VTD: 19
+
+658
+
+VTD: 20 | 1,001
+
+VTD: 20
+
+1,001
+
+VTD: 22 | 747
+
+VTD: 22
+
+747
+
+VTD: 23 | 593
+
+VTD: 23
+
+593
+
+VTD: 24 | 746
+
+VTD: 24
+
+746
+
+VTD: 25 | 1,213
+
+VTD: 25
+
+1,213
+
+VTD: 26 | 550
+
+VTD: 26
+
+550
+
+VTD: 28 | 1,183
+
+VTD: 28
+
+1,183
+
+VTD: 8 | 
+
+VTD: 8
+
+Block: 540279682001084 | 44
+
+Block: 540279682001084
+
+44
+
+Block: 540279682001085 | 0
+
+Block: 540279682001085
+
+0
+
+Block: 540279682001086 | 5
+
+Block: 540279682001086
+
+5
+
+Block: 540279682001087 | 1
+
+Block: 540279682001087
+
+1
+
+Block: 540279682001089 | 5
+
+Block: 540279682001089
+
+5
+
+Block: 540279682002005 | 0
+
+Block: 540279682002005
+
+0
+
+Block: 540279682003043 | 53
+
+Block: 540279682003043
+
+53
+
+Block: 540279682003044 | 0
+
+Block: 540279682003044
+
+0
+
+Block: 540279682003046 | 0
+
+Block: 540279682003046
+
+0
+
+Block: 540279682003069 | 54
+
+Block: 540279682003069
+
+54
+
+Block: 540279682003070 | 0
+
+Block: 540279682003070
+
+0
+
+Block: 540279682003071 | 1
+
+Block: 540279682003071
+
+1
+
+Block: 540279682003073 | 0
+
+Block: 540279682003073
+
+0
+
+Block: 540279682003074 | 0
+
+Block: 540279682003074
+
+0
+
+Block: 540279682003075 | 0
+
+Block: 540279682003075
+
+0
+
+Block: 540279682003076 | 0
+
+Block: 540279682003076
+
+0
+
+Block: 540279682003078 | 0
+
+Block: 540279682003078
+
+0
+
+Block: 540279682003079 | 75
+
+Block: 540279682003079
+
+75
+
+Block: 540279682003080 | 0
+
+Block: 540279682003080
+
+0
+
+Block: 540279682003081 | 0
+
+Block: 540279682003081
+
+0
+
+Block: 540279682003082 | 0
+
+Block: 540279682003082
+
+0
+
+Block: 540279682003083 | 2
+
+Block: 540279682003083
+
+2
+
+Block: 540279682003084 | 0
+
+Block: 540279682003084
+
+0
+
+Block: 540279682003085 | 0
+
+Block: 540279682003085
+
+0
+
+Block: 540279682003086 | 0
+
+Block: 540279682003086
+
+0
+
+Block: 540279682003093 | 31
+
+Block: 540279682003093
+
+31
+
+Block: 540279682003094 | 3
+
+Block: 540279682003094
+
+3
+
+Block: 540279682003095 | 0
+
+Block: 540279682003095
+
+0
+
+Block: 540279682003096 | 0
+
+Block: 540279682003096
+
+0
+
+Block: 540279682003097 | 18
+
+Block: 540279682003097
+
+18
+
+Block: 540279682003098 | 0
+
+Block: 540279682003098
+
+0
+
+Block: 540279682003099 | 2
+
+Block: 540279682003099
+
+2
+
+Block: 540279682003101 | 0
+
+Block: 540279682003101
+
+0
+
+Block: 540279682003110 | 0
+
+Block: 540279682003110
+
+0
+
+Block: 540279682003113 | 42
+
+Block: 540279682003113
+
+42
+
+Block: 540279682003114 | 6
+
+Block: 540279682003114
+
+6
+
+Block: 540279682003118 | 0
+
+Block: 540279682003118
+
+0
+
+Block: 540279683003032 | 0
+
+Block: 540279683003032
+
+0
+
+Block: 540279683003033 | 0
+
+Block: 540279683003033
+
+0
+
+Block: 540279683003034 | 0
+
+Block: 540279683003034
+
+0
+
+Block: 540279683003035 | 0
+
+Block: 540279683003035
+
+0
+
+Block: 540279683003036 | 1
+
+Block: 540279683003036
+
+1
+
+Block: 540279683003037 | 1
+
+Block: 540279683003037
+
+1
+
+Block: 540279683003038 | 0
+
+Block: 540279683003038
+
+0
+
+Block: 540279683003039 | 0
+
+Block: 540279683003039
+
+0
+
+Block: 540279683003040 | 0
+
+Block: 540279683003040
+
+0
+
+Block: 540279683003041 | 0
+
+Block: 540279683003041
+
+0
+
+Block: 540279683003042 | 0
+
+Block: 540279683003042
+
+0
+
+Block: 540279683003043 | 3
+
+Block: 540279683003043
+
+3
+
+Block: 540279683003044 | 0
+
+Block: 540279683003044
+
+0
+
+Block: 540279683003045 | 0
+
+Block: 540279683003045
+
+0
+
+Block: 540279683003046 | 43
+
+Block: 540279683003046
+
+43
+
+Block: 540279683003047 | 0
+
+Block: 540279683003047
+
+0
+
+Block: 540279683003048 | 0
+
+Block: 540279683003048
+
+0
+
+Block: 540279683003049 | 0
+
+Block: 540279683003049
+
+0
+
+Block: 540279683003050 | 2
+
+Block: 540279683003050
+
+2
+
+Block: 540279683003051 | 3
+
+Block: 540279683003051
+
+3
+
+Block: 540279683003052 | 45
+
+Block: 540279683003052
+
+45
+
+Block: 540279683003053 | 7
+
+Block: 540279683003053
+
+7
+
+Block: 540279683003054 | 0
+
+Block: 540279683003054
+
+0
+
+Block: 540279683003055 | 0
+
+Block: 540279683003055
+
+0
+
+Block: 540279683003061 | 0
+
+Block: 540279683003061
+
+0
+
+Block: 540279683003063 | 0
+
+Block: 540279683003063
+
+0
+
+Block: 540279683003067 | 0
+
+Block: 540279683003067
+
+0
+
+Block: 540279683003094 | 5
+
+Block: 540279683003094
+
+5
+
+Block: 540279683003095 | 0
+
+Block: 540279683003095
+
+0
+
+Block: 540279683003096 | 0
+
+Block: 540279683003096
+
+0
+
+Block: 540279683003162 | 1
+
+Block: 540279683003162
+
+1
+
+Block: 540279683003163 | 13
+
+Block: 540279683003163
+
+13
+
+Block: 540279683003164 | 2
+
+Block: 540279683003164
+
+2
+
+Block: 540279683003165 | 0
+
+Block: 540279683003165
+
+0
+
+Block: 540279683003166 | 63
+
+Block: 540279683003166
+
+63
+
+Block: 540279683003167 | 1
+
+Block: 540279683003167
+
+1
+
+Block: 540279683003168 | 31
+
+Block: 540279683003168
+
+31
+
+Block: 540279683003169 | 9
+
+Block: 540279683003169
+
+9
+
+Block: 540279683003170 | 7
+
+Block: 540279683003170
+
+7
+
+Block: 540279683003171 | 0
+
+Block: 540279683003171
+
+0
+
+Block: 540279683003172 | 0
+
+Block: 540279683003172
+
+0
+
+Block: 540279683003173 | 6
+
+Block: 540279683003173
+
+6
+
+Block: 540279683003174 | 6
+
+Block: 540279683003174
+
+6
+
+Block: 540279683003175 | 2
+
+Block: 540279683003175
+
+2
+
+Block: 540279683003176 | 24
+
+Block: 540279683003176
+
+24
+
+Block: 540279683003193 | 0
+
+Block: 540279683003193
+
+0
+
+VTD 8 Subtotal | 617
+
+VTD 8 Subtotal
+
+617
+
+VTD: 9 | 
+
+VTD: 9
+
+Block: 540279682003021 | 0
+
+Block: 540279682003021
+
+0
+
+Block: 540279682003026 | 0
+
+Block: 540279682003026
+
+0
+
+Block: 540279682003032 | 4
+
+Block: 540279682003032
+
+4
+
+Block: 540279682003033 | 0
+
+Block: 540279682003033
+
+0
+
+Block: 540279682003035 | 0
+
+Block: 540279682003035
+
+0
+
+Block: 540279682003045 | 0
+
+Block: 540279682003045
+
+0
+
+Block: 540279682003047 | 2
+
+Block: 540279682003047
+
+2
+
+Block: 540279682003048 | 2
+
+Block: 540279682003048
+
+2
+
+Block: 540279682003049 | 0
+
+Block: 540279682003049
+
+0
+
+Block: 540279682003050 | 43
+
+Block: 540279682003050
+
+43
+
+Block: 540279682003051 | 0
+
+Block: 540279682003051
+
+0
+
+Block: 540279682003052 | 34
+
+Block: 540279682003052
+
+34
+
+Block: 540279682003053 | 0
+
+Block: 540279682003053
+
+0
+
+Block: 540279682003054 | 0
+
+Block: 540279682003054
+
+0
+
+Block: 540279682003055 | 1
+
+Block: 540279682003055
+
+1
+
+Block: 540279682003056 | 4
+
+Block: 540279682003056
+
+4
+
+Block: 540279682003057 | 37
+
+Block: 540279682003057
+
+37
+
+Block: 540279682003058 | 21
+
+Block: 540279682003058
+
+21
+
+Block: 540279682003059 | 12
+
+Block: 540279682003059
+
+12
+
+Block: 540279682003060 | 21
+
+Block: 540279682003060
+
+21
+
+Block: 540279682003061 | 25
+
+Block: 540279682003061
+
+25
+
+Block: 540279682003062 | 0
+
+Block: 540279682003062
+
+0
+
+Block: 540279682003063 | 13
+
+Block: 540279682003063
+
+13
+
+Block: 540279682003064 | 2
+
+Block: 540279682003064
+
+2
+
+Block: 540279682003065 | 0
+
+Block: 540279682003065
+
+0
+
+Block: 540279682003066 | 0
+
+Block: 540279682003066
+
+0
+
+Block: 540279682003067 | 11
+
+Block: 540279682003067
+
+11
+
+Block: 540279682003068 | 0
+
+Block: 540279682003068
+
+0
+
+Block: 540279682003072 | 0
+
+Block: 540279682003072
+
+0
+
+Block: 540279682003077 | 0
+
+Block: 540279682003077
+
+0
+
+Block: 540279682003090 | 0
+
+Block: 540279682003090
+
+0
+
+Block: 540279682003091 | 0
+
+Block: 540279682003091
+
+0
+
+Block: 540279682003092 | 1
+
+Block: 540279682003092
+
+1
+
+Block: 540279683001001 | 0
+
+Block: 540279683001001
+
+0
+
+Block: 540279683001004 | 0
+
+Block: 540279683001004
+
+0
+
+Block: 540279683001010 | 3
+
+Block: 540279683001010
+
+3
+
+Block: 540279683001020 | 22
+
+Block: 540279683001020
+
+22
+
+Block: 540279683001021 | 3
+
+Block: 540279683001021
+
+3
+
+Block: 540279683001022 | 1
+
+Block: 540279683001022
+
+1
+
+Block: 540279683001023 | 0
+
+Block: 540279683001023
+
+0
+
+Block: 540279683001024 | 0
+
+Block: 540279683001024
+
+0
+
+Block: 540279683001025 | 6
+
+Block: 540279683001025
+
+6
+
+Block: 540279683001026 | 0
+
+Block: 540279683001026
+
+0
+
+Block: 540279683001027 | 0
+
+Block: 540279683001027
+
+0
+
+Block: 540279683001028 | 0
+
+Block: 540279683001028
+
+0
+
+Block: 540279683001030 | 0
+
+Block: 540279683001030
+
+0
+
+Block: 540279683001062 | 0
+
+Block: 540279683001062
+
+0
+
+Block: 540279683001063 | 0
+
+Block: 540279683001063
+
+0
+
+Block: 540279683001064 | 0
+
+Block: 540279683001064
+
+0
+
+Block: 540279683001065 | 160
+
+Block: 540279683001065
+
+160
+
+Block: 540279683001066 | 0
+
+Block: 540279683001066
+
+0
+
+Block: 540279683001067 | 1
+
+Block: 540279683001067
+
+1
+
+Block: 540279683001068 | 1
+
+Block: 540279683001068
+
+1
+
+Block: 540279683001069 | 3
+
+Block: 540279683001069
+
+3
+
+Block: 540279683001070 | 0
+
+Block: 540279683001070
+
+0
+
+Block: 540279683001071 | 0
+
+Block: 540279683001071
+
+0
+
+Block: 540279683001072 | 13
+
+Block: 540279683001072
+
+13
+
+Block: 540279683001074 | 146
+
+Block: 540279683001074
+
+146
+
+Block: 540279683001075 | 14
+
+Block: 540279683001075
+
+14
+
+Block: 540279683001076 | 4
+
+Block: 540279683001076
+
+4
+
+Block: 540279683001077 | 42
+
+Block: 540279683001077
+
+42
+
+Block: 540279683001078 | 46
+
+Block: 540279683001078
+
+46
+
+Block: 540279683001079 | 0
+
+Block: 540279683001079
+
+0
+
+Block: 540279683001080 | 0
+
+Block: 540279683001080
+
+0
+
+Block: 540279683001081 | 0
+
+Block: 540279683001081
+
+0
+
+Block: 540279683001082 | 2
+
+Block: 540279683001082
+
+2
+
+Block: 540279683001083 | 40
+
+Block: 540279683001083
+
+40
+
+Block: 540279683001084 | 0
+
+Block: 540279683001084
+
+0
+
+Block: 540279683001085 | 2
+
+Block: 540279683001085
+
+2
+
+Block: 540279683001086 | 0
+
+Block: 540279683001086
+
+0
+
+Block: 540279683001087 | 0
+
+Block: 540279683001087
+
+0
+
+Block: 540279683001088 | 0
+
+Block: 540279683001088
+
+0
+
+Block: 540279683001107 | 0
+
+Block: 540279683001107
+
+0
+
+Block: 540279683001108 | 0
+
+Block: 540279683001108
+
+0
+
+Block: 540279683001112 | 9
+
+Block: 540279683001112
+
+9
+
+Block: 540279683001113 | 7
+
+Block: 540279683001113
+
+7
+
+Block: 540279683001114 | 14
+
+Block: 540279683001114
+
+14
+
+Block: 540279683001115 | 0
+
+Block: 540279683001115
+
+0
+
+Block: 540279683001116 | 0
+
+Block: 540279683001116
+
+0
+
+Block: 540279683001117 | 0
+
+Block: 540279683001117
+
+0
+
+Block: 540279683001118 | 0
+
+Block: 540279683001118
+
+0
+
+Block: 540279683001119 | 0
+
+Block: 540279683001119
+
+0
+
+Block: 540279683002068 | 14
+
+Block: 540279683002068
+
+14
+
+VTD 9 Subtotal | 786
+
+VTD 9 Subtotal
+
+786
+
+Hampshire WV County
+Subtotal | 15,712
+
+Hampshire WV County Subtotal
+
+15,712
+
+Mineral WV County | 
+
+Mineral WV County
+
+VTD: 32 | 943
+
+VTD: 32
+
+943
+
+VTD: 7 | 1,610
+
+VTD: 7
+
+1,610
+
+VTD: 9 | 1,154
+
+VTD: 9
+
+1,154
+
+Mineral WV County Subtotal | 3,707
+
+Mineral WV County Subtotal
+
+3,707
+
+District 57 Subtotal | 19,419
+
+District 57 Subtotal
+
+19,419
+
+District 58 | 
+
+District 58
+
+Hampshire WV County | 
+
+Hampshire WV County
+
+VTD: 2 | 1,121
+
+VTD: 2
+
+1,121
+
+VTD: 21 | 1,412
+
+VTD: 21
+
+1,412
+
+VTD: 4 | 2,216
+
+VTD: 4
+
+2,216
+
+VTD: 6 | 1,469
+
+VTD: 6
+
+1,469
+
+VTD: 7 | 1,591
+
+VTD: 7
+
+1,591
+
+VTD: 8 | 
+
+VTD: 8
+
+Block: 540279682003106 | 0
+
+Block: 540279682003106
+
+0
+
+VTD 8 Subtotal | 0
+
+VTD 8 Subtotal
+
+0
+
+VTD: 9 | 
+
+VTD: 9
+
+Block: 540279682003000 | 13
+
+Block: 540279682003000
+
+13
+
+Block: 540279682003001 | 4
+
+Block: 540279682003001
+
+4
+
+Block: 540279682003002 | 0
+
+Block: 540279682003002
+
+0
+
+Block: 540279682003003 | 0
+
+Block: 540279682003003
+
+0
+
+Block: 540279682003004 | 58
+
+Block: 540279682003004
+
+58
+
+Block: 540279682003005 | 0
+
+Block: 540279682003005
+
+0
+
+Block: 540279682003006 | 15
+
+Block: 540279682003006
+
+15
+
+Block: 540279682003007 | 0
+
+Block: 540279682003007
+
+0
+
+Block: 540279682003008 | 0
+
+Block: 540279682003008
+
+0
+
+Block: 540279682003009 | 9
+
+Block: 540279682003009
+
+9
+
+Block: 540279682003010 | 8
+
+Block: 540279682003010
+
+8
+
+Block: 540279682003011 | 0
+
+Block: 540279682003011
+
+0
+
+Block: 540279682003012 | 2
+
+Block: 540279682003012
+
+2
+
+Block: 540279682003013 | 14
+
+Block: 540279682003013
+
+14
+
+Block: 540279682003014 | 2
+
+Block: 540279682003014
+
+2
+
+Block: 540279682003015 | 0
+
+Block: 540279682003015
+
+0
+
+Block: 540279682003016 | 0
+
+Block: 540279682003016
+
+0
+
+Block: 540279682003017 | 1
+
+Block: 540279682003017
+
+1
+
+Block: 540279682003018 | 105
+
+Block: 540279682003018
+
+105
+
+Block: 540279682003019 | 0
+
+Block: 540279682003019
+
+0
+
+Block: 540279682003020 | 0
+
+Block: 540279682003020
+
+0
+
+Block: 540279682003022 | 0
+
+Block: 540279682003022
+
+0
+
+Block: 540279682003023 | 0
+
+Block: 540279682003023
+
+0
+
+Block: 540279682003024 | 0
+
+Block: 540279682003024
+
+0
+
+Block: 540279682003025 | 5
+
+Block: 540279682003025
+
+5
+
+Block: 540279682003027 | 0
+
+Block: 540279682003027
+
+0
+
+Block: 540279682003028 | 0
+
+Block: 540279682003028
+
+0
+
+Block: 540279682003029 | 0
+
+Block: 540279682003029
+
+0
+
+Block: 540279682003030 | 0
+
+Block: 540279682003030
+
+0
+
+Block: 540279682003031 | 0
+
+Block: 540279682003031
+
+0
+
+Block: 540279682003034 | 0
+
+Block: 540279682003034
+
+0
+
+Block: 540279682003036 | 7
+
+Block: 540279682003036
+
+7
+
+Block: 540279682003037 | 0
+
+Block: 540279682003037
+
+0
+
+Block: 540279682003038 | 14
+
+Block: 540279682003038
+
+14
+
+Block: 540279682003039 | 3
+
+Block: 540279682003039
+
+3
+
+Block: 540279682003040 | 51
+
+Block: 540279682003040
+
+51
+
+Block: 540279682003041 | 0
+
+Block: 540279682003041
+
+0
+
+Block: 540279682003042 | 0
+
+Block: 540279682003042
+
+0
+
+Block: 540279682003087 | 46
+
+Block: 540279682003087
+
+46
+
+Block: 540279682003088 | 1
+
+Block: 540279682003088
+
+1
+
+Block: 540279682003089 | 0
+
+Block: 540279682003089
+
+0
+
+Block: 540279682003111 | 0
+
+Block: 540279682003111
+
+0
+
+Block: 540279682003112 | 2
+
+Block: 540279682003112
+
+2
+
+Block: 540279682003119 | 8
+
+Block: 540279682003119
+
+8
+
+Block: 540279682003120 | 1
+
+Block: 540279682003120
+
+1
+
+Block: 540279682003121 | 1
+
+Block: 540279682003121
+
+1
+
+Block: 540279683001000 | 0
+
+Block: 540279683001000
+
+0
+
+Block: 540279683001005 | 19
+
+Block: 540279683001005
+
+19
+
+Block: 540279683001006 | 0
+
+Block: 540279683001006
+
+0
+
+Block: 540279683001007 | 0
+
+Block: 540279683001007
+
+0
+
+Block: 540279683001008 | 0
+
+Block: 540279683001008
+
+0
+
+Block: 540279683001009 | 9
+
+Block: 540279683001009
+
+9
+
+Block: 540279683001011 | 7
+
+Block: 540279683001011
+
+7
+
+Block: 540279683001012 | 0
+
+Block: 540279683001012
+
+0
+
+Block: 540279683001013 | 0
+
+Block: 540279683001013
+
+0
+
+Block: 540279683001014 | 1
+
+Block: 540279683001014
+
+1
+
+Block: 540279683001015 | 0
+
+Block: 540279683001015
+
+0
+
+Block: 540279683001016 | 35
+
+Block: 540279683001016
+
+35
+
+Block: 540279683001017 | 0
+
+Block: 540279683001017
+
+0
+
+Block: 540279683001018 | 0
+
+Block: 540279683001018
+
+0
+
+Block: 540279683001019 | 0
+
+Block: 540279683001019
+
+0
+
+Block: 540279683001073 | 2
+
+Block: 540279683001073
+
+2
+
+VTD 9 Subtotal | 443
+
+VTD 9 Subtotal
+
+443
+
+Hampshire WV County
+Subtotal | 8,252
+
+Hampshire WV County Subtotal
+
+8,252
+
+Morgan WV County | 
+
+Morgan WV County
+
+VTD: 1 | 1,863
+
+VTD: 1
+
+1,863
+
+VTD: 13 | 1,518
+
+VTD: 13
+
+1,518
+
+VTD: 18 | 1,056
+
+VTD: 18
+
+1,056
+
+VTD: 2 (540652) | 2,274
+
+VTD: 2 (540652)
+
+2,274
+
+VTD: 4 (540654) | 758
+
+VTD: 4 (540654)
+
+758
+
+VTD: 5 | 698
+
+VTD: 5
+
+698
+
+VTD: 6 (540656) | 1,035
+
+VTD: 6 (540656)
+
+1,035
+
+VTD: 7 (540657) | 547
+
+VTD: 7 (540657)
+
+547
+
+VTD: 8 | 1,150
+
+VTD: 8
+
+1,150
+
+Morgan WV County Subtotal | 10,899
+
+Morgan WV County Subtotal
+
+10,899
+
+District 58 Subtotal | 19,151
+
+District 58 Subtotal
+
+19,151
+
+District 59 | 
+
+District 59
+
+Berkeley WV County | 
+
+Berkeley WV County
+
+VTD: 19 | 
+
+VTD: 19
+
+Block: 540039711022004 | 415
+
+Block: 540039711022004
+
+415
+
+Block: 540039711022005 | 55
+
+Block: 540039711022005
+
+55
+
+Block: 540039711022006 | 51
+
+Block: 540039711022006
+
+51
+
+Block: 540039711022007 | 52
+
+Block: 540039711022007
+
+52
+
+Block: 540039711022008 | 58
+
+Block: 540039711022008
+
+58
+
+Block: 540039711022009 | 41
+
+Block: 540039711022009
+
+41
+
+Block: 540039711022010 | 230
+
+Block: 540039711022010
+
+230
+
+Block: 540039711022011 | 17
+
+Block: 540039711022011
+
+17
+
+Block: 540039711022037 | 52
+
+Block: 540039711022037
+
+52
+
+Block: 540039711022059 | 73
+
+Block: 540039711022059
+
+73
+
+Block: 540039711022060 | 0
+
+Block: 540039711022060
+
+0
+
+VTD 19 Subtotal | 1,044
+
+VTD 19 Subtotal
+
+1,044
+
+VTD: 39 | 4,160
+
+VTD: 39
+
+4,160
+
+VTD: 40 | 
+
+VTD: 40
+
+Block: 540039711022012 | 0
+
+Block: 540039711022012
+
+0
+
+Block: 540039711022013 | 0
+
+Block: 540039711022013
+
+0
+
+Block: 540039711022014 | 0
+
+Block: 540039711022014
+
+0
+
+Block: 540039711022015 | 0
+
+Block: 540039711022015
+
+0
+
+Block: 540039711022016 | 0
+
+Block: 540039711022016
+
+0
+
+Block: 540039711022017 | 0
+
+Block: 540039711022017
+
+0
+
+Block: 540039711022018 | 0
+
+Block: 540039711022018
+
+0
+
+Block: 540039711022019 | 0
+
+Block: 540039711022019
+
+0
+
+Block: 540039711022020 | 0
+
+Block: 540039711022020
+
+0
+
+Block: 540039711022021 | 0
+
+Block: 540039711022021
+
+0
+
+Block: 540039711022022 | 0
+
+Block: 540039711022022
+
+0
+
+Block: 540039711022023 | 0
+
+Block: 540039711022023
+
+0
+
+Block: 540039711022024 | 0
+
+Block: 540039711022024
+
+0
+
+Block: 540039711022025 | 0
+
+Block: 540039711022025
+
+0
+
+Block: 540039711022026 | 0
+
+Block: 540039711022026
+
+0
+
+Block: 540039711022027 | 0
+
+Block: 540039711022027
+
+0
+
+Block: 540039711022028 | 0
+
+Block: 540039711022028
+
+0
+
+Block: 540039711022029 | 0
+
+Block: 540039711022029
+
+0
+
+Block: 540039711022030 | 0
+
+Block: 540039711022030
+
+0
+
+Block: 540039711022031 | 0
+
+Block: 540039711022031
+
+0
+
+Block: 540039711022032 | 0
+
+Block: 540039711022032
+
+0
+
+Block: 540039711022033 | 0
+
+Block: 540039711022033
+
+0
+
+Block: 540039711022034 | 0
+
+Block: 540039711022034
+
+0
+
+Block: 540039711022035 | 0
+
+Block: 540039711022035
+
+0
+
+Block: 540039711022036 | 0
+
+Block: 540039711022036
+
+0
+
+Block: 540039711022038 | 41
+
+Block: 540039711022038
+
+41
+
+Block: 540039711022039 | 0
+
+Block: 540039711022039
+
+0
+
+Block: 540039711022040 | 0
+
+Block: 540039711022040
+
+0
+
+Block: 540039711022041 | 0
+
+Block: 540039711022041
+
+0
+
+Block: 540039711022042 | 0
+
+Block: 540039711022042
+
+0
+
+Block: 540039711022043 | 0
+
+Block: 540039711022043
+
+0
+
+Block: 540039711022044 | 0
+
+Block: 540039711022044
+
+0
+
+Block: 540039711022045 | 0
+
+Block: 540039711022045
+
+0
+
+Block: 540039711022046 | 14
+
+Block: 540039711022046
+
+14
+
+Block: 540039711022047 | 0
+
+Block: 540039711022047
+
+0
+
+Block: 540039711022048 | 0
+
+Block: 540039711022048
+
+0
+
+Block: 540039711022049 | 0
+
+Block: 540039711022049
+
+0
+
+Block: 540039711022050 | 0
+
+Block: 540039711022050
+
+0
+
+Block: 540039711022051 | 0
+
+Block: 540039711022051
+
+0
+
+Block: 540039711022052 | 8
+
+Block: 540039711022052
+
+8
+
+Block: 540039711022056 | 0
+
+Block: 540039711022056
+
+0
+
+Block: 540039711022061 | 0
+
+Block: 540039711022061
+
+0
+
+Block: 540039711022062 | 0
+
+Block: 540039711022062
+
+0
+
+Block: 540039711022063 | 0
+
+Block: 540039711022063
+
+0
+
+Block: 540039711022064 | 0
+
+Block: 540039711022064
+
+0
+
+Block: 540039711022065 | 0
+
+Block: 540039711022065
+
+0
+
+Block: 540039711022066 | 0
+
+Block: 540039711022066
+
+0
+
+Block: 540039711022067 | 0
+
+Block: 540039711022067
+
+0
+
+Block: 540039711022068 | 0
+
+Block: 540039711022068
+
+0
+
+Block: 540039711022069 | 0
+
+Block: 540039711022069
+
+0
+
+Block: 540039711022070 | 0
+
+Block: 540039711022070
+
+0
+
+Block: 540039711022071 | 0
+
+Block: 540039711022071
+
+0
+
+Block: 540039711022072 | 0
+
+Block: 540039711022072
+
+0
+
+Block: 540039711022073 | 0
+
+Block: 540039711022073
+
+0
+
+Block: 540039711022074 | 0
+
+Block: 540039711022074
+
+0
+
+Block: 540039711022075 | 0
+
+Block: 540039711022075
+
+0
+
+Block: 540039711022076 | 0
+
+Block: 540039711022076
+
+0
+
+Block: 540039711022077 | 0
+
+Block: 540039711022077
+
+0
+
+Block: 540039712011000 | 1
+
+Block: 540039712011000
+
+1
+
+Block: 540039712011001 | 49
+
+Block: 540039712011001
+
+49
+
+Block: 540039712011002 | 5
+
+Block: 540039712011002
+
+5
+
+Block: 540039712011003 | 12
+
+Block: 540039712011003
+
+12
+
+Block: 540039712011004 | 20
+
+Block: 540039712011004
+
+20
+
+Block: 540039712011005 | 9
+
+Block: 540039712011005
+
+9
+
+Block: 540039712011006 | 70
+
+Block: 540039712011006
+
+70
+
+Block: 540039712011007 | 7
+
+Block: 540039712011007
+
+7
+
+Block: 540039712011008 | 2
+
+Block: 540039712011008
+
+2
+
+Block: 540039712011009 | 25
+
+Block: 540039712011009
+
+25
+
+Block: 540039712011010 | 58
+
+Block: 540039712011010
+
+58
+
+Block: 540039712011011 | 89
+
+Block: 540039712011011
+
+89
+
+Block: 540039712011012 | 0
+
+Block: 540039712011012
+
+0
+
+Block: 540039712011013 | 0
+
+Block: 540039712011013
+
+0
+
+Block: 540039712011014 | 31
+
+Block: 540039712011014
+
+31
+
+Block: 540039712011015 | 24
+
+Block: 540039712011015
+
+24
+
+Block: 540039712011016 | 0
+
+Block: 540039712011016
+
+0
+
+Block: 540039712011017 | 105
+
+Block: 540039712011017
+
+105
+
+Block: 540039712011018 | 26
+
+Block: 540039712011018
+
+26
+
+Block: 540039712011019 | 0
+
+Block: 540039712011019
+
+0
+
+Block: 540039712011020 | 0
+
+Block: 540039712011020
+
+0
+
+Block: 540039712011024 | 0
+
+Block: 540039712011024
+
+0
+
+Block: 540039712011025 | 2
+
+Block: 540039712011025
+
+2
+
+Block: 540039712011031 | 0
+
+Block: 540039712011031
+
+0
+
+Block: 540039712011032 | 0
+
+Block: 540039712011032
+
+0
+
+Block: 540039712011033 | 1
+
+Block: 540039712011033
+
+1
+
+Block: 540039712011034 | 0
+
+Block: 540039712011034
+
+0
+
+Block: 540039712011035 | 0
+
+Block: 540039712011035
+
+0
+
+Block: 540039712011041 | 0
+
+Block: 540039712011041
+
+0
+
+Block: 540039712011042 | 0
+
+Block: 540039712011042
+
+0
+
+Block: 540039712011043 | 27
+
+Block: 540039712011043
+
+27
+
+Block: 540039712011044 | 3
+
+Block: 540039712011044
+
+3
+
+Block: 540039712011045 | 1
+
+Block: 540039712011045
+
+1
+
+Block: 540039712011046 | 6
+
+Block: 540039712011046
+
+6
+
+Block: 540039712011047 | 14
+
+Block: 540039712011047
+
+14
+
+Block: 540039712011048 | 4
+
+Block: 540039712011048
+
+4
+
+Block: 540039712011049 | 268
+
+Block: 540039712011049
+
+268
+
+Block: 540039712011050 | 0
+
+Block: 540039712011050
+
+0
+
+Block: 540039712011051 | 38
+
+Block: 540039712011051
+
+38
+
+Block: 540039712011052 | 24
+
+Block: 540039712011052
+
+24
+
+Block: 540039712011053 | 52
+
+Block: 540039712011053
+
+52
+
+Block: 540039712011054 | 0
+
+Block: 540039712011054
+
+0
+
+Block: 540039712011055 | 45
+
+Block: 540039712011055
+
+45
+
+Block: 540039712011056 | 37
+
+Block: 540039712011056
+
+37
+
+Block: 540039712011057 | 22
+
+Block: 540039712011057
+
+22
+
+Block: 540039712011058 | 9
+
+Block: 540039712011058
+
+9
+
+Block: 540039712011059 | 0
+
+Block: 540039712011059
+
+0
+
+Block: 540039712011061 | 0
+
+Block: 540039712011061
+
+0
+
+Block: 540039712011062 | 4
+
+Block: 540039712011062
+
+4
+
+Block: 540039712011063 | 2
+
+Block: 540039712011063
+
+2
+
+Block: 540039712011064 | 61
+
+Block: 540039712011064
+
+61
+
+Block: 540039712011065 | 3
+
+Block: 540039712011065
+
+3
+
+Block: 540039712011066 | 11
+
+Block: 540039712011066
+
+11
+
+Block: 540039712011067 | 0
+
+Block: 540039712011067
+
+0
+
+Block: 540039712012000 | 4
+
+Block: 540039712012000
+
+4
+
+Block: 540039712012001 | 15
+
+Block: 540039712012001
+
+15
+
+Block: 540039712012002 | 0
+
+Block: 540039712012002
+
+0
+
+Block: 540039712012007 | 9
+
+Block: 540039712012007
+
+9
+
+Block: 540039712014000 | 0
+
+Block: 540039712014000
+
+0
+
+Block: 540039712014001 | 33
+
+Block: 540039712014001
+
+33
+
+Block: 540039712014002 | 0
+
+Block: 540039712014002
+
+0
+
+Block: 540039712014003 | 23
+
+Block: 540039712014003
+
+23
+
+Block: 540039712014004 | 0
+
+Block: 540039712014004
+
+0
+
+Block: 540039712014005 | 365
+
+Block: 540039712014005
+
+365
+
+Block: 540039712014006 | 2
+
+Block: 540039712014006
+
+2
+
+Block: 540039712014007 | 6
+
+Block: 540039712014007
+
+6
+
+Block: 540039712014009 | 45
+
+Block: 540039712014009
+
+45
+
+Block: 540039712014010 | 2
+
+Block: 540039712014010
+
+2
+
+Block: 540039712014011 | 243
+
+Block: 540039712014011
+
+243
+
+Block: 540039712014013 | 4
+
+Block: 540039712014013
+
+4
+
+Block: 540039712014014 | 6
+
+Block: 540039712014014
+
+6
+
+Block: 540039712014015 | 6
+
+Block: 540039712014015
+
+6
+
+Block: 540039712014016 | 0
+
+Block: 540039712014016
+
+0
+
+Block: 540039712014017 | 118
+
+Block: 540039712014017
+
+118
+
+Block: 540039712014021 | 0
+
+Block: 540039712014021
+
+0
+
+Block: 540039712014022 | 0
+
+Block: 540039712014022
+
+0
+
+Block: 540039712014053 | 0
+
+Block: 540039712014053
+
+0
+
+Block: 540039712014064 | 5
+
+Block: 540039712014064
+
+5
+
+Block: 540039712022041 | 0
+
+Block: 540039712022041
+
+0
+
+VTD 40 Subtotal | 2,116
+
+VTD 40 Subtotal
+
+2,116
+
+VTD: 41 | 
+
+VTD: 41
+
+Block: 540039712023005 | 301
+
+Block: 540039712023005
+
+301
+
+Block: 540039712023007 | 0
+
+Block: 540039712023007
+
+0
+
+Block: 540039712023008 | 0
+
+Block: 540039712023008
+
+0
+
+VTD 41 Subtotal | 301
+
+VTD 41 Subtotal
+
+301
+
+VTD: 42 | 1,455
+
+VTD: 42
+
+1,455
+
+VTD: 44 | 1,053
+
+VTD: 44
+
+1,053
+
+VTD: 47 | 
+
+VTD: 47
+
+Block: 540039712023035 | 0
+
+Block: 540039712023035
+
+0
+
+Block: 540039712023042 | 0
+
+Block: 540039712023042
+
+0
+
+Block: 540039712023047 | 0
+
+Block: 540039712023047
+
+0
+
+Block: 540039712023050 | 0
+
+Block: 540039712023050
+
+0
+
+Block: 540039712023051 | 30
+
+Block: 540039712023051
+
+30
+
+Block: 540039712023053 | 0
+
+Block: 540039712023053
+
+0
+
+Block: 540039712023057 | 7
+
+Block: 540039712023057
+
+7
+
+Block: 540039718001007 | 0
+
+Block: 540039718001007
+
+0
+
+Block: 540039718001008 | 0
+
+Block: 540039718001008
+
+0
+
+Block: 540039718001009 | 0
+
+Block: 540039718001009
+
+0
+
+Block: 540039718001010 | 0
+
+Block: 540039718001010
+
+0
+
+Block: 540039718001011 | 0
+
+Block: 540039718001011
+
+0
+
+Block: 540039718001012 | 0
+
+Block: 540039718001012
+
+0
+
+Block: 540039718001013 | 0
+
+Block: 540039718001013
+
+0
+
+Block: 540039718001015 | 0
+
+Block: 540039718001015
+
+0
+
+Block: 540039718001016 | 0
+
+Block: 540039718001016
+
+0
+
+Block: 540039718001017 | 0
+
+Block: 540039718001017
+
+0
+
+Block: 540039718001018 | 0
+
+Block: 540039718001018
+
+0
+
+Block: 540039718001020 | 615
+
+Block: 540039718001020
+
+615
+
+Block: 540039718001021 | 3
+
+Block: 540039718001021
+
+3
+
+Block: 540039718001022 | 8
+
+Block: 540039718001022
+
+8
+
+Block: 540039718001023 | 0
+
+Block: 540039718001023
+
+0
+
+Block: 540039718001024 | 2
+
+Block: 540039718001024
+
+2
+
+Block: 540039718001025 | 6
+
+Block: 540039718001025
+
+6
+
+Block: 540039718001026 | 8
+
+Block: 540039718001026
+
+8
+
+Block: 540039718001027 | 2
+
+Block: 540039718001027
+
+2
+
+Block: 540039718001031 | 4
+
+Block: 540039718001031
+
+4
+
+Block: 540039718001032 | 0
+
+Block: 540039718001032
+
+0
+
+Block: 540039718001033 | 4
+
+Block: 540039718001033
+
+4
+
+Block: 540039718001034 | 0
+
+Block: 540039718001034
+
+0
+
+Block: 540039718001035 | 7
+
+Block: 540039718001035
+
+7
+
+Block: 540039718001036 | 0
+
+Block: 540039718001036
+
+0
+
+Block: 540039718001037 | 0
+
+Block: 540039718001037
+
+0
+
+Block: 540039718001084 | 0
+
+Block: 540039718001084
+
+0
+
+Block: 540039718001086 | 0
+
+Block: 540039718001086
+
+0
+
+Block: 540039718002037 | 2
+
+Block: 540039718002037
+
+2
+
+VTD 47 Subtotal | 698
+
+VTD 47 Subtotal
+
+698
+
+VTD: 48 | 
+
+VTD: 48
+
+Block: 540039712021000 | 323
+
+Block: 540039712021000
+
+323
+
+Block: 540039712021001 | 55
+
+Block: 540039712021001
+
+55
+
+Block: 540039712021002 | 163
+
+Block: 540039712021002
+
+163
+
+Block: 540039712021003 | 8
+
+Block: 540039712021003
+
+8
+
+Block: 540039712021004 | 0
+
+Block: 540039712021004
+
+0
+
+Block: 540039712021005 | 5
+
+Block: 540039712021005
+
+5
+
+Block: 540039712021006 | 19
+
+Block: 540039712021006
+
+19
+
+Block: 540039712021007 | 4
+
+Block: 540039712021007
+
+4
+
+Block: 540039712021008 | 12
+
+Block: 540039712021008
+
+12
+
+Block: 540039712021009 | 2
+
+Block: 540039712021009
+
+2
+
+Block: 540039712021010 | 4
+
+Block: 540039712021010
+
+4
+
+Block: 540039712021011 | 0
+
+Block: 540039712021011
+
+0
+
+Block: 540039712021012 | 8
+
+Block: 540039712021012
+
+8
+
+Block: 540039712021013 | 9
+
+Block: 540039712021013
+
+9
+
+Block: 540039712021014 | 0
+
+Block: 540039712021014
+
+0
+
+Block: 540039712021015 | 0
+
+Block: 540039712021015
+
+0
+
+Block: 540039712021016 | 8
+
+Block: 540039712021016
+
+8
+
+Block: 540039712021017 | 4
+
+Block: 540039712021017
+
+4
+
+Block: 540039712021018 | 44
+
+Block: 540039712021018
+
+44
+
+Block: 540039712021019 | 35
+
+Block: 540039712021019
+
+35
+
+Block: 540039712021020 | 166
+
+Block: 540039712021020
+
+166
+
+Block: 540039712021021 | 6
+
+Block: 540039712021021
+
+6
+
+Block: 540039712021023 | 0
+
+Block: 540039712021023
+
+0
+
+Block: 540039712021024 | 17
+
+Block: 540039712021024
+
+17
+
+Block: 540039712023000 | 10
+
+Block: 540039712023000
+
+10
+
+Block: 540039712023001 | 43
+
+Block: 540039712023001
+
+43
+
+Block: 540039712023002 | 5
+
+Block: 540039712023002
+
+5
+
+Block: 540039712023003 | 8
+
+Block: 540039712023003
+
+8
+
+Block: 540039712023004 | 6
+
+Block: 540039712023004
+
+6
+
+Block: 540039712023010 | 123
+
+Block: 540039712023010
+
+123
+
+Block: 540039712023011 | 0
+
+Block: 540039712023011
+
+0
+
+Block: 540039712023012 | 17
+
+Block: 540039712023012
+
+17
+
+Block: 540039712023021 | 1
+
+Block: 540039712023021
+
+1
+
+Block: 540039712023023 | 92
+
+Block: 540039712023023
+
+92
+
+Block: 540039712023024 | 11
+
+Block: 540039712023024
+
+11
+
+Block: 540039712023025 | 49
+
+Block: 540039712023025
+
+49
+
+Block: 540039712023026 | 0
+
+Block: 540039712023026
+
+0
+
+Block: 540039712023027 | 66
+
+Block: 540039712023027
+
+66
+
+Block: 540039712023028 | 12
+
+Block: 540039712023028
+
+12
+
+Block: 540039712023029 | 27
+
+Block: 540039712023029
+
+27
+
+Block: 540039712023030 | 22
+
+Block: 540039712023030
+
+22
+
+Block: 540039712023031 | 0
+
+Block: 540039712023031
+
+0
+
+Block: 540039712023032 | 239
+
+Block: 540039712023032
+
+239
+
+Block: 540039712023033 | 0
+
+Block: 540039712023033
+
+0
+
+Block: 540039712023037 | 55
+
+Block: 540039712023037
+
+55
+
+Block: 540039712023038 | 2
+
+Block: 540039712023038
+
+2
+
+Block: 540039712023039 | 0
+
+Block: 540039712023039
+
+0
+
+Block: 540039712023040 | 0
+
+Block: 540039712023040
+
+0
+
+Block: 540039712023041 | 20
+
+Block: 540039712023041
+
+20
+
+Block: 540039712023043 | 0
+
+Block: 540039712023043
+
+0
+
+Block: 540039712023044 | 0
+
+Block: 540039712023044
+
+0
+
+Block: 540039712023046 | 0
+
+Block: 540039712023046
+
+0
+
+Block: 540039712023048 | 2
+
+Block: 540039712023048
+
+2
+
+Block: 540039712023049 | 12
+
+Block: 540039712023049
+
+12
+
+Block: 540039712023052 | 0
+
+Block: 540039712023052
+
+0
+
+Block: 540039712023056 | 7
+
+Block: 540039712023056
+
+7
+
+Block: 540039712023059 | 0
+
+Block: 540039712023059
+
+0
+
+Block: 540039718001000 | 0
+
+Block: 540039718001000
+
+0
+
+Block: 540039718001001 | 0
+
+Block: 540039718001001
+
+0
+
+Block: 540039718001002 | 0
+
+Block: 540039718001002
+
+0
+
+Block: 540039718001003 | 0
+
+Block: 540039718001003
+
+0
+
+Block: 540039718001004 | 0
+
+Block: 540039718001004
+
+0
+
+Block: 540039718001005 | 0
+
+Block: 540039718001005
+
+0
+
+Block: 540039718001006 | 0
+
+Block: 540039718001006
+
+0
+
+Block: 540039718001014 | 0
+
+Block: 540039718001014
+
+0
+
+Block: 540039718001019 | 0
+
+Block: 540039718001019
+
+0
+
+VTD 48 Subtotal | 1,721
+
+VTD 48 Subtotal
+
+1,721
+
+Berkeley WV County Subtotal | 12,548
+
+Berkeley WV County Subtotal
+
+12,548
+
+Morgan WV County | 
+
+Morgan WV County
+
+VTD: 21 | 1,309
+
+VTD: 21
+
+1,309
+
+VTD: 23 | 2,055
+
+VTD: 23
+
+2,055
+
+VTD: 24 | 1,919
+
+VTD: 24
+
+1,919
+
+VTD: 25 | 1,359
+
+VTD: 25
+
+1,359
+
+Morgan WV County Subtotal | 6,642
+
+Morgan WV County Subtotal
+
+6,642
+
+District 59 Subtotal | 19,190
+
+District 59 Subtotal
+
+19,190
+
+District 60 | 
+
+District 60
+
+Berkeley WV County | 
+
+Berkeley WV County
+
+VTD: 10 | 
+
+VTD: 10
+
+Block: 540039713003017 | 1
+
+Block: 540039713003017
+
+1
+
+Block: 540039713003022 | 15
+
+Block: 540039713003022
+
+15
+
+Block: 540039713003028 | 0
+
+Block: 540039713003028
+
+0
+
+VTD 10 Subtotal | 16
+
+VTD 10 Subtotal
+
+16
+
+VTD: 15 | 
+
+VTD: 15
+
+Block: 540039713003013 | 4
+
+Block: 540039713003013
+
+4
+
+Block: 540039716001015 | 4
+
+Block: 540039716001015
+
+4
+
+VTD 15 Subtotal | 8
+
+VTD 15 Subtotal
+
+8
+
+VTD: 33 | 3,047
+
+VTD: 33
+
+3,047
+
+VTD: 36 | 
+
+VTD: 36
+
+Block: 540039721021000 | 67
+
+Block: 540039721021000
+
+67
+
+Block: 540039721021001 | 47
+
+Block: 540039721021001
+
+47
+
+Block: 540039721021002 | 25
+
+Block: 540039721021002
+
+25
+
+Block: 540039721021003 | 495
+
+Block: 540039721021003
+
+495
+
+Block: 540039721021004 | 27
+
+Block: 540039721021004
+
+27
+
+Block: 540039721021005 | 0
+
+Block: 540039721021005
+
+0
+
+Block: 540039721021006 | 0
+
+Block: 540039721021006
+
+0
+
+Block: 540039721021007 | 74
+
+Block: 540039721021007
+
+74
+
+Block: 540039721021008 | 3
+
+Block: 540039721021008
+
+3
+
+Block: 540039721021009 | 44
+
+Block: 540039721021009
+
+44
+
+Block: 540039721021010 | 73
+
+Block: 540039721021010
+
+73
+
+Block: 540039721021011 | 180
+
+Block: 540039721021011
+
+180
+
+Block: 540039721021012 | 0
+
+Block: 540039721021012
+
+0
+
+Block: 540039721023000 | 0
+
+Block: 540039721023000
+
+0
+
+Block: 540039721023003 | 141
+
+Block: 540039721023003
+
+141
+
+Block: 540039721023004 | 37
+
+Block: 540039721023004
+
+37
+
+Block: 540039721023006 | 2
+
+Block: 540039721023006
+
+2
+
+Block: 540039721023007 | 0
+
+Block: 540039721023007
+
+0
+
+Block: 540039721023008 | 0
+
+Block: 540039721023008
+
+0
+
+Block: 540039721023023 | 8
+
+Block: 540039721023023
+
+8
+
+Block: 540039721023026 | 0
+
+Block: 540039721023026
+
+0
+
+Block: 540039721023031 | 50
+
+Block: 540039721023031
+
+50
+
+Block: 540039721023032 | 0
+
+Block: 540039721023032
+
+0
+
+Block: 540039721023035 | 0
+
+Block: 540039721023035
+
+0
+
+Block: 540039721023037 | 20
+
+Block: 540039721023037
+
+20
+
+Block: 540039721023038 | 24
+
+Block: 540039721023038
+
+24
+
+Block: 540039721026016 | 12
+
+Block: 540039721026016
+
+12
+
+VTD 36 Subtotal | 1,329
+
+VTD 36 Subtotal
+
+1,329
+
+VTD: 37 | 
+
+VTD: 37
+
+Block: 540039721022010 | 66
+
+Block: 540039721022010
+
+66
+
+Block: 540039721022011 | 4
+
+Block: 540039721022011
+
+4
+
+Block: 540039721022016 | 40
+
+Block: 540039721022016
+
+40
+
+Block: 540039721022018 | 6
+
+Block: 540039721022018
+
+6
+
+Block: 540039721022023 | 6
+
+Block: 540039721022023
+
+6
+
+Block: 540039721022033 | 47
+
+Block: 540039721022033
+
+47
+
+Block: 540039721022034 | 10
+
+Block: 540039721022034
+
+10
+
+Block: 540039721022035 | 24
+
+Block: 540039721022035
+
+24
+
+Block: 540039721022036 | 2
+
+Block: 540039721022036
+
+2
+
+Block: 540039721026001 | 4
+
+Block: 540039721026001
+
+4
+
+Block: 540039721026002 | 0
+
+Block: 540039721026002
+
+0
+
+Block: 540039721026003 | 0
+
+Block: 540039721026003
+
+0
+
+Block: 540039721026004 | 602
+
+Block: 540039721026004
+
+602
+
+Block: 540039721026005 | 24
+
+Block: 540039721026005
+
+24
+
+Block: 540039721026006 | 42
+
+Block: 540039721026006
+
+42
+
+Block: 540039721026007 | 30
+
+Block: 540039721026007
+
+30
+
+Block: 540039721026008 | 41
+
+Block: 540039721026008
+
+41
+
+Block: 540039721026010 | 62
+
+Block: 540039721026010
+
+62
+
+Block: 540039721026011 | 51
+
+Block: 540039721026011
+
+51
+
+Block: 540039721026012 | 38
+
+Block: 540039721026012
+
+38
+
+Block: 540039721026013 | 39
+
+Block: 540039721026013
+
+39
+
+Block: 540039721026014 | 53
+
+Block: 540039721026014
+
+53
+
+Block: 540039721026015 | 44
+
+Block: 540039721026015
+
+44
+
+Block: 540039721026017 | 0
+
+Block: 540039721026017
+
+0
+
+Block: 540039721026018 | 26
+
+Block: 540039721026018
+
+26
+
+Block: 540039721026019 | 34
+
+Block: 540039721026019
+
+34
+
+Block: 540039721026020 | 40
+
+Block: 540039721026020
+
+40
+
+Block: 540039721026021 | 33
+
+Block: 540039721026021
+
+33
+
+Block: 540039721026022 | 0
+
+Block: 540039721026022
+
+0
+
+Block: 540039721026023 | 5
+
+Block: 540039721026023
+
+5
+
+Block: 540039721026024 | 95
+
+Block: 540039721026024
+
+95
+
+Block: 540039721026025 | 0
+
+Block: 540039721026025
+
+0
+
+Block: 540039721026026 | 27
+
+Block: 540039721026026
+
+27
+
+Block: 540039721026027 | 44
+
+Block: 540039721026027
+
+44
+
+Block: 540039721026028 | 73
+
+Block: 540039721026028
+
+73
+
+Block: 540039721026029 | 16
+
+Block: 540039721026029
+
+16
+
+Block: 540039721026030 | 62
+
+Block: 540039721026030
+
+62
+
+Block: 540039721026031 | 1
+
+Block: 540039721026031
+
+1
+
+Block: 540039721026033 | 21
+
+Block: 540039721026033
+
+21
+
+VTD 37 Subtotal | 1,712
+
+VTD 37 Subtotal
+
+1,712
+
+VTD: 38 | 
+
+VTD: 38
+
+Block: 540039712013016 | 8
+
+Block: 540039712013016
+
+8
+
+Block: 540039712015000 | 152
+
+Block: 540039712015000
+
+152
+
+Block: 540039712015001 | 5
+
+Block: 540039712015001
+
+5
+
+Block: 540039712015002 | 7
+
+Block: 540039712015002
+
+7
+
+Block: 540039712015003 | 130
+
+Block: 540039712015003
+
+130
+
+Block: 540039712015004 | 37
+
+Block: 540039712015004
+
+37
+
+Block: 540039712015008 | 55
+
+Block: 540039712015008
+
+55
+
+Block: 540039712015009 | 38
+
+Block: 540039712015009
+
+38
+
+Block: 540039712015010 | 22
+
+Block: 540039712015010
+
+22
+
+Block: 540039712015011 | 0
+
+Block: 540039712015011
+
+0
+
+Block: 540039712015012 | 216
+
+Block: 540039712015012
+
+216
+
+Block: 540039712015013 | 15
+
+Block: 540039712015013
+
+15
+
+Block: 540039712015014 | 11
+
+Block: 540039712015014
+
+11
+
+Block: 540039712015015 | 384
+
+Block: 540039712015015
+
+384
+
+Block: 540039712015019 | 0
+
+Block: 540039712015019
+
+0
+
+Block: 540039712015020 | 0
+
+Block: 540039712015020
+
+0
+
+Block: 540039712015021 | 38
+
+Block: 540039712015021
+
+38
+
+Block: 540039712015022 | 171
+
+Block: 540039712015022
+
+171
+
+Block: 540039712015028 | 40
+
+Block: 540039712015028
+
+40
+
+Block: 540039713003001 | 12
+
+Block: 540039713003001
+
+12
+
+Block: 540039713003002 | 0
+
+Block: 540039713003002
+
+0
+
+Block: 540039713003003 | 141
+
+Block: 540039713003003
+
+141
+
+Block: 540039713003004 | 0
+
+Block: 540039713003004
+
+0
+
+Block: 540039713003005 | 10
+
+Block: 540039713003005
+
+10
+
+Block: 540039713003006 | 33
+
+Block: 540039713003006
+
+33
+
+Block: 540039713003010 | 280
+
+Block: 540039713003010
+
+280
+
+Block: 540039713003011 | 6
+
+Block: 540039713003011
+
+6
+
+Block: 540039713003012 | 39
+
+Block: 540039713003012
+
+39
+
+Block: 540039713003014 | 32
+
+Block: 540039713003014
+
+32
+
+Block: 540039713003019 | 35
+
+Block: 540039713003019
+
+35
+
+Block: 540039713003029 | 5
+
+Block: 540039713003029
+
+5
+
+Block: 540039713003030 | 55
+
+Block: 540039713003030
+
+55
+
+Block: 540039713003050 | 13
+
+Block: 540039713003050
+
+13
+
+Block: 540039713003051 | 0
+
+Block: 540039713003051
+
+0
+
+Block: 540039713003052 | 132
+
+Block: 540039713003052
+
+132
+
+Block: 540039713003057 | 0
+
+Block: 540039713003057
+
+0
+
+Block: 540039716002000 | 0
+
+Block: 540039716002000
+
+0
+
+Block: 540039716002001 | 1
+
+Block: 540039716002001
+
+1
+
+Block: 540039716002002 | 0
+
+Block: 540039716002002
+
+0
+
+Block: 540039718001042 | 0
+
+Block: 540039718001042
+
+0
+
+Block: 540039718001057 | 1
+
+Block: 540039718001057
+
+1
+
+Block: 540039718001066 | 0
+
+Block: 540039718001066
+
+0
+
+Block: 540039718001068 | 0
+
+Block: 540039718001068
+
+0
+
+Block: 540039719002013 | 0
+
+Block: 540039719002013
+
+0
+
+VTD 38 Subtotal | 2,124
+
+VTD 38 Subtotal
+
+2,124
+
+VTD: 41 | 
+
+VTD: 41
+
+Block: 540039712014030 | 0
+
+Block: 540039712014030
+
+0
+
+Block: 540039712021022 | 0
+
+Block: 540039712021022
+
+0
+
+Block: 540039712023006 | 0
+
+Block: 540039712023006
+
+0
+
+Block: 540039712023009 | 3
+
+Block: 540039712023009
+
+3
+
+Block: 540039712023013 | 5
+
+Block: 540039712023013
+
+5
+
+Block: 540039712023014 | 2
+
+Block: 540039712023014
+
+2
+
+Block: 540039712023015 | 0
+
+Block: 540039712023015
+
+0
+
+Block: 540039712023016 | 0
+
+Block: 540039712023016
+
+0
+
+Block: 540039712023017 | 70
+
+Block: 540039712023017
+
+70
+
+Block: 540039712023018 | 6
+
+Block: 540039712023018
+
+6
+
+Block: 540039712023019 | 2
+
+Block: 540039712023019
+
+2
+
+Block: 540039712023020 | 18
+
+Block: 540039712023020
+
+18
+
+Block: 540039712023022 | 17
+
+Block: 540039712023022
+
+17
+
+Block: 540039712023034 | 0
+
+Block: 540039712023034
+
+0
+
+Block: 540039712023045 | 167
+
+Block: 540039712023045
+
+167
+
+Block: 540039712023055 | 28
+
+Block: 540039712023055
+
+28
+
+Block: 540039712023058 | 0
+
+Block: 540039712023058
+
+0
+
+Block: 540039712023060 | 0
+
+Block: 540039712023060
+
+0
+
+Block: 540039712024000 | 10
+
+Block: 540039712024000
+
+10
+
+Block: 540039712024001 | 16
+
+Block: 540039712024001
+
+16
+
+Block: 540039712024002 | 136
+
+Block: 540039712024002
+
+136
+
+Block: 540039712024003 | 736
+
+Block: 540039712024003
+
+736
+
+Block: 540039712024004 | 2
+
+Block: 540039712024004
+
+2
+
+Block: 540039712024005 | 48
+
+Block: 540039712024005
+
+48
+
+Block: 540039712024006 | 0
+
+Block: 540039712024006
+
+0
+
+Block: 540039712024007 | 5
+
+Block: 540039712024007
+
+5
+
+Block: 540039712024008 | 3
+
+Block: 540039712024008
+
+3
+
+Block: 540039712024009 | 99
+
+Block: 540039712024009
+
+99
+
+Block: 540039712024010 | 13
+
+Block: 540039712024010
+
+13
+
+Block: 540039712024011 | 15
+
+Block: 540039712024011
+
+15
+
+Block: 540039712024012 | 2
+
+Block: 540039712024012
+
+2
+
+Block: 540039712024013 | 46
+
+Block: 540039712024013
+
+46
+
+Block: 540039712024014 | 18
+
+Block: 540039712024014
+
+18
+
+Block: 540039712024015 | 10
+
+Block: 540039712024015
+
+10
+
+Block: 540039712024016 | 26
+
+Block: 540039712024016
+
+26
+
+Block: 540039712024017 | 249
+
+Block: 540039712024017
+
+249
+
+Block: 540039712024018 | 20
+
+Block: 540039712024018
+
+20
+
+Block: 540039712024019 | 0
+
+Block: 540039712024019
+
+0
+
+Block: 540039712024020 | 0
+
+Block: 540039712024020
+
+0
+
+Block: 540039712024021 | 76
+
+Block: 540039712024021
+
+76
+
+Block: 540039712024022 | 6
+
+Block: 540039712024022
+
+6
+
+Block: 540039712024023 | 7
+
+Block: 540039712024023
+
+7
+
+Block: 540039712024024 | 147
+
+Block: 540039712024024
+
+147
+
+Block: 540039712024025 | 6
+
+Block: 540039712024025
+
+6
+
+Block: 540039712024026 | 0
+
+Block: 540039712024026
+
+0
+
+Block: 540039712024027 | 126
+
+Block: 540039712024027
+
+126
+
+Block: 540039712024028 | 3
+
+Block: 540039712024028
+
+3
+
+Block: 540039712024029 | 38
+
+Block: 540039712024029
+
+38
+
+Block: 540039712024030 | 0
+
+Block: 540039712024030
+
+0
+
+Block: 540039712024031 | 0
+
+Block: 540039712024031
+
+0
+
+Block: 540039712024032 | 0
+
+Block: 540039712024032
+
+0
+
+Block: 540039712024033 | 8
+
+Block: 540039712024033
+
+8
+
+Block: 540039712024034 | 0
+
+Block: 540039712024034
+
+0
+
+Block: 540039712024035 | 2
+
+Block: 540039712024035
+
+2
+
+Block: 540039712024036 | 17
+
+Block: 540039712024036
+
+17
+
+Block: 540039712024037 | 3
+
+Block: 540039712024037
+
+3
+
+Block: 540039712024038 | 2
+
+Block: 540039712024038
+
+2
+
+Block: 540039712024039 | 3
+
+Block: 540039712024039
+
+3
+
+Block: 540039712024040 | 0
+
+Block: 540039712024040
+
+0
+
+Block: 540039712024041 | 0
+
+Block: 540039712024041
+
+0
+
+Block: 540039712024042 | 29
+
+Block: 540039712024042
+
+29
+
+Block: 540039712024043 | 61
+
+Block: 540039712024043
+
+61
+
+Block: 540039712024044 | 0
+
+Block: 540039712024044
+
+0
+
+VTD 41 Subtotal | 2,306
+
+VTD 41 Subtotal
+
+2,306
+
+VTD: 43 | 1,667
+
+VTD: 43
+
+1,667
+
+VTD: 45 | 2,551
+
+VTD: 45
+
+2,551
+
+VTD: 46 | 
+
+VTD: 46
+
+Block: 540039712015007 | 15
+
+Block: 540039712015007
+
+15
+
+Block: 540039718001043 | 0
+
+Block: 540039718001043
+
+0
+
+Block: 540039718001044 | 271
+
+Block: 540039718001044
+
+271
+
+Block: 540039718001045 | 2
+
+Block: 540039718001045
+
+2
+
+Block: 540039718001046 | 3
+
+Block: 540039718001046
+
+3
+
+Block: 540039718001047 | 0
+
+Block: 540039718001047
+
+0
+
+Block: 540039718001048 | 42
+
+Block: 540039718001048
+
+42
+
+Block: 540039718001050 | 228
+
+Block: 540039718001050
+
+228
+
+Block: 540039718001051 | 21
+
+Block: 540039718001051
+
+21
+
+Block: 540039718001052 | 3
+
+Block: 540039718001052
+
+3
+
+Block: 540039718001053 | 0
+
+Block: 540039718001053
+
+0
+
+Block: 540039718001054 | 9
+
+Block: 540039718001054
+
+9
+
+Block: 540039718001055 | 0
+
+Block: 540039718001055
+
+0
+
+Block: 540039718001056 | 85
+
+Block: 540039718001056
+
+85
+
+Block: 540039718001060 | 151
+
+Block: 540039718001060
+
+151
+
+Block: 540039718001061 | 0
+
+Block: 540039718001061
+
+0
+
+Block: 540039718001062 | 31
+
+Block: 540039718001062
+
+31
+
+Block: 540039718001063 | 3
+
+Block: 540039718001063
+
+3
+
+Block: 540039718001064 | 58
+
+Block: 540039718001064
+
+58
+
+Block: 540039718001072 | 34
+
+Block: 540039718001072
+
+34
+
+Block: 540039718001073 | 13
+
+Block: 540039718001073
+
+13
+
+Block: 540039718001079 | 20
+
+Block: 540039718001079
+
+20
+
+Block: 540039718001089 | 12
+
+Block: 540039718001089
+
+12
+
+Block: 540039718001090 | 0
+
+Block: 540039718001090
+
+0
+
+Block: 540039718001091 | 2
+
+Block: 540039718001091
+
+2
+
+Block: 540039718001092 | 7
+
+Block: 540039718001092
+
+7
+
+Block: 540039718001093 | 0
+
+Block: 540039718001093
+
+0
+
+Block: 540039718003001 | 29
+
+Block: 540039718003001
+
+29
+
+Block: 540039718003002 | 0
+
+Block: 540039718003002
+
+0
+
+Block: 540039718003003 | 141
+
+Block: 540039718003003
+
+141
+
+Block: 540039718003005 | 38
+
+Block: 540039718003005
+
+38
+
+Block: 540039718003007 | 37
+
+Block: 540039718003007
+
+37
+
+Block: 540039718003015 | 7
+
+Block: 540039718003015
+
+7
+
+Block: 540039718003044 | 14
+
+Block: 540039718003044
+
+14
+
+Block: 540039718003045 | 6
+
+Block: 540039718003045
+
+6
+
+Block: 540039718003046 | 0
+
+Block: 540039718003046
+
+0
+
+VTD 46 Subtotal | 1,282
+
+VTD 46 Subtotal
+
+1,282
+
+VTD: 47 | 
+
+VTD: 47
+
+Block: 540039718002000 | 354
+
+Block: 540039718002000
+
+354
+
+Block: 540039718002001 | 0
+
+Block: 540039718002001
+
+0
+
+Block: 540039718002002 | 0
+
+Block: 540039718002002
+
+0
+
+Block: 540039718002003 | 13
+
+Block: 540039718002003
+
+13
+
+Block: 540039718002005 | 79
+
+Block: 540039718002005
+
+79
+
+Block: 540039718002006 | 175
+
+Block: 540039718002006
+
+175
+
+Block: 540039718002007 | 25
+
+Block: 540039718002007
+
+25
+
+Block: 540039718002008 | 52
+
+Block: 540039718002008
+
+52
+
+Block: 540039718002009 | 0
+
+Block: 540039718002009
+
+0
+
+Block: 540039718002010 | 0
+
+Block: 540039718002010
+
+0
+
+Block: 540039718002011 | 29
+
+Block: 540039718002011
+
+29
+
+Block: 540039718002012 | 141
+
+Block: 540039718002012
+
+141
+
+Block: 540039718002013 | 0
+
+Block: 540039718002013
+
+0
+
+Block: 540039718002014 | 19
+
+Block: 540039718002014
+
+19
+
+Block: 540039718002015 | 0
+
+Block: 540039718002015
+
+0
+
+Block: 540039718002017 | 78
+
+Block: 540039718002017
+
+78
+
+Block: 540039718002018 | 0
+
+Block: 540039718002018
+
+0
+
+Block: 540039718002019 | 358
+
+Block: 540039718002019
+
+358
+
+Block: 540039718002020 | 2
+
+Block: 540039718002020
+
+2
+
+Block: 540039718002021 | 3
+
+Block: 540039718002021
+
+3
+
+Block: 540039718002022 | 4
+
+Block: 540039718002022
+
+4
+
+Block: 540039718002023 | 1
+
+Block: 540039718002023
+
+1
+
+Block: 540039718002028 | 0
+
+Block: 540039718002028
+
+0
+
+Block: 540039718002030 | 0
+
+Block: 540039718002030
+
+0
+
+Block: 540039718002034 | 2
+
+Block: 540039718002034
+
+2
+
+Block: 540039718002035 | 5
+
+Block: 540039718002035
+
+5
+
+Block: 540039718002039 | 0
+
+Block: 540039718002039
+
+0
+
+Block: 540039718002045 | 0
+
+Block: 540039718002045
+
+0
+
+Block: 540039718002046 | 0
+
+Block: 540039718002046
+
+0
+
+Block: 540039718004025 | 0
+
+Block: 540039718004025
+
+0
+
+Block: 540039718004026 | 8
+
+Block: 540039718004026
+
+8
+
+Block: 540039718004027 | 3
+
+Block: 540039718004027
+
+3
+
+Block: 540039718004028 | 0
+
+Block: 540039718004028
+
+0
+
+VTD 47 Subtotal | 1,351
+
+VTD 47 Subtotal
+
+1,351
+
+VTD: 48 | 
+
+VTD: 48
+
+Block: 540039712023036 | 2
+
+Block: 540039712023036
+
+2
+
+Block: 540039712023054 | 23
+
+Block: 540039712023054
+
+23
+
+VTD 48 Subtotal | 25
+
+VTD 48 Subtotal
+
+25
+
+VTD: 51 | 1,896
+
+VTD: 51
+
+1,896
+
+Berkeley WV County Subtotal | 19,314
+
+Berkeley WV County Subtotal
+
+19,314
+
+District 60 Subtotal | 19,314
+
+District 60 Subtotal
+
+19,314
+
+District 61 | 
+
+District 61
+
+Berkeley WV County | 
+
+Berkeley WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540039717002002 | 54
+
+Block: 540039717002002
+
+54
+
+Block: 540039717002003 | 2
+
+Block: 540039717002003
+
+2
+
+Block: 540039717002004 | 13
+
+Block: 540039717002004
+
+13
+
+Block: 540039717002005 | 65
+
+Block: 540039717002005
+
+65
+
+Block: 540039717002009 | 9
+
+Block: 540039717002009
+
+9
+
+Block: 540039717002014 | 45
+
+Block: 540039717002014
+
+45
+
+Block: 540039717004001 | 0
+
+Block: 540039717004001
+
+0
+
+Block: 540039717004002 | 127
+
+Block: 540039717004002
+
+127
+
+Block: 540039717004003 | 0
+
+Block: 540039717004003
+
+0
+
+Block: 540039717004005 | 0
+
+Block: 540039717004005
+
+0
+
+Block: 540039717004007 | 0
+
+Block: 540039717004007
+
+0
+
+Block: 540039717004008 | 0
+
+Block: 540039717004008
+
+0
+
+Block: 540039717004009 | 0
+
+Block: 540039717004009
+
+0
+
+Block: 540039717004010 | 0
+
+Block: 540039717004010
+
+0
+
+Block: 540039717004011 | 0
+
+Block: 540039717004011
+
+0
+
+Block: 540039717004012 | 0
+
+Block: 540039717004012
+
+0
+
+Block: 540039717004013 | 0
+
+Block: 540039717004013
+
+0
+
+Block: 540039717004023 | 235
+
+Block: 540039717004023
+
+235
+
+Block: 540039717004024 | 32
+
+Block: 540039717004024
+
+32
+
+Block: 540039717004025 | 8
+
+Block: 540039717004025
+
+8
+
+Block: 540039717004026 | 37
+
+Block: 540039717004026
+
+37
+
+Block: 540039717004027 | 0
+
+Block: 540039717004027
+
+0
+
+Block: 540039717004032 | 50
+
+Block: 540039717004032
+
+50
+
+Block: 540039717004036 | 0
+
+Block: 540039717004036
+
+0
+
+Block: 540039717004037 | 0
+
+Block: 540039717004037
+
+0
+
+Block: 540039717004038 | 0
+
+Block: 540039717004038
+
+0
+
+Block: 540039717004039 | 0
+
+Block: 540039717004039
+
+0
+
+Block: 540039717004040 | 0
+
+Block: 540039717004040
+
+0
+
+Block: 540039717004041 | 0
+
+Block: 540039717004041
+
+0
+
+Block: 540039717004042 | 1
+
+Block: 540039717004042
+
+1
+
+Block: 540039717004043 | 19
+
+Block: 540039717004043
+
+19
+
+Block: 540039717004044 | 10
+
+Block: 540039717004044
+
+10
+
+Block: 540039717004045 | 33
+
+Block: 540039717004045
+
+33
+
+Block: 540039717005004 | 30
+
+Block: 540039717005004
+
+30
+
+Block: 540039717005005 | 26
+
+Block: 540039717005005
+
+26
+
+Block: 540039717005006 | 36
+
+Block: 540039717005006
+
+36
+
+Block: 540039717005007 | 68
+
+Block: 540039717005007
+
+68
+
+Block: 540039717005008 | 101
+
+Block: 540039717005008
+
+101
+
+Block: 540039717005009 | 34
+
+Block: 540039717005009
+
+34
+
+Block: 540039717005010 | 65
+
+Block: 540039717005010
+
+65
+
+Block: 540039717005011 | 56
+
+Block: 540039717005011
+
+56
+
+Block: 540039717005012 | 23
+
+Block: 540039717005012
+
+23
+
+Block: 540039717005013 | 22
+
+Block: 540039717005013
+
+22
+
+Block: 540039717005014 | 17
+
+Block: 540039717005014
+
+17
+
+Block: 540039717005015 | 22
+
+Block: 540039717005015
+
+22
+
+Block: 540039717005016 | 15
+
+Block: 540039717005016
+
+15
+
+Block: 540039717005025 | 21
+
+Block: 540039717005025
+
+21
+
+Block: 540039717006004 | 22
+
+Block: 540039717006004
+
+22
+
+Block: 540039717006005 | 9
+
+Block: 540039717006005
+
+9
+
+Block: 540039717006006 | 0
+
+Block: 540039717006006
+
+0
+
+Block: 540039717006007 | 26
+
+Block: 540039717006007
+
+26
+
+Block: 540039717006008 | 7
+
+Block: 540039717006008
+
+7
+
+Block: 540039717006009 | 12
+
+Block: 540039717006009
+
+12
+
+Block: 540039717006010 | 30
+
+Block: 540039717006010
+
+30
+
+Block: 540039717006011 | 4
+
+Block: 540039717006011
+
+4
+
+Block: 540039717006012 | 8
+
+Block: 540039717006012
+
+8
+
+Block: 540039717006013 | 18
+
+Block: 540039717006013
+
+18
+
+Block: 540039717006014 | 6
+
+Block: 540039717006014
+
+6
+
+Block: 540039717006015 | 22
+
+Block: 540039717006015
+
+22
+
+Block: 540039717006016 | 14
+
+Block: 540039717006016
+
+14
+
+Block: 540039717006017 | 15
+
+Block: 540039717006017
+
+15
+
+Block: 540039717006018 | 10
+
+Block: 540039717006018
+
+10
+
+Block: 540039717006019 | 0
+
+Block: 540039717006019
+
+0
+
+Block: 540039717006020 | 35
+
+Block: 540039717006020
+
+35
+
+Block: 540039717006021 | 42
+
+Block: 540039717006021
+
+42
+
+Block: 540039717006022 | 6
+
+Block: 540039717006022
+
+6
+
+Block: 540039717006023 | 0
+
+Block: 540039717006023
+
+0
+
+Block: 540039717006024 | 8
+
+Block: 540039717006024
+
+8
+
+Block: 540039717006034 | 7
+
+Block: 540039717006034
+
+7
+
+Block: 540039717007004 | 24
+
+Block: 540039717007004
+
+24
+
+Block: 540039717007005 | 11
+
+Block: 540039717007005
+
+11
+
+Block: 540039717007006 | 14
+
+Block: 540039717007006
+
+14
+
+Block: 540039717007007 | 8
+
+Block: 540039717007007
+
+8
+
+Block: 540039717007009 | 22
+
+Block: 540039717007009
+
+22
+
+Block: 540039717007010 | 2
+
+Block: 540039717007010
+
+2
+
+Block: 540039717007011 | 30
+
+Block: 540039717007011
+
+30
+
+Block: 540039717007012 | 34
+
+Block: 540039717007012
+
+34
+
+Block: 540039717007013 | 14
+
+Block: 540039717007013
+
+14
+
+Block: 540039717007015 | 14
+
+Block: 540039717007015
+
+14
+
+Block: 540039717007016 | 23
+
+Block: 540039717007016
+
+23
+
+Block: 540039717007017 | 39
+
+Block: 540039717007017
+
+39
+
+Block: 540039717007020 | 35
+
+Block: 540039717007020
+
+35
+
+Block: 540039717007021 | 16
+
+Block: 540039717007021
+
+16
+
+Block: 540039717007022 | 15
+
+Block: 540039717007022
+
+15
+
+Block: 540039717007023 | 43
+
+Block: 540039717007023
+
+43
+
+Block: 540039717007028 | 0
+
+Block: 540039717007028
+
+0
+
+Block: 540039717007029 | 3
+
+Block: 540039717007029
+
+3
+
+Block: 540039717007032 | 17
+
+Block: 540039717007032
+
+17
+
+Block: 540039719002022 | 0
+
+Block: 540039719002022
+
+0
+
+VTD 1 Subtotal | 1,941
+
+VTD 1 Subtotal
+
+1,941
+
+VTD: 10 | 
+
+VTD: 10
+
+Block: 540039713003015 | 0
+
+Block: 540039713003015
+
+0
+
+Block: 540039713003016 | 748
+
+Block: 540039713003016
+
+748
+
+Block: 540039713003018 | 44
+
+Block: 540039713003018
+
+44
+
+Block: 540039713003020 | 10
+
+Block: 540039713003020
+
+10
+
+Block: 540039713003021 | 0
+
+Block: 540039713003021
+
+0
+
+Block: 540039713003023 | 19
+
+Block: 540039713003023
+
+19
+
+Block: 540039713003024 | 26
+
+Block: 540039713003024
+
+26
+
+Block: 540039713003025 | 207
+
+Block: 540039713003025
+
+207
+
+Block: 540039713003026 | 0
+
+Block: 540039713003026
+
+0
+
+Block: 540039713003031 | 27
+
+Block: 540039713003031
+
+27
+
+Block: 540039713003053 | 0
+
+Block: 540039713003053
+
+0
+
+Block: 540039716001031 | 0
+
+Block: 540039716001031
+
+0
+
+Block: 540039716001032 | 0
+
+Block: 540039716001032
+
+0
+
+Block: 540039716002003 | 0
+
+Block: 540039716002003
+
+0
+
+Block: 540039716002004 | 0
+
+Block: 540039716002004
+
+0
+
+Block: 540039716002005 | 0
+
+Block: 540039716002005
+
+0
+
+Block: 540039716002006 | 0
+
+Block: 540039716002006
+
+0
+
+Block: 540039716002007 | 70
+
+Block: 540039716002007
+
+70
+
+Block: 540039716002008 | 101
+
+Block: 540039716002008
+
+101
+
+Block: 540039716002009 | 213
+
+Block: 540039716002009
+
+213
+
+Block: 540039716002010 | 45
+
+Block: 540039716002010
+
+45
+
+Block: 540039716002011 | 12
+
+Block: 540039716002011
+
+12
+
+Block: 540039716002012 | 7
+
+Block: 540039716002012
+
+7
+
+Block: 540039716002015 | 115
+
+Block: 540039716002015
+
+115
+
+Block: 540039716002016 | 47
+
+Block: 540039716002016
+
+47
+
+Block: 540039716002017 | 29
+
+Block: 540039716002017
+
+29
+
+Block: 540039716002018 | 0
+
+Block: 540039716002018
+
+0
+
+Block: 540039716002033 | 20
+
+Block: 540039716002033
+
+20
+
+Block: 540039716002034 | 0
+
+Block: 540039716002034
+
+0
+
+Block: 540039716002035 | 6
+
+Block: 540039716002035
+
+6
+
+Block: 540039716002036 | 0
+
+Block: 540039716002036
+
+0
+
+Block: 540039716002037 | 0
+
+Block: 540039716002037
+
+0
+
+Block: 540039716003000 | 5
+
+Block: 540039716003000
+
+5
+
+Block: 540039716003001 | 11
+
+Block: 540039716003001
+
+11
+
+Block: 540039716003002 | 5
+
+Block: 540039716003002
+
+5
+
+VTD 10 Subtotal | 1,767
+
+VTD 10 Subtotal
+
+1,767
+
+VTD: 11 | 645
+
+VTD: 11
+
+645
+
+VTD: 14 | 925
+
+VTD: 14
+
+925
+
+VTD: 15 | 
+
+VTD: 15
+
+Block: 540039713003032 | 106
+
+Block: 540039713003032
+
+106
+
+Block: 540039713003033 | 27
+
+Block: 540039713003033
+
+27
+
+Block: 540039713003035 | 12
+
+Block: 540039713003035
+
+12
+
+Block: 540039713003036 | 0
+
+Block: 540039713003036
+
+0
+
+Block: 540039713003037 | 0
+
+Block: 540039713003037
+
+0
+
+Block: 540039713003048 | 0
+
+Block: 540039713003048
+
+0
+
+Block: 540039713003049 | 0
+
+Block: 540039713003049
+
+0
+
+Block: 540039713004052 | 0
+
+Block: 540039713004052
+
+0
+
+Block: 540039713004053 | 0
+
+Block: 540039713004053
+
+0
+
+Block: 540039713004057 | 0
+
+Block: 540039713004057
+
+0
+
+Block: 540039713004058 | 0
+
+Block: 540039713004058
+
+0
+
+Block: 540039713004059 | 0
+
+Block: 540039713004059
+
+0
+
+Block: 540039713004060 | 0
+
+Block: 540039713004060
+
+0
+
+Block: 540039716001002 | 48
+
+Block: 540039716001002
+
+48
+
+Block: 540039716001003 | 6
+
+Block: 540039716001003
+
+6
+
+Block: 540039716001010 | 4
+
+Block: 540039716001010
+
+4
+
+Block: 540039716001016 | 0
+
+Block: 540039716001016
+
+0
+
+VTD 15 Subtotal | 203
+
+VTD 15 Subtotal
+
+203
+
+VTD: 15A | 
+
+VTD: 15A
+
+Block: 540039714002022 | 4
+
+Block: 540039714002022
+
+4
+
+Block: 540039714002023 | 14
+
+Block: 540039714002023
+
+14
+
+Block: 540039714005015 | 0
+
+Block: 540039714005015
+
+0
+
+Block: 540039714005016 | 62
+
+Block: 540039714005016
+
+62
+
+Block: 540039714005017 | 0
+
+Block: 540039714005017
+
+0
+
+Block: 540039714005018 | 52
+
+Block: 540039714005018
+
+52
+
+Block: 540039714005019 | 17
+
+Block: 540039714005019
+
+17
+
+Block: 540039714005020 | 22
+
+Block: 540039714005020
+
+22
+
+Block: 540039714005021 | 133
+
+Block: 540039714005021
+
+133
+
+Block: 540039714005023 | 58
+
+Block: 540039714005023
+
+58
+
+Block: 540039714005024 | 21
+
+Block: 540039714005024
+
+21
+
+Block: 540039714005025 | 57
+
+Block: 540039714005025
+
+57
+
+Block: 540039714005026 | 71
+
+Block: 540039714005026
+
+71
+
+Block: 540039714005027 | 18
+
+Block: 540039714005027
+
+18
+
+Block: 540039714005029 | 54
+
+Block: 540039714005029
+
+54
+
+Block: 540039714005030 | 3
+
+Block: 540039714005030
+
+3
+
+Block: 540039715001000 | 65
+
+Block: 540039715001000
+
+65
+
+Block: 540039715001001 | 0
+
+Block: 540039715001001
+
+0
+
+Block: 540039715001002 | 6
+
+Block: 540039715001002
+
+6
+
+Block: 540039715001003 | 0
+
+Block: 540039715001003
+
+0
+
+Block: 540039715001004 | 0
+
+Block: 540039715001004
+
+0
+
+Block: 540039715001009 | 2
+
+Block: 540039715001009
+
+2
+
+Block: 540039715001010 | 18
+
+Block: 540039715001010
+
+18
+
+Block: 540039715001011 | 2
+
+Block: 540039715001011
+
+2
+
+Block: 540039715001012 | 0
+
+Block: 540039715001012
+
+0
+
+VTD 15A Subtotal | 679
+
+VTD 15A Subtotal
+
+679
+
+VTD: 16 | 
+
+VTD: 16
+
+Block: 540039714002014 | 151
+
+Block: 540039714002014
+
+151
+
+Block: 540039714002015 | 40
+
+Block: 540039714002015
+
+40
+
+Block: 540039714002026 | 102
+
+Block: 540039714002026
+
+102
+
+Block: 540039714002027 | 0
+
+Block: 540039714002027
+
+0
+
+Block: 540039714005006 | 0
+
+Block: 540039714005006
+
+0
+
+VTD 16 Subtotal | 293
+
+VTD 16 Subtotal
+
+293
+
+VTD: 17 | 
+
+VTD: 17
+
+Block: 540039714005028 | 34
+
+Block: 540039714005028
+
+34
+
+Block: 540039715001006 | 86
+
+Block: 540039715001006
+
+86
+
+Block: 540039715001007 | 1
+
+Block: 540039715001007
+
+1
+
+Block: 540039715001008 | 11
+
+Block: 540039715001008
+
+11
+
+Block: 540039715001015 | 39
+
+Block: 540039715001015
+
+39
+
+Block: 540039715001016 | 23
+
+Block: 540039715001016
+
+23
+
+Block: 540039715001017 | 5
+
+Block: 540039715001017
+
+5
+
+Block: 540039715001018 | 12
+
+Block: 540039715001018
+
+12
+
+Block: 540039715001019 | 6
+
+Block: 540039715001019
+
+6
+
+Block: 540039715001020 | 31
+
+Block: 540039715001020
+
+31
+
+Block: 540039715001021 | 0
+
+Block: 540039715001021
+
+0
+
+Block: 540039715001022 | 12
+
+Block: 540039715001022
+
+12
+
+Block: 540039715001023 | 0
+
+Block: 540039715001023
+
+0
+
+Block: 540039715001024 | 20
+
+Block: 540039715001024
+
+20
+
+Block: 540039715001025 | 15
+
+Block: 540039715001025
+
+15
+
+Block: 540039715001026 | 7
+
+Block: 540039715001026
+
+7
+
+Block: 540039715001027 | 11
+
+Block: 540039715001027
+
+11
+
+Block: 540039715001028 | 16
+
+Block: 540039715001028
+
+16
+
+Block: 540039715001029 | 3
+
+Block: 540039715001029
+
+3
+
+Block: 540039715001030 | 4
+
+Block: 540039715001030
+
+4
+
+Block: 540039715001031 | 9
+
+Block: 540039715001031
+
+9
+
+Block: 540039715001032 | 13
+
+Block: 540039715001032
+
+13
+
+Block: 540039715001033 | 5
+
+Block: 540039715001033
+
+5
+
+Block: 540039715001034 | 20
+
+Block: 540039715001034
+
+20
+
+Block: 540039715001035 | 12
+
+Block: 540039715001035
+
+12
+
+Block: 540039715001036 | 14
+
+Block: 540039715001036
+
+14
+
+Block: 540039715001037 | 19
+
+Block: 540039715001037
+
+19
+
+Block: 540039715001038 | 25
+
+Block: 540039715001038
+
+25
+
+Block: 540039715001039 | 11
+
+Block: 540039715001039
+
+11
+
+Block: 540039715001040 | 5
+
+Block: 540039715001040
+
+5
+
+Block: 540039715001041 | 8
+
+Block: 540039715001041
+
+8
+
+Block: 540039715001042 | 16
+
+Block: 540039715001042
+
+16
+
+Block: 540039715001043 | 20
+
+Block: 540039715001043
+
+20
+
+Block: 540039715001044 | 39
+
+Block: 540039715001044
+
+39
+
+Block: 540039715001045 | 0
+
+Block: 540039715001045
+
+0
+
+Block: 540039715001046 | 16
+
+Block: 540039715001046
+
+16
+
+Block: 540039715001047 | 23
+
+Block: 540039715001047
+
+23
+
+Block: 540039715001048 | 4
+
+Block: 540039715001048
+
+4
+
+Block: 540039715001049 | 16
+
+Block: 540039715001049
+
+16
+
+Block: 540039715001050 | 2
+
+Block: 540039715001050
+
+2
+
+Block: 540039715001051 | 17
+
+Block: 540039715001051
+
+17
+
+Block: 540039715001052 | 7
+
+Block: 540039715001052
+
+7
+
+Block: 540039715001053 | 0
+
+Block: 540039715001053
+
+0
+
+Block: 540039715001054 | 29
+
+Block: 540039715001054
+
+29
+
+Block: 540039715001055 | 20
+
+Block: 540039715001055
+
+20
+
+Block: 540039715001056 | 3
+
+Block: 540039715001056
+
+3
+
+Block: 540039715001057 | 45
+
+Block: 540039715001057
+
+45
+
+Block: 540039715001058 | 6
+
+Block: 540039715001058
+
+6
+
+Block: 540039715001059 | 9
+
+Block: 540039715001059
+
+9
+
+Block: 540039715001060 | 44
+
+Block: 540039715001060
+
+44
+
+Block: 540039715002000 | 28
+
+Block: 540039715002000
+
+28
+
+Block: 540039715002001 | 40
+
+Block: 540039715002001
+
+40
+
+Block: 540039715002002 | 41
+
+Block: 540039715002002
+
+41
+
+Block: 540039715002003 | 27
+
+Block: 540039715002003
+
+27
+
+Block: 540039715002004 | 93
+
+Block: 540039715002004
+
+93
+
+Block: 540039715002005 | 16
+
+Block: 540039715002005
+
+16
+
+Block: 540039715002006 | 17
+
+Block: 540039715002006
+
+17
+
+Block: 540039715002007 | 61
+
+Block: 540039715002007
+
+61
+
+Block: 540039715002008 | 75
+
+Block: 540039715002008
+
+75
+
+Block: 540039715002009 | 19
+
+Block: 540039715002009
+
+19
+
+Block: 540039715002010 | 13
+
+Block: 540039715002010
+
+13
+
+Block: 540039715002012 | 31
+
+Block: 540039715002012
+
+31
+
+Block: 540039715002013 | 25
+
+Block: 540039715002013
+
+25
+
+Block: 540039715002014 | 12
+
+Block: 540039715002014
+
+12
+
+Block: 540039715002016 | 34
+
+Block: 540039715002016
+
+34
+
+Block: 540039715002017 | 50
+
+Block: 540039715002017
+
+50
+
+VTD 17 Subtotal | 1,375
+
+VTD 17 Subtotal
+
+1,375
+
+VTD: 18 | 
+
+VTD: 18
+
+Block: 540039713003008 | 0
+
+Block: 540039713003008
+
+0
+
+Block: 540039713003038 | 0
+
+Block: 540039713003038
+
+0
+
+Block: 540039713004054 | 0
+
+Block: 540039713004054
+
+0
+
+Block: 540039713004056 | 0
+
+Block: 540039713004056
+
+0
+
+VTD 18 Subtotal | 0
+
+VTD 18 Subtotal
+
+0
+
+VTD: 2 | 1,562
+
+VTD: 2
+
+1,562
+
+VTD: 22 | 
+
+VTD: 22
+
+Block: 540039712015016 | 0
+
+Block: 540039712015016
+
+0
+
+Block: 540039712015017 | 8
+
+Block: 540039712015017
+
+8
+
+Block: 540039712015018 | 0
+
+Block: 540039712015018
+
+0
+
+Block: 540039712015023 | 26
+
+Block: 540039712015023
+
+26
+
+Block: 540039712015024 | 28
+
+Block: 540039712015024
+
+28
+
+Block: 540039712015025 | 11
+
+Block: 540039712015025
+
+11
+
+Block: 540039716003009 | 0
+
+Block: 540039716003009
+
+0
+
+Block: 540039716003010 | 0
+
+Block: 540039716003010
+
+0
+
+Block: 540039717004000 | 0
+
+Block: 540039717004000
+
+0
+
+Block: 540039719002000 | 0
+
+Block: 540039719002000
+
+0
+
+Block: 540039719002001 | 0
+
+Block: 540039719002001
+
+0
+
+Block: 540039719002002 | 10
+
+Block: 540039719002002
+
+10
+
+Block: 540039719002003 | 15
+
+Block: 540039719002003
+
+15
+
+Block: 540039719002004 | 20
+
+Block: 540039719002004
+
+20
+
+Block: 540039719002005 | 0
+
+Block: 540039719002005
+
+0
+
+Block: 540039719002006 | 0
+
+Block: 540039719002006
+
+0
+
+Block: 540039719002007 | 50
+
+Block: 540039719002007
+
+50
+
+Block: 540039719002008 | 444
+
+Block: 540039719002008
+
+444
+
+Block: 540039719002009 | 0
+
+Block: 540039719002009
+
+0
+
+Block: 540039719002010 | 0
+
+Block: 540039719002010
+
+0
+
+Block: 540039719002011 | 17
+
+Block: 540039719002011
+
+17
+
+Block: 540039719002012 | 6
+
+Block: 540039719002012
+
+6
+
+Block: 540039719002014 | 3
+
+Block: 540039719002014
+
+3
+
+Block: 540039719002015 | 326
+
+Block: 540039719002015
+
+326
+
+Block: 540039719002016 | 93
+
+Block: 540039719002016
+
+93
+
+Block: 540039719002017 | 50
+
+Block: 540039719002017
+
+50
+
+Block: 540039719002018 | 118
+
+Block: 540039719002018
+
+118
+
+Block: 540039719002019 | 42
+
+Block: 540039719002019
+
+42
+
+Block: 540039719002020 | 107
+
+Block: 540039719002020
+
+107
+
+Block: 540039719002023 | 35
+
+Block: 540039719002023
+
+35
+
+Block: 540039719002024 | 312
+
+Block: 540039719002024
+
+312
+
+Block: 540039719002025 | 12
+
+Block: 540039719002025
+
+12
+
+Block: 540039719002026 | 18
+
+Block: 540039719002026
+
+18
+
+Block: 540039719002028 | 178
+
+Block: 540039719002028
+
+178
+
+Block: 540039719002029 | 34
+
+Block: 540039719002029
+
+34
+
+Block: 540039719002030 | 22
+
+Block: 540039719002030
+
+22
+
+Block: 540039719002031 | 28
+
+Block: 540039719002031
+
+28
+
+Block: 540039719002032 | 19
+
+Block: 540039719002032
+
+19
+
+Block: 540039719002033 | 33
+
+Block: 540039719002033
+
+33
+
+Block: 540039719002034 | 12
+
+Block: 540039719002034
+
+12
+
+Block: 540039719002035 | 0
+
+Block: 540039719002035
+
+0
+
+Block: 540039719002036 | 11
+
+Block: 540039719002036
+
+11
+
+Block: 540039719002037 | 172
+
+Block: 540039719002037
+
+172
+
+Block: 540039719002038 | 11
+
+Block: 540039719002038
+
+11
+
+Block: 540039719002041 | 19
+
+Block: 540039719002041
+
+19
+
+Block: 540039719002042 | 0
+
+Block: 540039719002042
+
+0
+
+Block: 540039719002043 | 32
+
+Block: 540039719002043
+
+32
+
+Block: 540039719002044 | 83
+
+Block: 540039719002044
+
+83
+
+Block: 540039719002047 | 9
+
+Block: 540039719002047
+
+9
+
+Block: 540039719002048 | 1
+
+Block: 540039719002048
+
+1
+
+Block: 540039719002049 | 17
+
+Block: 540039719002049
+
+17
+
+Block: 540039719002050 | 0
+
+Block: 540039719002050
+
+0
+
+VTD 22 Subtotal | 2,432
+
+VTD 22 Subtotal
+
+2,432
+
+VTD: 24 | 
+
+VTD: 24
+
+Block: 540039715004038 | 0
+
+Block: 540039715004038
+
+0
+
+Block: 540039717007002 | 52
+
+Block: 540039717007002
+
+52
+
+Block: 540039717007003 | 22
+
+Block: 540039717007003
+
+22
+
+Block: 540039717007008 | 20
+
+Block: 540039717007008
+
+20
+
+Block: 540039717007024 | 6
+
+Block: 540039717007024
+
+6
+
+Block: 540039717007025 | 13
+
+Block: 540039717007025
+
+13
+
+Block: 540039719005016 | 0
+
+Block: 540039719005016
+
+0
+
+Block: 540039720001005 | 0
+
+Block: 540039720001005
+
+0
+
+Block: 540039720001006 | 0
+
+Block: 540039720001006
+
+0
+
+Block: 540039720001009 | 1
+
+Block: 540039720001009
+
+1
+
+Block: 540039720001013 | 109
+
+Block: 540039720001013
+
+109
+
+Block: 540039720001020 | 34
+
+Block: 540039720001020
+
+34
+
+Block: 540039720001021 | 43
+
+Block: 540039720001021
+
+43
+
+Block: 540039720001022 | 20
+
+Block: 540039720001022
+
+20
+
+Block: 540039720001024 | 7
+
+Block: 540039720001024
+
+7
+
+Block: 540039720001049 | 2
+
+Block: 540039720001049
+
+2
+
+VTD 24 Subtotal | 329
+
+VTD 24 Subtotal
+
+329
+
+VTD: 28 | 
+
+VTD: 28
+
+Block: 540039714003018 | 5
+
+Block: 540039714003018
+
+5
+
+Block: 540039714003019 | 12
+
+Block: 540039714003019
+
+12
+
+Block: 540039715003031 | 0
+
+Block: 540039715003031
+
+0
+
+Block: 540039720001001 | 0
+
+Block: 540039720001001
+
+0
+
+VTD 28 Subtotal | 17
+
+VTD 28 Subtotal
+
+17
+
+VTD: 38 | 
+
+VTD: 38
+
+Block: 540039713003027 | 0
+
+Block: 540039713003027
+
+0
+
+VTD 38 Subtotal | 0
+
+VTD 38 Subtotal
+
+0
+
+VTD: 46 | 
+
+VTD: 46
+
+Block: 540039712015026 | 5
+
+Block: 540039712015026
+
+5
+
+Block: 540039712015027 | 0
+
+Block: 540039712015027
+
+0
+
+Block: 540039718001049 | 13
+
+Block: 540039718001049
+
+13
+
+Block: 540039718001067 | 249
+
+Block: 540039718001067
+
+249
+
+Block: 540039718001069 | 7
+
+Block: 540039718001069
+
+7
+
+Block: 540039718001070 | 7
+
+Block: 540039718001070
+
+7
+
+Block: 540039718001071 | 21
+
+Block: 540039718001071
+
+21
+
+Block: 540039718001074 | 23
+
+Block: 540039718001074
+
+23
+
+VTD 46 Subtotal | 325
+
+VTD 46 Subtotal
+
+325
+
+VTD: 5 | 
+
+VTD: 5
+
+Block: 540039715003027 | 24
+
+Block: 540039715003027
+
+24
+
+Block: 540039715003028 | 0
+
+Block: 540039715003028
+
+0
+
+Block: 540039715003029 | 0
+
+Block: 540039715003029
+
+0
+
+Block: 540039715003030 | 0
+
+Block: 540039715003030
+
+0
+
+Block: 540039715004000 | 51
+
+Block: 540039715004000
+
+51
+
+Block: 540039715004001 | 97
+
+Block: 540039715004001
+
+97
+
+Block: 540039715004002 | 28
+
+Block: 540039715004002
+
+28
+
+Block: 540039715004003 | 33
+
+Block: 540039715004003
+
+33
+
+Block: 540039715004004 | 33
+
+Block: 540039715004004
+
+33
+
+Block: 540039715004005 | 11
+
+Block: 540039715004005
+
+11
+
+Block: 540039715004006 | 0
+
+Block: 540039715004006
+
+0
+
+Block: 540039715004007 | 6
+
+Block: 540039715004007
+
+6
+
+Block: 540039715004008 | 23
+
+Block: 540039715004008
+
+23
+
+Block: 540039715004009 | 43
+
+Block: 540039715004009
+
+43
+
+Block: 540039715004010 | 0
+
+Block: 540039715004010
+
+0
+
+Block: 540039715004011 | 65
+
+Block: 540039715004011
+
+65
+
+Block: 540039715004012 | 0
+
+Block: 540039715004012
+
+0
+
+Block: 540039715004013 | 3
+
+Block: 540039715004013
+
+3
+
+Block: 540039715004014 | 36
+
+Block: 540039715004014
+
+36
+
+Block: 540039715004015 | 17
+
+Block: 540039715004015
+
+17
+
+Block: 540039715004016 | 75
+
+Block: 540039715004016
+
+75
+
+Block: 540039715004017 | 25
+
+Block: 540039715004017
+
+25
+
+Block: 540039715004018 | 24
+
+Block: 540039715004018
+
+24
+
+Block: 540039715004019 | 94
+
+Block: 540039715004019
+
+94
+
+Block: 540039715004020 | 29
+
+Block: 540039715004020
+
+29
+
+Block: 540039715004027 | 2
+
+Block: 540039715004027
+
+2
+
+Block: 540039715004028 | 13
+
+Block: 540039715004028
+
+13
+
+Block: 540039715004029 | 9
+
+Block: 540039715004029
+
+9
+
+Block: 540039715004030 | 6
+
+Block: 540039715004030
+
+6
+
+Block: 540039715004031 | 14
+
+Block: 540039715004031
+
+14
+
+Block: 540039715004036 | 6
+
+Block: 540039715004036
+
+6
+
+Block: 540039715004039 | 10
+
+Block: 540039715004039
+
+10
+
+Block: 540039717001015 | 17
+
+Block: 540039717001015
+
+17
+
+Block: 540039717001016 | 8
+
+Block: 540039717001016
+
+8
+
+Block: 540039717001018 | 5
+
+Block: 540039717001018
+
+5
+
+Block: 540039717001019 | 13
+
+Block: 540039717001019
+
+13
+
+Block: 540039717001020 | 40
+
+Block: 540039717001020
+
+40
+
+Block: 540039717001021 | 9
+
+Block: 540039717001021
+
+9
+
+Block: 540039717005017 | 19
+
+Block: 540039717005017
+
+19
+
+Block: 540039717005018 | 37
+
+Block: 540039717005018
+
+37
+
+Block: 540039717005019 | 43
+
+Block: 540039717005019
+
+43
+
+Block: 540039717005020 | 30
+
+Block: 540039717005020
+
+30
+
+Block: 540039717005021 | 14
+
+Block: 540039717005021
+
+14
+
+Block: 540039717005022 | 31
+
+Block: 540039717005022
+
+31
+
+Block: 540039717005023 | 24
+
+Block: 540039717005023
+
+24
+
+Block: 540039717005024 | 18
+
+Block: 540039717005024
+
+18
+
+Block: 540039717006000 | 19
+
+Block: 540039717006000
+
+19
+
+Block: 540039717006001 | 19
+
+Block: 540039717006001
+
+19
+
+Block: 540039717006002 | 13
+
+Block: 540039717006002
+
+13
+
+Block: 540039717006003 | 15
+
+Block: 540039717006003
+
+15
+
+Block: 540039717006027 | 15
+
+Block: 540039717006027
+
+15
+
+Block: 540039717006028 | 21
+
+Block: 540039717006028
+
+21
+
+Block: 540039717006029 | 25
+
+Block: 540039717006029
+
+25
+
+Block: 540039717006030 | 42
+
+Block: 540039717006030
+
+42
+
+Block: 540039717006031 | 51
+
+Block: 540039717006031
+
+51
+
+Block: 540039717006032 | 15
+
+Block: 540039717006032
+
+15
+
+Block: 540039717006033 | 44
+
+Block: 540039717006033
+
+44
+
+Block: 540039717007000 | 3
+
+Block: 540039717007000
+
+3
+
+Block: 540039717007001 | 0
+
+Block: 540039717007001
+
+0
+
+Block: 540039720001003 | 0
+
+Block: 540039720001003
+
+0
+
+Block: 540039720001004 | 166
+
+Block: 540039720001004
+
+166
+
+Block: 540039720001007 | 0
+
+Block: 540039720001007
+
+0
+
+Block: 540039720001008 | 0
+
+Block: 540039720001008
+
+0
+
+Block: 540039720001019 | 0
+
+Block: 540039720001019
+
+0
+
+Block: 540039720001023 | 36
+
+Block: 540039720001023
+
+36
+
+Block: 540039720001025 | 39
+
+Block: 540039720001025
+
+39
+
+Block: 540039720001026 | 0
+
+Block: 540039720001026
+
+0
+
+Block: 540039720001034 | 6
+
+Block: 540039720001034
+
+6
+
+Block: 540039720001035 | 10
+
+Block: 540039720001035
+
+10
+
+Block: 540039720001036 | 35
+
+Block: 540039720001036
+
+35
+
+Block: 540039720001046 | 58
+
+Block: 540039720001046
+
+58
+
+Block: 540039720001047 | 0
+
+Block: 540039720001047
+
+0
+
+VTD 5 Subtotal | 1,717
+
+VTD 5 Subtotal
+
+1,717
+
+VTD: 6 | 1,068
+
+VTD: 6
+
+1,068
+
+VTD: 7 | 1,221
+
+VTD: 7
+
+1,221
+
+VTD: 8 | 1,033
+
+VTD: 8
+
+1,033
+
+VTD: 9 | 940
+
+VTD: 9
+
+940
+
+Berkeley WV County Subtotal | 18,472
+
+Berkeley WV County Subtotal
+
+18,472
+
+District 61 Subtotal | 18,472
+
+District 61 Subtotal
+
+18,472
+
+District 62 | 
+
+District 62
+
+Berkeley WV County | 
+
+Berkeley WV County
+
+VTD: 15 | 
+
+VTD: 15
+
+Block: 540039713004049 | 0
+
+Block: 540039713004049
+
+0
+
+VTD 15 Subtotal | 0
+
+VTD 15 Subtotal
+
+0
+
+VTD: 18 | 
+
+VTD: 18
+
+Block: 540039711023023 | 2
+
+Block: 540039711023023
+
+2
+
+Block: 540039711023025 | 0
+
+Block: 540039711023025
+
+0
+
+Block: 540039713002007 | 2
+
+Block: 540039713002007
+
+2
+
+Block: 540039713002008 | 20
+
+Block: 540039713002008
+
+20
+
+Block: 540039713002009 | 29
+
+Block: 540039713002009
+
+29
+
+Block: 540039713002013 | 0
+
+Block: 540039713002013
+
+0
+
+Block: 540039713002014 | 73
+
+Block: 540039713002014
+
+73
+
+Block: 540039713002015 | 2
+
+Block: 540039713002015
+
+2
+
+Block: 540039713002016 | 6
+
+Block: 540039713002016
+
+6
+
+Block: 540039713002017 | 16
+
+Block: 540039713002017
+
+16
+
+Block: 540039713003000 | 0
+
+Block: 540039713003000
+
+0
+
+Block: 540039713003007 | 384
+
+Block: 540039713003007
+
+384
+
+Block: 540039713003009 | 68
+
+Block: 540039713003009
+
+68
+
+Block: 540039713003039 | 37
+
+Block: 540039713003039
+
+37
+
+Block: 540039713003040 | 0
+
+Block: 540039713003040
+
+0
+
+Block: 540039713003041 | 0
+
+Block: 540039713003041
+
+0
+
+Block: 540039713003042 | 0
+
+Block: 540039713003042
+
+0
+
+Block: 540039713003055 | 12
+
+Block: 540039713003055
+
+12
+
+Block: 540039713003056 | 0
+
+Block: 540039713003056
+
+0
+
+Block: 540039713004002 | 490
+
+Block: 540039713004002
+
+490
+
+Block: 540039713004003 | 0
+
+Block: 540039713004003
+
+0
+
+Block: 540039713004004 | 0
+
+Block: 540039713004004
+
+0
+
+Block: 540039713004005 | 0
+
+Block: 540039713004005
+
+0
+
+Block: 540039713004006 | 0
+
+Block: 540039713004006
+
+0
+
+Block: 540039713004007 | 0
+
+Block: 540039713004007
+
+0
+
+Block: 540039713004008 | 50
+
+Block: 540039713004008
+
+50
+
+Block: 540039713004009 | 0
+
+Block: 540039713004009
+
+0
+
+Block: 540039713004010 | 0
+
+Block: 540039713004010
+
+0
+
+Block: 540039713004011 | 0
+
+Block: 540039713004011
+
+0
+
+Block: 540039713004012 | 0
+
+Block: 540039713004012
+
+0
+
+Block: 540039713004013 | 0
+
+Block: 540039713004013
+
+0
+
+Block: 540039713004014 | 0
+
+Block: 540039713004014
+
+0
+
+Block: 540039713004015 | 0
+
+Block: 540039713004015
+
+0
+
+Block: 540039713004016 | 3
+
+Block: 540039713004016
+
+3
+
+Block: 540039713004017 | 0
+
+Block: 540039713004017
+
+0
+
+Block: 540039713004018 | 0
+
+Block: 540039713004018
+
+0
+
+Block: 540039713004019 | 0
+
+Block: 540039713004019
+
+0
+
+Block: 540039713004021 | 0
+
+Block: 540039713004021
+
+0
+
+Block: 540039713004022 | 0
+
+Block: 540039713004022
+
+0
+
+Block: 540039713004023 | 28
+
+Block: 540039713004023
+
+28
+
+Block: 540039713004026 | 0
+
+Block: 540039713004026
+
+0
+
+Block: 540039713004027 | 373
+
+Block: 540039713004027
+
+373
+
+Block: 540039713004028 | 0
+
+Block: 540039713004028
+
+0
+
+Block: 540039713004029 | 0
+
+Block: 540039713004029
+
+0
+
+Block: 540039713004030 | 0
+
+Block: 540039713004030
+
+0
+
+Block: 540039713004031 | 0
+
+Block: 540039713004031
+
+0
+
+Block: 540039713004032 | 0
+
+Block: 540039713004032
+
+0
+
+Block: 540039713004033 | 0
+
+Block: 540039713004033
+
+0
+
+Block: 540039713004034 | 0
+
+Block: 540039713004034
+
+0
+
+Block: 540039713004035 | 0
+
+Block: 540039713004035
+
+0
+
+Block: 540039713004036 | 24
+
+Block: 540039713004036
+
+24
+
+Block: 540039713004037 | 0
+
+Block: 540039713004037
+
+0
+
+Block: 540039713004038 | 0
+
+Block: 540039713004038
+
+0
+
+Block: 540039713004039 | 551
+
+Block: 540039713004039
+
+551
+
+Block: 540039713004040 | 0
+
+Block: 540039713004040
+
+0
+
+Block: 540039713004041 | 35
+
+Block: 540039713004041
+
+35
+
+Block: 540039713004042 | 0
+
+Block: 540039713004042
+
+0
+
+Block: 540039713004043 | 25
+
+Block: 540039713004043
+
+25
+
+Block: 540039713004044 | 0
+
+Block: 540039713004044
+
+0
+
+Block: 540039713004045 | 21
+
+Block: 540039713004045
+
+21
+
+Block: 540039713004046 | 82
+
+Block: 540039713004046
+
+82
+
+Block: 540039713004047 | 0
+
+Block: 540039713004047
+
+0
+
+Block: 540039713004048 | 0
+
+Block: 540039713004048
+
+0
+
+Block: 540039713004050 | 0
+
+Block: 540039713004050
+
+0
+
+Block: 540039713004051 | 19
+
+Block: 540039713004051
+
+19
+
+Block: 540039713004055 | 0
+
+Block: 540039713004055
+
+0
+
+Block: 540039713004061 | 0
+
+Block: 540039713004061
+
+0
+
+Block: 540039713004062 | 0
+
+Block: 540039713004062
+
+0
+
+Block: 540039713004063 | 0
+
+Block: 540039713004063
+
+0
+
+Block: 540039713004064 | 21
+
+Block: 540039713004064
+
+21
+
+Block: 540039713004065 | 63
+
+Block: 540039713004065
+
+63
+
+Block: 540039713004066 | 66
+
+Block: 540039713004066
+
+66
+
+Block: 540039713004067 | 0
+
+Block: 540039713004067
+
+0
+
+Block: 540039713004068 | 20
+
+Block: 540039713004068
+
+20
+
+Block: 540039713004069 | 11
+
+Block: 540039713004069
+
+11
+
+Block: 540039713004070 | 52
+
+Block: 540039713004070
+
+52
+
+VTD 18 Subtotal | 2,585
+
+VTD 18 Subtotal
+
+2,585
+
+VTD: 19 | 
+
+VTD: 19
+
+Block: 540039711021000 | 0
+
+Block: 540039711021000
+
+0
+
+Block: 540039711021001 | 366
+
+Block: 540039711021001
+
+366
+
+Block: 540039711021002 | 10
+
+Block: 540039711021002
+
+10
+
+Block: 540039711021003 | 37
+
+Block: 540039711021003
+
+37
+
+Block: 540039711021004 | 26
+
+Block: 540039711021004
+
+26
+
+Block: 540039711021005 | 8
+
+Block: 540039711021005
+
+8
+
+Block: 540039711021006 | 138
+
+Block: 540039711021006
+
+138
+
+Block: 540039711021007 | 12
+
+Block: 540039711021007
+
+12
+
+Block: 540039711021008 | 40
+
+Block: 540039711021008
+
+40
+
+Block: 540039711021009 | 2
+
+Block: 540039711021009
+
+2
+
+Block: 540039711021010 | 0
+
+Block: 540039711021010
+
+0
+
+Block: 540039711021011 | 79
+
+Block: 540039711021011
+
+79
+
+Block: 540039711021012 | 222
+
+Block: 540039711021012
+
+222
+
+Block: 540039711021013 | 0
+
+Block: 540039711021013
+
+0
+
+Block: 540039711021014 | 9
+
+Block: 540039711021014
+
+9
+
+Block: 540039711021015 | 44
+
+Block: 540039711021015
+
+44
+
+Block: 540039711021016 | 21
+
+Block: 540039711021016
+
+21
+
+Block: 540039711021017 | 53
+
+Block: 540039711021017
+
+53
+
+Block: 540039711021018 | 46
+
+Block: 540039711021018
+
+46
+
+Block: 540039711021019 | 2
+
+Block: 540039711021019
+
+2
+
+Block: 540039711021021 | 0
+
+Block: 540039711021021
+
+0
+
+Block: 540039711021032 | 199
+
+Block: 540039711021032
+
+199
+
+Block: 540039711021037 | 47
+
+Block: 540039711021037
+
+47
+
+Block: 540039711021038 | 76
+
+Block: 540039711021038
+
+76
+
+Block: 540039711021039 | 5
+
+Block: 540039711021039
+
+5
+
+Block: 540039711021043 | 2
+
+Block: 540039711021043
+
+2
+
+Block: 540039711022000 | 237
+
+Block: 540039711022000
+
+237
+
+Block: 540039711022001 | 62
+
+Block: 540039711022001
+
+62
+
+Block: 540039711022002 | 35
+
+Block: 540039711022002
+
+35
+
+Block: 540039711022003 | 1
+
+Block: 540039711022003
+
+1
+
+Block: 540039711022053 | 25
+
+Block: 540039711022053
+
+25
+
+Block: 540039711022054 | 53
+
+Block: 540039711022054
+
+53
+
+Block: 540039711022055 | 0
+
+Block: 540039711022055
+
+0
+
+Block: 540039711022057 | 8
+
+Block: 540039711022057
+
+8
+
+Block: 540039711022058 | 0
+
+Block: 540039711022058
+
+0
+
+VTD 19 Subtotal | 1,865
+
+VTD 19 Subtotal
+
+1,865
+
+VTD: 20 | 1,658
+
+VTD: 20
+
+1,658
+
+VTD: 21 | 5,078
+
+VTD: 21
+
+5,078
+
+VTD: 23 | 3,569
+
+VTD: 23
+
+3,569
+
+VTD: 26 | 1,891
+
+VTD: 26
+
+1,891
+
+VTD: 40 | 
+
+VTD: 40
+
+Block: 540039712011021 | 2
+
+Block: 540039712011021
+
+2
+
+Block: 540039712011022 | 132
+
+Block: 540039712011022
+
+132
+
+Block: 540039712011023 | 28
+
+Block: 540039712011023
+
+28
+
+Block: 540039712011026 | 15
+
+Block: 540039712011026
+
+15
+
+Block: 540039712011027 | 28
+
+Block: 540039712011027
+
+28
+
+Block: 540039712011028 | 6
+
+Block: 540039712011028
+
+6
+
+Block: 540039712011029 | 0
+
+Block: 540039712011029
+
+0
+
+Block: 540039712011030 | 0
+
+Block: 540039712011030
+
+0
+
+Block: 540039712011036 | 2
+
+Block: 540039712011036
+
+2
+
+Block: 540039712011037 | 41
+
+Block: 540039712011037
+
+41
+
+Block: 540039712011038 | 10
+
+Block: 540039712011038
+
+10
+
+Block: 540039712011039 | 6
+
+Block: 540039712011039
+
+6
+
+Block: 540039712011040 | 4
+
+Block: 540039712011040
+
+4
+
+Block: 540039712011060 | 4
+
+Block: 540039712011060
+
+4
+
+Block: 540039712011068 | 13
+
+Block: 540039712011068
+
+13
+
+Block: 540039712011069 | 0
+
+Block: 540039712011069
+
+0
+
+Block: 540039712012019 | 8
+
+Block: 540039712012019
+
+8
+
+Block: 540039712012020 | 0
+
+Block: 540039712012020
+
+0
+
+Block: 540039712012023 | 234
+
+Block: 540039712012023
+
+234
+
+Block: 540039712012024 | 0
+
+Block: 540039712012024
+
+0
+
+Block: 540039712012026 | 13
+
+Block: 540039712012026
+
+13
+
+Block: 540039712012027 | 12
+
+Block: 540039712012027
+
+12
+
+Block: 540039712012028 | 0
+
+Block: 540039712012028
+
+0
+
+Block: 540039712012029 | 0
+
+Block: 540039712012029
+
+0
+
+Block: 540039712012032 | 105
+
+Block: 540039712012032
+
+105
+
+Block: 540039712012033 | 77
+
+Block: 540039712012033
+
+77
+
+Block: 540039712012034 | 0
+
+Block: 540039712012034
+
+0
+
+Block: 540039712012035 | 0
+
+Block: 540039712012035
+
+0
+
+Block: 540039712012036 | 18
+
+Block: 540039712012036
+
+18
+
+Block: 540039712012038 | 21
+
+Block: 540039712012038
+
+21
+
+Block: 540039712012039 | 276
+
+Block: 540039712012039
+
+276
+
+Block: 540039712012040 | 26
+
+Block: 540039712012040
+
+26
+
+Block: 540039712012041 | 69
+
+Block: 540039712012041
+
+69
+
+VTD 40 Subtotal | 1,150
+
+VTD 40 Subtotal
+
+1,150
+
+Berkeley WV County Subtotal | 17,796
+
+Berkeley WV County Subtotal
+
+17,796
+
+District 62 Subtotal | 17,796
+
+District 62 Subtotal
+
+17,796
+
+District 63 | 
+
+District 63
+
+Berkeley WV County | 
+
+Berkeley WV County
+
+VTD: 15 | 
+
+VTD: 15
+
+Block: 540039713003043 | 0
+
+Block: 540039713003043
+
+0
+
+Block: 540039716001000 | 0
+
+Block: 540039716001000
+
+0
+
+Block: 540039716001001 | 0
+
+Block: 540039716001001
+
+0
+
+VTD 15 Subtotal | 0
+
+VTD 15 Subtotal
+
+0
+
+VTD: 15A | 
+
+VTD: 15A
+
+Block: 540039714002020 | 4
+
+Block: 540039714002020
+
+4
+
+Block: 540039714002024 | 3
+
+Block: 540039714002024
+
+3
+
+Block: 540039714002025 | 0
+
+Block: 540039714002025
+
+0
+
+Block: 540039714005009 | 0
+
+Block: 540039714005009
+
+0
+
+Block: 540039714005010 | 0
+
+Block: 540039714005010
+
+0
+
+Block: 540039714005022 | 0
+
+Block: 540039714005022
+
+0
+
+Block: 540039715001005 | 0
+
+Block: 540039715001005
+
+0
+
+Block: 540039715001013 | 0
+
+Block: 540039715001013
+
+0
+
+Block: 540039715001014 | 0
+
+Block: 540039715001014
+
+0
+
+VTD 15A Subtotal | 7
+
+VTD 15A Subtotal
+
+7
+
+VTD: 16 | 
+
+VTD: 16
+
+Block: 540039713003044 | 1
+
+Block: 540039713003044
+
+1
+
+Block: 540039713003045 | 0
+
+Block: 540039713003045
+
+0
+
+Block: 540039713003046 | 0
+
+Block: 540039713003046
+
+0
+
+Block: 540039713003047 | 0
+
+Block: 540039713003047
+
+0
+
+Block: 540039713003054 | 0
+
+Block: 540039713003054
+
+0
+
+Block: 540039714002000 | 232
+
+Block: 540039714002000
+
+232
+
+Block: 540039714002001 | 46
+
+Block: 540039714002001
+
+46
+
+Block: 540039714002002 | 23
+
+Block: 540039714002002
+
+23
+
+Block: 540039714002003 | 14
+
+Block: 540039714002003
+
+14
+
+Block: 540039714002004 | 0
+
+Block: 540039714002004
+
+0
+
+Block: 540039714002005 | 26
+
+Block: 540039714002005
+
+26
+
+Block: 540039714002006 | 67
+
+Block: 540039714002006
+
+67
+
+Block: 540039714002007 | 24
+
+Block: 540039714002007
+
+24
+
+Block: 540039714002008 | 582
+
+Block: 540039714002008
+
+582
+
+Block: 540039714002009 | 35
+
+Block: 540039714002009
+
+35
+
+Block: 540039714002010 | 63
+
+Block: 540039714002010
+
+63
+
+Block: 540039714002011 | 16
+
+Block: 540039714002011
+
+16
+
+Block: 540039714002012 | 48
+
+Block: 540039714002012
+
+48
+
+Block: 540039714002013 | 44
+
+Block: 540039714002013
+
+44
+
+Block: 540039714002016 | 0
+
+Block: 540039714002016
+
+0
+
+Block: 540039714002017 | 38
+
+Block: 540039714002017
+
+38
+
+Block: 540039714002018 | 16
+
+Block: 540039714002018
+
+16
+
+Block: 540039714002019 | 43
+
+Block: 540039714002019
+
+43
+
+Block: 540039714002021 | 0
+
+Block: 540039714002021
+
+0
+
+Block: 540039714002028 | 37
+
+Block: 540039714002028
+
+37
+
+Block: 540039714002029 | 60
+
+Block: 540039714002029
+
+60
+
+Block: 540039714005000 | 296
+
+Block: 540039714005000
+
+296
+
+Block: 540039714005001 | 4
+
+Block: 540039714005001
+
+4
+
+Block: 540039714005002 | 31
+
+Block: 540039714005002
+
+31
+
+Block: 540039714005003 | 96
+
+Block: 540039714005003
+
+96
+
+Block: 540039714005004 | 0
+
+Block: 540039714005004
+
+0
+
+Block: 540039714005005 | 11
+
+Block: 540039714005005
+
+11
+
+Block: 540039714005007 | 0
+
+Block: 540039714005007
+
+0
+
+Block: 540039714005008 | 0
+
+Block: 540039714005008
+
+0
+
+Block: 540039714005011 | 30
+
+Block: 540039714005011
+
+30
+
+Block: 540039714005012 | 279
+
+Block: 540039714005012
+
+279
+
+Block: 540039714005013 | 0
+
+Block: 540039714005013
+
+0
+
+Block: 540039714005014 | 0
+
+Block: 540039714005014
+
+0
+
+Block: 540039714005031 | 10
+
+Block: 540039714005031
+
+10
+
+VTD 16 Subtotal | 2,172
+
+VTD 16 Subtotal
+
+2,172
+
+VTD: 17 | 
+
+VTD: 17
+
+Block: 540039715002018 | 49
+
+Block: 540039715002018
+
+49
+
+Block: 540039715002021 | 12
+
+Block: 540039715002021
+
+12
+
+Block: 540039715002023 | 0
+
+Block: 540039715002023
+
+0
+
+Block: 540039715002024 | 0
+
+Block: 540039715002024
+
+0
+
+Block: 540039715002039 | 38
+
+Block: 540039715002039
+
+38
+
+VTD 17 Subtotal | 99
+
+VTD 17 Subtotal
+
+99
+
+VTD: 24 | 
+
+VTD: 24
+
+Block: 540039715004021 | 0
+
+Block: 540039715004021
+
+0
+
+Block: 540039715004022 | 68
+
+Block: 540039715004022
+
+68
+
+Block: 540039715004023 | 24
+
+Block: 540039715004023
+
+24
+
+Block: 540039715004024 | 70
+
+Block: 540039715004024
+
+70
+
+Block: 540039715004025 | 69
+
+Block: 540039715004025
+
+69
+
+Block: 540039715004026 | 0
+
+Block: 540039715004026
+
+0
+
+Block: 540039715004032 | 19
+
+Block: 540039715004032
+
+19
+
+Block: 540039715004037 | 5
+
+Block: 540039715004037
+
+5
+
+Block: 540039717007026 | 0
+
+Block: 540039717007026
+
+0
+
+Block: 540039717007027 | 0
+
+Block: 540039717007027
+
+0
+
+Block: 540039717007033 | 0
+
+Block: 540039717007033
+
+0
+
+Block: 540039719005005 | 0
+
+Block: 540039719005005
+
+0
+
+Block: 540039720001010 | 0
+
+Block: 540039720001010
+
+0
+
+Block: 540039720001011 | 227
+
+Block: 540039720001011
+
+227
+
+Block: 540039720001012 | 188
+
+Block: 540039720001012
+
+188
+
+Block: 540039720001014 | 52
+
+Block: 540039720001014
+
+52
+
+Block: 540039720001016 | 0
+
+Block: 540039720001016
+
+0
+
+Block: 540039720001017 | 0
+
+Block: 540039720001017
+
+0
+
+Block: 540039720001027 | 13
+
+Block: 540039720001027
+
+13
+
+Block: 540039720001028 | 89
+
+Block: 540039720001028
+
+89
+
+Block: 540039720001029 | 175
+
+Block: 540039720001029
+
+175
+
+Block: 540039720001030 | 83
+
+Block: 540039720001030
+
+83
+
+Block: 540039720001031 | 7
+
+Block: 540039720001031
+
+7
+
+Block: 540039720001032 | 106
+
+Block: 540039720001032
+
+106
+
+Block: 540039720001033 | 0
+
+Block: 540039720001033
+
+0
+
+Block: 540039720001038 | 58
+
+Block: 540039720001038
+
+58
+
+Block: 540039720001039 | 29
+
+Block: 540039720001039
+
+29
+
+Block: 540039720001040 | 23
+
+Block: 540039720001040
+
+23
+
+Block: 540039720001041 | 0
+
+Block: 540039720001041
+
+0
+
+Block: 540039720001042 | 0
+
+Block: 540039720001042
+
+0
+
+Block: 540039720001043 | 0
+
+Block: 540039720001043
+
+0
+
+Block: 540039720001044 | 0
+
+Block: 540039720001044
+
+0
+
+Block: 540039720001045 | 0
+
+Block: 540039720001045
+
+0
+
+Block: 540039720001048 | 0
+
+Block: 540039720001048
+
+0
+
+Block: 540039720003000 | 0
+
+Block: 540039720003000
+
+0
+
+Block: 540039720003001 | 331
+
+Block: 540039720003001
+
+331
+
+Block: 540039720003002 | 33
+
+Block: 540039720003002
+
+33
+
+Block: 540039720003003 | 67
+
+Block: 540039720003003
+
+67
+
+Block: 540039720003004 | 1
+
+Block: 540039720003004
+
+1
+
+Block: 540039720003005 | 37
+
+Block: 540039720003005
+
+37
+
+Block: 540039720003006 | 1
+
+Block: 540039720003006
+
+1
+
+Block: 540039720003007 | 52
+
+Block: 540039720003007
+
+52
+
+Block: 540039720003008 | 9
+
+Block: 540039720003008
+
+9
+
+Block: 540039720003009 | 81
+
+Block: 540039720003009
+
+81
+
+Block: 540039720003010 | 0
+
+Block: 540039720003010
+
+0
+
+Block: 540039720003011 | 45
+
+Block: 540039720003011
+
+45
+
+Block: 540039720003012 | 16
+
+Block: 540039720003012
+
+16
+
+Block: 540039720003013 | 104
+
+Block: 540039720003013
+
+104
+
+Block: 540039720003014 | 5
+
+Block: 540039720003014
+
+5
+
+Block: 540039720003015 | 155
+
+Block: 540039720003015
+
+155
+
+Block: 540039720003016 | 52
+
+Block: 540039720003016
+
+52
+
+Block: 540039720003017 | 53
+
+Block: 540039720003017
+
+53
+
+Block: 540039720003018 | 29
+
+Block: 540039720003018
+
+29
+
+Block: 540039720003019 | 90
+
+Block: 540039720003019
+
+90
+
+Block: 540039720003020 | 0
+
+Block: 540039720003020
+
+0
+
+Block: 540039720003021 | 0
+
+Block: 540039720003021
+
+0
+
+Block: 540039720003022 | 27
+
+Block: 540039720003022
+
+27
+
+Block: 540039720003023 | 138
+
+Block: 540039720003023
+
+138
+
+Block: 540039720003024 | 60
+
+Block: 540039720003024
+
+60
+
+Block: 540039720003025 | 19
+
+Block: 540039720003025
+
+19
+
+Block: 540039720003026 | 47
+
+Block: 540039720003026
+
+47
+
+Block: 540039720003027 | 57
+
+Block: 540039720003027
+
+57
+
+Block: 540039720003028 | 28
+
+Block: 540039720003028
+
+28
+
+Block: 540039720003029 | 243
+
+Block: 540039720003029
+
+243
+
+Block: 540039720003030 | 0
+
+Block: 540039720003030
+
+0
+
+Block: 540039720003031 | 12
+
+Block: 540039720003031
+
+12
+
+Block: 540039720003032 | 146
+
+Block: 540039720003032
+
+146
+
+Block: 540039720003033 | 43
+
+Block: 540039720003033
+
+43
+
+Block: 540039720003034 | 9
+
+Block: 540039720003034
+
+9
+
+Block: 540039720003041 | 31
+
+Block: 540039720003041
+
+31
+
+Block: 540039720003042 | 0
+
+Block: 540039720003042
+
+0
+
+Block: 540039720003048 | 2
+
+Block: 540039720003048
+
+2
+
+Block: 540039720006000 | 13
+
+Block: 540039720006000
+
+13
+
+Block: 540039720006001 | 0
+
+Block: 540039720006001
+
+0
+
+Block: 540039720006002 | 0
+
+Block: 540039720006002
+
+0
+
+Block: 540039720006003 | 316
+
+Block: 540039720006003
+
+316
+
+Block: 540039720006004 | 23
+
+Block: 540039720006004
+
+23
+
+Block: 540039720006005 | 24
+
+Block: 540039720006005
+
+24
+
+Block: 540039720006006 | 68
+
+Block: 540039720006006
+
+68
+
+Block: 540039720006007 | 161
+
+Block: 540039720006007
+
+161
+
+Block: 540039720006008 | 0
+
+Block: 540039720006008
+
+0
+
+Block: 540039720006009 | 50
+
+Block: 540039720006009
+
+50
+
+Block: 540039720006010 | 33
+
+Block: 540039720006010
+
+33
+
+Block: 540039720006011 | 1
+
+Block: 540039720006011
+
+1
+
+Block: 540039720006012 | 212
+
+Block: 540039720006012
+
+212
+
+Block: 540039720006013 | 0
+
+Block: 540039720006013
+
+0
+
+Block: 540039720006014 | 11
+
+Block: 540039720006014
+
+11
+
+Block: 540039720006015 | 0
+
+Block: 540039720006015
+
+0
+
+Block: 540039720006016 | 0
+
+Block: 540039720006016
+
+0
+
+Block: 540039720006017 | 130
+
+Block: 540039720006017
+
+130
+
+Block: 540039720006018 | 0
+
+Block: 540039720006018
+
+0
+
+Block: 540039720006019 | 32
+
+Block: 540039720006019
+
+32
+
+Block: 540039720006020 | 0
+
+Block: 540039720006020
+
+0
+
+Block: 540039720006021 | 13
+
+Block: 540039720006021
+
+13
+
+Block: 540039720006022 | 66
+
+Block: 540039720006022
+
+66
+
+Block: 540039720006023 | 0
+
+Block: 540039720006023
+
+0
+
+Block: 540039720006024 | 0
+
+Block: 540039720006024
+
+0
+
+Block: 540039720006025 | 0
+
+Block: 540039720006025
+
+0
+
+Block: 540039720006026 | 78
+
+Block: 540039720006026
+
+78
+
+Block: 540039720006027 | 16
+
+Block: 540039720006027
+
+16
+
+Block: 540039720006028 | 0
+
+Block: 540039720006028
+
+0
+
+Block: 540039720006029 | 0
+
+Block: 540039720006029
+
+0
+
+Block: 540039720006030 | 9
+
+Block: 540039720006030
+
+9
+
+Block: 540039720006031 | 6
+
+Block: 540039720006031
+
+6
+
+Block: 540039720006032 | 33
+
+Block: 540039720006032
+
+33
+
+Block: 540039720006033 | 0
+
+Block: 540039720006033
+
+0
+
+Block: 540039720006034 | 0
+
+Block: 540039720006034
+
+0
+
+VTD 24 Subtotal | 4,623
+
+VTD 24 Subtotal
+
+4,623
+
+VTD: 25 | 1,546
+
+VTD: 25
+
+1,546
+
+VTD: 25A | 1,582
+
+VTD: 25A
+
+1,582
+
+VTD: 27 | 2,080
+
+VTD: 27
+
+2,080
+
+VTD: 28 | 
+
+VTD: 28
+
+Block: 540039713001011 | 187
+
+Block: 540039713001011
+
+187
+
+Block: 540039713001012 | 0
+
+Block: 540039713001012
+
+0
+
+Block: 540039713001014 | 34
+
+Block: 540039713001014
+
+34
+
+Block: 540039713001015 | 0
+
+Block: 540039713001015
+
+0
+
+Block: 540039713001016 | 26
+
+Block: 540039713001016
+
+26
+
+Block: 540039713001017 | 858
+
+Block: 540039713001017
+
+858
+
+Block: 540039713001018 | 13
+
+Block: 540039713001018
+
+13
+
+Block: 540039713001019 | 13
+
+Block: 540039713001019
+
+13
+
+Block: 540039713001020 | 0
+
+Block: 540039713001020
+
+0
+
+Block: 540039713001021 | 28
+
+Block: 540039713001021
+
+28
+
+Block: 540039713001022 | 35
+
+Block: 540039713001022
+
+35
+
+Block: 540039713001023 | 67
+
+Block: 540039713001023
+
+67
+
+Block: 540039713001024 | 3
+
+Block: 540039713001024
+
+3
+
+Block: 540039713001025 | 7
+
+Block: 540039713001025
+
+7
+
+Block: 540039713001026 | 4
+
+Block: 540039713001026
+
+4
+
+Block: 540039713001027 | 0
+
+Block: 540039713001027
+
+0
+
+Block: 540039713001028 | 12
+
+Block: 540039713001028
+
+12
+
+Block: 540039713001029 | 5
+
+Block: 540039713001029
+
+5
+
+Block: 540039713001030 | 40
+
+Block: 540039713001030
+
+40
+
+Block: 540039713001031 | 51
+
+Block: 540039713001031
+
+51
+
+Block: 540039713001032 | 51
+
+Block: 540039713001032
+
+51
+
+Block: 540039713001033 | 11
+
+Block: 540039713001033
+
+11
+
+Block: 540039713001034 | 15
+
+Block: 540039713001034
+
+15
+
+Block: 540039713001038 | 30
+
+Block: 540039713001038
+
+30
+
+Block: 540039713001039 | 74
+
+Block: 540039713001039
+
+74
+
+Block: 540039713001040 | 101
+
+Block: 540039713001040
+
+101
+
+Block: 540039713001041 | 10
+
+Block: 540039713001041
+
+10
+
+Block: 540039713001042 | 38
+
+Block: 540039713001042
+
+38
+
+Block: 540039713001043 | 0
+
+Block: 540039713001043
+
+0
+
+Block: 540039713001044 | 18
+
+Block: 540039713001044
+
+18
+
+Block: 540039714003000 | 39
+
+Block: 540039714003000
+
+39
+
+Block: 540039714003001 | 32
+
+Block: 540039714003001
+
+32
+
+Block: 540039714003002 | 17
+
+Block: 540039714003002
+
+17
+
+Block: 540039714003003 | 0
+
+Block: 540039714003003
+
+0
+
+Block: 540039714003004 | 43
+
+Block: 540039714003004
+
+43
+
+Block: 540039714003005 | 0
+
+Block: 540039714003005
+
+0
+
+Block: 540039714003006 | 12
+
+Block: 540039714003006
+
+12
+
+Block: 540039714003007 | 0
+
+Block: 540039714003007
+
+0
+
+Block: 540039714003008 | 0
+
+Block: 540039714003008
+
+0
+
+Block: 540039714003009 | 38
+
+Block: 540039714003009
+
+38
+
+Block: 540039714003010 | 0
+
+Block: 540039714003010
+
+0
+
+Block: 540039714003011 | 0
+
+Block: 540039714003011
+
+0
+
+Block: 540039714003012 | 0
+
+Block: 540039714003012
+
+0
+
+Block: 540039714003013 | 1
+
+Block: 540039714003013
+
+1
+
+Block: 540039714003014 | 135
+
+Block: 540039714003014
+
+135
+
+Block: 540039714003015 | 0
+
+Block: 540039714003015
+
+0
+
+Block: 540039714003016 | 0
+
+Block: 540039714003016
+
+0
+
+Block: 540039714003017 | 31
+
+Block: 540039714003017
+
+31
+
+Block: 540039714003020 | 5
+
+Block: 540039714003020
+
+5
+
+Block: 540039714003021 | 7
+
+Block: 540039714003021
+
+7
+
+Block: 540039714003022 | 5
+
+Block: 540039714003022
+
+5
+
+Block: 540039714003023 | 6
+
+Block: 540039714003023
+
+6
+
+Block: 540039714003024 | 0
+
+Block: 540039714003024
+
+0
+
+Block: 540039714003025 | 0
+
+Block: 540039714003025
+
+0
+
+Block: 540039714003026 | 162
+
+Block: 540039714003026
+
+162
+
+Block: 540039714003027 | 2
+
+Block: 540039714003027
+
+2
+
+Block: 540039714003028 | 35
+
+Block: 540039714003028
+
+35
+
+Block: 540039714003029 | 366
+
+Block: 540039714003029
+
+366
+
+Block: 540039714003030 | 23
+
+Block: 540039714003030
+
+23
+
+Block: 540039714003031 | 1,157
+
+Block: 540039714003031
+
+1,157
+
+Block: 540039714003032 | 0
+
+Block: 540039714003032
+
+0
+
+Block: 540039714003033 | 12
+
+Block: 540039714003033
+
+12
+
+Block: 540039714003034 | 10
+
+Block: 540039714003034
+
+10
+
+Block: 540039714003035 | 0
+
+Block: 540039714003035
+
+0
+
+Block: 540039714003036 | 0
+
+Block: 540039714003036
+
+0
+
+Block: 540039714003037 | 0
+
+Block: 540039714003037
+
+0
+
+Block: 540039714003038 | 0
+
+Block: 540039714003038
+
+0
+
+Block: 540039714003039 | 0
+
+Block: 540039714003039
+
+0
+
+Block: 540039715002019 | 10
+
+Block: 540039715002019
+
+10
+
+Block: 540039715002020 | 24
+
+Block: 540039715002020
+
+24
+
+Block: 540039715002022 | 102
+
+Block: 540039715002022
+
+102
+
+Block: 540039715002025 | 0
+
+Block: 540039715002025
+
+0
+
+Block: 540039715002026 | 3
+
+Block: 540039715002026
+
+3
+
+Block: 540039715002034 | 0
+
+Block: 540039715002034
+
+0
+
+Block: 540039715002040 | 7
+
+Block: 540039715002040
+
+7
+
+Block: 540039715003032 | 0
+
+Block: 540039715003032
+
+0
+
+Block: 540039720001000 | 0
+
+Block: 540039720001000
+
+0
+
+VTD 28 Subtotal | 4,015
+
+VTD 28 Subtotal
+
+4,015
+
+VTD: 49 | 1,564
+
+VTD: 49
+
+1,564
+
+VTD: 5 | 
+
+VTD: 5
+
+Block: 540039715004033 | 12
+
+Block: 540039715004033
+
+12
+
+Block: 540039715004034 | 0
+
+Block: 540039715004034
+
+0
+
+Block: 540039715004035 | 1
+
+Block: 540039715004035
+
+1
+
+Block: 540039720001015 | 0
+
+Block: 540039720001015
+
+0
+
+Block: 540039720001018 | 0
+
+Block: 540039720001018
+
+0
+
+Block: 540039720001037 | 43
+
+Block: 540039720001037
+
+43
+
+VTD 5 Subtotal | 56
+
+VTD 5 Subtotal
+
+56
+
+Berkeley WV County Subtotal | 17,744
+
+Berkeley WV County Subtotal
+
+17,744
+
+District 63 Subtotal | 17,744
+
+District 63 Subtotal
+
+17,744
+
+District 64 | 
+
+District 64
+
+Berkeley WV County | 
+
+Berkeley WV County
+
+VTD: 1 | 
+
+VTD: 1
+
+Block: 540039717006025 | 13
+
+Block: 540039717006025
+
+13
+
+Block: 540039717006026 | 9
+
+Block: 540039717006026
+
+9
+
+Block: 540039717007018 | 4
+
+Block: 540039717007018
+
+4
+
+VTD 1 Subtotal | 26
+
+VTD 1 Subtotal
+
+26
+
+VTD: 22 | 
+
+VTD: 22
+
+Block: 540039717004004 | 0
+
+Block: 540039717004004
+
+0
+
+Block: 540039717004006 | 0
+
+Block: 540039717004006
+
+0
+
+Block: 540039719002021 | 5
+
+Block: 540039719002021
+
+5
+
+Block: 540039719002027 | 14
+
+Block: 540039719002027
+
+14
+
+Block: 540039719002039 | 9
+
+Block: 540039719002039
+
+9
+
+Block: 540039719002040 | 0
+
+Block: 540039719002040
+
+0
+
+Block: 540039719002045 | 0
+
+Block: 540039719002045
+
+0
+
+Block: 540039719002051 | 0
+
+Block: 540039719002051
+
+0
+
+Block: 540039719002052 | 4
+
+Block: 540039719002052
+
+4
+
+Block: 540039719003000 | 0
+
+Block: 540039719003000
+
+0
+
+Block: 540039719003001 | 42
+
+Block: 540039719003001
+
+42
+
+Block: 540039719003002 | 0
+
+Block: 540039719003002
+
+0
+
+Block: 540039719005019 | 39
+
+Block: 540039719005019
+
+39
+
+Block: 540039719005021 | 76
+
+Block: 540039719005021
+
+76
+
+Block: 540039719005022 | 97
+
+Block: 540039719005022
+
+97
+
+Block: 540039719005023 | 57
+
+Block: 540039719005023
+
+57
+
+Block: 540039719005024 | 30
+
+Block: 540039719005024
+
+30
+
+Block: 540039719005025 | 44
+
+Block: 540039719005025
+
+44
+
+Block: 540039719005026 | 40
+
+Block: 540039719005026
+
+40
+
+Block: 540039719005027 | 22
+
+Block: 540039719005027
+
+22
+
+Block: 540039719005028 | 2
+
+Block: 540039719005028
+
+2
+
+Block: 540039719005031 | 2
+
+Block: 540039719005031
+
+2
+
+Block: 540039719005032 | 93
+
+Block: 540039719005032
+
+93
+
+Block: 540039719005033 | 0
+
+Block: 540039719005033
+
+0
+
+Block: 540039719005034 | 21
+
+Block: 540039719005034
+
+21
+
+Block: 540039719005036 | 0
+
+Block: 540039719005036
+
+0
+
+VTD 22 Subtotal | 597
+
+VTD 22 Subtotal
+
+597
+
+VTD: 24 | 
+
+VTD: 24
+
+Block: 540039717007014 | 14
+
+Block: 540039717007014
+
+14
+
+Block: 540039717007019 | 26
+
+Block: 540039717007019
+
+26
+
+Block: 540039717007030 | 26
+
+Block: 540039717007030
+
+26
+
+Block: 540039717007031 | 19
+
+Block: 540039717007031
+
+19
+
+Block: 540039719005000 | 83
+
+Block: 540039719005000
+
+83
+
+Block: 540039719005001 | 0
+
+Block: 540039719005001
+
+0
+
+Block: 540039719005002 | 0
+
+Block: 540039719005002
+
+0
+
+Block: 540039719005003 | 0
+
+Block: 540039719005003
+
+0
+
+Block: 540039719005004 | 0
+
+Block: 540039719005004
+
+0
+
+Block: 540039719005006 | 0
+
+Block: 540039719005006
+
+0
+
+Block: 540039719005007 | 46
+
+Block: 540039719005007
+
+46
+
+Block: 540039719005008 | 0
+
+Block: 540039719005008
+
+0
+
+Block: 540039719005009 | 0
+
+Block: 540039719005009
+
+0
+
+Block: 540039719005010 | 0
+
+Block: 540039719005010
+
+0
+
+Block: 540039719005011 | 0
+
+Block: 540039719005011
+
+0
+
+Block: 540039719005012 | 0
+
+Block: 540039719005012
+
+0
+
+Block: 540039719005013 | 0
+
+Block: 540039719005013
+
+0
+
+Block: 540039719005014 | 0
+
+Block: 540039719005014
+
+0
+
+Block: 540039719005015 | 0
+
+Block: 540039719005015
+
+0
+
+Block: 540039719005017 | 2
+
+Block: 540039719005017
+
+2
+
+Block: 540039719005018 | 2
+
+Block: 540039719005018
+
+2
+
+Block: 540039719005020 | 0
+
+Block: 540039719005020
+
+0
+
+Block: 540039719005029 | 0
+
+Block: 540039719005029
+
+0
+
+Block: 540039719005030 | 0
+
+Block: 540039719005030
+
+0
+
+Block: 540039719005066 | 5
+
+Block: 540039719005066
+
+5
+
+Block: 540039719005067 | 0
+
+Block: 540039719005067
+
+0
+
+VTD 24 Subtotal | 223
+
+VTD 24 Subtotal
+
+223
+
+VTD: 29 | 1,539
+
+VTD: 29
+
+1,539
+
+VTD: 31 | 4,274
+
+VTD: 31
+
+4,274
+
+VTD: 32 | 2,117
+
+VTD: 32
+
+2,117
+
+VTD: 34 | 2,067
+
+VTD: 34
+
+2,067
+
+VTD: 35 | 2,220
+
+VTD: 35
+
+2,220
+
+VTD: 36 | 
+
+VTD: 36
+
+Block: 540039721012000 | 175
+
+Block: 540039721012000
+
+175
+
+Block: 540039721012001 | 76
+
+Block: 540039721012001
+
+76
+
+Block: 540039721012014 | 14
+
+Block: 540039721012014
+
+14
+
+Block: 540039721012016 | 303
+
+Block: 540039721012016
+
+303
+
+Block: 540039721012017 | 13
+
+Block: 540039721012017
+
+13
+
+Block: 540039721012018 | 9
+
+Block: 540039721012018
+
+9
+
+Block: 540039721012019 | 0
+
+Block: 540039721012019
+
+0
+
+Block: 540039721012020 | 14
+
+Block: 540039721012020
+
+14
+
+Block: 540039721012021 | 26
+
+Block: 540039721012021
+
+26
+
+Block: 540039721012022 | 12
+
+Block: 540039721012022
+
+12
+
+Block: 540039721012023 | 7
+
+Block: 540039721012023
+
+7
+
+Block: 540039721012024 | 179
+
+Block: 540039721012024
+
+179
+
+Block: 540039721012025 | 13
+
+Block: 540039721012025
+
+13
+
+Block: 540039721012028 | 2
+
+Block: 540039721012028
+
+2
+
+Block: 540039721012029 | 1
+
+Block: 540039721012029
+
+1
+
+Block: 540039721012030 | 42
+
+Block: 540039721012030
+
+42
+
+Block: 540039721012032 | 10
+
+Block: 540039721012032
+
+10
+
+Block: 540039721012037 | 10
+
+Block: 540039721012037
+
+10
+
+Block: 540039721012038 | 2
+
+Block: 540039721012038
+
+2
+
+Block: 540039721021013 | 82
+
+Block: 540039721021013
+
+82
+
+Block: 540039721021014 | 60
+
+Block: 540039721021014
+
+60
+
+Block: 540039721021015 | 86
+
+Block: 540039721021015
+
+86
+
+Block: 540039721021016 | 236
+
+Block: 540039721021016
+
+236
+
+Block: 540039721021017 | 3
+
+Block: 540039721021017
+
+3
+
+Block: 540039721021018 | 14
+
+Block: 540039721021018
+
+14
+
+Block: 540039721021019 | 0
+
+Block: 540039721021019
+
+0
+
+Block: 540039721021020 | 3
+
+Block: 540039721021020
+
+3
+
+Block: 540039721021021 | 0
+
+Block: 540039721021021
+
+0
+
+Block: 540039721021022 | 9
+
+Block: 540039721021022
+
+9
+
+Block: 540039721026009 | 16
+
+Block: 540039721026009
+
+16
+
+Block: 540039721026037 | 9
+
+Block: 540039721026037
+
+9
+
+Block: 540039721026038 | 9
+
+Block: 540039721026038
+
+9
+
+Block: 540039721026042 | 253
+
+Block: 540039721026042
+
+253
+
+Block: 540039721026043 | 0
+
+Block: 540039721026043
+
+0
+
+Block: 540039721026044 | 34
+
+Block: 540039721026044
+
+34
+
+Block: 540039721026045 | 2
+
+Block: 540039721026045
+
+2
+
+Block: 540039721026046 | 106
+
+Block: 540039721026046
+
+106
+
+Block: 540039721026047 | 65
+
+Block: 540039721026047
+
+65
+
+Block: 540039721026048 | 6
+
+Block: 540039721026048
+
+6
+
+Block: 540039721026049 | 34
+
+Block: 540039721026049
+
+34
+
+Block: 540039721026050 | 0
+
+Block: 540039721026050
+
+0
+
+Block: 540039721026051 | 0
+
+Block: 540039721026051
+
+0
+
+Block: 540039721026052 | 3
+
+Block: 540039721026052
+
+3
+
+Block: 540039721026053 | 1
+
+Block: 540039721026053
+
+1
+
+Block: 540039721026054 | 21
+
+Block: 540039721026054
+
+21
+
+Block: 540039721026055 | 98
+
+Block: 540039721026055
+
+98
+
+Block: 540039721026057 | 2
+
+Block: 540039721026057
+
+2
+
+VTD 36 Subtotal | 2,060
+
+VTD 36 Subtotal
+
+2,060
+
+VTD: 37 | 
+
+VTD: 37
+
+Block: 540039719004007 | 0
+
+Block: 540039719004007
+
+0
+
+Block: 540039719004010 | 0
+
+Block: 540039719004010
+
+0
+
+Block: 540039721022012 | 56
+
+Block: 540039721022012
+
+56
+
+Block: 540039721022013 | 0
+
+Block: 540039721022013
+
+0
+
+Block: 540039721022014 | 609
+
+Block: 540039721022014
+
+609
+
+Block: 540039721022015 | 66
+
+Block: 540039721022015
+
+66
+
+Block: 540039721022017 | 86
+
+Block: 540039721022017
+
+86
+
+Block: 540039721022019 | 40
+
+Block: 540039721022019
+
+40
+
+Block: 540039721022020 | 56
+
+Block: 540039721022020
+
+56
+
+Block: 540039721022021 | 110
+
+Block: 540039721022021
+
+110
+
+Block: 540039721022022 | 15
+
+Block: 540039721022022
+
+15
+
+Block: 540039721022024 | 63
+
+Block: 540039721022024
+
+63
+
+Block: 540039721022025 | 33
+
+Block: 540039721022025
+
+33
+
+Block: 540039721025000 | 447
+
+Block: 540039721025000
+
+447
+
+Block: 540039721025001 | 11
+
+Block: 540039721025001
+
+11
+
+Block: 540039721025002 | 7
+
+Block: 540039721025002
+
+7
+
+Block: 540039721025003 | 2
+
+Block: 540039721025003
+
+2
+
+Block: 540039721025004 | 13
+
+Block: 540039721025004
+
+13
+
+Block: 540039721025005 | 24
+
+Block: 540039721025005
+
+24
+
+Block: 540039721025006 | 46
+
+Block: 540039721025006
+
+46
+
+Block: 540039721025007 | 3
+
+Block: 540039721025007
+
+3
+
+Block: 540039721025008 | 43
+
+Block: 540039721025008
+
+43
+
+Block: 540039721025009 | 0
+
+Block: 540039721025009
+
+0
+
+Block: 540039721025010 | 0
+
+Block: 540039721025010
+
+0
+
+Block: 540039721025011 | 106
+
+Block: 540039721025011
+
+106
+
+Block: 540039721025012 | 91
+
+Block: 540039721025012
+
+91
+
+Block: 540039721025013 | 54
+
+Block: 540039721025013
+
+54
+
+Block: 540039721025014 | 10
+
+Block: 540039721025014
+
+10
+
+Block: 540039721025015 | 36
+
+Block: 540039721025015
+
+36
+
+Block: 540039721025016 | 0
+
+Block: 540039721025016
+
+0
+
+Block: 540039721025017 | 58
+
+Block: 540039721025017
+
+58
+
+Block: 540039721025018 | 6
+
+Block: 540039721025018
+
+6
+
+Block: 540039721026000 | 0
+
+Block: 540039721026000
+
+0
+
+Block: 540039721026032 | 143
+
+Block: 540039721026032
+
+143
+
+Block: 540039721026034 | 15
+
+Block: 540039721026034
+
+15
+
+Block: 540039721026035 | 0
+
+Block: 540039721026035
+
+0
+
+Block: 540039721026036 | 206
+
+Block: 540039721026036
+
+206
+
+Block: 540039721026039 | 2
+
+Block: 540039721026039
+
+2
+
+Block: 540039721026040 | 2
+
+Block: 540039721026040
+
+2
+
+Block: 540039721026041 | 5
+
+Block: 540039721026041
+
+5
+
+Block: 540039721026056 | 1
+
+Block: 540039721026056
+
+1
+
+VTD 37 Subtotal | 2,465
+
+VTD 37 Subtotal
+
+2,465
+
+VTD: 46 | 
+
+VTD: 46
+
+Block: 540039718001075 | 178
+
+Block: 540039718001075
+
+178
+
+Block: 540039718001076 | 0
+
+Block: 540039718001076
+
+0
+
+Block: 540039718001077 | 0
+
+Block: 540039718001077
+
+0
+
+Block: 540039718001078 | 4
+
+Block: 540039718001078
+
+4
+
+Block: 540039718001080 | 5
+
+Block: 540039718001080
+
+5
+
+Block: 540039718001081 | 6
+
+Block: 540039718001081
+
+6
+
+Block: 540039718001082 | 37
+
+Block: 540039718001082
+
+37
+
+Block: 540039718001083 | 1
+
+Block: 540039718001083
+
+1
+
+Block: 540039718001087 | 115
+
+Block: 540039718001087
+
+115
+
+Block: 540039718001088 | 17
+
+Block: 540039718001088
+
+17
+
+VTD 46 Subtotal | 363
+
+VTD 46 Subtotal
+
+363
+
+VTD: 50 | 344
+
+VTD: 50
+
+344
+
+Berkeley WV County Subtotal | 18,295
+
+Berkeley WV County Subtotal
+
+18,295
+
+District 64 Subtotal | 18,295
+
+District 64 Subtotal
+
+18,295
+
+District 65 | 
+
+District 65
+
+Jefferson WV County | 
+
+Jefferson WV County
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540379724021018 | 69
+
+Block: 540379724021018
+
+69
+
+Block: 540379724021019 | 138
+
+Block: 540379724021019
+
+138
+
+Block: 540379724021020 | 84
+
+Block: 540379724021020
+
+84
+
+Block: 540379724021021 | 96
+
+Block: 540379724021021
+
+96
+
+Block: 540379724021022 | 0
+
+Block: 540379724021022
+
+0
+
+Block: 540379724021023 | 0
+
+Block: 540379724021023
+
+0
+
+Block: 540379724021024 | 0
+
+Block: 540379724021024
+
+0
+
+Block: 540379724021029 | 23
+
+Block: 540379724021029
+
+23
+
+Block: 540379724021031 | 0
+
+Block: 540379724021031
+
+0
+
+Block: 540379724021032 | 0
+
+Block: 540379724021032
+
+0
+
+Block: 540379724021033 | 0
+
+Block: 540379724021033
+
+0
+
+Block: 540379724021034 | 0
+
+Block: 540379724021034
+
+0
+
+Block: 540379724021035 | 0
+
+Block: 540379724021035
+
+0
+
+Block: 540379724021036 | 0
+
+Block: 540379724021036
+
+0
+
+Block: 540379724021037 | 0
+
+Block: 540379724021037
+
+0
+
+Block: 540379724021038 | 0
+
+Block: 540379724021038
+
+0
+
+Block: 540379724021039 | 0
+
+Block: 540379724021039
+
+0
+
+Block: 540379724021040 | 0
+
+Block: 540379724021040
+
+0
+
+Block: 540379724021041 | 36
+
+Block: 540379724021041
+
+36
+
+Block: 540379724021042 | 48
+
+Block: 540379724021042
+
+48
+
+Block: 540379724021043 | 0
+
+Block: 540379724021043
+
+0
+
+Block: 540379724021048 | 0
+
+Block: 540379724021048
+
+0
+
+Block: 540379724021049 | 83
+
+Block: 540379724021049
+
+83
+
+Block: 540379724021050 | 107
+
+Block: 540379724021050
+
+107
+
+Block: 540379724021051 | 42
+
+Block: 540379724021051
+
+42
+
+Block: 540379724021052 | 46
+
+Block: 540379724021052
+
+46
+
+Block: 540379724021053 | 2
+
+Block: 540379724021053
+
+2
+
+Block: 540379724021054 | 5
+
+Block: 540379724021054
+
+5
+
+Block: 540379724021055 | 0
+
+Block: 540379724021055
+
+0
+
+Block: 540379724021056 | 67
+
+Block: 540379724021056
+
+67
+
+Block: 540379724021057 | 0
+
+Block: 540379724021057
+
+0
+
+Block: 540379724021058 | 0
+
+Block: 540379724021058
+
+0
+
+Block: 540379724021059 | 0
+
+Block: 540379724021059
+
+0
+
+Block: 540379724021060 | 0
+
+Block: 540379724021060
+
+0
+
+Block: 540379724021061 | 0
+
+Block: 540379724021061
+
+0
+
+Block: 540379724021062 | 0
+
+Block: 540379724021062
+
+0
+
+Block: 540379724021068 | 0
+
+Block: 540379724021068
+
+0
+
+Block: 540379724021069 | 0
+
+Block: 540379724021069
+
+0
+
+Block: 540379724021073 | 0
+
+Block: 540379724021073
+
+0
+
+Block: 540379724021075 | 0
+
+Block: 540379724021075
+
+0
+
+Block: 540379724021076 | 0
+
+Block: 540379724021076
+
+0
+
+Block: 540379724021077 | 0
+
+Block: 540379724021077
+
+0
+
+Block: 540379724021078 | 0
+
+Block: 540379724021078
+
+0
+
+Block: 540379724021079 | 0
+
+Block: 540379724021079
+
+0
+
+Block: 540379724021080 | 0
+
+Block: 540379724021080
+
+0
+
+Block: 540379724021081 | 0
+
+Block: 540379724021081
+
+0
+
+Block: 540379724021082 | 0
+
+Block: 540379724021082
+
+0
+
+Block: 540379724021083 | 0
+
+Block: 540379724021083
+
+0
+
+Block: 540379724021084 | 0
+
+Block: 540379724021084
+
+0
+
+Block: 540379724021085 | 0
+
+Block: 540379724021085
+
+0
+
+Block: 540379724021086 | 0
+
+Block: 540379724021086
+
+0
+
+Block: 540379724021092 | 0
+
+Block: 540379724021092
+
+0
+
+Block: 540379724021093 | 0
+
+Block: 540379724021093
+
+0
+
+Block: 540379724021094 | 12
+
+Block: 540379724021094
+
+12
+
+Block: 540379725031010 | 0
+
+Block: 540379725031010
+
+0
+
+Block: 540379725031089 | 53
+
+Block: 540379725031089
+
+53
+
+VTD 12 Subtotal | 911
+
+VTD 12 Subtotal
+
+911
+
+VTD: 13 | 
+
+VTD: 13
+
+Block: 540379726011095 | 0
+
+Block: 540379726011095
+
+0
+
+Block: 540379726011096 | 0
+
+Block: 540379726011096
+
+0
+
+Block: 540379726011097 | 38
+
+Block: 540379726011097
+
+38
+
+Block: 540379726011100 | 4
+
+Block: 540379726011100
+
+4
+
+Block: 540379726011101 | 0
+
+Block: 540379726011101
+
+0
+
+Block: 540379726011104 | 0
+
+Block: 540379726011104
+
+0
+
+Block: 540379726022043 | 220
+
+Block: 540379726022043
+
+220
+
+Block: 540379726022044 | 0
+
+Block: 540379726022044
+
+0
+
+Block: 540379726022045 | 32
+
+Block: 540379726022045
+
+32
+
+Block: 540379726022046 | 2
+
+Block: 540379726022046
+
+2
+
+Block: 540379726022047 | 0
+
+Block: 540379726022047
+
+0
+
+Block: 540379726022048 | 0
+
+Block: 540379726022048
+
+0
+
+Block: 540379726022051 | 4
+
+Block: 540379726022051
+
+4
+
+Block: 540379726022052 | 2
+
+Block: 540379726022052
+
+2
+
+Block: 540379726022053 | 10
+
+Block: 540379726022053
+
+10
+
+Block: 540379726022054 | 0
+
+Block: 540379726022054
+
+0
+
+Block: 540379726022055 | 0
+
+Block: 540379726022055
+
+0
+
+Block: 540379726022056 | 0
+
+Block: 540379726022056
+
+0
+
+Block: 540379726022057 | 33
+
+Block: 540379726022057
+
+33
+
+Block: 540379726022058 | 9
+
+Block: 540379726022058
+
+9
+
+Block: 540379726022059 | 16
+
+Block: 540379726022059
+
+16
+
+Block: 540379726022060 | 54
+
+Block: 540379726022060
+
+54
+
+Block: 540379726022061 | 2
+
+Block: 540379726022061
+
+2
+
+Block: 540379726022062 | 0
+
+Block: 540379726022062
+
+0
+
+Block: 540379726022063 | 0
+
+Block: 540379726022063
+
+0
+
+Block: 540379726022064 | 0
+
+Block: 540379726022064
+
+0
+
+VTD 13 Subtotal | 426
+
+VTD 13 Subtotal
+
+426
+
+VTD: 16 | 
+
+VTD: 16
+
+Block: 540379725031063 | 0
+
+Block: 540379725031063
+
+0
+
+Block: 540379725031064 | 0
+
+Block: 540379725031064
+
+0
+
+Block: 540379725031066 | 0
+
+Block: 540379725031066
+
+0
+
+Block: 540379725031068 | 0
+
+Block: 540379725031068
+
+0
+
+Block: 540379725031069 | 0
+
+Block: 540379725031069
+
+0
+
+Block: 540379725031070 | 0
+
+Block: 540379725031070
+
+0
+
+Block: 540379725031071 | 12
+
+Block: 540379725031071
+
+12
+
+Block: 540379725031073 | 137
+
+Block: 540379725031073
+
+137
+
+Block: 540379725031085 | 0
+
+Block: 540379725031085
+
+0
+
+Block: 540379725061001 | 2
+
+Block: 540379725061001
+
+2
+
+Block: 540379725061002 | 5
+
+Block: 540379725061002
+
+5
+
+Block: 540379725061003 | 43
+
+Block: 540379725061003
+
+43
+
+Block: 540379725061004 | 2
+
+Block: 540379725061004
+
+2
+
+Block: 540379725061005 | 166
+
+Block: 540379725061005
+
+166
+
+Block: 540379725061006 | 84
+
+Block: 540379725061006
+
+84
+
+Block: 540379725061007 | 0
+
+Block: 540379725061007
+
+0
+
+Block: 540379725061008 | 0
+
+Block: 540379725061008
+
+0
+
+Block: 540379725061009 | 0
+
+Block: 540379725061009
+
+0
+
+Block: 540379725061010 | 0
+
+Block: 540379725061010
+
+0
+
+Block: 540379725061011 | 0
+
+Block: 540379725061011
+
+0
+
+Block: 540379725061012 | 0
+
+Block: 540379725061012
+
+0
+
+Block: 540379725061013 | 0
+
+Block: 540379725061013
+
+0
+
+Block: 540379725061015 | 24
+
+Block: 540379725061015
+
+24
+
+Block: 540379725061016 | 0
+
+Block: 540379725061016
+
+0
+
+Block: 540379725061017 | 0
+
+Block: 540379725061017
+
+0
+
+Block: 540379725061018 | 0
+
+Block: 540379725061018
+
+0
+
+Block: 540379725061019 | 0
+
+Block: 540379725061019
+
+0
+
+Block: 540379725061020 | 0
+
+Block: 540379725061020
+
+0
+
+Block: 540379725061054 | 0
+
+Block: 540379725061054
+
+0
+
+Block: 540379725061055 | 0
+
+Block: 540379725061055
+
+0
+
+Block: 540379725061056 | 0
+
+Block: 540379725061056
+
+0
+
+Block: 540379725061057 | 0
+
+Block: 540379725061057
+
+0
+
+Block: 540379725061058 | 0
+
+Block: 540379725061058
+
+0
+
+Block: 540379725061090 | 6
+
+Block: 540379725061090
+
+6
+
+VTD 16 Subtotal | 481
+
+VTD 16 Subtotal
+
+481
+
+VTD: 19 | 
+
+VTD: 19
+
+Block: 540379728001000 | 0
+
+Block: 540379728001000
+
+0
+
+Block: 540379728001001 | 3
+
+Block: 540379728001001
+
+3
+
+Block: 540379728001002 | 0
+
+Block: 540379728001002
+
+0
+
+Block: 540379728001003 | 10
+
+Block: 540379728001003
+
+10
+
+Block: 540379728001004 | 0
+
+Block: 540379728001004
+
+0
+
+Block: 540379728001005 | 0
+
+Block: 540379728001005
+
+0
+
+Block: 540379728001006 | 0
+
+Block: 540379728001006
+
+0
+
+Block: 540379728001007 | 0
+
+Block: 540379728001007
+
+0
+
+Block: 540379728001008 | 0
+
+Block: 540379728001008
+
+0
+
+Block: 540379728001009 | 0
+
+Block: 540379728001009
+
+0
+
+Block: 540379728001017 | 6
+
+Block: 540379728001017
+
+6
+
+Block: 540379728001021 | 0
+
+Block: 540379728001021
+
+0
+
+Block: 540379728001022 | 0
+
+Block: 540379728001022
+
+0
+
+VTD 19 Subtotal | 19
+
+VTD 19 Subtotal
+
+19
+
+VTD: 2 | 1,739
+
+VTD: 2
+
+1,739
+
+VTD: 22 | 
+
+VTD: 22
+
+Block: 540379725011023 | 7
+
+Block: 540379725011023
+
+7
+
+Block: 540379725011024 | 0
+
+Block: 540379725011024
+
+0
+
+Block: 540379725011028 | 3
+
+Block: 540379725011028
+
+3
+
+Block: 540379725011041 | 14
+
+Block: 540379725011041
+
+14
+
+Block: 540379725011042 | 0
+
+Block: 540379725011042
+
+0
+
+Block: 540379725011045 | 0
+
+Block: 540379725011045
+
+0
+
+Block: 540379725011051 | 3
+
+Block: 540379725011051
+
+3
+
+Block: 540379725011052 | 0
+
+Block: 540379725011052
+
+0
+
+Block: 540379725011053 | 113
+
+Block: 540379725011053
+
+113
+
+Block: 540379725011054 | 0
+
+Block: 540379725011054
+
+0
+
+Block: 540379725011055 | 2
+
+Block: 540379725011055
+
+2
+
+Block: 540379725011056 | 14
+
+Block: 540379725011056
+
+14
+
+Block: 540379725011057 | 23
+
+Block: 540379725011057
+
+23
+
+Block: 540379725011058 | 86
+
+Block: 540379725011058
+
+86
+
+Block: 540379725011059 | 0
+
+Block: 540379725011059
+
+0
+
+Block: 540379725011060 | 38
+
+Block: 540379725011060
+
+38
+
+Block: 540379725011061 | 0
+
+Block: 540379725011061
+
+0
+
+Block: 540379725011062 | 2
+
+Block: 540379725011062
+
+2
+
+Block: 540379725011063 | 0
+
+Block: 540379725011063
+
+0
+
+Block: 540379725011064 | 8
+
+Block: 540379725011064
+
+8
+
+Block: 540379725011065 | 0
+
+Block: 540379725011065
+
+0
+
+Block: 540379725011066 | 15
+
+Block: 540379725011066
+
+15
+
+Block: 540379725011067 | 70
+
+Block: 540379725011067
+
+70
+
+Block: 540379725011068 | 0
+
+Block: 540379725011068
+
+0
+
+Block: 540379725011069 | 2
+
+Block: 540379725011069
+
+2
+
+Block: 540379725011070 | 19
+
+Block: 540379725011070
+
+19
+
+Block: 540379725011071 | 93
+
+Block: 540379725011071
+
+93
+
+Block: 540379725011072 | 0
+
+Block: 540379725011072
+
+0
+
+Block: 540379725011073 | 2
+
+Block: 540379725011073
+
+2
+
+Block: 540379725011074 | 35
+
+Block: 540379725011074
+
+35
+
+Block: 540379725011075 | 0
+
+Block: 540379725011075
+
+0
+
+Block: 540379725011091 | 37
+
+Block: 540379725011091
+
+37
+
+Block: 540379725011092 | 62
+
+Block: 540379725011092
+
+62
+
+Block: 540379725011093 | 0
+
+Block: 540379725011093
+
+0
+
+Block: 540379725011094 | 0
+
+Block: 540379725011094
+
+0
+
+Block: 540379725011095 | 47
+
+Block: 540379725011095
+
+47
+
+Block: 540379725011096 | 0
+
+Block: 540379725011096
+
+0
+
+Block: 540379725011097 | 0
+
+Block: 540379725011097
+
+0
+
+Block: 540379725011098 | 0
+
+Block: 540379725011098
+
+0
+
+Block: 540379725011099 | 0
+
+Block: 540379725011099
+
+0
+
+Block: 540379725011100 | 0
+
+Block: 540379725011100
+
+0
+
+Block: 540379725011101 | 0
+
+Block: 540379725011101
+
+0
+
+Block: 540379725011102 | 51
+
+Block: 540379725011102
+
+51
+
+Block: 540379725011103 | 0
+
+Block: 540379725011103
+
+0
+
+Block: 540379725011104 | 0
+
+Block: 540379725011104
+
+0
+
+Block: 540379725011105 | 0
+
+Block: 540379725011105
+
+0
+
+Block: 540379725011106 | 0
+
+Block: 540379725011106
+
+0
+
+Block: 540379725011107 | 66
+
+Block: 540379725011107
+
+66
+
+Block: 540379725011108 | 2
+
+Block: 540379725011108
+
+2
+
+Block: 540379725011109 | 0
+
+Block: 540379725011109
+
+0
+
+Block: 540379725011110 | 55
+
+Block: 540379725011110
+
+55
+
+Block: 540379725011111 | 74
+
+Block: 540379725011111
+
+74
+
+Block: 540379725011112 | 33
+
+Block: 540379725011112
+
+33
+
+Block: 540379725011113 | 59
+
+Block: 540379725011113
+
+59
+
+Block: 540379725011114 | 62
+
+Block: 540379725011114
+
+62
+
+Block: 540379725011115 | 43
+
+Block: 540379725011115
+
+43
+
+Block: 540379725011116 | 0
+
+Block: 540379725011116
+
+0
+
+Block: 540379725011117 | 0
+
+Block: 540379725011117
+
+0
+
+Block: 540379725011118 | 34
+
+Block: 540379725011118
+
+34
+
+Block: 540379725011119 | 0
+
+Block: 540379725011119
+
+0
+
+Block: 540379725011120 | 0
+
+Block: 540379725011120
+
+0
+
+Block: 540379728004022 | 5
+
+Block: 540379728004022
+
+5
+
+VTD 22 Subtotal | 1,179
+
+VTD 22 Subtotal
+
+1,179
+
+VTD: 23 | 2,973
+
+VTD: 23
+
+2,973
+
+VTD: 27 | 
+
+VTD: 27
+
+Block: 540379723001014 | 0
+
+Block: 540379723001014
+
+0
+
+Block: 540379723001018 | 14
+
+Block: 540379723001018
+
+14
+
+Block: 540379723001021 | 0
+
+Block: 540379723001021
+
+0
+
+Block: 540379723001022 | 0
+
+Block: 540379723001022
+
+0
+
+Block: 540379723001023 | 0
+
+Block: 540379723001023
+
+0
+
+Block: 540379723002034 | 0
+
+Block: 540379723002034
+
+0
+
+Block: 540379724021004 | 12
+
+Block: 540379724021004
+
+12
+
+Block: 540379724021005 | 0
+
+Block: 540379724021005
+
+0
+
+Block: 540379724021006 | 0
+
+Block: 540379724021006
+
+0
+
+Block: 540379724021007 | 1
+
+Block: 540379724021007
+
+1
+
+Block: 540379724021014 | 0
+
+Block: 540379724021014
+
+0
+
+Block: 540379724022002 | 0
+
+Block: 540379724022002
+
+0
+
+Block: 540379724022003 | 0
+
+Block: 540379724022003
+
+0
+
+Block: 540379724022006 | 0
+
+Block: 540379724022006
+
+0
+
+Block: 540379724022008 | 0
+
+Block: 540379724022008
+
+0
+
+Block: 540379724022009 | 0
+
+Block: 540379724022009
+
+0
+
+Block: 540379724022010 | 0
+
+Block: 540379724022010
+
+0
+
+Block: 540379724022017 | 0
+
+Block: 540379724022017
+
+0
+
+VTD 27 Subtotal | 27
+
+VTD 27 Subtotal
+
+27
+
+VTD: 28 | 
+
+VTD: 28
+
+Block: 540379724011026 | 0
+
+Block: 540379724011026
+
+0
+
+Block: 540379724011027 | 52
+
+Block: 540379724011027
+
+52
+
+Block: 540379724011028 | 31
+
+Block: 540379724011028
+
+31
+
+Block: 540379724011029 | 11
+
+Block: 540379724011029
+
+11
+
+Block: 540379724011030 | 14
+
+Block: 540379724011030
+
+14
+
+Block: 540379724013006 | 0
+
+Block: 540379724013006
+
+0
+
+Block: 540379724013023 | 0
+
+Block: 540379724013023
+
+0
+
+Block: 540379724021011 | 0
+
+Block: 540379724021011
+
+0
+
+Block: 540379724021012 | 0
+
+Block: 540379724021012
+
+0
+
+Block: 540379724021013 | 0
+
+Block: 540379724021013
+
+0
+
+Block: 540379724021025 | 0
+
+Block: 540379724021025
+
+0
+
+Block: 540379724021026 | 0
+
+Block: 540379724021026
+
+0
+
+Block: 540379724021027 | 0
+
+Block: 540379724021027
+
+0
+
+Block: 540379724021028 | 2
+
+Block: 540379724021028
+
+2
+
+Block: 540379724021044 | 0
+
+Block: 540379724021044
+
+0
+
+Block: 540379724021045 | 9
+
+Block: 540379724021045
+
+9
+
+Block: 540379724021046 | 0
+
+Block: 540379724021046
+
+0
+
+Block: 540379724021047 | 0
+
+Block: 540379724021047
+
+0
+
+Block: 540379724021070 | 40
+
+Block: 540379724021070
+
+40
+
+Block: 540379724021071 | 0
+
+Block: 540379724021071
+
+0
+
+Block: 540379724021091 | 30
+
+Block: 540379724021091
+
+30
+
+Block: 540379724022004 | 0
+
+Block: 540379724022004
+
+0
+
+Block: 540379724022005 | 0
+
+Block: 540379724022005
+
+0
+
+Block: 540379724022011 | 0
+
+Block: 540379724022011
+
+0
+
+Block: 540379724022012 | 0
+
+Block: 540379724022012
+
+0
+
+Block: 540379724022013 | 0
+
+Block: 540379724022013
+
+0
+
+Block: 540379724022014 | 0
+
+Block: 540379724022014
+
+0
+
+Block: 540379724022015 | 0
+
+Block: 540379724022015
+
+0
+
+Block: 540379724022016 | 1
+
+Block: 540379724022016
+
+1
+
+Block: 540379724022018 | 137
+
+Block: 540379724022018
+
+137
+
+Block: 540379724022019 | 0
+
+Block: 540379724022019
+
+0
+
+Block: 540379724022020 | 0
+
+Block: 540379724022020
+
+0
+
+Block: 540379724022021 | 0
+
+Block: 540379724022021
+
+0
+
+Block: 540379724022022 | 0
+
+Block: 540379724022022
+
+0
+
+Block: 540379724022023 | 36
+
+Block: 540379724022023
+
+36
+
+Block: 540379724022024 | 6
+
+Block: 540379724022024
+
+6
+
+Block: 540379724022025 | 3
+
+Block: 540379724022025
+
+3
+
+Block: 540379724022026 | 0
+
+Block: 540379724022026
+
+0
+
+Block: 540379724022027 | 0
+
+Block: 540379724022027
+
+0
+
+Block: 540379724022028 | 0
+
+Block: 540379724022028
+
+0
+
+Block: 540379724022029 | 0
+
+Block: 540379724022029
+
+0
+
+Block: 540379724022030 | 0
+
+Block: 540379724022030
+
+0
+
+Block: 540379724022031 | 6
+
+Block: 540379724022031
+
+6
+
+Block: 540379724022032 | 0
+
+Block: 540379724022032
+
+0
+
+Block: 540379724022033 | 0
+
+Block: 540379724022033
+
+0
+
+Block: 540379724022034 | 0
+
+Block: 540379724022034
+
+0
+
+Block: 540379724022035 | 0
+
+Block: 540379724022035
+
+0
+
+Block: 540379724022036 | 0
+
+Block: 540379724022036
+
+0
+
+Block: 540379724022037 | 0
+
+Block: 540379724022037
+
+0
+
+Block: 540379724022038 | 0
+
+Block: 540379724022038
+
+0
+
+Block: 540379724022039 | 0
+
+Block: 540379724022039
+
+0
+
+Block: 540379724022040 | 19
+
+Block: 540379724022040
+
+19
+
+Block: 540379724022041 | 3
+
+Block: 540379724022041
+
+3
+
+Block: 540379724022042 | 1
+
+Block: 540379724022042
+
+1
+
+Block: 540379724022043 | 0
+
+Block: 540379724022043
+
+0
+
+Block: 540379724022044 | 144
+
+Block: 540379724022044
+
+144
+
+Block: 540379724022045 | 16
+
+Block: 540379724022045
+
+16
+
+Block: 540379724022046 | 2
+
+Block: 540379724022046
+
+2
+
+Block: 540379724022047 | 19
+
+Block: 540379724022047
+
+19
+
+Block: 540379724022048 | 19
+
+Block: 540379724022048
+
+19
+
+Block: 540379724022049 | 18
+
+Block: 540379724022049
+
+18
+
+Block: 540379724022050 | 5
+
+Block: 540379724022050
+
+5
+
+Block: 540379724022051 | 0
+
+Block: 540379724022051
+
+0
+
+Block: 540379724022052 | 0
+
+Block: 540379724022052
+
+0
+
+Block: 540379724022053 | 0
+
+Block: 540379724022053
+
+0
+
+Block: 540379724022054 | 62
+
+Block: 540379724022054
+
+62
+
+Block: 540379724022055 | 108
+
+Block: 540379724022055
+
+108
+
+Block: 540379724022056 | 30
+
+Block: 540379724022056
+
+30
+
+Block: 540379724022057 | 9
+
+Block: 540379724022057
+
+9
+
+Block: 540379724022058 | 27
+
+Block: 540379724022058
+
+27
+
+Block: 540379724022059 | 134
+
+Block: 540379724022059
+
+134
+
+Block: 540379724022060 | 0
+
+Block: 540379724022060
+
+0
+
+Block: 540379724022062 | 54
+
+Block: 540379724022062
+
+54
+
+Block: 540379724022063 | 8
+
+Block: 540379724022063
+
+8
+
+Block: 540379724022067 | 0
+
+Block: 540379724022067
+
+0
+
+Block: 540379724022070 | 0
+
+Block: 540379724022070
+
+0
+
+Block: 540379724022071 | 0
+
+Block: 540379724022071
+
+0
+
+Block: 540379724022072 | 0
+
+Block: 540379724022072
+
+0
+
+Block: 540379724022073 | 0
+
+Block: 540379724022073
+
+0
+
+Block: 540379724022074 | 57
+
+Block: 540379724022074
+
+57
+
+Block: 540379724022075 | 97
+
+Block: 540379724022075
+
+97
+
+Block: 540379724022076 | 64
+
+Block: 540379724022076
+
+64
+
+Block: 540379724022077 | 15
+
+Block: 540379724022077
+
+15
+
+Block: 540379724022078 | 0
+
+Block: 540379724022078
+
+0
+
+Block: 540379724022079 | 7
+
+Block: 540379724022079
+
+7
+
+Block: 540379724022080 | 30
+
+Block: 540379724022080
+
+30
+
+Block: 540379724022081 | 23
+
+Block: 540379724022081
+
+23
+
+Block: 540379724022082 | 34
+
+Block: 540379724022082
+
+34
+
+Block: 540379724022083 | 7
+
+Block: 540379724022083
+
+7
+
+Block: 540379724022084 | 0
+
+Block: 540379724022084
+
+0
+
+Block: 540379724022085 | 5
+
+Block: 540379724022085
+
+5
+
+Block: 540379724022086 | 0
+
+Block: 540379724022086
+
+0
+
+Block: 540379724022087 | 43
+
+Block: 540379724022087
+
+43
+
+Block: 540379724022088 | 14
+
+Block: 540379724022088
+
+14
+
+Block: 540379724022091 | 22
+
+Block: 540379724022091
+
+22
+
+Block: 540379724022092 | 15
+
+Block: 540379724022092
+
+15
+
+Block: 540379724022093 | 22
+
+Block: 540379724022093
+
+22
+
+Block: 540379724022094 | 28
+
+Block: 540379724022094
+
+28
+
+Block: 540379724022095 | 25
+
+Block: 540379724022095
+
+25
+
+Block: 540379724022096 | 18
+
+Block: 540379724022096
+
+18
+
+Block: 540379724022097 | 0
+
+Block: 540379724022097
+
+0
+
+Block: 540379724022098 | 0
+
+Block: 540379724022098
+
+0
+
+Block: 540379724022099 | 15
+
+Block: 540379724022099
+
+15
+
+Block: 540379724022100 | 0
+
+Block: 540379724022100
+
+0
+
+Block: 540379725011000 | 0
+
+Block: 540379725011000
+
+0
+
+Block: 540379725011001 | 6
+
+Block: 540379725011001
+
+6
+
+Block: 540379725011002 | 0
+
+Block: 540379725011002
+
+0
+
+Block: 540379725011003 | 0
+
+Block: 540379725011003
+
+0
+
+Block: 540379725011030 | 2
+
+Block: 540379725011030
+
+2
+
+Block: 540379725011050 | 0
+
+Block: 540379725011050
+
+0
+
+Block: 540379725051035 | 0
+
+Block: 540379725051035
+
+0
+
+Block: 540379725051036 | 0
+
+Block: 540379725051036
+
+0
+
+Block: 540379725051044 | 0
+
+Block: 540379725051044
+
+0
+
+VTD 28 Subtotal | 1,605
+
+VTD 28 Subtotal
+
+1,605
+
+VTD: 3 | 
+
+VTD: 3
+
+Block: 540379725052014 | 0
+
+Block: 540379725052014
+
+0
+
+Block: 540379725052016 | 0
+
+Block: 540379725052016
+
+0
+
+Block: 540379725052018 | 0
+
+Block: 540379725052018
+
+0
+
+Block: 540379725052019 | 0
+
+Block: 540379725052019
+
+0
+
+Block: 540379725053001 | 0
+
+Block: 540379725053001
+
+0
+
+Block: 540379725053002 | 31
+
+Block: 540379725053002
+
+31
+
+Block: 540379725053003 | 2
+
+Block: 540379725053003
+
+2
+
+Block: 540379725053004 | 14
+
+Block: 540379725053004
+
+14
+
+Block: 540379725053005 | 79
+
+Block: 540379725053005
+
+79
+
+Block: 540379725053006 | 57
+
+Block: 540379725053006
+
+57
+
+Block: 540379725053007 | 13
+
+Block: 540379725053007
+
+13
+
+Block: 540379725053008 | 47
+
+Block: 540379725053008
+
+47
+
+Block: 540379725053009 | 4
+
+Block: 540379725053009
+
+4
+
+Block: 540379725053010 | 16
+
+Block: 540379725053010
+
+16
+
+Block: 540379725053011 | 8
+
+Block: 540379725053011
+
+8
+
+Block: 540379725053012 | 0
+
+Block: 540379725053012
+
+0
+
+Block: 540379725053013 | 46
+
+Block: 540379725053013
+
+46
+
+Block: 540379725053014 | 2
+
+Block: 540379725053014
+
+2
+
+Block: 540379725053015 | 0
+
+Block: 540379725053015
+
+0
+
+Block: 540379725053016 | 20
+
+Block: 540379725053016
+
+20
+
+Block: 540379725053017 | 12
+
+Block: 540379725053017
+
+12
+
+Block: 540379725053018 | 18
+
+Block: 540379725053018
+
+18
+
+Block: 540379725053019 | 19
+
+Block: 540379725053019
+
+19
+
+Block: 540379725053020 | 5
+
+Block: 540379725053020
+
+5
+
+Block: 540379725053021 | 17
+
+Block: 540379725053021
+
+17
+
+Block: 540379725053022 | 29
+
+Block: 540379725053022
+
+29
+
+Block: 540379725053023 | 26
+
+Block: 540379725053023
+
+26
+
+Block: 540379725053024 | 41
+
+Block: 540379725053024
+
+41
+
+Block: 540379725053025 | 26
+
+Block: 540379725053025
+
+26
+
+Block: 540379725053026 | 25
+
+Block: 540379725053026
+
+25
+
+Block: 540379725053027 | 30
+
+Block: 540379725053027
+
+30
+
+Block: 540379725053028 | 14
+
+Block: 540379725053028
+
+14
+
+Block: 540379725053029 | 32
+
+Block: 540379725053029
+
+32
+
+Block: 540379725053030 | 34
+
+Block: 540379725053030
+
+34
+
+Block: 540379725053031 | 26
+
+Block: 540379725053031
+
+26
+
+Block: 540379725053032 | 2
+
+Block: 540379725053032
+
+2
+
+Block: 540379725053033 | 4
+
+Block: 540379725053033
+
+4
+
+Block: 540379725053035 | 5
+
+Block: 540379725053035
+
+5
+
+Block: 540379725053036 | 3
+
+Block: 540379725053036
+
+3
+
+Block: 540379725053037 | 7
+
+Block: 540379725053037
+
+7
+
+Block: 540379725053041 | 11
+
+Block: 540379725053041
+
+11
+
+Block: 540379725053042 | 46
+
+Block: 540379725053042
+
+46
+
+Block: 540379725053044 | 0
+
+Block: 540379725053044
+
+0
+
+Block: 540379725053048 | 16
+
+Block: 540379725053048
+
+16
+
+Block: 540379725053049 | 26
+
+Block: 540379725053049
+
+26
+
+Block: 540379725053050 | 22
+
+Block: 540379725053050
+
+22
+
+Block: 540379725053051 | 5
+
+Block: 540379725053051
+
+5
+
+Block: 540379725053054 | 13
+
+Block: 540379725053054
+
+13
+
+Block: 540379725053055 | 4
+
+Block: 540379725053055
+
+4
+
+Block: 540379725053056 | 17
+
+Block: 540379725053056
+
+17
+
+Block: 540379725053057 | 1
+
+Block: 540379725053057
+
+1
+
+Block: 540379725061014 | 0
+
+Block: 540379725061014
+
+0
+
+Block: 540379725061035 | 4
+
+Block: 540379725061035
+
+4
+
+Block: 540379725061042 | 142
+
+Block: 540379725061042
+
+142
+
+Block: 540379725061043 | 0
+
+Block: 540379725061043
+
+0
+
+Block: 540379725061044 | 0
+
+Block: 540379725061044
+
+0
+
+Block: 540379725061045 | 4
+
+Block: 540379725061045
+
+4
+
+Block: 540379725061046 | 26
+
+Block: 540379725061046
+
+26
+
+Block: 540379725061047 | 38
+
+Block: 540379725061047
+
+38
+
+Block: 540379725061048 | 17
+
+Block: 540379725061048
+
+17
+
+Block: 540379725061049 | 0
+
+Block: 540379725061049
+
+0
+
+Block: 540379725061050 | 0
+
+Block: 540379725061050
+
+0
+
+Block: 540379725061051 | 0
+
+Block: 540379725061051
+
+0
+
+Block: 540379725061052 | 0
+
+Block: 540379725061052
+
+0
+
+Block: 540379725061053 | 0
+
+Block: 540379725061053
+
+0
+
+Block: 540379725061059 | 98
+
+Block: 540379725061059
+
+98
+
+Block: 540379725061060 | 162
+
+Block: 540379725061060
+
+162
+
+Block: 540379725061061 | 33
+
+Block: 540379725061061
+
+33
+
+Block: 540379725061062 | 0
+
+Block: 540379725061062
+
+0
+
+Block: 540379725061063 | 36
+
+Block: 540379725061063
+
+36
+
+Block: 540379725061064 | 39
+
+Block: 540379725061064
+
+39
+
+Block: 540379725061065 | 145
+
+Block: 540379725061065
+
+145
+
+Block: 540379725061067 | 135
+
+Block: 540379725061067
+
+135
+
+Block: 540379725061070 | 0
+
+Block: 540379725061070
+
+0
+
+Block: 540379725061071 | 3
+
+Block: 540379725061071
+
+3
+
+Block: 540379725061072 | 2
+
+Block: 540379725061072
+
+2
+
+Block: 540379725061073 | 2
+
+Block: 540379725061073
+
+2
+
+Block: 540379725061074 | 4
+
+Block: 540379725061074
+
+4
+
+Block: 540379725061076 | 4
+
+Block: 540379725061076
+
+4
+
+Block: 540379725061077 | 74
+
+Block: 540379725061077
+
+74
+
+Block: 540379725061078 | 6
+
+Block: 540379725061078
+
+6
+
+Block: 540379725061079 | 0
+
+Block: 540379725061079
+
+0
+
+Block: 540379725061080 | 0
+
+Block: 540379725061080
+
+0
+
+Block: 540379725061081 | 3
+
+Block: 540379725061081
+
+3
+
+Block: 540379725061082 | 13
+
+Block: 540379725061082
+
+13
+
+Block: 540379725061083 | 0
+
+Block: 540379725061083
+
+0
+
+Block: 540379725061084 | 34
+
+Block: 540379725061084
+
+34
+
+Block: 540379725061088 | 60
+
+Block: 540379725061088
+
+60
+
+Block: 540379725061089 | 32
+
+Block: 540379725061089
+
+32
+
+Block: 540379725061091 | 4
+
+Block: 540379725061091
+
+4
+
+Block: 540379725061092 | 0
+
+Block: 540379725061092
+
+0
+
+Block: 540379725061093 | 0
+
+Block: 540379725061093
+
+0
+
+Block: 540379725061094 | 46
+
+Block: 540379725061094
+
+46
+
+Block: 540379725061095 | 37
+
+Block: 540379725061095
+
+37
+
+Block: 540379725061096 | 0
+
+Block: 540379725061096
+
+0
+
+Block: 540379725061097 | 54
+
+Block: 540379725061097
+
+54
+
+Block: 540379725061098 | 96
+
+Block: 540379725061098
+
+96
+
+Block: 540379725061100 | 0
+
+Block: 540379725061100
+
+0
+
+Block: 540379725061119 | 0
+
+Block: 540379725061119
+
+0
+
+Block: 540379725061136 | 0
+
+Block: 540379725061136
+
+0
+
+Block: 540379725061137 | 53
+
+Block: 540379725061137
+
+53
+
+VTD 3 Subtotal | 2,281
+
+VTD 3 Subtotal
+
+2,281
+
+VTD: 4 | 
+
+VTD: 4
+
+Block: 540379725031000 | 867
+
+Block: 540379725031000
+
+867
+
+Block: 540379725031001 | 111
+
+Block: 540379725031001
+
+111
+
+Block: 540379725031002 | 60
+
+Block: 540379725031002
+
+60
+
+Block: 540379725031003 | 52
+
+Block: 540379725031003
+
+52
+
+Block: 540379725031004 | 41
+
+Block: 540379725031004
+
+41
+
+Block: 540379725031005 | 60
+
+Block: 540379725031005
+
+60
+
+Block: 540379725031006 | 157
+
+Block: 540379725031006
+
+157
+
+Block: 540379725031007 | 41
+
+Block: 540379725031007
+
+41
+
+Block: 540379725031008 | 26
+
+Block: 540379725031008
+
+26
+
+Block: 540379725031009 | 71
+
+Block: 540379725031009
+
+71
+
+Block: 540379725031011 | 134
+
+Block: 540379725031011
+
+134
+
+Block: 540379725031012 | 45
+
+Block: 540379725031012
+
+45
+
+Block: 540379725031013 | 25
+
+Block: 540379725031013
+
+25
+
+Block: 540379725031014 | 55
+
+Block: 540379725031014
+
+55
+
+Block: 540379725031015 | 4
+
+Block: 540379725031015
+
+4
+
+Block: 540379725031016 | 0
+
+Block: 540379725031016
+
+0
+
+Block: 540379725031017 | 0
+
+Block: 540379725031017
+
+0
+
+Block: 540379725031018 | 110
+
+Block: 540379725031018
+
+110
+
+Block: 540379725031019 | 0
+
+Block: 540379725031019
+
+0
+
+Block: 540379725031020 | 3
+
+Block: 540379725031020
+
+3
+
+Block: 540379725031021 | 0
+
+Block: 540379725031021
+
+0
+
+Block: 540379725031022 | 0
+
+Block: 540379725031022
+
+0
+
+Block: 540379725031023 | 0
+
+Block: 540379725031023
+
+0
+
+Block: 540379725031024 | 64
+
+Block: 540379725031024
+
+64
+
+Block: 540379725031025 | 0
+
+Block: 540379725031025
+
+0
+
+Block: 540379725031026 | 135
+
+Block: 540379725031026
+
+135
+
+Block: 540379725031027 | 20
+
+Block: 540379725031027
+
+20
+
+Block: 540379725031028 | 0
+
+Block: 540379725031028
+
+0
+
+Block: 540379725031029 | 0
+
+Block: 540379725031029
+
+0
+
+Block: 540379725031030 | 10
+
+Block: 540379725031030
+
+10
+
+Block: 540379725031031 | 0
+
+Block: 540379725031031
+
+0
+
+Block: 540379725031032 | 0
+
+Block: 540379725031032
+
+0
+
+Block: 540379725031033 | 103
+
+Block: 540379725031033
+
+103
+
+Block: 540379725031034 | 53
+
+Block: 540379725031034
+
+53
+
+Block: 540379725031035 | 35
+
+Block: 540379725031035
+
+35
+
+Block: 540379725031036 | 4
+
+Block: 540379725031036
+
+4
+
+Block: 540379725031037 | 10
+
+Block: 540379725031037
+
+10
+
+Block: 540379725031038 | 9
+
+Block: 540379725031038
+
+9
+
+Block: 540379725031039 | 23
+
+Block: 540379725031039
+
+23
+
+Block: 540379725031040 | 12
+
+Block: 540379725031040
+
+12
+
+Block: 540379725031041 | 0
+
+Block: 540379725031041
+
+0
+
+Block: 540379725031042 | 0
+
+Block: 540379725031042
+
+0
+
+Block: 540379725031043 | 90
+
+Block: 540379725031043
+
+90
+
+Block: 540379725031044 | 15
+
+Block: 540379725031044
+
+15
+
+Block: 540379725031045 | 63
+
+Block: 540379725031045
+
+63
+
+Block: 540379725031046 | 0
+
+Block: 540379725031046
+
+0
+
+Block: 540379725031047 | 24
+
+Block: 540379725031047
+
+24
+
+Block: 540379725031048 | 0
+
+Block: 540379725031048
+
+0
+
+Block: 540379725031049 | 0
+
+Block: 540379725031049
+
+0
+
+Block: 540379725031050 | 0
+
+Block: 540379725031050
+
+0
+
+Block: 540379725031051 | 0
+
+Block: 540379725031051
+
+0
+
+Block: 540379725031052 | 0
+
+Block: 540379725031052
+
+0
+
+Block: 540379725031053 | 0
+
+Block: 540379725031053
+
+0
+
+Block: 540379725031054 | 0
+
+Block: 540379725031054
+
+0
+
+Block: 540379725031055 | 0
+
+Block: 540379725031055
+
+0
+
+Block: 540379725031056 | 0
+
+Block: 540379725031056
+
+0
+
+Block: 540379725031057 | 0
+
+Block: 540379725031057
+
+0
+
+Block: 540379725031058 | 0
+
+Block: 540379725031058
+
+0
+
+Block: 540379725031059 | 0
+
+Block: 540379725031059
+
+0
+
+Block: 540379725031060 | 0
+
+Block: 540379725031060
+
+0
+
+Block: 540379725031061 | 0
+
+Block: 540379725031061
+
+0
+
+Block: 540379725031062 | 0
+
+Block: 540379725031062
+
+0
+
+Block: 540379725031075 | 0
+
+Block: 540379725031075
+
+0
+
+Block: 540379725031076 | 0
+
+Block: 540379725031076
+
+0
+
+Block: 540379725031077 | 0
+
+Block: 540379725031077
+
+0
+
+Block: 540379725031078 | 0
+
+Block: 540379725031078
+
+0
+
+Block: 540379725031079 | 0
+
+Block: 540379725031079
+
+0
+
+Block: 540379725031080 | 0
+
+Block: 540379725031080
+
+0
+
+Block: 540379725031081 | 0
+
+Block: 540379725031081
+
+0
+
+Block: 540379725031082 | 0
+
+Block: 540379725031082
+
+0
+
+Block: 540379725031083 | 0
+
+Block: 540379725031083
+
+0
+
+Block: 540379725031084 | 0
+
+Block: 540379725031084
+
+0
+
+Block: 540379725031086 | 0
+
+Block: 540379725031086
+
+0
+
+Block: 540379725031087 | 0
+
+Block: 540379725031087
+
+0
+
+Block: 540379725031088 | 0
+
+Block: 540379725031088
+
+0
+
+Block: 540379725031090 | 38
+
+Block: 540379725031090
+
+38
+
+Block: 540379725051000 | 0
+
+Block: 540379725051000
+
+0
+
+Block: 540379725051001 | 0
+
+Block: 540379725051001
+
+0
+
+Block: 540379725051002 | 0
+
+Block: 540379725051002
+
+0
+
+Block: 540379725051003 | 0
+
+Block: 540379725051003
+
+0
+
+Block: 540379725051009 | 0
+
+Block: 540379725051009
+
+0
+
+Block: 540379725051010 | 0
+
+Block: 540379725051010
+
+0
+
+Block: 540379725051011 | 0
+
+Block: 540379725051011
+
+0
+
+Block: 540379725051012 | 0
+
+Block: 540379725051012
+
+0
+
+Block: 540379725051013 | 0
+
+Block: 540379725051013
+
+0
+
+Block: 540379725051014 | 0
+
+Block: 540379725051014
+
+0
+
+Block: 540379725051015 | 0
+
+Block: 540379725051015
+
+0
+
+Block: 540379725051016 | 0
+
+Block: 540379725051016
+
+0
+
+Block: 540379725052013 | 0
+
+Block: 540379725052013
+
+0
+
+Block: 540379725052015 | 0
+
+Block: 540379725052015
+
+0
+
+Block: 540379725052017 | 0
+
+Block: 540379725052017
+
+0
+
+Block: 540379725052023 | 16
+
+Block: 540379725052023
+
+16
+
+Block: 540379725052024 | 6
+
+Block: 540379725052024
+
+6
+
+Block: 540379725052025 | 0
+
+Block: 540379725052025
+
+0
+
+Block: 540379725052026 | 4
+
+Block: 540379725052026
+
+4
+
+Block: 540379725052027 | 4
+
+Block: 540379725052027
+
+4
+
+Block: 540379725052028 | 0
+
+Block: 540379725052028
+
+0
+
+Block: 540379725052029 | 1
+
+Block: 540379725052029
+
+1
+
+Block: 540379725052030 | 2
+
+Block: 540379725052030
+
+2
+
+Block: 540379725053000 | 33
+
+Block: 540379725053000
+
+33
+
+Block: 540379725053034 | 38
+
+Block: 540379725053034
+
+38
+
+Block: 540379725053038 | 4
+
+Block: 540379725053038
+
+4
+
+Block: 540379725053039 | 0
+
+Block: 540379725053039
+
+0
+
+Block: 540379725053040 | 0
+
+Block: 540379725053040
+
+0
+
+Block: 540379725053043 | 4
+
+Block: 540379725053043
+
+4
+
+Block: 540379725053045 | 8
+
+Block: 540379725053045
+
+8
+
+Block: 540379725053046 | 5
+
+Block: 540379725053046
+
+5
+
+Block: 540379725053047 | 1
+
+Block: 540379725053047
+
+1
+
+Block: 540379725053052 | 0
+
+Block: 540379725053052
+
+0
+
+Block: 540379725053053 | 4
+
+Block: 540379725053053
+
+4
+
+Block: 540379725053058 | 0
+
+Block: 540379725053058
+
+0
+
+Block: 540379725053059 | 1
+
+Block: 540379725053059
+
+1
+
+Block: 540379725053060 | 4
+
+Block: 540379725053060
+
+4
+
+Block: 540379725061021 | 0
+
+Block: 540379725061021
+
+0
+
+Block: 540379725061022 | 0
+
+Block: 540379725061022
+
+0
+
+Block: 540379725061023 | 13
+
+Block: 540379725061023
+
+13
+
+Block: 540379725061024 | 114
+
+Block: 540379725061024
+
+114
+
+Block: 540379725061025 | 21
+
+Block: 540379725061025
+
+21
+
+Block: 540379725061026 | 67
+
+Block: 540379725061026
+
+67
+
+Block: 540379725061027 | 10
+
+Block: 540379725061027
+
+10
+
+Block: 540379725061028 | 0
+
+Block: 540379725061028
+
+0
+
+Block: 540379725061029 | 1
+
+Block: 540379725061029
+
+1
+
+Block: 540379725061030 | 2
+
+Block: 540379725061030
+
+2
+
+Block: 540379725061031 | 43
+
+Block: 540379725061031
+
+43
+
+Block: 540379725061032 | 98
+
+Block: 540379725061032
+
+98
+
+Block: 540379725061033 | 92
+
+Block: 540379725061033
+
+92
+
+Block: 540379725061034 | 73
+
+Block: 540379725061034
+
+73
+
+Block: 540379725061036 | 0
+
+Block: 540379725061036
+
+0
+
+Block: 540379725061037 | 6
+
+Block: 540379725061037
+
+6
+
+Block: 540379725061038 | 44
+
+Block: 540379725061038
+
+44
+
+Block: 540379725061039 | 15
+
+Block: 540379725061039
+
+15
+
+Block: 540379725061040 | 0
+
+Block: 540379725061040
+
+0
+
+Block: 540379725061041 | 40
+
+Block: 540379725061041
+
+40
+
+Block: 540379725061066 | 66
+
+Block: 540379725061066
+
+66
+
+Block: 540379725061068 | 16
+
+Block: 540379725061068
+
+16
+
+Block: 540379725061069 | 7
+
+Block: 540379725061069
+
+7
+
+Block: 540379725061075 | 71
+
+Block: 540379725061075
+
+71
+
+Block: 540379725061085 | 0
+
+Block: 540379725061085
+
+0
+
+Block: 540379725061086 | 0
+
+Block: 540379725061086
+
+0
+
+Block: 540379725061087 | 0
+
+Block: 540379725061087
+
+0
+
+Block: 540379725061099 | 0
+
+Block: 540379725061099
+
+0
+
+Block: 540379725061106 | 0
+
+Block: 540379725061106
+
+0
+
+Block: 540379725061107 | 0
+
+Block: 540379725061107
+
+0
+
+Block: 540379725061108 | 0
+
+Block: 540379725061108
+
+0
+
+Block: 540379725061109 | 0
+
+Block: 540379725061109
+
+0
+
+Block: 540379725061110 | 0
+
+Block: 540379725061110
+
+0
+
+Block: 540379725061111 | 0
+
+Block: 540379725061111
+
+0
+
+Block: 540379725061113 | 0
+
+Block: 540379725061113
+
+0
+
+Block: 540379725061135 | 0
+
+Block: 540379725061135
+
+0
+
+Block: 540379725061138 | 5
+
+Block: 540379725061138
+
+5
+
+Block: 540379725061139 | 0
+
+Block: 540379725061139
+
+0
+
+VTD 4 Subtotal | 3,509
+
+VTD 4 Subtotal
+
+3,509
+
+VTD: 6 | 732
+
+VTD: 6
+
+732
+
+VTD: 7 | 2,379
+
+VTD: 7
+
+2,379
+
+Jefferson WV County
+Subtotal | 18,261
+
+Jefferson WV County Subtotal
+
+18,261
+
+District 65 Subtotal | 18,261
+
+District 65 Subtotal
+
+18,261
+
+District 66 | 
+
+District 66
+
+Jefferson WV County | 
+
+Jefferson WV County
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540379722041033 | 21
+
+Block: 540379722041033
+
+21
+
+Block: 540379722041034 | 18
+
+Block: 540379722041034
+
+18
+
+Block: 540379722041035 | 29
+
+Block: 540379722041035
+
+29
+
+Block: 540379722041036 | 19
+
+Block: 540379722041036
+
+19
+
+Block: 540379722041037 | 26
+
+Block: 540379722041037
+
+26
+
+Block: 540379722041038 | 32
+
+Block: 540379722041038
+
+32
+
+Block: 540379722041039 | 20
+
+Block: 540379722041039
+
+20
+
+Block: 540379722041041 | 0
+
+Block: 540379722041041
+
+0
+
+Block: 540379722041042 | 35
+
+Block: 540379722041042
+
+35
+
+Block: 540379722041043 | 24
+
+Block: 540379722041043
+
+24
+
+Block: 540379722041044 | 13
+
+Block: 540379722041044
+
+13
+
+Block: 540379722041045 | 5
+
+Block: 540379722041045
+
+5
+
+Block: 540379722041046 | 13
+
+Block: 540379722041046
+
+13
+
+Block: 540379722041047 | 0
+
+Block: 540379722041047
+
+0
+
+Block: 540379722041048 | 0
+
+Block: 540379722041048
+
+0
+
+Block: 540379722041052 | 2
+
+Block: 540379722041052
+
+2
+
+Block: 540379722041053 | 10
+
+Block: 540379722041053
+
+10
+
+Block: 540379722041054 | 16
+
+Block: 540379722041054
+
+16
+
+Block: 540379722041055 | 5
+
+Block: 540379722041055
+
+5
+
+Block: 540379724021002 | 0
+
+Block: 540379724021002
+
+0
+
+Block: 540379724021008 | 1
+
+Block: 540379724021008
+
+1
+
+Block: 540379724021009 | 96
+
+Block: 540379724021009
+
+96
+
+Block: 540379724021010 | 17
+
+Block: 540379724021010
+
+17
+
+Block: 540379724021015 | 86
+
+Block: 540379724021015
+
+86
+
+Block: 540379724021016 | 42
+
+Block: 540379724021016
+
+42
+
+Block: 540379724021017 | 60
+
+Block: 540379724021017
+
+60
+
+Block: 540379724021030 | 96
+
+Block: 540379724021030
+
+96
+
+VTD 12 Subtotal | 686
+
+VTD 12 Subtotal
+
+686
+
+VTD: 13 | 
+
+VTD: 13
+
+Block: 540379726011072 | 6
+
+Block: 540379726011072
+
+6
+
+Block: 540379726011073 | 9
+
+Block: 540379726011073
+
+9
+
+Block: 540379726011074 | 0
+
+Block: 540379726011074
+
+0
+
+Block: 540379726011075 | 1
+
+Block: 540379726011075
+
+1
+
+Block: 540379726011102 | 80
+
+Block: 540379726011102
+
+80
+
+Block: 540379726011103 | 0
+
+Block: 540379726011103
+
+0
+
+Block: 540379726011105 | 0
+
+Block: 540379726011105
+
+0
+
+Block: 540379726011106 | 1
+
+Block: 540379726011106
+
+1
+
+Block: 540379726011108 | 0
+
+Block: 540379726011108
+
+0
+
+Block: 540379726011122 | 0
+
+Block: 540379726011122
+
+0
+
+Block: 540379726011126 | 0
+
+Block: 540379726011126
+
+0
+
+VTD 13 Subtotal | 97
+
+VTD 13 Subtotal
+
+97
+
+VTD: 16 | 
+
+VTD: 16
+
+Block: 540379725031065 | 290
+
+Block: 540379725031065
+
+290
+
+Block: 540379725031067 | 45
+
+Block: 540379725031067
+
+45
+
+Block: 540379725031072 | 2
+
+Block: 540379725031072
+
+2
+
+Block: 540379725031074 | 45
+
+Block: 540379725031074
+
+45
+
+Block: 540379725061000 | 2
+
+Block: 540379725061000
+
+2
+
+Block: 540379725061105 | 23
+
+Block: 540379725061105
+
+23
+
+Block: 540379725061120 | 25
+
+Block: 540379725061120
+
+25
+
+Block: 540379726011070 | 0
+
+Block: 540379726011070
+
+0
+
+Block: 540379726011071 | 0
+
+Block: 540379726011071
+
+0
+
+Block: 540379726011107 | 0
+
+Block: 540379726011107
+
+0
+
+Block: 540379726011109 | 0
+
+Block: 540379726011109
+
+0
+
+Block: 540379726011110 | 0
+
+Block: 540379726011110
+
+0
+
+Block: 540379726011111 | 0
+
+Block: 540379726011111
+
+0
+
+Block: 540379726011112 | 0
+
+Block: 540379726011112
+
+0
+
+Block: 540379726011113 | 5
+
+Block: 540379726011113
+
+5
+
+Block: 540379726011114 | 0
+
+Block: 540379726011114
+
+0
+
+Block: 540379726011115 | 0
+
+Block: 540379726011115
+
+0
+
+Block: 540379726011116 | 30
+
+Block: 540379726011116
+
+30
+
+Block: 540379726011117 | 36
+
+Block: 540379726011117
+
+36
+
+Block: 540379726011118 | 0
+
+Block: 540379726011118
+
+0
+
+Block: 540379726011119 | 10
+
+Block: 540379726011119
+
+10
+
+Block: 540379726011120 | 13
+
+Block: 540379726011120
+
+13
+
+Block: 540379726011121 | 32
+
+Block: 540379726011121
+
+32
+
+Block: 540379726011123 | 0
+
+Block: 540379726011123
+
+0
+
+Block: 540379727012005 | 0
+
+Block: 540379727012005
+
+0
+
+Block: 540379727012012 | 0
+
+Block: 540379727012012
+
+0
+
+Block: 540379727012013 | 0
+
+Block: 540379727012013
+
+0
+
+VTD 16 Subtotal | 558
+
+VTD 16 Subtotal
+
+558
+
+VTD: 19 | 
+
+VTD: 19
+
+Block: 540379728001010 | 3
+
+Block: 540379728001010
+
+3
+
+Block: 540379728001011 | 382
+
+Block: 540379728001011
+
+382
+
+Block: 540379728001012 | 31
+
+Block: 540379728001012
+
+31
+
+Block: 540379728001013 | 12
+
+Block: 540379728001013
+
+12
+
+Block: 540379728001014 | 33
+
+Block: 540379728001014
+
+33
+
+Block: 540379728001015 | 0
+
+Block: 540379728001015
+
+0
+
+Block: 540379728001016 | 2
+
+Block: 540379728001016
+
+2
+
+Block: 540379728001018 | 19
+
+Block: 540379728001018
+
+19
+
+Block: 540379728001019 | 2
+
+Block: 540379728001019
+
+2
+
+Block: 540379728001023 | 0
+
+Block: 540379728001023
+
+0
+
+Block: 540379728001024 | 0
+
+Block: 540379728001024
+
+0
+
+Block: 540379728001025 | 0
+
+Block: 540379728001025
+
+0
+
+Block: 540379728001026 | 71
+
+Block: 540379728001026
+
+71
+
+Block: 540379728001027 | 2
+
+Block: 540379728001027
+
+2
+
+Block: 540379728001028 | 37
+
+Block: 540379728001028
+
+37
+
+Block: 540379728001029 | 9
+
+Block: 540379728001029
+
+9
+
+Block: 540379728001030 | 0
+
+Block: 540379728001030
+
+0
+
+Block: 540379728001032 | 88
+
+Block: 540379728001032
+
+88
+
+Block: 540379728001034 | 19
+
+Block: 540379728001034
+
+19
+
+Block: 540379728001035 | 20
+
+Block: 540379728001035
+
+20
+
+VTD 19 Subtotal | 730
+
+VTD 19 Subtotal
+
+730
+
+VTD: 20 | 1,143
+
+VTD: 20
+
+1,143
+
+VTD: 21 | 
+
+VTD: 21
+
+Block: 540379727021000 | 136
+
+Block: 540379727021000
+
+136
+
+Block: 540379727021001 | 13
+
+Block: 540379727021001
+
+13
+
+Block: 540379727021002 | 15
+
+Block: 540379727021002
+
+15
+
+Block: 540379727021003 | 8
+
+Block: 540379727021003
+
+8
+
+Block: 540379727021004 | 18
+
+Block: 540379727021004
+
+18
+
+Block: 540379727021005 | 24
+
+Block: 540379727021005
+
+24
+
+Block: 540379727021006 | 0
+
+Block: 540379727021006
+
+0
+
+Block: 540379727021007 | 6
+
+Block: 540379727021007
+
+6
+
+Block: 540379727021008 | 22
+
+Block: 540379727021008
+
+22
+
+Block: 540379727021009 | 1
+
+Block: 540379727021009
+
+1
+
+Block: 540379727021010 | 9
+
+Block: 540379727021010
+
+9
+
+Block: 540379727021011 | 9
+
+Block: 540379727021011
+
+9
+
+Block: 540379727021012 | 11
+
+Block: 540379727021012
+
+11
+
+Block: 540379727021013 | 6
+
+Block: 540379727021013
+
+6
+
+Block: 540379727021014 | 13
+
+Block: 540379727021014
+
+13
+
+Block: 540379727021015 | 13
+
+Block: 540379727021015
+
+13
+
+Block: 540379727021016 | 9
+
+Block: 540379727021016
+
+9
+
+Block: 540379727021017 | 8
+
+Block: 540379727021017
+
+8
+
+Block: 540379727021018 | 10
+
+Block: 540379727021018
+
+10
+
+Block: 540379727021019 | 9
+
+Block: 540379727021019
+
+9
+
+Block: 540379727021020 | 25
+
+Block: 540379727021020
+
+25
+
+Block: 540379727021021 | 19
+
+Block: 540379727021021
+
+19
+
+Block: 540379727021022 | 26
+
+Block: 540379727021022
+
+26
+
+Block: 540379727021023 | 18
+
+Block: 540379727021023
+
+18
+
+Block: 540379727021024 | 15
+
+Block: 540379727021024
+
+15
+
+Block: 540379727021025 | 5
+
+Block: 540379727021025
+
+5
+
+Block: 540379727021026 | 4
+
+Block: 540379727021026
+
+4
+
+Block: 540379727021027 | 4
+
+Block: 540379727021027
+
+4
+
+Block: 540379727021028 | 5
+
+Block: 540379727021028
+
+5
+
+Block: 540379727021029 | 4
+
+Block: 540379727021029
+
+4
+
+Block: 540379727021030 | 3
+
+Block: 540379727021030
+
+3
+
+Block: 540379727021031 | 17
+
+Block: 540379727021031
+
+17
+
+Block: 540379727021032 | 12
+
+Block: 540379727021032
+
+12
+
+Block: 540379727021033 | 30
+
+Block: 540379727021033
+
+30
+
+Block: 540379727021034 | 9
+
+Block: 540379727021034
+
+9
+
+Block: 540379727021035 | 3
+
+Block: 540379727021035
+
+3
+
+Block: 540379727021036 | 15
+
+Block: 540379727021036
+
+15
+
+Block: 540379727021037 | 8
+
+Block: 540379727021037
+
+8
+
+Block: 540379727021038 | 15
+
+Block: 540379727021038
+
+15
+
+Block: 540379727021039 | 16
+
+Block: 540379727021039
+
+16
+
+Block: 540379727021040 | 14
+
+Block: 540379727021040
+
+14
+
+Block: 540379727021041 | 31
+
+Block: 540379727021041
+
+31
+
+Block: 540379727021042 | 26
+
+Block: 540379727021042
+
+26
+
+Block: 540379727021043 | 13
+
+Block: 540379727021043
+
+13
+
+Block: 540379727021044 | 4
+
+Block: 540379727021044
+
+4
+
+Block: 540379727021045 | 22
+
+Block: 540379727021045
+
+22
+
+Block: 540379727021046 | 23
+
+Block: 540379727021046
+
+23
+
+Block: 540379727021047 | 14
+
+Block: 540379727021047
+
+14
+
+Block: 540379727021048 | 18
+
+Block: 540379727021048
+
+18
+
+Block: 540379727021049 | 1
+
+Block: 540379727021049
+
+1
+
+Block: 540379727021050 | 9
+
+Block: 540379727021050
+
+9
+
+Block: 540379727021051 | 78
+
+Block: 540379727021051
+
+78
+
+Block: 540379727021052 | 1
+
+Block: 540379727021052
+
+1
+
+Block: 540379727021053 | 8
+
+Block: 540379727021053
+
+8
+
+Block: 540379727021054 | 1
+
+Block: 540379727021054
+
+1
+
+Block: 540379727021055 | 26
+
+Block: 540379727021055
+
+26
+
+Block: 540379727021056 | 140
+
+Block: 540379727021056
+
+140
+
+Block: 540379727021057 | 0
+
+Block: 540379727021057
+
+0
+
+Block: 540379727021058 | 0
+
+Block: 540379727021058
+
+0
+
+Block: 540379727021059 | 7
+
+Block: 540379727021059
+
+7
+
+Block: 540379727021060 | 2
+
+Block: 540379727021060
+
+2
+
+Block: 540379727022000 | 0
+
+Block: 540379727022000
+
+0
+
+Block: 540379727022001 | 0
+
+Block: 540379727022001
+
+0
+
+Block: 540379727022002 | 162
+
+Block: 540379727022002
+
+162
+
+Block: 540379727022003 | 14
+
+Block: 540379727022003
+
+14
+
+Block: 540379727022004 | 20
+
+Block: 540379727022004
+
+20
+
+Block: 540379727022005 | 7
+
+Block: 540379727022005
+
+7
+
+Block: 540379727022006 | 0
+
+Block: 540379727022006
+
+0
+
+Block: 540379727022007 | 38
+
+Block: 540379727022007
+
+38
+
+Block: 540379727022008 | 19
+
+Block: 540379727022008
+
+19
+
+Block: 540379727022009 | 16
+
+Block: 540379727022009
+
+16
+
+Block: 540379727022010 | 7
+
+Block: 540379727022010
+
+7
+
+Block: 540379727022011 | 11
+
+Block: 540379727022011
+
+11
+
+Block: 540379727022012 | 6
+
+Block: 540379727022012
+
+6
+
+Block: 540379727022013 | 9
+
+Block: 540379727022013
+
+9
+
+Block: 540379727022014 | 0
+
+Block: 540379727022014
+
+0
+
+Block: 540379727022015 | 72
+
+Block: 540379727022015
+
+72
+
+Block: 540379727022016 | 10
+
+Block: 540379727022016
+
+10
+
+Block: 540379727022017 | 9
+
+Block: 540379727022017
+
+9
+
+Block: 540379727022018 | 26
+
+Block: 540379727022018
+
+26
+
+Block: 540379727022019 | 0
+
+Block: 540379727022019
+
+0
+
+Block: 540379727022020 | 41
+
+Block: 540379727022020
+
+41
+
+Block: 540379727022021 | 20
+
+Block: 540379727022021
+
+20
+
+Block: 540379727022022 | 46
+
+Block: 540379727022022
+
+46
+
+Block: 540379727022023 | 0
+
+Block: 540379727022023
+
+0
+
+Block: 540379727022024 | 20
+
+Block: 540379727022024
+
+20
+
+Block: 540379727022025 | 12
+
+Block: 540379727022025
+
+12
+
+Block: 540379727022026 | 0
+
+Block: 540379727022026
+
+0
+
+Block: 540379727022027 | 4
+
+Block: 540379727022027
+
+4
+
+Block: 540379727022028 | 7
+
+Block: 540379727022028
+
+7
+
+Block: 540379727022029 | 10
+
+Block: 540379727022029
+
+10
+
+Block: 540379727022030 | 8
+
+Block: 540379727022030
+
+8
+
+Block: 540379727022031 | 23
+
+Block: 540379727022031
+
+23
+
+Block: 540379727022032 | 3
+
+Block: 540379727022032
+
+3
+
+Block: 540379727022033 | 21
+
+Block: 540379727022033
+
+21
+
+Block: 540379727022034 | 15
+
+Block: 540379727022034
+
+15
+
+Block: 540379727022035 | 29
+
+Block: 540379727022035
+
+29
+
+Block: 540379727022036 | 143
+
+Block: 540379727022036
+
+143
+
+Block: 540379727022037 | 0
+
+Block: 540379727022037
+
+0
+
+Block: 540379727022038 | 10
+
+Block: 540379727022038
+
+10
+
+Block: 540379727022039 | 24
+
+Block: 540379727022039
+
+24
+
+Block: 540379727022040 | 26
+
+Block: 540379727022040
+
+26
+
+Block: 540379727022041 | 10
+
+Block: 540379727022041
+
+10
+
+Block: 540379727022042 | 0
+
+Block: 540379727022042
+
+0
+
+Block: 540379727022043 | 4
+
+Block: 540379727022043
+
+4
+
+Block: 540379727022044 | 27
+
+Block: 540379727022044
+
+27
+
+Block: 540379727022045 | 0
+
+Block: 540379727022045
+
+0
+
+Block: 540379727022046 | 0
+
+Block: 540379727022046
+
+0
+
+Block: 540379727022047 | 0
+
+Block: 540379727022047
+
+0
+
+Block: 540379727022048 | 141
+
+Block: 540379727022048
+
+141
+
+Block: 540379727022049 | 0
+
+Block: 540379727022049
+
+0
+
+Block: 540379727022050 | 8
+
+Block: 540379727022050
+
+8
+
+Block: 540379727022051 | 12
+
+Block: 540379727022051
+
+12
+
+Block: 540379727022052 | 29
+
+Block: 540379727022052
+
+29
+
+Block: 540379727022053 | 0
+
+Block: 540379727022053
+
+0
+
+Block: 540379727022054 | 4
+
+Block: 540379727022054
+
+4
+
+Block: 540379727022055 | 12
+
+Block: 540379727022055
+
+12
+
+Block: 540379727022056 | 17
+
+Block: 540379727022056
+
+17
+
+Block: 540379727022057 | 2
+
+Block: 540379727022057
+
+2
+
+Block: 540379727022058 | 1
+
+Block: 540379727022058
+
+1
+
+Block: 540379727023001 | 394
+
+Block: 540379727023001
+
+394
+
+Block: 540379727023002 | 10
+
+Block: 540379727023002
+
+10
+
+Block: 540379727023003 | 80
+
+Block: 540379727023003
+
+80
+
+Block: 540379727023004 | 32
+
+Block: 540379727023004
+
+32
+
+Block: 540379727023005 | 0
+
+Block: 540379727023005
+
+0
+
+Block: 540379727023006 | 22
+
+Block: 540379727023006
+
+22
+
+Block: 540379727023007 | 35
+
+Block: 540379727023007
+
+35
+
+Block: 540379727023008 | 27
+
+Block: 540379727023008
+
+27
+
+Block: 540379727023009 | 32
+
+Block: 540379727023009
+
+32
+
+Block: 540379727023010 | 0
+
+Block: 540379727023010
+
+0
+
+Block: 540379727023011 | 18
+
+Block: 540379727023011
+
+18
+
+Block: 540379727023012 | 48
+
+Block: 540379727023012
+
+48
+
+Block: 540379727023013 | 41
+
+Block: 540379727023013
+
+41
+
+Block: 540379727023014 | 34
+
+Block: 540379727023014
+
+34
+
+Block: 540379727023015 | 22
+
+Block: 540379727023015
+
+22
+
+Block: 540379727023016 | 87
+
+Block: 540379727023016
+
+87
+
+Block: 540379727023017 | 0
+
+Block: 540379727023017
+
+0
+
+Block: 540379727023018 | 51
+
+Block: 540379727023018
+
+51
+
+Block: 540379727023019 | 41
+
+Block: 540379727023019
+
+41
+
+Block: 540379727023020 | 28
+
+Block: 540379727023020
+
+28
+
+Block: 540379727023021 | 249
+
+Block: 540379727023021
+
+249
+
+Block: 540379727023022 | 13
+
+Block: 540379727023022
+
+13
+
+Block: 540379727023023 | 13
+
+Block: 540379727023023
+
+13
+
+Block: 540379727023024 | 11
+
+Block: 540379727023024
+
+11
+
+Block: 540379727023025 | 9
+
+Block: 540379727023025
+
+9
+
+Block: 540379727023026 | 24
+
+Block: 540379727023026
+
+24
+
+Block: 540379727023027 | 7
+
+Block: 540379727023027
+
+7
+
+Block: 540379727023028 | 21
+
+Block: 540379727023028
+
+21
+
+Block: 540379727023029 | 15
+
+Block: 540379727023029
+
+15
+
+Block: 540379727023030 | 2
+
+Block: 540379727023030
+
+2
+
+Block: 540379727023031 | 0
+
+Block: 540379727023031
+
+0
+
+Block: 540379727023032 | 7
+
+Block: 540379727023032
+
+7
+
+Block: 540379727023033 | 13
+
+Block: 540379727023033
+
+13
+
+Block: 540379727023034 | 4
+
+Block: 540379727023034
+
+4
+
+Block: 540379727023035 | 8
+
+Block: 540379727023035
+
+8
+
+Block: 540379727023036 | 6
+
+Block: 540379727023036
+
+6
+
+Block: 540379727023037 | 9
+
+Block: 540379727023037
+
+9
+
+Block: 540379727023038 | 14
+
+Block: 540379727023038
+
+14
+
+Block: 540379727023039 | 5
+
+Block: 540379727023039
+
+5
+
+Block: 540379727023040 | 7
+
+Block: 540379727023040
+
+7
+
+Block: 540379727023041 | 8
+
+Block: 540379727023041
+
+8
+
+Block: 540379727023042 | 10
+
+Block: 540379727023042
+
+10
+
+Block: 540379727023043 | 9
+
+Block: 540379727023043
+
+9
+
+Block: 540379727023044 | 15
+
+Block: 540379727023044
+
+15
+
+Block: 540379727023045 | 12
+
+Block: 540379727023045
+
+12
+
+Block: 540379727023046 | 37
+
+Block: 540379727023046
+
+37
+
+Block: 540379727023047 | 6
+
+Block: 540379727023047
+
+6
+
+Block: 540379727023048 | 5
+
+Block: 540379727023048
+
+5
+
+Block: 540379727023049 | 7
+
+Block: 540379727023049
+
+7
+
+Block: 540379727023050 | 7
+
+Block: 540379727023050
+
+7
+
+Block: 540379727023051 | 0
+
+Block: 540379727023051
+
+0
+
+Block: 540379727023052 | 12
+
+Block: 540379727023052
+
+12
+
+Block: 540379727023053 | 3
+
+Block: 540379727023053
+
+3
+
+Block: 540379727023054 | 0
+
+Block: 540379727023054
+
+0
+
+Block: 540379727023055 | 0
+
+Block: 540379727023055
+
+0
+
+Block: 540379727023056 | 4
+
+Block: 540379727023056
+
+4
+
+Block: 540379727023057 | 9
+
+Block: 540379727023057
+
+9
+
+Block: 540379727023058 | 12
+
+Block: 540379727023058
+
+12
+
+Block: 540379727023059 | 45
+
+Block: 540379727023059
+
+45
+
+Block: 540379727023060 | 6
+
+Block: 540379727023060
+
+6
+
+Block: 540379727023061 | 5
+
+Block: 540379727023061
+
+5
+
+Block: 540379727023062 | 4
+
+Block: 540379727023062
+
+4
+
+Block: 540379727023063 | 11
+
+Block: 540379727023063
+
+11
+
+Block: 540379727023064 | 4
+
+Block: 540379727023064
+
+4
+
+Block: 540379727023065 | 9
+
+Block: 540379727023065
+
+9
+
+Block: 540379727023066 | 2
+
+Block: 540379727023066
+
+2
+
+Block: 540379727023067 | 6
+
+Block: 540379727023067
+
+6
+
+Block: 540379727023068 | 0
+
+Block: 540379727023068
+
+0
+
+Block: 540379727023069 | 38
+
+Block: 540379727023069
+
+38
+
+Block: 540379727023070 | 20
+
+Block: 540379727023070
+
+20
+
+VTD 21 Subtotal | 3,931
+
+VTD 21 Subtotal
+
+3,931
+
+VTD: 22 | 
+
+VTD: 22
+
+Block: 540379725011022 | 1
+
+Block: 540379725011022
+
+1
+
+Block: 540379725011076 | 0
+
+Block: 540379725011076
+
+0
+
+Block: 540379725011077 | 0
+
+Block: 540379725011077
+
+0
+
+Block: 540379725011078 | 2
+
+Block: 540379725011078
+
+2
+
+Block: 540379725011079 | 0
+
+Block: 540379725011079
+
+0
+
+Block: 540379725011080 | 5
+
+Block: 540379725011080
+
+5
+
+Block: 540379725011081 | 383
+
+Block: 540379725011081
+
+383
+
+Block: 540379728003000 | 15
+
+Block: 540379728003000
+
+15
+
+Block: 540379728003001 | 4
+
+Block: 540379728003001
+
+4
+
+Block: 540379728003002 | 62
+
+Block: 540379728003002
+
+62
+
+Block: 540379728003011 | 11
+
+Block: 540379728003011
+
+11
+
+Block: 540379728003012 | 7
+
+Block: 540379728003012
+
+7
+
+Block: 540379728003013 | 18
+
+Block: 540379728003013
+
+18
+
+Block: 540379728003014 | 224
+
+Block: 540379728003014
+
+224
+
+Block: 540379728003015 | 72
+
+Block: 540379728003015
+
+72
+
+Block: 540379728003016 | 38
+
+Block: 540379728003016
+
+38
+
+Block: 540379728003017 | 41
+
+Block: 540379728003017
+
+41
+
+Block: 540379728003018 | 20
+
+Block: 540379728003018
+
+20
+
+Block: 540379728003019 | 192
+
+Block: 540379728003019
+
+192
+
+Block: 540379728003020 | 0
+
+Block: 540379728003020
+
+0
+
+Block: 540379728003021 | 0
+
+Block: 540379728003021
+
+0
+
+Block: 540379728003022 | 0
+
+Block: 540379728003022
+
+0
+
+Block: 540379728003023 | 0
+
+Block: 540379728003023
+
+0
+
+Block: 540379728003024 | 0
+
+Block: 540379728003024
+
+0
+
+Block: 540379728003025 | 0
+
+Block: 540379728003025
+
+0
+
+Block: 540379728003026 | 0
+
+Block: 540379728003026
+
+0
+
+Block: 540379728003027 | 0
+
+Block: 540379728003027
+
+0
+
+Block: 540379728003028 | 0
+
+Block: 540379728003028
+
+0
+
+Block: 540379728003029 | 0
+
+Block: 540379728003029
+
+0
+
+Block: 540379728003030 | 0
+
+Block: 540379728003030
+
+0
+
+Block: 540379728003031 | 0
+
+Block: 540379728003031
+
+0
+
+Block: 540379728003032 | 0
+
+Block: 540379728003032
+
+0
+
+Block: 540379728003033 | 0
+
+Block: 540379728003033
+
+0
+
+Block: 540379728003034 | 0
+
+Block: 540379728003034
+
+0
+
+Block: 540379728003035 | 0
+
+Block: 540379728003035
+
+0
+
+Block: 540379728003036 | 0
+
+Block: 540379728003036
+
+0
+
+Block: 540379728003038 | 11
+
+Block: 540379728003038
+
+11
+
+Block: 540379728003039 | 45
+
+Block: 540379728003039
+
+45
+
+Block: 540379728003040 | 45
+
+Block: 540379728003040
+
+45
+
+Block: 540379728003041 | 10
+
+Block: 540379728003041
+
+10
+
+Block: 540379728003042 | 0
+
+Block: 540379728003042
+
+0
+
+Block: 540379728003043 | 8
+
+Block: 540379728003043
+
+8
+
+Block: 540379728003044 | 174
+
+Block: 540379728003044
+
+174
+
+Block: 540379728003045 | 21
+
+Block: 540379728003045
+
+21
+
+Block: 540379728003046 | 44
+
+Block: 540379728003046
+
+44
+
+Block: 540379728003047 | 0
+
+Block: 540379728003047
+
+0
+
+Block: 540379728003048 | 2
+
+Block: 540379728003048
+
+2
+
+Block: 540379728003049 | 41
+
+Block: 540379728003049
+
+41
+
+Block: 540379728003050 | 0
+
+Block: 540379728003050
+
+0
+
+Block: 540379728003051 | 5
+
+Block: 540379728003051
+
+5
+
+Block: 540379728003052 | 40
+
+Block: 540379728003052
+
+40
+
+Block: 540379728003053 | 36
+
+Block: 540379728003053
+
+36
+
+Block: 540379728003054 | 0
+
+Block: 540379728003054
+
+0
+
+Block: 540379728003055 | 5
+
+Block: 540379728003055
+
+5
+
+Block: 540379728003056 | 41
+
+Block: 540379728003056
+
+41
+
+Block: 540379728003057 | 30
+
+Block: 540379728003057
+
+30
+
+Block: 540379728003058 | 0
+
+Block: 540379728003058
+
+0
+
+Block: 540379728003059 | 7
+
+Block: 540379728003059
+
+7
+
+Block: 540379728003060 | 10
+
+Block: 540379728003060
+
+10
+
+Block: 540379728003061 | 5
+
+Block: 540379728003061
+
+5
+
+Block: 540379728004016 | 151
+
+Block: 540379728004016
+
+151
+
+Block: 540379728004017 | 13
+
+Block: 540379728004017
+
+13
+
+Block: 540379728004018 | 0
+
+Block: 540379728004018
+
+0
+
+Block: 540379728004019 | 89
+
+Block: 540379728004019
+
+89
+
+Block: 540379728004020 | 125
+
+Block: 540379728004020
+
+125
+
+Block: 540379728004021 | 31
+
+Block: 540379728004021
+
+31
+
+Block: 540379728004024 | 39
+
+Block: 540379728004024
+
+39
+
+Block: 540379728004025 | 29
+
+Block: 540379728004025
+
+29
+
+Block: 540379728004026 | 6
+
+Block: 540379728004026
+
+6
+
+Block: 540379728004027 | 1
+
+Block: 540379728004027
+
+1
+
+Block: 540379728004028 | 0
+
+Block: 540379728004028
+
+0
+
+Block: 540379728004029 | 0
+
+Block: 540379728004029
+
+0
+
+Block: 540379728004030 | 0
+
+Block: 540379728004030
+
+0
+
+Block: 540379728004031 | 0
+
+Block: 540379728004031
+
+0
+
+Block: 540379728004032 | 32
+
+Block: 540379728004032
+
+32
+
+Block: 540379728004033 | 38
+
+Block: 540379728004033
+
+38
+
+VTD 22 Subtotal | 2,229
+
+VTD 22 Subtotal
+
+2,229
+
+VTD: 25 | 2,653
+
+VTD: 25
+
+2,653
+
+VTD: 26 | 2,089
+
+VTD: 26
+
+2,089
+
+VTD: 27 | 
+
+VTD: 27
+
+Block: 540379722041049 | 0
+
+Block: 540379722041049
+
+0
+
+Block: 540379722041050 | 24
+
+Block: 540379722041050
+
+24
+
+Block: 540379722041051 | 7
+
+Block: 540379722041051
+
+7
+
+Block: 540379723001000 | 123
+
+Block: 540379723001000
+
+123
+
+Block: 540379723001001 | 80
+
+Block: 540379723001001
+
+80
+
+Block: 540379723001002 | 0
+
+Block: 540379723001002
+
+0
+
+Block: 540379723001003 | 92
+
+Block: 540379723001003
+
+92
+
+Block: 540379723001004 | 0
+
+Block: 540379723001004
+
+0
+
+Block: 540379723001005 | 142
+
+Block: 540379723001005
+
+142
+
+Block: 540379723001006 | 30
+
+Block: 540379723001006
+
+30
+
+Block: 540379723001007 | 47
+
+Block: 540379723001007
+
+47
+
+Block: 540379723001008 | 47
+
+Block: 540379723001008
+
+47
+
+Block: 540379723001009 | 0
+
+Block: 540379723001009
+
+0
+
+Block: 540379723001010 | 38
+
+Block: 540379723001010
+
+38
+
+Block: 540379723001011 | 1
+
+Block: 540379723001011
+
+1
+
+Block: 540379723001012 | 110
+
+Block: 540379723001012
+
+110
+
+Block: 540379723001013 | 117
+
+Block: 540379723001013
+
+117
+
+Block: 540379723001015 | 7
+
+Block: 540379723001015
+
+7
+
+Block: 540379723001016 | 0
+
+Block: 540379723001016
+
+0
+
+Block: 540379723001017 | 24
+
+Block: 540379723001017
+
+24
+
+Block: 540379723001019 | 5
+
+Block: 540379723001019
+
+5
+
+Block: 540379723001020 | 21
+
+Block: 540379723001020
+
+21
+
+Block: 540379723001024 | 0
+
+Block: 540379723001024
+
+0
+
+Block: 540379723002000 | 0
+
+Block: 540379723002000
+
+0
+
+Block: 540379723002001 | 168
+
+Block: 540379723002001
+
+168
+
+Block: 540379723002002 | 29
+
+Block: 540379723002002
+
+29
+
+Block: 540379723002003 | 238
+
+Block: 540379723002003
+
+238
+
+Block: 540379723002004 | 2
+
+Block: 540379723002004
+
+2
+
+Block: 540379723002009 | 59
+
+Block: 540379723002009
+
+59
+
+Block: 540379723002015 | 460
+
+Block: 540379723002015
+
+460
+
+Block: 540379723002016 | 3
+
+Block: 540379723002016
+
+3
+
+Block: 540379723002017 | 51
+
+Block: 540379723002017
+
+51
+
+Block: 540379723002018 | 28
+
+Block: 540379723002018
+
+28
+
+Block: 540379723002019 | 37
+
+Block: 540379723002019
+
+37
+
+Block: 540379723002020 | 68
+
+Block: 540379723002020
+
+68
+
+Block: 540379723002021 | 46
+
+Block: 540379723002021
+
+46
+
+Block: 540379723002022 | 15
+
+Block: 540379723002022
+
+15
+
+Block: 540379723002023 | 16
+
+Block: 540379723002023
+
+16
+
+Block: 540379723002024 | 39
+
+Block: 540379723002024
+
+39
+
+Block: 540379723002025 | 31
+
+Block: 540379723002025
+
+31
+
+Block: 540379723002026 | 20
+
+Block: 540379723002026
+
+20
+
+Block: 540379723002027 | 26
+
+Block: 540379723002027
+
+26
+
+Block: 540379723002028 | 25
+
+Block: 540379723002028
+
+25
+
+Block: 540379723002029 | 39
+
+Block: 540379723002029
+
+39
+
+Block: 540379723002030 | 20
+
+Block: 540379723002030
+
+20
+
+Block: 540379723002031 | 30
+
+Block: 540379723002031
+
+30
+
+Block: 540379723002032 | 0
+
+Block: 540379723002032
+
+0
+
+Block: 540379723002033 | 48
+
+Block: 540379723002033
+
+48
+
+Block: 540379723002035 | 0
+
+Block: 540379723002035
+
+0
+
+Block: 540379723002038 | 0
+
+Block: 540379723002038
+
+0
+
+Block: 540379723002047 | 31
+
+Block: 540379723002047
+
+31
+
+Block: 540379724021003 | 236
+
+Block: 540379724021003
+
+236
+
+Block: 540379724021090 | 51
+
+Block: 540379724021090
+
+51
+
+Block: 540379724022000 | 36
+
+Block: 540379724022000
+
+36
+
+Block: 540379724022001 | 4
+
+Block: 540379724022001
+
+4
+
+Block: 540379724022007 | 0
+
+Block: 540379724022007
+
+0
+
+VTD 27 Subtotal | 2,771
+
+VTD 27 Subtotal
+
+2,771
+
+VTD: 28 | 
+
+VTD: 28
+
+Block: 540379724022064 | 53
+
+Block: 540379724022064
+
+53
+
+Block: 540379724022065 | 108
+
+Block: 540379724022065
+
+108
+
+Block: 540379724022066 | 26
+
+Block: 540379724022066
+
+26
+
+Block: 540379724022068 | 13
+
+Block: 540379724022068
+
+13
+
+Block: 540379724022069 | 19
+
+Block: 540379724022069
+
+19
+
+VTD 28 Subtotal | 219
+
+VTD 28 Subtotal
+
+219
+
+VTD: 3 | 
+
+VTD: 3
+
+Block: 540379725061101 | 86
+
+Block: 540379725061101
+
+86
+
+Block: 540379725061102 | 63
+
+Block: 540379725061102
+
+63
+
+Block: 540379725061103 | 34
+
+Block: 540379725061103
+
+34
+
+Block: 540379725061104 | 28
+
+Block: 540379725061104
+
+28
+
+VTD 3 Subtotal | 211
+
+VTD 3 Subtotal
+
+211
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540379722041026 | 15
+
+Block: 540379722041026
+
+15
+
+VTD 31 Subtotal | 15
+
+VTD 31 Subtotal
+
+15
+
+VTD: 4 | 
+
+VTD: 4
+
+Block: 540379725061112 | 6
+
+Block: 540379725061112
+
+6
+
+Block: 540379725061114 | 191
+
+Block: 540379725061114
+
+191
+
+Block: 540379725061115 | 15
+
+Block: 540379725061115
+
+15
+
+Block: 540379725061116 | 1
+
+Block: 540379725061116
+
+1
+
+Block: 540379725061117 | 10
+
+Block: 540379725061117
+
+10
+
+Block: 540379725061118 | 0
+
+Block: 540379725061118
+
+0
+
+Block: 540379725061127 | 49
+
+Block: 540379725061127
+
+49
+
+Block: 540379725061134 | 8
+
+Block: 540379725061134
+
+8
+
+VTD 4 Subtotal | 280
+
+VTD 4 Subtotal
+
+280
+
+Jefferson WV County
+Subtotal | 17,612
+
+Jefferson WV County Subtotal
+
+17,612
+
+District 66 Subtotal | 17,612
+
+District 66 Subtotal
+
+17,612
+
+District 67 | 
+
+District 67
+
+Jefferson WV County | 
+
+Jefferson WV County
+
+VTD: 12 | 
+
+VTD: 12
+
+Block: 540379722031051 | 30
+
+Block: 540379722031051
+
+30
+
+Block: 540379722031053 | 6
+
+Block: 540379722031053
+
+6
+
+Block: 540379722031054 | 13
+
+Block: 540379722031054
+
+13
+
+Block: 540379722031056 | 143
+
+Block: 540379722031056
+
+143
+
+Block: 540379722031057 | 0
+
+Block: 540379722031057
+
+0
+
+Block: 540379722041032 | 223
+
+Block: 540379722041032
+
+223
+
+Block: 540379722041056 | 55
+
+Block: 540379722041056
+
+55
+
+Block: 540379722041057 | 87
+
+Block: 540379722041057
+
+87
+
+Block: 540379722041058 | 20
+
+Block: 540379722041058
+
+20
+
+Block: 540379724021000 | 23
+
+Block: 540379724021000
+
+23
+
+Block: 540379724021001 | 0
+
+Block: 540379724021001
+
+0
+
+Block: 540379726022006 | 128
+
+Block: 540379726022006
+
+128
+
+Block: 540379726022007 | 31
+
+Block: 540379726022007
+
+31
+
+Block: 540379726022008 | 0
+
+Block: 540379726022008
+
+0
+
+Block: 540379726022011 | 55
+
+Block: 540379726022011
+
+55
+
+Block: 540379726022012 | 48
+
+Block: 540379726022012
+
+48
+
+Block: 540379726022013 | 18
+
+Block: 540379726022013
+
+18
+
+Block: 540379726022014 | 3
+
+Block: 540379726022014
+
+3
+
+Block: 540379726022015 | 0
+
+Block: 540379726022015
+
+0
+
+Block: 540379726022030 | 0
+
+Block: 540379726022030
+
+0
+
+Block: 540379726022033 | 150
+
+Block: 540379726022033
+
+150
+
+Block: 540379726022049 | 42
+
+Block: 540379726022049
+
+42
+
+Block: 540379726022050 | 26
+
+Block: 540379726022050
+
+26
+
+VTD 12 Subtotal | 1,101
+
+VTD 12 Subtotal
+
+1,101
+
+VTD: 13 | 
+
+VTD: 13
+
+Block: 540379726011031 | 16
+
+Block: 540379726011031
+
+16
+
+Block: 540379726011063 | 0
+
+Block: 540379726011063
+
+0
+
+Block: 540379726011064 | 0
+
+Block: 540379726011064
+
+0
+
+Block: 540379726011067 | 60
+
+Block: 540379726011067
+
+60
+
+Block: 540379726011068 | 11
+
+Block: 540379726011068
+
+11
+
+Block: 540379726011069 | 0
+
+Block: 540379726011069
+
+0
+
+Block: 540379726011076 | 0
+
+Block: 540379726011076
+
+0
+
+Block: 540379726011077 | 0
+
+Block: 540379726011077
+
+0
+
+Block: 540379726011078 | 0
+
+Block: 540379726011078
+
+0
+
+Block: 540379726011079 | 0
+
+Block: 540379726011079
+
+0
+
+Block: 540379726011080 | 4
+
+Block: 540379726011080
+
+4
+
+Block: 540379726011081 | 0
+
+Block: 540379726011081
+
+0
+
+Block: 540379726011082 | 50
+
+Block: 540379726011082
+
+50
+
+Block: 540379726011083 | 0
+
+Block: 540379726011083
+
+0
+
+Block: 540379726011084 | 27
+
+Block: 540379726011084
+
+27
+
+Block: 540379726011085 | 10
+
+Block: 540379726011085
+
+10
+
+Block: 540379726011086 | 78
+
+Block: 540379726011086
+
+78
+
+Block: 540379726011087 | 0
+
+Block: 540379726011087
+
+0
+
+Block: 540379726011088 | 0
+
+Block: 540379726011088
+
+0
+
+Block: 540379726011089 | 105
+
+Block: 540379726011089
+
+105
+
+Block: 540379726011090 | 0
+
+Block: 540379726011090
+
+0
+
+Block: 540379726011091 | 0
+
+Block: 540379726011091
+
+0
+
+Block: 540379726011092 | 16
+
+Block: 540379726011092
+
+16
+
+Block: 540379726011093 | 77
+
+Block: 540379726011093
+
+77
+
+Block: 540379726011094 | 0
+
+Block: 540379726011094
+
+0
+
+Block: 540379726011098 | 0
+
+Block: 540379726011098
+
+0
+
+Block: 540379726011099 | 1
+
+Block: 540379726011099
+
+1
+
+Block: 540379726011124 | 0
+
+Block: 540379726011124
+
+0
+
+Block: 540379726021018 | 108
+
+Block: 540379726021018
+
+108
+
+Block: 540379726021019 | 0
+
+Block: 540379726021019
+
+0
+
+Block: 540379726021020 | 36
+
+Block: 540379726021020
+
+36
+
+Block: 540379726021024 | 0
+
+Block: 540379726021024
+
+0
+
+Block: 540379726022003 | 406
+
+Block: 540379726022003
+
+406
+
+Block: 540379726022004 | 22
+
+Block: 540379726022004
+
+22
+
+Block: 540379726022005 | 49
+
+Block: 540379726022005
+
+49
+
+Block: 540379726022009 | 30
+
+Block: 540379726022009
+
+30
+
+Block: 540379726022010 | 96
+
+Block: 540379726022010
+
+96
+
+Block: 540379726022016 | 566
+
+Block: 540379726022016
+
+566
+
+Block: 540379726022017 | 0
+
+Block: 540379726022017
+
+0
+
+Block: 540379726022018 | 1
+
+Block: 540379726022018
+
+1
+
+Block: 540379726022019 | 3
+
+Block: 540379726022019
+
+3
+
+Block: 540379726022020 | 24
+
+Block: 540379726022020
+
+24
+
+Block: 540379726022021 | 4
+
+Block: 540379726022021
+
+4
+
+Block: 540379726022022 | 32
+
+Block: 540379726022022
+
+32
+
+Block: 540379726022023 | 0
+
+Block: 540379726022023
+
+0
+
+Block: 540379726022025 | 48
+
+Block: 540379726022025
+
+48
+
+Block: 540379726022026 | 0
+
+Block: 540379726022026
+
+0
+
+Block: 540379726022028 | 0
+
+Block: 540379726022028
+
+0
+
+Block: 540379726022029 | 214
+
+Block: 540379726022029
+
+214
+
+Block: 540379726022031 | 3
+
+Block: 540379726022031
+
+3
+
+Block: 540379726022032 | 4
+
+Block: 540379726022032
+
+4
+
+Block: 540379726022034 | 0
+
+Block: 540379726022034
+
+0
+
+Block: 540379726022035 | 0
+
+Block: 540379726022035
+
+0
+
+Block: 540379726022036 | 126
+
+Block: 540379726022036
+
+126
+
+Block: 540379726022037 | 0
+
+Block: 540379726022037
+
+0
+
+Block: 540379726022042 | 0
+
+Block: 540379726022042
+
+0
+
+Block: 540379726022068 | 0
+
+Block: 540379726022068
+
+0
+
+VTD 13 Subtotal | 2,227
+
+VTD 13 Subtotal
+
+2,227
+
+VTD: 14 | 284
+
+VTD: 14
+
+284
+
+VTD: 15 | 1,047
+
+VTD: 15
+
+1,047
+
+VTD: 16 | 
+
+VTD: 16
+
+Block: 540379727011047 | 35
+
+Block: 540379727011047
+
+35
+
+Block: 540379727011048 | 0
+
+Block: 540379727011048
+
+0
+
+Block: 540379727011052 | 0
+
+Block: 540379727011052
+
+0
+
+Block: 540379727012000 | 52
+
+Block: 540379727012000
+
+52
+
+Block: 540379727012001 | 59
+
+Block: 540379727012001
+
+59
+
+Block: 540379727012002 | 53
+
+Block: 540379727012002
+
+53
+
+Block: 540379727012003 | 3
+
+Block: 540379727012003
+
+3
+
+Block: 540379727012004 | 0
+
+Block: 540379727012004
+
+0
+
+Block: 540379727012006 | 397
+
+Block: 540379727012006
+
+397
+
+Block: 540379727012007 | 0
+
+Block: 540379727012007
+
+0
+
+Block: 540379727012008 | 0
+
+Block: 540379727012008
+
+0
+
+Block: 540379727012009 | 48
+
+Block: 540379727012009
+
+48
+
+Block: 540379727012010 | 3
+
+Block: 540379727012010
+
+3
+
+Block: 540379727012011 | 32
+
+Block: 540379727012011
+
+32
+
+Block: 540379727012014 | 17
+
+Block: 540379727012014
+
+17
+
+Block: 540379727012015 | 4
+
+Block: 540379727012015
+
+4
+
+Block: 540379727013029 | 0
+
+Block: 540379727013029
+
+0
+
+Block: 540379727013030 | 44
+
+Block: 540379727013030
+
+44
+
+Block: 540379727013031 | 15
+
+Block: 540379727013031
+
+15
+
+Block: 540379727013037 | 2
+
+Block: 540379727013037
+
+2
+
+Block: 540379727013046 | 3
+
+Block: 540379727013046
+
+3
+
+Block: 540379727013047 | 0
+
+Block: 540379727013047
+
+0
+
+VTD 16 Subtotal | 767
+
+VTD 16 Subtotal
+
+767
+
+VTD: 17 | 1,985
+
+VTD: 17
+
+1,985
+
+VTD: 21 | 
+
+VTD: 21
+
+Block: 540379727023000 | 84
+
+Block: 540379727023000
+
+84
+
+VTD 21 Subtotal | 84
+
+VTD 21 Subtotal
+
+84
+
+VTD: 31 | 
+
+VTD: 31
+
+Block: 540379722031000 | 0
+
+Block: 540379722031000
+
+0
+
+Block: 540379722031001 | 0
+
+Block: 540379722031001
+
+0
+
+Block: 540379722031002 | 0
+
+Block: 540379722031002
+
+0
+
+Block: 540379722031003 | 15
+
+Block: 540379722031003
+
+15
+
+Block: 540379722031005 | 194
+
+Block: 540379722031005
+
+194
+
+Block: 540379722031006 | 0
+
+Block: 540379722031006
+
+0
+
+Block: 540379722031008 | 0
+
+Block: 540379722031008
+
+0
+
+Block: 540379722031011 | 96
+
+Block: 540379722031011
+
+96
+
+Block: 540379722031012 | 18
+
+Block: 540379722031012
+
+18
+
+Block: 540379722031013 | 202
+
+Block: 540379722031013
+
+202
+
+Block: 540379722031014 | 0
+
+Block: 540379722031014
+
+0
+
+Block: 540379722031015 | 79
+
+Block: 540379722031015
+
+79
+
+Block: 540379722031016 | 13
+
+Block: 540379722031016
+
+13
+
+Block: 540379722031017 | 58
+
+Block: 540379722031017
+
+58
+
+Block: 540379722031027 | 9
+
+Block: 540379722031027
+
+9
+
+Block: 540379722031028 | 0
+
+Block: 540379722031028
+
+0
+
+Block: 540379722031029 | 0
+
+Block: 540379722031029
+
+0
+
+Block: 540379722031030 | 143
+
+Block: 540379722031030
+
+143
+
+Block: 540379722031031 | 0
+
+Block: 540379722031031
+
+0
+
+Block: 540379722031032 | 157
+
+Block: 540379722031032
+
+157
+
+Block: 540379722031033 | 75
+
+Block: 540379722031033
+
+75
+
+Block: 540379722031034 | 4
+
+Block: 540379722031034
+
+4
+
+Block: 540379722031044 | 162
+
+Block: 540379722031044
+
+162
+
+Block: 540379722031045 | 0
+
+Block: 540379722031045
+
+0
+
+Block: 540379722031046 | 37
+
+Block: 540379722031046
+
+37
+
+Block: 540379722031047 | 8
+
+Block: 540379722031047
+
+8
+
+Block: 540379722031048 | 0
+
+Block: 540379722031048
+
+0
+
+Block: 540379722031049 | 0
+
+Block: 540379722031049
+
+0
+
+Block: 540379722031050 | 40
+
+Block: 540379722031050
+
+40
+
+Block: 540379722031052 | 0
+
+Block: 540379722031052
+
+0
+
+Block: 540379722031055 | 0
+
+Block: 540379722031055
+
+0
+
+Block: 540379722031058 | 5
+
+Block: 540379722031058
+
+5
+
+Block: 540379722031059 | 2
+
+Block: 540379722031059
+
+2
+
+Block: 540379722041011 | 24
+
+Block: 540379722041011
+
+24
+
+Block: 540379722041012 | 75
+
+Block: 540379722041012
+
+75
+
+Block: 540379722041019 | 93
+
+Block: 540379722041019
+
+93
+
+Block: 540379722041020 | 28
+
+Block: 540379722041020
+
+28
+
+Block: 540379722041023 | 0
+
+Block: 540379722041023
+
+0
+
+Block: 540379722041024 | 7
+
+Block: 540379722041024
+
+7
+
+Block: 540379722041025 | 39
+
+Block: 540379722041025
+
+39
+
+Block: 540379722041027 | 8
+
+Block: 540379722041027
+
+8
+
+Block: 540379722041028 | 4
+
+Block: 540379722041028
+
+4
+
+Block: 540379722041029 | 0
+
+Block: 540379722041029
+
+0
+
+Block: 540379722041030 | 68
+
+Block: 540379722041030
+
+68
+
+Block: 540379722041031 | 12
+
+Block: 540379722041031
+
+12
+
+Block: 540379722041040 | 0
+
+Block: 540379722041040
+
+0
+
+Block: 540379722042035 | 0
+
+Block: 540379722042035
+
+0
+
+VTD 31 Subtotal | 1,675
+
+VTD 31 Subtotal
+
+1,675
+
+VTD: 32 | 1,900
+
+VTD: 32
+
+1,900
+
+VTD: 33 | 1,210
+
+VTD: 33
+
+1,210
+
+VTD: 34 | 2,002
+
+VTD: 34
+
+2,002
+
+VTD: 35 | 3,343
+
+VTD: 35
+
+3,343
+
+Jefferson WV County
+Subtotal | 17,625
+
+Jefferson WV County Subtotal
+
+17,625
+
+District 67 Subtotal | 17,625
+
+District 67 Subtotal
+
+17,625
+
+State totals | 1,852,994
+
+State totals
+
+1,852,994
+
+(d) Regardless of the changes in delegate district boundaries made by the provisions of subsection (c) of this section, the delegates elected at the general election held in the year 2010 continue to hold their offices as members of the House of Delegates for the term, and as representatives of the county or delegate district, for which each was elected. Any appointment made to fill a vacancy in the office of a member of the House of Delegates shall be made for the remainder of the term, and as representative of the county or delegate district, for which the vacating delegate was elected or appointed.
