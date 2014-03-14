@@ -1,472 +1,329 @@
 # CHAPTER 6
 
-( Com. Sub. for S. B. 450 - By Senators Walters, Blair, 
-Carmichael, McCabe, Palumbo and Wells) 
-[Passed March 8, 2014; in effect from passage.] 
-[Approved by the Governor on March 27, 2014.] 
-AN ACT to amend and reenact §60-1-5 of the Code of West Virginia, 
-1931, as amended; and to amend and reenact §60-8-3 of said code, 
+(H. B.106- By Mr. Speaker (Mr. Miley) 
+and Delegate Armstead) 
+[By Request of the Executive] 
+[Passed March 14, 2014; in effect from passage.] 
+[Approved by the Governor on March 31, 2014.] 
+AN ACT to amend and reenact §29-22-18e of the Code of West 
+Virginia, 1931, as amended; to amend said code by adding thereto 
+a new section, designated §29-22-18f; to amend and reenact 
+§31-15-16b of said code; and to amend and reenact §31-15A-17b 
+of said code, all relating to debt service on bonds secured by the 
+State Excess Lottery Revenue Fund; clarifying the timing of debt 
+service payments to the Cacapon and Beech Fork State Park 
+Lottery Revenue Debt Service Fund; providing a backup pledge of 
+bonds supported by the State Lottery Fund and State Excess 
 
-12 ALCOHOLIC LIQUORS [Ch. 6 
-all relating to the licensed sale and consumption of alcoholic 
-beverages in outdoor settings adjacent to public places; relating to 
-the sale of liquors in liquors in outdoor dining areas adjoining an 
-Alcohol Beverage Control Administration-licensed facility; 
-permitting the sale of wine at certain college and university sports 
-stadiums; establishing the conditions under which wine may be 
-sold; setting a licensing fee; establishing who may hold a license; 
-stating where wine may be served; granting the authority to grant 
-waivers and exceptions and to revoke licenses; defining a term; 
-authorizing rulemaking; and clarifying the definition of public 
-place as it relates to such special licenses. 
+1650 PUBLIC MONEYS [Ch. 6 
+Lottery Revenue Fund; clarifying priority and method of payment 
+of debt service; and making technical corrections. 
 Be it enacted by the Legislature of West Virginia: 
-That §60-1-5 of the Code of West Virginia, 1931, as amended, be 
-amended and reenacted; and that §60-8-3 of said code be amended and 
-reenacted, all to read as follows: 
-ARTICLE 1. GENERAL PROVISIONS. 
-§60-1-5. Defmitions. 
-1 For the purposes of this chapter: 
-2 "Alcohol" shall mean ethyl alcohol whatever its origin and 
-3 shall include synthetic ethyl alcohol but not denatured alcohol. 
-4 "Beer" shall mean any beverage obtained by the 
-5 fermentation of barley, malt, hops or any other similar product 
-6 or substitute, and containing more alcohol than that of 
-7 nonintoxicating beer. 
-8 "Nonintoxicating beer" shall mean any beverage obtained by 
-9 the fermentation of barley, malt, hops or similar products or 
-10 substitute and containing not more alcohol than that specified by 
-11 section two, article sixteen, chapter eleven of this code. 
+That §29-22-18e of the Code of West Virginia, 1931, as amended, 
+be amended and reenacted; that said code be amended by adding 
+thereto a new section, designated §29-22-18f; that §31-15-16b of said 
+code be amended and reenacted; and that §3 l-15A-17b of said code be 
+amended and reenacted, all to read as follows: 
+CHAPTER 29. MISCELLANEOUS BOARDS 
+AND COMMISSIONS. 
+ARTICLE 22. STATE LOTTERY ACT. 
+§29-22-lSe. Increase in allocation to State Park Improvement 
+Fund from State Excess Lottery Revenue Fund to 
+permit the issuance of bonds for improvements to 
+Cacapon Resort State Park and Beech Fork State 
+Park. 
+1 Notwithstanding any provision of subsection (d), section 
+2 eighteen-a of this article to the contrary, the deposit of $5 million 
+3 into the State Park Improvement Fund set forth in section 
+4 eighteen-a of this article is for the fiscal year beginning July 1, 
+5 2012, only. For the fiscal year beginning July 1, 2013, and each 
+6 fiscal year thereafter, in lieu of the deposits required under 
+7 subdivision (7), subsection (d), section eighteen-a ofthis article, 
+8 the commission shall first deposit an amount equal to the 
+9 certified debt service requirement, not to exceed $3 million in 
+10 any one fiscal year, into the Cacapon and Beech Fork State Park 
+11 Lottery Revenue Debt Service Fund created in section sixteen-b, 
+12 article fifteen, chapter thirty-one of this code, to be used in 
+13 accordance with the provisions of that section, and second, 
+14 deposit $5 million into the State Park Improvement Fund, 
 
-Ch. 6] ALCOHOLIC LIQUORS 13 
-12 "Wine" shall mean any alcoholic beverage obtained by the 
-13 fermentation of the natural content of fruits, or other agricultural 
-14 products, containing sugar. 
-15 "Spirits" shall mean any alcoholic beverage obtained by 
-16 distillation and mixed with potable water and other substances 
-17 in solution and includes brandy, rum, whiskey, cordials and gin. 
-18 "Alcoholic liquor" shall include alcohol, beer, wine and 
-19 spirits and any liquid or solid capable of being used as a 
-20 beverage, but shall not include nonintoxicating beer. 
-21 "Original package" shall mean any closed or sealed 
-22 container or receptacle used for holding alcoholic liquor. 
-23 "Sale" shall mean any transfer, exchange or barter in any 
-24 manner or by any means, for a consideration, and shall include 
-25 all sales made by principal, proprietor, agent or employee. 
-26 "Selling" shall include solicitation or receipt of orders; 
-27 possession for sale; and possession with intent to sell. 
-28 "Person" shall mean an individual, firm, partnership, limited 
-29 partnership, corporation or voluntary association. 
-30 "Manufacture" means to distill, rectify, ferment, brew, make, 
-31 mix, concoct, process, blend, bottle or fill an original package 
-32 with any alcoholic liquor. 
-33 "Manufacturer" shall mean any person engaged in the 
-34 manufacture of any alcoholic liquor, and among others includes 
-35 a distiller, a rectifier, a wine maker and a brewer. 
-36 "Brewery" shall mean an establishment where beer is 
-37 manufactured or in any way prepared. 
-38 "Winery" shall mean an establishment where wine 1s 
-39 manufactured or in any way prepared. 
+Ch. 6] PUBLIC MONEYS 1651 
+15 established in subsection (d), section eighteen-a of this article, to 
+16 be used in accordance with the provisions of that section. 
+§29-22-lSf. Backup pledge of bonds supported by the State 
+Lottery Fund and the State Excess Lottery 
+Revenue Fund; payment of bond debt service. 
+1 (a) Any and all remaining funds in the State Excess Lottery 
+2 Revenue Fund after payment of debt service pursuant to sections 
+3 eighteen-a, eighteen-d, and eighteen-e of this article shall be 
+4 made available to pay debt service in connection with any 
+5 revenue bonds issued pursuant to section eighteen of this article, 
+6 if and to the extent needed for such purpose from time to time. 
+7 (b) Notwithstanding any other provision of this code to the 
+8 contrary, after first satisfying the requirements for funds 
+9 dedicated to pay debt service in accordance with bonds payable 
+10 from the State Lottery Fund pursuant to section eighteen of this 
+11 article, any and all remaining funds in the State Lottery Fund 
+12 shall be made available to pay debt service in connection with 
+13 revenue bonds issued pursuant to sections eighteen-a, eighteen-d, 
+14 and eighteen-e, of this article, if and to the extent needed for 
+15 such purpose from time to time. 
+16 ( c) Notwithstanding the provisions of subsection (h), section 
+17 eighteen-a of this article, when bonds are issued for projects 
+18 under subsection (d) or (e) of section eighteen-a of this article, 
+19 or for the School Building Authority, infrastructure pursuant to 
+20 section eighteen-d of this article, higher education, or state park 
+21 improvements pursuant to section eighteen-e of this article that 
+22 are secured by profits from lotteries deposited in the State 
+23 Excess Lottery Revenue Fund, the Lottery Director shall allocate 
+24 first to the Economic Development Project Fund an amount 
+25 equal to one tenth of the projected annual principal, interest and 
+26 coverage requirements on any and all revenue bonds issued, or 
+27 to be issued as certified to the Lottery Director; and second, to 
 
-14 ALCOHOLIC LIQUORS [Ch. 6 
-40 "Distillery" shall mean an establishment where alcoholic 
-41 liquor other than wine or beer is manufactured or in any way 
-42 prepared. 
-43 "Public place" shall mean any place, building or conveyance 
-44 to which the public has, or is permitted to have access, including 
-45 restaurants, soda fountains, hotel dining rooms, lobbies and 
-46 corridors of hotels and any highway, street, lane, park or place 
-47 of public resort or amusement: Provided, That the term "public 
-48 place" shall not mean or include any of the above-named places 
-49 or any portion or portions thereof which qualify and are licensed 
-50 under the provisions of this chapter to sell alcoholic liquors for 
-51 consumption on the premises: Provided, however, That the term 
-52 "public place" shall not mean or include any legally demarcated 
-53 area designated solely for the consumption of beverages and 
-54 freshly prepared food that directly connects and adjoins any 
-55 portion or portions of a premises that qualifies and is licensed 
-56 under the provisions of this chapter to sell alcoholic liquors for 
-57 consumption thereupon: Provided further, That the term "public 
-58 place" shall also not include a facility constructed primarily for 
-59 the use of a Division I college that is a member of the National 
-60 Collegiate Athletic Association, or its successor, and used as a 
-61 football, basketball, baseball, soccer or other Division I sports 
-62 stadium which holds a special license to sell wine pursuant to the 
-63 provisions of section three, article eight of this chapter, in the 
-64 designated areas of sale and consumption of wine and other 
-65 restrictions established by that section and the terms of the 
-66 special license issued thereunder. 
-67 "State liquor store" shall mean a store established and 
-68 operated by the commission under this chapter for the sale of 
-69 alcoholic liquor in the original package for consumption off the 
-70 prermses. 
-71 "An agency" shall mean a drugstore, grocery store or general 
-72 store designated by the commission as a retail distributor of 
+1652 PUBLIC MONEYS [Ch. 6 
+28 the fund or funds from which debt service is paid on bonds 
+29 issued under section eighteen-a of this article for the School 
+30 Building Authority, infrastructure pursuant to section eighteen-ct 
+31 of this article, higher education, and state park improvements 
+32 pursuant to section eighteen-e of this article an amount equal to 
+33 one tenth of the projected annual principal, interest and coverage 
+34 requirements on any and all revenue bonds issued, or to be 
+35 issued as certified to the Lottery Director. In the event there are 
+36 insufficient funds available in any month to transfer the amounts 
+37 required pursuant to this subsection, the deficiency shall be 
+38 added to the amount transferred in the next succeeding month in 
+39 which revenues are available to transfer the deficiency. 
+CHAPTER 31. CORPORA TIO NS. 
+ARTICLE 15. WEST VIRGINIA ECONOMIC DEVELOPMENT 
+AUTHORITY. 
+§31-15-16b. Lottery revenue bonds for Cacapon Resort State Park 
+and Beech Fork State Park. 
+1 (a)(l) The economic development authority shall, in 
+2 accordance with the provisions of this article, issue revenue 
+3 bonds, in one or more series, from time to time, to pay for all or 
+4 a portion of the cost of constructing, equipping, improving or 
+5 maintaining capital improvement projects under this section or 
+6 to refund the bonds, at the discretion of the authority. The 
+7 principal amount of the bonds issued under this section shall not 
+8 exceed, in the aggregate principal amount of $52.5 million. Any 
+9 revenue bonds issued on or after the effective date of this section 
+10 which are secured by lottery proceeds shall mature at a time or 
+11 times not exceeding thirty years from their respective dates. The 
+12 principal of, and the interest and redemption premium, if any, on 
+13 the bonds shall be payable solely from the Cacapon and Beech 
+14 Fork State Parks Lottery Revenue Debt Service Fund established 
+15 in this section. 
 
-Ch. 6] ALCOHOLIC LIQUORS 15 
-73 alcoholic liquor for the West Virginia Alcohol Beverage Control 
-74 Commissioner. 
-75 "Department" shall mean the organization through which the 
-76 commission exercises powers imposed upon it by this chapter. 
-77 "Commissioner" or "commission" shall mean the West 
-78 Virginia Alcohol Beverage Control Commissioner. 
-79 "Intoxicated" shall mean having one's faculties impaired by 
-80 alcohol or other drugs to the point where physical or mental 
-81 control or both are markedly diminished. 
-ARTICLE 8. SALE OF WINES. 
-§60-8-3. Licenses; fees; general restrictions. 
-1 (a) No person may engage in business in the capacity of a 
-2 winery, farm winery, supplier, distributor, retailer, private wine 
-3 bed and breakfast, private wine restaurant, private wine spa or 
-4 wine specialty shop without first obtaining a license from the 
-5 commissioner, nor shall a person continue to engage in any 
-6 activity after his or her license has expired, been suspended or 
-7 revoked. No person may be licensed simultaneously as a 
-8 distributor and a retailer. No person, except for a winery or farm 
-9 winery, may be licensed simultaneously as a supplier and a 
-10 retailer. No person may be licensed simultaneously as a supplier 
-11 and a private wine bed and breakfast, private wine restaurant or 
-12 a private wine spa. No person may be licensed simultaneously as 
-13 a distributor and a private wine bed and breakfast, a private wine 
-14 restaurant or a private wine spa. No person may be licensed 
-15 simultaneously as a retailer and a private wine bed and breakfast, 
-16 a private wine restaurant or a private wine spa. 
-17 (b) The commissioner shall collect an annual fee for licenses 
-18 issued under this article as follows: 
+Ch. 6] PUBLIC MONEYS 1653 
+16 (2) There is hereby created in the State Treasury a special 
+17 revenue fund named the "Cacapon and Beech Fork State Parks 
+18 Lottery Revenue Service Fund" into which shall be deposited 
+19 those amounts specified in section eighteen-e, article 
+20 twenty-two, chapter twenty-nine of this code. All amounts 
+21 deposited in the fund shall be pledged to the repayment of the 
+22 principal, interest and redemption premium, if any, on any 
+23 revenue bonds or refunding revenue bonds authorized by this 
+24 section. The authority may further provide in the trust agreement 
+25 for priorities on the revenues paid into the Cacapon and Beech 
+26 Fork State Parks Lottery Revenue Debt Service Fund as may be 
+27 necessary for the protection of the prior rights of the holders of 
+28 bonds issued at different times under the provisions of this 
+29 section. The Cacapon and Beech Fork State Parks Lottery 
+30 Revenue Debt Service Fund shall be pledged solely for the 
+31 repayment of bonds issued pursuant to this section. On or prior 
+32 to May 1 of each year, commencing, upon issuance of the bonds, 
+33 the authority shall certify to the state lottery director the 
+34 principal and interest and coverage ratio requirements for the 
+35 following fiscal year on any revenue bonds or refunding revenue 
+36 bonds issued pursuant to this section, and for which moneys 
+37 deposited in the Cacapon and Beech Fork State Parks Lottery 
+38 Revenue Debt Service Fund have been pledged, or will be 
+39 pledged, for repayment pursuant to this section. 
+40 (3) After the authority has issued bonds authorized by this 
+41 section, and after the requirements of all funds have been 
+42 satisfied, including coverage and reserve funds established in 
+43 connection with the bonds issued pursuant to this section, any 
+44 balance remaining in the Cacapon and Beech Fork State Parks 
+45 Lottery Revenue Debt Service Fund may be used for the 
+46 redemption of any of the outstanding bonds issued under this 
+47 section which, by their terms, are then redeemable or for the 
+48 purchase of the outstanding bonds at the market price, but not to 
+49 exceed the price, if any, at which redeemable, and all bonds 
 
-16 ALCOHOLIC LIQUORS [Ch. 6 
-19 (1) One hundred fifty dollars per year for a supplier's 
-20 license; 
-21 (2) Twenty-five hundred dollars per year for a distributor's 
-22 license and each separate warehouse or other facility from which 
-23 a distributor sells, transfers or delivers wine shall be separately 
-24 licensed and there shall be collected with respect to each location 
-25 the annual license fee of $2,500 as herein provided; 
-26 (3) One hundred fifty dollars per year for a retailer's license; 
-27 (4) Two hundred fifty dollars per year for a wine specialty 
-28 shop license, in addition to any other licensing fees paid by a 
-29 winery or retailer holding a license, except for the amount of the 
-30 license fee and the restriction to sales of winery or farm winery 
-31 wines, a winery or farm winery acting as a wine specialty shop 
-32 retailer is subject to all other provisions of this article which are 
-33 applicable to a wine specialty shop retailer as defined in section 
-34 two of this article; 
-35 (5) One hundred fifty dollars per year for a wine tasting 
-36 license; 
-37 (6) One hundred fifty dollars per year for a private wine bed 
-38 and breakfast license and each separate bed and breakfast from 
-39 which a licensee sells wine shall be separately licensed and there 
-40 shall be collected with respect to each location the annual license 
-41 fee of $150 as herein provided; 
-42 (7) Two hundred fifty dollars per year for a private wine 
-43 restaurant license and each separate restaurant from which a 
-44 licensee sells wine shall be separately licensed and there shall be 
-45 collected with respect to each location the annual license fee of 
-46 $250 as herein provided; 
-47 (8) One hundred fifty dollars per year for a private wine spa 
-48 license and each separate private wine spa from which a licensee 
+1654 PUBLIC MONEYS [Ch. 6 
+50 redeemed or purchased shall be immediately canceled and shall 
+51 not again be issued. 
+52 (b) The authority shall expend the bond proceeds, net of 
+53 issuance costs, reserve funds and refunding costs, for certified 
+54 capital improvement projects at Cacapon Resort State Park and 
+55 Beech Fork State Park. The Division of Natural Resources shall 
+56 submit a proposed list of capital improvement projects to the 
+57 Governor on or before January 1, 2013. Thereafter, the Governor 
+58 shall certify to the authority on or before February 1, 2013, a list 
+59 of those capital improvement projects at Cacapon Resort State 
+60 Park and Beech Fork State Park that will receive funds from the 
+61 proceeds of bonds issued pursuant to this section. At any time 
+62 prior to the issuance of bonds under this section, the Governor 
+63 may certify to the authority a revised list of capital improvement 
+64 projects at Cacapon Resort State Park and Beech Fork State Park 
+65 that will receive funds from the proceeds of bonds issued 
+66 pursuant to this section. The Governor shall consult with the 
+67 Division of Natural Resources prior to certifying a revised list of 
+68 capital improvement projects to the authority. 
+69 ( c) Except as may otherwise be expressly provided by the 
+70 authority, every issue of its notes or bonds shall be special 
+71 obligations of the authority, payable solely from the property, 
+72 revenues or other sources of or available to the authority pledged 
+73 therefor. 
+74 (d) The bonds and the notes shall be authorized by the 
+7 5 authority pursuant to this section, and shall be secured, be in 
+76 such denominations, may bear interest at such rate or rates, 
+77 taxable or tax-exempt, be in such form, either coupon or 
+78 registered, carry such registration privileges, be payable in such 
+79 medium of payment and at such place or places and such time or 
+80 times and be subject to such terms of redemption as the authority 
+81 may authorize. The bonds and notes of the authority may be sold 
+82 by the authority, at public or private sale, at or not less than the 
 
-Ch. 6] ALCOHOLIC LIQUORS 17 
-49 sells wine shall be separately licensed and there shall be 
-50 collected with respect to each location the annual license fee of 
-51 $150 as herein provided; 
-52 (9) One hundred fifty dollars per year for a wine sampling 
-53 license issued for a wine specialty shop under subsection (n) of 
-54 this section; 
-55 (10) No fee shall be charged for a special one-day license 
-56 under subsection (p) of this section or for a heritage fair and 
-57 festival license under subsection ( q) of this section; and 
-5 8 ( 11) One hundred fifty dollars per year for a direct shipper's 
-59 license for a licensee who sells and ships only wine and $250 per 
-60 for a direct shipper's license who ships and sells wine, 
-61 nonfortified dessert wine, port, sherry or Madeira wines. 
-62 (12) Three hundred dollars per year for a multicapacity 
-63 winery or farm winery license which shall enable the holder to 
-64 operate as a retailer, wine specialty shop, supplier and direct 
-65 shipper without obtaining an individual license for each capacity. 
-66 (c) The license period shall begin on July 1 of each year and 
-67 end on June 30 of the following year and if granted for a less 
-68 period, the same shall be computed semiannually in proportion 
-69 to the remainder of the fiscal year. 
-70 (d) No retailer may be licensed as a private club as provided 
-71 by article seven of this chapter, except as provided by subsection 
-72 (k) of this section. 
-73 (e) No retailer may be licensed as a Class A retail dealer in 
-74 nonintoxicating beer as provided by article sixteen, chapter 
-75 eleven of this code: Provided, That a delicatessen, a caterer or 
-76 party supply store which is a grocery store as defined in section 
-77 two of this article and which is licensed as a Class A retail dealer 
-78 in nonintoxicating beer may be a retailer under this article: 
+Ch. 6] PuBLIC MONEYS 1655 
+83 price the authority determines. The bonds and notes shall be 
+84 executed by manual or facsimile signature by the chairman of 
+85 the board, and the official seal of the authority or a facsimile 
+86 thereof shall be affixed to or printed on each bond and note and 
+87 attested, manually or by facsimile signature, by the secretary of 
+88 the board, and any coupons attached to any bond or note shall 
+89 bear the manual or facsimile signature of the chairman of the 
+90 board. In case any officer whose signature, or a facsimile of 
+91 whose signature, appears on any bonds, notes or coupons ceases 
+92 to be such officer before delivery of such bonds or notes, such 
+93 signature or facsimile is nevertheless sufficient for all purposes 
+94 the same as if he or she had remained in office until such 
+95 delivery; and, in case the seal of the authority has been changed 
+96 after a facsimile has been imprinted on such bonds or notes, such 
+97 facsimile seal will continue to be sufficient for all purposes. 
+ARTICLE 15A. WEST VIRGINIA INFRASTRUCTURE AND 
+JOBS DEVELOPMENT COUNCIL. 
+§31-15A-17b. Infrastructure lottery revenue bonds for watershed 
+compliance projects. 
+1 (a)(l) The Chesapeake Bay has been identified as an 
+2 impaired water body due to excessive nutrients entering the bay 
+3 from various sources in six states, including wastewater facilities 
+4 in West Virginia. To restore the Chesapeake Bay, the states have 
+5 agreed to reduce their respective nutrient contributions to the 
+6 Chesapeake Bay. 
+7 (2) The Greenbrier River Watershed in southeastern West 
+8 Virginia which encompasses approximately 1,646 square miles, 
+9 the majority of which lies within Pocahontas, Greenbrier, 
+10 Monroe and Summers counties, has been identified as an 
+11 impaired water body due to excessive levels of fecal coliform 
+12 and phosphorus entering the watershed from various sources, 
+13 including wastewater facilities in West Virginia. To restore the 
 
-18 ALCOHOLIC LIQUORS [Ch. 6 
-79 Provided, however, That any delicatessen, caterer or party 
-80 supply store licensed in both capacities must maintain average 
-81 monthly sales exclusive of sales of wine and nonintoxicating 
-82 beer which exceed the average monthly sales of nonintoxicating 
-83 beer. 
-84 (f) A wine specialty shop under this article may also hold a 
-85 wine tasting license authorizing the retailer to serve 
-86 complimentary samples of wine in moderate quantities for 
-87 tasting. Such wine specialty shop shall organize a wine taster's 
-88 club, which has at least fifty duly elected or approved dues-
-89 paying members in good standing. Such club shall meet on the 
-90 wine specialty shop's premises not more than one time per week 
-91 and shall either meet at a time when the premises are closed to 
-92 the general public, or shall meet in a separate segregated facility 
-93 on the premises to which the general public is not admitted. 
-94 Attendance at tastings shall be limited to duly elected or 
-95 approved dues-I?aying members and their guests. 
-96 (g) A retailer who has more than one place of retail business 
-97 shall obtain a license for each separate retail establishment. A 
-98 retailer's license may be issued only to the proprietor or owner 
-99 of a bona fide grocery store or wine specialty shop. 
-100 (h) The commissioner may issue a special iicense for the 
-101 retail sale of wine at any festival or fair which is endorsed or 
-102 sponsored by the governing body of a municipality or a county 
-103 commission. Such special license shall be issued for a term of no 
-104 longer than ten consecutive days and the fee therefor shall be 
-105 $250 regardless of the term of the license unless the applicant is 
-106 the manufacturer of said wine on a winery or a farm winery as 
-107 defined in section five-a, article one of this chapter, in which 
-108 event the fee shall be $50 if the event is held on the premises of 
-109 the winery or farm winery. The application for the license shall 
-110 contain information as the commissioner may reasonably require 
-111 and shall be submitted to the commissioner at leastthirty days 
+1656 PUBLIC MONEYS [Ch. 6 
+14 Greenbrier River Watershed, the state agrees to reduce the fecal 
+15 coliform and phosphorus contributions to the Greenbrier River 
+16 Watershed. 
+17 (b) Notwithstanding any other provision of this code to the 
+18 contrary, the Water Development Authority may issue, in 
+19 accordance with the provisions of section seventeen of this 
+20 article, infrastructure lottery revenue bonds payable from the 
+21 West Virginia Infrastructure Lottery Revenue Debt Service Fund 
+22 created by section nine of this article and such other sources as 
+23 may be legally pledged for such purposes other than the West 
+24 Virginia Infrastructure Revenue Debt Service Fund created by 
+25 section seventeen of this article. 
+26 ( c) The council shall direct the Water Development 
+27 Authority to issue bonds in one or more series when it has 
+28 approved Chesapeake Bay watershed compliance projects and 
+29 Greenbrier River watershed compliance projects with an 
+30 authorized permitted flow of four hundred thousand gallons per 
+31 day or more. The proceeds of the bonds shall be used solely to 
+32 pay costs of issuance, fund a debt service reserve account, 
+33 capitalize interest, pay for security instruments necessary to 
+34 market the bonds and to make grants to governmental 
+35 instrumentalities of the state for the construction of approved 
+36 Chesapeake Bay watershed compliance projects and Greenbrier 
+37 River watershed compliance projects. To the extent funds are 
+38 available in the West Virginia Infrastructure Lottery Revenue 
+39 Debt Service Fund that are not needed for debt service, the 
+40 council may direct the Water Development Authority to make 
+41 grants to project sponsors for the design or construction of 
+42 approved Chesapeake Bay watershed compliance projects and 
+43 Greenbrier River watershed compliance projects: Provided, That 
+44 the council shall direct the Water Development Authority to 
+45 provide from moneys in the Lottery Revenue Debt Service Fund 
+46 not needed to pay debt service in fiscal year 2013 a grant of $6 
+47 million to a Chesapeake Bay watershed compliance project 
 
-Ch. 6] ALCOHOLIC LIQUORS 19 
-112 prior to the first day when wine is to be sold at the festival or 
-113 fair. A winery or a farm winery licensed under this subsection 
-114 may exhibit, conduct tastings or sell samples, not to exceed a 
-115 reasonable serving of three ounces, and may sell wine samples 
-116 for consumption on the premises during the operation of a 
-117 festival or fair: Provided, That for licensed wineries or farm 
-118 wineries at a licensed festival or fair the tastings, samples and 
-119 off-premises sales shall occur under the hours of operation as 
-120 required in this article, except that on Sunday tastings, samples 
-121 and off-premises sales are unlawful between the hours of 2:00 a. 
-122 m. and 10:00 a. m. A special license issued other than to a 
-123 winery or a farm winery may be issued to a "wine club" as 
-124 defined herein below. The festival or fair committee or the 
-125 governing body shall designate a person to organize a club under 
-126 a name which includes the name of the festival or fair and the 
-127 words "wine club". The license shall be issued in the name of the 
-128 wine club. A licensee may not commence the sale of wine as 
-129 provided in this subsection until the wine club has at least fifty 
-130 dues-paying members who have been enrolled and to whom 
-131 membership cards have been issued. Thereafter, new members 
-132 may be enrolled and issued membership cards at any time during 
-133 the period for which the license is issued. A wine club licensed 
-134 under the provisions of this subsection may sell wine only to its 
-135 members, and in portions not to exceed eight ounces per serving. 
-136 The sales shall take place on premises or in an area cordoned or 
-137 segregated so as to be closed to the general public, and the 
-138 general public shall not be admitted to the premises or area. A 
-139 wine club licensee under the provisions of this subsection shall 
-140 be authorized to serve complimentary samples of wine in 
-141 moderate quantities for tasting. 
-142 A license issued under the provisions of this subsection and 
-143 the licensee holding the license shall be subject to all other 
-144 provisions of this article and the rules and orders of the 
-145 commissioner relating to the special license: Provided, That the 
-146 commissioner may by rule, regulation or order provide for 
+Ch. 6] PlIBLIC MONEYS 1657 
+48 which opened bids on December 28, 2011, and further provided 
+49 that such Chesapeake Bay watershed compliance project shall 
+50 receive no further grant funding under this section after receipt 
+51 of the $6 million grant. 
+52 (d) No later than June 30, 2012, each publicly owned facility 
+53 with an authorized permitted flow of four hundred thousand 
+54 gallons per day or more that is subject to meeting Chesapeake 
+55 Bay compliance standards or Greenbrier River watershed 
+56 compliance standards shall submit to the council a ten-year 
+57 projected capital funding plan for Chesapeake Bay watershed 
+58 compliance projects or Greenbrier River watershed compliance 
+59 projects, as the case may be, including a general project 
+60 description, cost estimate and estimated or actual project start 
+61 date and project completion date, if any. The council shall timely 
+62 review the submitted capital funding plans and forward approved 
+63 plans to the Water Development Authority for further processing 
+64 and implementation pursuant to this article. If the council finds 
+65 a plan to be incomplete, inadequate or otherwise problematic, it 
+66 shall return the plan to the applicant with comment on the plan 
+67 shortcomings. The applicant may then resubmit to council an 
+68 amended capital funding plan for further consideration pursuant 
+69 to the terms of this subsection. 
+70 (e) Upon approval, each proposed Chesapeake Bay 
+71 watershed compliance project or Greenbrier River watershed 
+72 compliance project, or portion of a larger project, which portion 
+73 is dedicated to compliance with nutrient standards, or fecal 
+74 coliform and phosphorus standards, established for the 
+7 5 protection and restoration of the Chesapeake Bay or the 
+76 Greenbrier River watershed, as the case may be, shall be eligible 
+77 for grant funding by funds generated by the infrastructure lottery 
+78 revenue bonds described in subsection (b) of this section. At the 
+79 request of the applicant, the remaining percentage of project 
+80 funding not otherwise funded by grant under the provisions of 
+81 this article may be reviewed as a standard project funding 
+82 application. 
 
-20 ALCOHOLIC LIQUORS [Ch. 6 
-147 certain waivers or exceptions with respect to the provisions, 
-148 rules, regulations or orders as the circumstances of each festival 
-149 or fair may require, including, without limitation, the right to 
-150 revoke or suspend any license issued pursuant to this section 
-151 prior to any notice or hearing notwithstanding the provisions of 
-152 section twenty-seven and twenty-eight of this article: Provided, 
-153 however, That under no circumstances shall the provisions of 
-154 subsection (c) or (d), section twenty of this article be waived nor 
-155 shall any exception be granted with respect thereto. 
-156 A license issued under the provisions of this subsection and 
-157 the licensee holding the license is not subject to the provisions 
-158 of subsection (g) of this section. 
-159 (i) (A) The commissioner may issue a special license for the 
-160 retail sale of wine in a professional baseball stadium. A license 
-161 to sell wine granted pursuant to this subsection entitles the 
-162 licensee to sell and serve wine, for consumption in a professional 
-163 baseball stadium. For the purpose of this subsection, 
-164 "professional baseball stadium" means a facility constructed 
-165 primarily for the use of a major or minor league baseball 
-166 franchisee affiliated with the National Association of 
-167 Professional Baseball Leagues, Inc., or its successor, and used as 
-168 a major or minor league baseball park. Any special license 
-169 issued pursuant to this subsection shall be for a term beginning 
-170 on the date of issuance and ending on the next following June 
-171 30, and its fee is $250 regardless of the length of the term of the 
-172 license. The application for the special license shall contain 
-173 information as the commissioner may reasonably require and 
-174 must be submitted to the commissioner at least thirty days prior 
-175 to the first day when wine is to be sold at the professional 
-176 baseball stadium. The special license may be issued in the name 
-177 of the baseball franchisee or the name of the primary food and 
-178 beverage vendor under contract with the baseball franchisee. 
-179 These sales must take place within the confines of the 
-180 professional baseball stadium, provided that the exterior of the 
-181 area where wine sales may occur are surrounded by a fence or 
+1658 PUBLIC MONEYS [Ch. 6 
+83 (f) No later than December 1, 2012, the Water Development 
+84 Authority shall report to the Joint Committee on Government 
+85 and Finance the total cost of Chesapeake Bay watershed 
+86 compliance projects and the Greenbrier River watershed 
+87 compliance projects and the proposed grant awards for each 
+88 eligible project. From the proceeds of bonds issued under 
+89 subsection (b) of this section, the council shall direct the Water 
+90 Development Authority to make grants to eligible projects ready 
+91 to proceed to construction and those grant awards shall be pro 
+92 rated to an equal percentage of total eligible costs among all 
+93 applicants for each eligible project as certified by the Water 
+94 Development Authority in its report to the Joint Committee on 
+95 Government and Finance dated November 26, 2012: Provided, 
+96 That the final project, and its financing, is consistent with the 
+97 scope of the eligible project included in the council's approval 
+98 on December 5, 2012. 
+99 (g) Eligible projects that have obtained project financing 
+100 prior to December 31, 2012, may apply to the council for 
+101 funding under the provisions of this section. These applications 
+102 shall be processed and considered as all other eligible projects, 
+103 and a grant funding awarded shall, to the extent allowed by law, 
+104 be dedicated to prepay all or a portion of debt previously 
+105 incurred by governmental instrumentalities of the state for 
+106 required Chesapeake Bay nutrient removal projects or 
+107 Greenbrier River watershed fecal coliform and phosphorus 
+108 removal projects, subject to the bond covenants and contractual 
+109 obligations of the borrowing governmental entity. However, any 
+110 private portion of funding provided by agreement between a 
+111 political subdivision and one or more private entities, either by 
+112 direct capital investment or debt service obligation, shall not be 
+113 eligible for grant funding under the provisions of this article. 
 
-Ch. 6] ALCOHOLIC LIQUORS 21 
-182 other barrier prohibiting entry except upon the franchisee's 
-183 express permission, and under the conditions and restrictions 
-184 established by the franchisee, so that the wine sales area is 
-185 closed to free and unrestricted entry by the general public. 
-186 (B) A license issued under this subsection and the licensee 
-187 holding the license is subject to all other provisions of this article 
-188 and the rules and orders of the commissioner relating to the 
-189 special license: Provided, That the commissioner may by rule or 
-190 order grant certain waivers or exceptions to those rules or orders 
-191 as the circumstances of each professional baseball stadium may 
-192 require, including, without limitation, the right to revoke or 
-193 suspend any license issued pursuant to this section prior to any 
-194 notice or hearing notwithstanding sections twenty-seven and 
-195 twenty-eight of this article: Provided, however, That under no 
-196 circumstances may subsection (c) or (d), section twenty of this 
-197 article be waived nor shall any exception be granted concerning 
-198 those subsections. 
-199 (C) The commissioner has the authority to propose rules for 
-200 legislative approval in accordance with article three, chapter 
-201 twenty-nine-a of this code to implement this subsection. 
-202 (j) A license to sell wine granted to a private wine bed and 
-203 breakfast, private wine restaurant, private wine spa or a private 
-204 club under the provisions of this article entitles the operator to 
-205 sell and serve wine, for consumption on the premises of the 
-206 licensee, when the sale accompanies the serving of food or a 
-207 meal to its members and their guests in accordance with the 
-208 provisions of this article: Provided, That a licensed private wine 
-209 bed and breakfast, private wine restaurant, private wine spa or a 
-210 private club may permit a person over twenty-one years of age 
-211 to purchase wine, consume wine and recork or reseal, using a 
-212 tamper resistant cork or seal, up to two separate bottles of 
-213 unconsumed wine in conjunction with serving of food or a meal 
-214 to its members and their guests in accordance with the provisions 
-215 of this article and in accordance with regulations promulgated by 
-
-22 ALCOHOLIC LIQUORS [Ch. 6 
-216 the commissioner for the purpose of consumption of said wine 
-217 off premises: Provided, however, That for this article, food or a 
-218 meal provided by the private licensee means that the total food 
-219 purchase, excluding beverage purchases, taxes, gratuity or other 
-220 fees is at least $15: Provided further, That a licensed private 
-221 wine restaurant or a private club may offer for sale for 
-222 consumption off the premises, sealed bottles of wine to its 
-223 customers provided that no more than one bottle is sold per each 
-224 person over twenty-one years of age, as verified by the private 
-225 wine restaurant or private club, for consumption off the 
-226 premises. Such licensees are authorized to keep and maintain on 
-227 their premises a supply of wine in quantities as may be 
-228 appropriate for the conduct of operations thereof. Any sale of 
-229 wine so made shall be subject to all restrictions set forth in 
-230 section twenty of this article. A private wine restaurant may also 
-231 be licensed as a Class A retail dealer in nonintoxicating beer as 
-232 provided by article sixteen, chapter eleven of this code. 
-233 (k) With respect to subsections (h), (i), G), ( o) and (p) of this 
-234 section, the commissioner shall promulgate legislative rules in 
-235 accordance with the provisions of chapter twenty-nine-a of this 
-236 code with regard to the form of the applications, the suitability 
-237 of both the applicant and location of the licensed premises and 
-238 other legislative rules deemed necessary to carry the provisions 
-239 of the subsections into effect. 
-240 (1) The commissioner shall promulgate legislative rules in 
-241 accordance with the provisions of chapter twenty-nine-a of this 
-242 code to allow restaurants to serve wine with meals, and to sell 
-243 wine by the bottle for off-premises consumption as provided in 
-244 subsection G) of this section. Each restaurant so licensed shall be 
-245 charged an additional $100 per year fee. 
-246 (m) The commissioner shall establish guidelines to permit 
-247 wines to be sold in all stores licensed for retail sales. 
-
-Ch. 6] ALCOHOLIC LIQUORS 23 
-248 (n) Wineries and farm wineries may advertise off premises 
-249 as provided in section seven, article twenty-two, chapter 
-250 seventeen of this code. 
-251 ( o) A wine specialty shop under this article may also hold a 
-252 wine sampling license authorizing the wine specialty shop to 
-253 conduct special wine sampling events at a licensed wine 
-254 specialty shop location during regular hours of business. The 
-255 wine specialty shop may serve up to three complimentary 
-256 samples of wine, consisting of no more than one ounce each, to 
-257 any one consumer in one day. Persons serving the 
-258 complimentary samples must be twenty-one years of age and an 
-259 authorized representative of the licensed wine specialty shop, 
-260 winery, farm winery or a representative of a distributor or 
-261 registered supplier. Distributor and supplier representatives 
-262 attending wine sampling events must be registered with the 
-263 commissioner. No licensee, employee or representative may 
-264 furnish, give or serve complimentary samples of wine to any 
-265 person less than twenty-one years of age or to a person who is 
-266 physically incapacitated due to the consumption of alcoholic 
-267 liquor or the use of drugs. The wine specialty shop shall notify 
-268 and secure permission from the commissioner for all wine 
-269 sampling events one month prior to the event. Wine sampling 
-270 events may not exceed six hours per calendar day. Licensees 
-271 must purchase all wines used during these events from a licensed 
-272 farm winery or a licensed distributor. 
-273 (p) The commissioner may issue special one-day licenses to 
-274 duly organized, nonprofit corporations and associations allowing 
-275 the sale and serving of wine when raising money for athletic, 
-276 charitable, educational or religious purposes. The license 
-277 application shall contain information as the commissioner may 
-278 reasonably require and shall be submitted to the commissioner 
-279 at least thirty days prior to the event. Wines used during these 
-280 events may be donated by or purchased from a licensed retailer, 
-281 a distributor or a farm winery. Under no circumstances may the 
-
-24 ALCOHOLIC LIQUORS [Ch. 6 
-282 provision of subsection (c), section twenty of this article be 
-283 waived nor may any exception be granted with respect thereto. 
-284 ( q) The commissioner may issue special licenses to heritage 
-285 fairs and festivals allowing the sale, serving and sampling of 
-286 wine from a licensed farm winery. The license application shall 
-287 contain information required by the commissioner and shall be 
-288 submitted to the commissioner at least thirty days prior to the 
-289 event. Wines used during these events may be donated by or 
-290 purchased from a licensed farm winery. Under no circumstances 
-291 may the provision of subsection (c), section twenty of this article 
-292 be waived nor may any exception be granted with respect 
-293 thereto. The commissioner shall propose rules for legislative 
-294 approval in accordance with article three, chapter twenty-nine-a 
-295 of this code to implement the provisions of this subsection. 
-296 (r)(l) The commissioner may issue a special license for the 
-297 retail sale of wine in a college stadium. A license to sell wine 
-298 granted pursuant to this subsection entitles the licensee to sell 
-299 and serve wine for consumption in a college stadium. For the 
-300 purpose of this subsection, "college stadium" means a facility 
-301 constructed primarily for the use of a Division I college that is 
-302 a member of the National Collegiate Athletic Association, or its 
-303 successor, and used as a football, basketball, baseball, soccer or 
-304 other Division I sports stadium. A special license issued pursuant 
-305 to this subsection shall be for a term beginning on the date of its 
-306 issuance and ending on the next following June 30, and its fee is 
-307 $250 regardless of the length of the term of the license. The 
-308 application for the special license shall contain information as 
-309 the commissioner may reasonably require and must be submitted 
-310 to the commissioner at least thirty days prior to the first day 
-311 when wine is to be sold. The special license may be issued in the 
-312 name of the National Collegiate Athletic Association Division I 
-313 college or university or the name of the primary food and 
-314 beverage vendor under contract with that college or university. 
-315 These sales must take place within the confines of the college 
-
-Ch. 7] ALCOHOLIC LIQUORS 25 
-316 stadium: Provided, That the exterior of the area where wine 
-317 sales may occur are surrounded by a fence or other barrier 
-318 prohibiting entry except upon the college or university's express 
-319 permission, and under the conditions and restrictions established 
-320 by the college or university, so that the wine sales area is closed 
-321 to free and unrestricted entry by the general public. 
-322 (2) A license issued under this subsection and the licensee 
-323 are subject to the other requirements of this article and the rules 
-324 and orders of the commissioner relating to the special license: 
-325 Provided, That the commissioner may by rule or order grant 
-326 certain waivers or exceptions to those rules or orders as the 
-327 circumstances of each the college stadium may require, 
-328 including, without limitation, the right to revoke or suspend any 
-329 license issued pursuant to this section prior to any notice or 
-330 hearing notwithstanding sections twenty-seven and twenty-eight 
-331 of this article: Provided, however, That subsection (c) or (d), 
-332 section twenty of this article may not be waived, nor shall any 
-333 exception be granted concerning those subsections. 
-334 (3) The commissioner may propose rules for legislative 
-335 approval in accordance with article three, chapter twenty-nine-a 
-336 of this code to implement this subsection.
+Ch. 7] REVENUE TRANSFER
