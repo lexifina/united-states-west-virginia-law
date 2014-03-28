@@ -1,265 +1,260 @@
 # CHAPTER 7
 
-(H.B. 101 - By Mr. Speaker (Mr. Miley) 
-and Delegate Armstead) 
-[By Request of the Executive] 
-[Passed March 14, 2014; in effect from passage.] 
-[Approved by the Governor on March 31, 2014.] 
-1659 
-AN ACT to amend and reenact §29-22-18d of the Code of West 
-Virginia, 1931, as amended; to amend said code by adding thereto 
-three new sections, designated §29-22A-10d, §29-22A-10e and 
-§29-22A-10f; to amend said code by adding thereto a new section, 
-designated §29-22C-27a; and to amend said code by adding thereto 
-a new section, designated §29-25-22b, all relating to the transfer 
-of certain revenues derived from lottery activities generally; 
-reducing the distributions to the West Virginia Infrastructure Fund 
-to $20 million for fiscal year 2015 and increasing the percentage 
-of funds available for grants therefrom; reducing the amount that 
-may be transferred to the Racetrack Modernization Fund to $9 
-million; transferring certain revenues derived from racetrack video 
-lottery, lottery racetrack table games and lottery historic resort 
-hotel gaming activities to the State Excess Lottery Revenue Fund 
-for appropriation; reducing statutory distributions to capital 
-reinvestment, purse funds and development funds by ten percent; 
-and authorizing distributions to be paid on a pro rata basis. 
+(H. B. 4529 - By Delegates Manchin, Ferro, Lawrence, 
+Pethtel, Boggs and Skaff) 
+[Passed March 7, 2014; in effect ninety days from passage.] 
+[Approved by the Governor on March 28, 2014.] 
+AN ACT to amend and reenact §60-8-2 and §60-8-16 of the Code of 
+West Virginia, 1931, as amended, all relating to the sale of wine 
+
+26 ALCOHOLIC LIQUORS [Ch. 7 
+generally; expanding the definition of "person" for purposes of 
+holding a distributor license; allowing trusts, limited liability 
+companies and associations to hold a distributor's license; and 
+requiring certain disclosures by applicants that are trusts, limited 
+liability companies or associations. 
 Be it enacted by the Legislature of West Virginia: 
-That §29-22-18d of the Code of West Virginia, 1931, as 
-amended, be amended and reenacted; that said code be amended 
-by adding thereto three new sections, designated §29-22A-10d, 
-§29-22A-10e and §29-22A-10f; that said code be amended by 
-adding thereto a new section, designated §29-22C-27a; and that 
+That §60-8-2 and §60-8-16 of the Code of West Virginia, 1931, as 
+amended, be amended and reenacted to all read as follows: 
+ARTICLE 8. SALE OF WINES. 
+PART IL SALE OF WINE GENERALLY. 
+§60-8-2. Definitions. 
+1 Unless the context in which used clearly requires a different 
+2 meaning, as used in this article: 
+3 "Commissioner" or "commission" means the West Virginia 
+4 Alcohol Beverage Control Commissioner. 
+5 "Distributor" means any person whose principal place of 
+6 business is within the State of West Virginia who makes 
+7 purchases from a supplier to sell or distribute wine to retailers, 
+8 grocery stores, private wine bed and breakfasts, private wine 
+9 restaurants, private wine spas, private clubs or wine specialty 
+10 shops and that sells or distributes nonfortified dessert wine, port, 
+11 sherry and Madeira wines to wine specialty shops, private wine 
+12 restaurants, private clubs or retailers under authority of this 
+13 article and maintains a warehouse in this state for the distribution 
+14 of wine. For the purpose of a distributor only, the term "person" 
+15 means and includes an individual, firm, trust, partnership, 
+16 limited partnership, limited liability company, association or 
+17 corporation. Any trust licensed as a distributor or any trust that 
+18 is an owner of a distributor licensee, and the trustee or other 
 
-1660 REVENUE TRANSFER [Ch. 7 
-said code be amended by adding thereto a new section, designated 
-§29-25-22b, all to read as follows: 
-ARTICLE 22. STATE LOTTERY ACT. 
-§29-22-lSd. Increase in allocation to West Virginia Infrastructure 
-Fund from State Excess Lottery Revenue Fund. 
-1 Notwithstanding any provision of subsection (d), section 
-2 eighteen-a of this article to the contrary, the deposit of $40 
-3 million into the West Virginia Infrastructure Fund set forth 
-4 above is for the fiscal year beginning July 1, 2010, only. For the 
-5 fiscal year beginning July 1, 2011, and each fiscal year 
-6 thereafter, in lieu of the deposits required under subdivision (5), 
-7 subsection ( d), section eighteen-a of this article, the commission 
-8 shall, first, deposit $6 million into the West Virginia 
-9 Infrastructure Lottery Revenue Debt Service Fund created in 
-10 subsection (h), section nine, article fifteen-a, chapter thirty-one 
-11 of this code, to be spent in accordance with the provisions of that 
-12 subsection, and, second deposit $40 million into the West 
-13 Virginia Infrastructure Fund created in subsection (a), section 
-14 nine, article fifteen-a, chapter thirty-one of this code, to be spent 
-15 in accordance with the provisions of that article: Provided, That 
-16 for the fiscal year beginning July 1, 2014, the deposit to the West 
-17 Virginia Infrastructure Fund shall be $20 million: Provided 
-18 however, That notwithstanding the provisions of subsection (a), 
-19 section ten, article fifteen-a, chapter thirty-one of this code, for 
-20 the fiscal year beginning July 1, 2014, any moneys disbursed 
-21 from the West Virginia Infrastructure Fund in the form of grants 
-22 shall not exceed fifty percent of the total funds available for the 
-23 funding of projects. 
-ARTICLE 22A. RACETRACK VIDEO LOTTERY ACT. 
-§29-22A-10d. Changes in distribution of net terminal income; 
-distributions from excess lottery fund. 
+Ch. 7] ALCOHOLIC LIQUORS 27 
+19 persons in active control of the activities of the trust relating to 
+20 the distributor license, is liable for acts of the trust or its 
+21 beneficiaries relating to the distributor license that are unlawful 
+22 acts or violations of this article, notwithstanding the liability of 
+23 trustees in article ten, chapter forty-four-d of this code. 
+24 "Fortified wine" means any wine to which brandy or other 
+25 alcohol has been added and shall include dessert wines which are 
+26 not fortified having an alcohol content by volume of at least 
+27 fourteen and one-tenths percent and not exceeding sixteen 
+28 percent. 
+29 "Grocery store" means any retail establishment, commonly 
+30 known as a grocery store, supermarket, delicatessen, caterer or 
+31 party supply store, where food, food products and supplies for 
+32 the table are sold for consumption off the premises with average 
+33 monthly sales ( exclusive of sales of wine) of not less than $500 
+34 and an average monthly inventory ( exclusive of inventory of 
+35 wine) of not less than $3,000. The term "grocery store" shall also 
+36 include and mean a separate and segregated portion of any other 
+37 retail store which is dedicated solely to the sale of food, food 
+38 products and supplies for the table for consumption off the 
+39 premises with average monthly sales with respect to such 
+40 separate or segregated portion ( exclusive of sales of wine) of not 
+41 less than $3,000 and an average monthly inventory ( exclusive of 
+42 inventory of wine) of not less than $3,000. 
+43 "Licensee" means the holder of a license granted under the 
+44 provisions of this article. 
+45 "Person" means and includes an individual, firm, 
+46 partnership, limited partnership, limited liability company, 
+47 association or corporation. 
+48 "Private wine bed and breakfast" means any business with 
+49 the sole purpose of providing, in a residential or country setting, 
+50 a hotel, motel, inn or other such establishment properly zoned as 
 
-Ch. 7] REVENUE TRANSFER 1661 
-1 (a) Notwithstanding any provision of subsection (b ), section 
-2 ten of this article to the contrary, for the fiscal year beginning 
-3 July 1, 2014, and each fiscal year thereafter, the commission 
-4 may transfer up to $9 million as actual costs and expenses to the 
-5 Licensed Racetrack Modernization Fund. 
-6 (b) Notwithstanding any provision of subsection ( c ), section 
-7 ten of this article to the contrary, for the fiscal year beginning 
-8 July 1, 2014, and each fiscal year thereafter, each distribution, 
-9 except those distributions to be made pursuant to subdivisions 
-10 (1), (2), (3), (4), (5) and (7), subsection (c), section ten of this 
-11 article, shall be reduced by one hundred percent. Payments shall 
-12 not be made pursuant to section ten of this article, other than 
-13 those excepted by this subsection, and are made in lieu thereof 
-14 in an amount to be determined by appropriation from the State 
-15 Excess Lottery Revenue Fund. 
-16 ( c) The total amount of reductions resulting from subsection 
-17 (b) of this section shall be paid into the State Excess Lottery 
-18 Revenue Fund, created by section eighteen-a, article twenty-two 
-19 of this chapter. For the fiscal year beginning July 1, 2014, and 
-20 each fiscal year thereafter, distributions to be made pursuant to 
-21 subdivisions (2) and (5), subsection (c), section ten of this article 
-22 shall be reduced by ten percent, and the amounts resulting from 
-23 the reduction shall be paid into the State Excess Lottery Revenue 
-24 Fund. 
-25 (d) Notwithstanding any other provision of this code to the 
-26 contrary, for the fiscal year beginning July 1, 2014, and each 
-27 fiscal year thereafter, moneys deposited to the State Excess 
-28 Lottery Revenue Fund pursuant to this section shall be expended 
-29 by the Lottery in accordance with appropriations. 
-30 ( e) Prior to payment of any appropriation made pursuant to 
-31 this section, debt service payments payable from the State 
-32 Excess Lottery Fund shall first be paid in accordance with the 
+28 ALCOHOLIC LIQUORS [Ch. 7 
+51 to its municipality or local ordinances, lodging and meals to its 
+52 customers in the course of their stay at the establishment, which 
+53 business also: (1) Is a partnership, limited partnership, 
+54 corporation, unincorporated association or other business entity 
+55 which as part of its general business purpose provides meals on 
+56 its premises to its members and their guests; (2) is licensed under 
+57 the provisions of this article as to all of its premises or as to a 
+58 separate segregated portion of its premises to serve wine to its 
+59 members and their guests when such sale accompanies the 
+60 serving of food or meals; and (3) admits only duly elected and 
+61 approved dues-paying members and their guests while in the 
+62 company of a member and does not admit the general public. 
+63 "Private wine restaurant" means a restaurant which: (1) Is a 
+64 partnership, limited partnership, corporation, unincorporated 
+65 association or other business entity which has as its principal 
+66 purpose the business of serving meals on its premises to its 
+67 members and their guests; (2) is licensed under the provisions of 
+68 this article as to all of its premises or as to a separate segregated 
+69 portion of its premises to serve wine to its members and their 
+70 guests when such sale accompanies the serving of food or meals; 
+71 (3) admits only duly elected and approved dues-paying members 
+72 and their guests while in the company of a member and does not 
+73 admit the general public. Such private clubs that meet the private 
+74 wine restaurant requirements numbered (1), (2) and (3) in this 
+75 definition shall be considered private wine restaurants. 
+76 "Private wine spa" means any business with the sole purpose 
+77 of providing commercial facilities devoted especially to health, 
+78 fitness, weight loss, beauty, therapeutic services and relaxation, 
+79 and may be also a licensed massage parlor or a salon with 
+80 licensed beauticians or stylists, which business also: (1) Is a 
+81 partnership, limited partnership, corporation, unincorporated 
+82 association or other business entity which as part of its general 
+83 business purpose provides meals on its premises to its members 
+84 and their guests; (2) is licensed under the provisions of this 
 
-1662 REVENUE TRANSFER [Ch. 7 
-33 provisions of sections eighteen-a, eighteen-d and eighteen-e, 
-34 article twenty-two of this chapter and in the priority as defined 
-35 by subsection (c), section eighteen-f, article twenty-two of this 
-36 chapter. 
-37 (f) Notwithstanding any other provision of this code to the 
-38 contrary, after payment of debt service from the State Excess 
-39 Lottery Revenue Fund, all other distributions required by section 
-40 eighteen-a, article twenty-two of this chapter and the 
-41 distributions appropriated pursuant to this section shall be paid 
-42 on a pro rata basis. 
-43 (g) Notwithstanding the provisions of paragraph (B), 
-44 subdivision (9), subsection ( c ), section ten of this article, upon 
-45 certification of the Governor to the Legislature that an 
-46 independent actuary has determined that the unfunded liability 
-4 7 of the Old Fund, as defined in chapter twenty-three of this code, 
-48 has been paid or provided for in its entirety, the transfers made 
-49 to the Workers' Compensation Debt Reduction Fund pursuant to 
-50 paragraph (A), subdivision (9), subsection (c), section ten of this 
-51 article shall expire and those funds shall remain in the State 
-52 Excess Lottery Revenue Fund subject to appropriation. 
-§29-22A-10e. Changes in distribution of excess net terminal 
-income; distributions from excess lottery fund. 
-1 (a) Notwithstanding any provision of subsection (a), section 
-2 ten-b of this article to the contrary, for the fiscal year beginning 
-3 July 1, 2014, and each fiscal year thereafter, each distribution, 
-4 except those distributions to be made pursuant to subdivisions 
-5 (1), (2), (3), (4), (5) and (7), subsection (a), section ten-b of this 
-6 article, shall be reduced by one hundred percent. Payments shall 
-7 not be made pursuant to section ten-b of this article, other than 
-8 those excepted by this subsection, and are made in lieu thereof 
-9 in an amount to be determined by appropriation from the State 
-10 Excess Lottery Revenue Fund. 
+Ch. 7] ALCOHOLIC LIQUORS 29 
+85 article as to all of its premises or as to a separate segregated 
+86 portion of its premises to serve up to two glasses of wine to its 
+87 members and their guests when such sale accompanies the 
+88 serving of food or meals; and (3) admits only duly elected and 
+89 approved dues-paying members and their guests while in the 
+90 company of a member, and does not admit the general public. 
+91 "Retailer" means any person licensed to sell wine at retail to 
+92 the public at his or her established place of business for 
+93 off-premises consumption and who is licensed to do so under 
+94 authority of this article. 
+95 "Supplier" means any manufacturer, producer, processor, 
+96 winery, farm winery, national distributor or other supplier of 
+97 wine who sells or offers to sell or solicits or negotiates the sale 
+98 of wine to any licensed West Virginia distributor. 
+99 "Tax" includes within its meaning interest, additions to tax 
+100 and penalties. 
+101 "Taxpayer" means any person liable for any tax, interest, 
+102 additions to tax or penalty under the provisions of this article and 
+103 any person claiming a refund of tax. 
+104 "Varietal wine" means any wine labeled according to the 
+105 grape variety from which such wine is made. 
+106 "Vintage wine" or "vintage-dated wine" means wines from 
+107 which the grapes used to produce such wine are harvested during 
+108 a particular year or wines produced from the grapes of a 
+109 particular harvest in a particular region of production. 
+110 "Wine" means any alcoholic beverage obtained by the 
+111 natural fermentation of the natural content of grapes, other fruits 
+112 or honey or other agricultural products containing sugar and to 
+113 which no alcohol has been added and shall include table wine, 
+114 and shall exclude fortified wine and shall also exclude any 
 
-Ch. 7] REVENUE TRANSFER 1663 
-11 (b) The total amount of reductions resulting from subsection 
-12 (a) of this section shall be paid into the State Excess Lottery 
-13 Revenue Fund created in section eighteen-a, article twenty-two 
-14 of this chapter. For the fiscal year beginning July 1, 2014, and 
-15 each fiscal year thereafter, distributions to be made pursuant to 
-16 subdivisions (2) and (5), subsection (a), section ten-b of this 
-17 article shall be reduced by ten percent, and the amounts resulting 
-18 from the reduction shall be paid into the State Excess Lottery 
-19 Revenue Fund. 
-20 (c) Notwithstanding any other provision of this code to the 
-21 contrary, for the fiscal year beginning July 1, 2014, and each 
-22 fiscal year thereafter, moneys deposited to the State Excess 
-23 Lottery Revenue Fund pursuant to this section shall be expended 
-24 by the Lottery in accordance with appropriations. 
-25 ( d) Prior to payment of any appropriation made pursuant to 
-26 this section, debt service payments payable from the State 
-27 Excess Lottery Fund shall first be paid in accordance with the 
-28 provisions of sections eighteen-a, eighteen-ct, and eighteen-e, 
-29 article twenty-two of this chapter and in the priority as defined 
-30 by subsection (c), section eighteen-f, article twenty-two of this 
-31 chapter. 
-32 (e) Notwithstanding any other provision of this code to the 
-33 contrary, after payment of debt service from the State Excess 
-34 Lottery Revenue Fund, all other distributions required by section 
-35 eighteen-a, article twenty-two of this chapter and the 
-36 distributions appropriated pursuant to this section shall be paid 
-37 on a pro rata basis. 
-38 (f) Notwithstanding the prov1s1ons of paragraph (B), 
-39 subdivision (9), subsection (a), section ten-b of this article, upon 
-40 certification of the Governor to the Legislature that an 
-41 independent actuary has determined that the unfunded liability 
-42 of the Old Fund, as defined in chapter twenty-three of this code, 
+30 ALCOHOLIC LIQUORS [Ch. 7 
+115 product defined as or embraced within the definition of 
+116 nonintoxicating beer under the provisions of article sixteen, 
+117 chapter eleven of this code. 
+118 "Wine specialty shop" means a retailer who shall deal 
+119 principally in the sale of table wine, nonfortified dessert wines, 
+120 wine accessories and food or foodstuffs normally associated with 
+121 wine and: (1) Who shall maintain a representative number of 
+122 such wines for sale in his or her inventory which are designated 
+123 by label as varietal wine, vintage, generic and/or according to 
+124 region of production and the inventory shall contain not less than 
+125 fifteen percent vintage or vintage-dated wine by actual bottle 
+126 count; and (2) who, any other provisions of this code to the 
+127 contrary notwithstanding, may maintain an inventory of port, 
+128 sherry and Madeira wines having an alcoholic content of not 
+129 more than twenty-two percent alcohol by volume and which 
+130 have been matured in wooden barrels or casks. 
+§60-8-16. Application for license. 
+1 (a) Any person desiring a license under this article shall file 
+2 a written application for a license with the commissioner and in 
+3 the application shall state under oath: 
+4 (1) The name of the applicant, including his or her trade 
+5 name if any, his or her address and the length of his or her 
+6 residence within this state; 
+7 (2) The address of the place of business for which the license 
+8 is desired, or other description that definitely locates it; and that 
+9 the place of business conforms to all health and fire laws and 
+10 regulations applicable thereto; 
+11 (3) The name of the owner of the premises upon which the 
+12 business is to be conducted and, if the owner is not the applicant, 
+13 that such applicant is the bona fide lessee of the business; 
 
-1664 REVENUE TRANSFER [Ch. 7 
-43 has been paid or provided for in its entirety, the transfers made 
-44 to the Workers' Compensation Debt Reduction Fund pursuant to 
-45 paragraph (A), subdivision (9), subsection (a), section ten-b of 
-46 this article shall expire and those funds shall remain in the State 
-4 7 Excess Lottery Revenue Fund subject to appropriation. 
-§29-22A-10f. Changes in distribution of surcharge. 
-1 (a) Notwithstanding any provision of subsection (b ), section 
-2 ten-c of this article to the contrary, for the fiscal year beginning 
-3 July 1, 2014, and each fiscal year thereafter, each distribution 
-4 made pursuant to section ten-c of this article shall be reduced by 
-5 ten percent. 
-6 (b) The total amount of reductions resulting from subsection 
-7 (a) of this section shall be paid into the State Excess Lottery 
-8 Revenue Fund created in section eighteen-a, article twenty-two 
-9 of this chapter. 
-ARTICLE 22C. WEST VIRGINIA LOTTERY RACETRACK 
-TABLE GAMES ACT. 
-§29-22C-27a. Changes in distribution of adjusted gross receipts; 
-distributions from excess lottery fund. 
-1 (a) Notwithstanding any provision of section twenty-seven 
-2 of this article to the contrary, for the fiscal year beginning July 
-3 1, 2014, and each fiscal year thereafter, the distribution directed 
-4 pursuant to subdivision (1), subsection (d) of that section shall 
-5 be reduced by one hundred percent. 
-6 (b) The total amount of reductions resulting from subsection 
-7 (a) of this section shall be paid into the State Excess Lottery 
-8 Revenue Fund created in section eighteen-a, article twenty-two 
-9 of this chapter. For the fiscal year beginning July 1, 2014, and 
-10 each fiscal year thereafter, distributions to be made pursuant to 
-11 subdivisions (2) and (3), subsection (c), section twenty-seven of 
+Ch. 7] ALCOHOLIC LIQUORS 31 
+14 ( 4) If the application is for a retailer's license, that the 
+15 applicant is the proprietor or owner of a bona fide grocery store, 
+16 private wine bed and breakfast, private wine restaurant, private 
+17 wine spa or wine specialty shop; 
+18 (5) That the applicant intends to carry on the business 
+19 authorized by the license for himself or herself or under his or 
+20 her immediate supervision or direction; 
+21 (6) That the applicant is a citizen of the United States; 
+22 (7) That the applicant is an actual bona fide resident of the 
+23 State of West Virginia, except for those applicants applying for 
+24 a supplier's license or a direct shipper's license; 
+25 (8) That the applicant is not less than eighteen years of age; 
+26 (9) That the applicant has not been convicted of a felony or 
+27 other crime involving moral turpitude within the three years next 
+28 preceding the filing of the application; and that he or she has not, 
+29 within the two years next preceding the filing of the application, 
+30 been convicted of violating the liquor laws of any state or of the 
+31 United States; 
+32 (10) That the applicant has not during the five years next 
+33 preceding the date of said application had any license revoked 
+34 under this chapter or under the liquor laws of any other state; 
+35 (11) If the applicant is a firm, association, partnership, 
+36 limited partnership, limited liability company or corporation, the 
+37 application shall state the matters required in subdivisions (6), 
+38 (7), (8), (9) and (10), with respect to each of the members 
+39 thereof, and each of said members must meet all the 
+40 requirements in said subdivisions; 
+41 ( 12) If the applicant is a corporation, organized or authorized 
+42 to do business in this state, the application shall state the matters 
+43 required in subdivisions (6), (7), (8), (9) and (10), with respect 
 
-Ch. 7] REVENUE TRANSFER 1665 
-12 this article shall be reduced by ten percent, and the amounts 
-13 resulting from the reduction shall be paid into the State Excess 
-14 Lottery Revenue Fund. 
-15 (c) Notwithstanding any other provision of this code to the 
-16 contrary, for the fiscal year beginning July 1, 2014, and each 
-17 fiscal year thereafter, moneys deposited to the State Excess 
-18 Lottery Revenue Fund pursuant to this section shall be expended 
-19 by the Lottery in accordance with appropriations. 
-20 (d) Prior to payment of any appropriation made pursuant to 
-21 this section, debt service payments payable from the State 
-22 Excess Lottery Fund shall first be paid in accordance with the 
-23 provisions of sections eighteen-a, eighteen-d and eighteen-e, 
-24 article twenty-two of this chapter and in the priority as defined 
-25 by subsection (c), section eighteen-f, article twenty-two of this 
-26 chapter. 
-27 (e) Notwithstanding any other provision of this code to the 
-28 contrary, after payment of debt service from the State Excess 
-29 Lottery Revenue Fund, all other distributions required by section 
-30 eighteen-a, article twenty-two of this chapter and the 
-31 distributions appropriated pursuant to this section shall be paid 
-32 on a pro rata basis. 
-ARTICLE 25. AUTHORIZED GAMING FACILITY. 
-§29-25-22b. Changes in distribution of adjusted gross receipts and 
-additional income; distributions from excess 
-lottery fund. 
-1 (a) Notwithstanding any provision of section twenty-two of 
-2 this article to the contrary, for the fiscal year beginning July 1, 
-3 2014, and each fiscal year thereafter, after payment of the 
-4 commission's expenses pursuant to subsection (b), section 
-5 twenty-two of this article, each distribution made in subsection 
+32 ALCOHOLIC LIQUORS [Ch. 7 
+44 to each of the officers and directors thereof, and any stockholder 
+45 owning twenty percent or more of the stock of such corporation 
+46 and the persons who conduct and manage the licensed premises 
+47 for the corporation. Each of said individuals must meet all the 
+48 requirements provided in those subdivisions except that the 
+49 requirements as to citizenship and residence shall not apply to 
+50 the officers, directors and stockholders of a corporation applying 
+51 for a retailer's license; and 
+52 (13) If the applicant is a trust or has a trust as an owner, the 
+53 trustees or other persons in active control of the activities of the 
+54 trust relating to the license shall provide a certification of trust 
+55 as described in section one thousand thirteen, article ten, chapter 
+56 forty-four-d of this code. This certification of trust shall include 
+57 the excerpts described in subsection (e), section one thousand 
+58 thirteen, article ten, chapter forty-four-d of this code and shall 
+59 further state, under oath, the names, addresses, Social Security 
+60 numbers and birth dates of the beneficiaries of the trust and 
+61 certify that the trustee and beneficiaries are twenty-one years of 
+62 age or older. If a beneficiary is not twenty-one years of age, the 
+63 certification of trust must state that the beneficiary's interest in 
+64 the trust is represented by a trustee, parent or legal guardian who 
+65 is twenty-one years of age and who will direct all actions on 
+66 behalf of the beneficiary related to the trust with respect to the 
+67 distributor until the beneficiary is twenty-one years of age. Any 
+68 beneficiary who is not twenty-one years of age or older shall 
+69 have his or her trustee, parent or legal guardian include in the 
+70 certification of trust and state under oath his or her name, 
+71 address, social security number and birth date. 
+72 (14) Any other information that the commissioner may 
+73 reasonably require. 
+74 The foregoing statements required in an application are 
+75 mandatory prerequisites for the issuance of a license. 
+76 The application must be verified by the owner, or in the case 
+77 of a firm, partnership, limited partnership, limited liability 
 
-1666 REVENUE TRANSFER [Ch. 7 
-6 ( c ), section twenty-two of this article from gross terminal 
-7 income, and each distribution of the balance of the Historic 
-8 Resort Hotel Fund made in subsection (d), section twenty-two of 
-9 this article, except subdivisions (4), (5) (6), (7) and (8) of that 
-10 subsection, shall be reduced by one hundred percent. Payments 
-11 shall not be made pursuant to section twenty-two of this article, 
-12 other than those excepted by this subsection, and are made in 
-13 lieu thereof in an amount to be determined by appropriation from 
-14 the State Excess Lottery Revenue Fund. 
-15 (b) The total amount of reductions resulting from subsection 
-16 (a) of this section shall be paid into the State Excess Lottery 
-17 Revenue Fund created in section eighteen-a, article twenty-two 
-18 of this chapter. 
-19 (c) Notwithstanding any other provision of this code to the 
-20 contrary, for the fiscal year beginning July 1, 2014, and each 
-21 fiscal year thereafter, moneys deposited to the State Excess 
-22 Lottery Revenue Fund pursuant to this section shall be expended 
-23 by the Lottery in accordance with appropriations. 
-24 ( d) Prior to payment of any appropriation made pursuant to 
-25 this section, debt service payments payable from the State 
-26 Excess Lottery Fund shall first be paid in accordance with the 
-27 provisions of section eighteen-a, eighteen-d and eighteen-e, 
-28 article twenty-two of this chapter and in the priority as defined 
-29 by subsection (c), section eighteen-f, article twenty-two of this 
-30 chapter. 
-31 (e) Notwithstanding any other provision of this code to the 
-32 contrary, after payment of debt service from the State Excess 
-33 Lottery Revenue Fund, all other distributions required by section 
-34 eighteen-a, article twenty-two of this chapter and the 
-35 distributions appropriated pursuant to this section shall be paid 
-36 on a pro rata basis. 
-
-Ch. 8] SEXUAL ASSAULT EXAMINATION NETWORK
+Ch. 8] APPROPRIATIONS 33 
+78 company, association or trust, the members, officers, trustees or 
+79 other persons in active control of the activities of the limited 
+80 liability company, association or trust relating to the license. The 
+81 application of a corporation applying for a retailer's license need 
+82 be verified only by its president or vice president. 
+83 (b) In the case of an applicant that is a trust or has a trust as 
+84 an owner, a distributor license may be issued only upon 
+85 submission by the trustees or other persons in active control of 
+86 the activities of the trust relating to the distributor license of a 
+87 true and correct copy of the written trust instrument to the 
+88 commissioner for his or her review. Notwithstanding any 
+89 provision of law to the contrary, the copy of the written trust 
+90 instrument submitted to the commissioner pursuant to this 
+91 section is confidential and is not a public record and is not 
+92 available for release pursuant to the West Virginia Freedom of 
+93 Information Act codified in article one, chapter twenty-nine-b of 
+94 this code.
