@@ -1,51 +1,30 @@
 # CHAPTER 1
 
-(S. B. 350 - By Senators l\ililler, Stollings, Snyder, 
-Plymale, Laird, D. Hall, Unger and Beach) 
-[Passed March 8, 2014; in effect from passage.] 
-[Approved by the Governor on March 24, 2014.] 
-AN ACT to amend the Code of West Virginia, 1931, as amended, by 
-adding thereto a new section, designated § 19-1-11, relating to the 
-Rural Rehabilitation Loan Program; requiring annual reporting; 
-and authorizing rulemaking. 
+(H.B. 104 - By Mr. Speaker (Mr. Miley) 
+and Delegate Armstead) 
+[By Request of the Executive] 
+[Passed March 14, 2014; in effect ninety days from passage.] 
+[Approved by the Governor on March 31, 2014.] 
+AN ACT to amend and reenact §19-12A-6a of the Code of West 
+Virginia, 1931, as amended, relating to increasing the annual cap 
+for collections into the Land Division special revenue account of 
+the Department of Agriculture; and depositing half of any excess 
+funds collected into the special revenue account and half into the 
+General Revenue Fund. 
 Be it enacted by the Legislature of West Virginia: 
-That the Code of West Virginia, 1931, as amended, be amended by 
-adding thereto a new section, designated § 19-1-11, to read as follows: 
-ARTICLE 1. DEPARTMENT OF AGRICULTURE. 
-§ 19-1-11. Rural Rehabilitation Loan Program. 
-1 (a) The Rural Rehabilitation Loan Program is an important 
-2 tool for the Commissioner of Agriculture to promote investment 
-3 in the agricultural industry in the state. Rules are needed for the 
-4 loan program to remain viable. 
-5 (b) The commissioner shall propose emergency and 
-6 legislative rules for approval in accordance with article three, 
+That § l 9-12A-6a of the Code of West Virginia, 1931, as amended, 
+be amended and reenacted to read as follows: 
+ARTICLE 12A. LAND DIVISION. 
+§19-12A-6a. Special revenue account. 
+1 (a) All funds collected by the commission pursuant to this 
+2 article, whether from the sale of food, the disposition of assets 
+3 other than land, the lease of land or minerals or any other source, 
+4 shall be paid into a special revenue account to be used for the 
+5 purposes of this article: Provided, That when the aggregate of 
+6 said funds so collected and deposited in the special revenue 
 
-2 AGRICULTURE [Ch. 1 
-7 chapter twenty-nine-a of this code. The rules shall, at a 
-8 mmmrnm: 
-9 (1) Establish minimum requirements and qualifications for 
-10 the loan committee, including the addition of public members 
-11 who have agricultural or business loan experience; 
-12 (2) Prohibit department employees and loan committee 
-13 members, and their immediate family members, from receiving 
-14 program loans; 
-15 (3) Establish minimum financial requirements for receiving 
-16 a program loan; 
-17 ( 4) Require loans to be used for agricultural or related 
-18 purposes; 
-19 (5) Require collateral sufficient to secure the loan; 
-20 (6) Establish policies for the application, applicable interest 
-21 rates, delinquencies, refinancing, collection proceedings, 
-22 collateral requirements and other aspects of the loan program; 
-23 (7) Require the department to advertise the loan program to 
-24 the public, including information on the department's website 
-25 and in the department's market bulletin; and 
-26 (8) Transfer the servicing of the program loans to a financial 
-27 institution via competitive bid or to the State Treasurer's office. 
-28 ( c) The commissioner shall file an annual report to the Joint 
-29 Committee on Government and Finance regarding the loan 
-30 program, including information about the loans awarded, loans 
-31 repaid, loans outstanding, interest rates, delinquency and 
-32 collections, and other pertinent data. 
-
-Ch. 2] AGRICULTURE
+1602 APPROPRIATIONS [Ch. 2 
+7 account in any fiscal year total $2,000,000, the commission shall 
+8 deposit half of any excess funds collected into the special 
+9 revenue account, and half into the General Revenue Fund of the 
+10 state.
