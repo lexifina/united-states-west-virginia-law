@@ -1,329 +1,320 @@
 # CHAPTER 6
 
-(H. B.106- By Mr. Speaker (Mr. Miley) 
-and Delegate Armstead) 
+(S. B. 2006 - By Senators Kessler (Mr. President) 
+andM. Hall) 
 [By Request of the Executive] 
-[Passed March 14, 2014; in effect from passage.] 
-[Approved by the Governor on March 31, 2014.] 
-AN ACT to amend and reenact §29-22-18e of the Code of West 
-Virginia, 1931, as amended; to amend said code by adding thereto 
-a new section, designated §29-22-18f; to amend and reenact 
-§31-15-16b of said code; and to amend and reenact §31-15A-17b 
-of said code, all relating to debt service on bonds secured by the 
-State Excess Lottery Revenue Fund; clarifying the timing of debt 
-service payments to the Cacapon and Beech Fork State Park 
-Lottery Revenue Debt Service Fund; providing a backup pledge of 
-bonds supported by the State Lottery Fund and State Excess 
-
-1650 PUBLIC MONEYS [Ch. 6 
-Lottery Revenue Fund; clarifying priority and method of payment 
-of debt service; and making technical corrections. 
+[Passed May 21, 2014; in effect from passage.] 
+[Approved by the Governor on May 29, 2014.] 
+[Ch. 6 
+AN ACT to extend the time for the Common Council of the City of 
+Richwood, Nicholas County, to meet as a levying body for the 
+purpose of presenting to the voters of the city an election 
+supplementing the city's budget; setting the levy rate; certifying 
+actions to State Auditor and State Tax Commissioner; and paying 
+all costs incurred in the laying of this additional levy. 
 Be it enacted by the Legislature of West Virginia: 
-That §29-22-18e of the Code of West Virginia, 1931, as amended, 
-be amended and reenacted; that said code be amended by adding 
-thereto a new section, designated §29-22-18f; that §31-15-16b of said 
-code be amended and reenacted; and that §3 l-15A-17b of said code be 
-amended and reenacted, all to read as follows: 
-CHAPTER 29. MISCELLANEOUS BOARDS 
-AND COMMISSIONS. 
-ARTICLE 22. STATE LOTTERY ACT. 
-§29-22-lSe. Increase in allocation to State Park Improvement 
-Fund from State Excess Lottery Revenue Fund to 
-permit the issuance of bonds for improvements to 
-Cacapon Resort State Park and Beech Fork State 
-Park. 
-1 Notwithstanding any provision of subsection (d), section 
-2 eighteen-a of this article to the contrary, the deposit of $5 million 
-3 into the State Park Improvement Fund set forth in section 
-4 eighteen-a of this article is for the fiscal year beginning July 1, 
-5 2012, only. For the fiscal year beginning July 1, 2013, and each 
-6 fiscal year thereafter, in lieu of the deposits required under 
-7 subdivision (7), subsection (d), section eighteen-a ofthis article, 
-8 the commission shall first deposit an amount equal to the 
-9 certified debt service requirement, not to exceed $3 million in 
-10 any one fiscal year, into the Cacapon and Beech Fork State Park 
-11 Lottery Revenue Debt Service Fund created in section sixteen-b, 
-12 article fifteen, chapter thirty-one of this code, to be used in 
-13 accordance with the provisions of that section, and second, 
-14 deposit $5 million into the State Park Improvement Fund, 
+THE COMMON COUNCIL OF THE CITY OF RICHWOOD 
+MEETING AS A LEVYING BODY EXTENDED. 
+§ 1. Extending time for the Common Council for the City of 
+Richwood to meet as a levying body for an election 
+supplementing the city's budget; setting levy rate; certifying 
+actions to the state; and for the purpose of paying all costs 
+incurred in the laying of the additional levy. 
+1 Notwithstanding the provisions of article eight, chapter 
+2 eleven of the Code of West Virginia, 1931, as amended, the 
+3 Common Council of the City of Richwood, Nicholas County, is 
+4 authorized to extend the time for its meeting as a levying body, 
+5 setting the levy rate and certifying its actions to the State Auditor 
+6 and the State Tax Commissioner by June 30, 2014, for the 
+7 purpose of submitting to the voters of the City of Richwood the 
+8 question of supplementing the city's budget and for the purpose 
+9 of paying all costs incurred in the laying of this additional levy. 
 
-Ch. 6] PUBLIC MONEYS 1651 
-15 established in subsection (d), section eighteen-a of this article, to 
-16 be used in accordance with the provisions of that section. 
-§29-22-lSf. Backup pledge of bonds supported by the State 
-Lottery Fund and the State Excess Lottery 
-Revenue Fund; payment of bond debt service. 
-1 (a) Any and all remaining funds in the State Excess Lottery 
-2 Revenue Fund after payment of debt service pursuant to sections 
-3 eighteen-a, eighteen-d, and eighteen-e of this article shall be 
-4 made available to pay debt service in connection with any 
-5 revenue bonds issued pursuant to section eighteen of this article, 
-6 if and to the extent needed for such purpose from time to time. 
-7 (b) Notwithstanding any other provision of this code to the 
-8 contrary, after first satisfying the requirements for funds 
-9 dedicated to pay debt service in accordance with bonds payable 
-10 from the State Lottery Fund pursuant to section eighteen of this 
-11 article, any and all remaining funds in the State Lottery Fund 
-12 shall be made available to pay debt service in connection with 
-13 revenue bonds issued pursuant to sections eighteen-a, eighteen-d, 
-14 and eighteen-e, of this article, if and to the extent needed for 
-15 such purpose from time to time. 
-16 ( c) Notwithstanding the provisions of subsection (h), section 
-17 eighteen-a of this article, when bonds are issued for projects 
-18 under subsection (d) or (e) of section eighteen-a of this article, 
-19 or for the School Building Authority, infrastructure pursuant to 
-20 section eighteen-d of this article, higher education, or state park 
-21 improvements pursuant to section eighteen-e of this article that 
-22 are secured by profits from lotteries deposited in the State 
-23 Excess Lottery Revenue Fund, the Lottery Director shall allocate 
-24 first to the Economic Development Project Fund an amount 
-25 equal to one tenth of the projected annual principal, interest and 
-26 coverage requirements on any and all revenue bonds issued, or 
-27 to be issued as certified to the Lottery Director; and second, to 
+DISPOSITION OF BILLS 1711 
+DISPOSITION OF BILLS ENACTED 
+The first column gives the number of the bill and the second 
+column gives the chapter assigned to it. 
+Bill No. Chapter 
+2387 ........................... 87 
+2477 ......................... 127 
+2606 ......................... 161 
+2757 ........................... 41 
+2803 ......................... 150 
+2954 ......................... 123 
+3011 ............................. 3 
+3108 ........................... 78 
+3156 ......................... 145 
+4003 ........................... 54 
+4005 ........................... 36 
+4006 ........................... 35 
+4012 ......................... 133 
+4039 ......................... 113 
+4067 ......................... 110 
+4135 ........................... 85 
+4139 ........................... 43 
+4147 ........................... 62 
+4149 ........................... 18 
+4151... ...................... 140 
+4154 ......................... 170 
+4156 ......................... 157 
+4159 ......................... 173 
+4175 .......................... .45 
+4177 ............................. 8 
+4178 ............................. 9 
+4182 ........................... 10 
+4183 ........................... ll 
+4184 ......................... 177 
+4186 ........................... 21 
+4188 ......................... 137 
+4196 ......................... 190 
+4204 ........................... 93 
+4208 ........................... 23 
+Regular Session, 2014 
+HOUSE BILLS 
+Bill No. Chapter 
+4210 ........................... 37 
+4217 ......................... 117 
+4220 ......................... 134 
+4228 ........................... 47 
+4237 ......................... 176 
+4242 ......................... 191 
+4245 ......................... 139 
+4256 ......................... 159 
+4259 ......................... 193 
+4268 ......................... 186 
+4270 ........................... 49 
+4278 ......................... 141 
+4283 ......................... 124 
+4284 ......................... 135 
+4287 ........................... 79 
+4290 ........................... 39 
+4294 ........................... 30 
+4298 ........................... 65 
+4301 ........................... 90 
+4302 ........................... 46 
+4304 ......................... 179 
+4312 ........................... 77 
+4316 ........................... 48 
+4318 ......................... 138 
+4332 ........................... 75 
+4335 ........................... 73 
+4339 ......................... 105 
+4346 ........................... 63 
+4347 ......................... 115 
+4349 ......................... 182 
+4350 ......................... 185 
+4359 ........................... 95 
+4360 ........................... 22 
+Bill No. Chapter 
+4363 ......................... 118 
+4365 ........................... 53 
+4372 ........................... 66 
+4373 ........................... 52 
+4384 ........................... 56 
+4392 ......................... 104 
+4393 ........................... 40 
+4402 ............................. 5 
+4410 ........................... 16 
+4421. ........................ 116 
+4431. .......................... 91 
+4432 ........................... 92 
+4437 ......................... 101 
+4445 ........................... 32 
+4449 ......................... 168 
+4457 ........................... 82 
+4460 ........................... 67 
+4473 ........................... 59 
+4480 ......................... 120 
+4488 ........................... 24 
+4496 ........................... 83 
+4503 ........................... 19 
+4504 ......................... 102 
+4529 ............................. 7 
+4538 ......................... 143 
+4549 ......................... 172 
+4552 ........................... 29 
+4560 ........................... 80 
+4601. ........................ 183 
+4608 ........................... 57 
+4618 ........................... 50 
+4619 ........................... 51 
+4621. .......................... 12 
 
-1652 PUBLIC MONEYS [Ch. 6 
-28 the fund or funds from which debt service is paid on bonds 
-29 issued under section eighteen-a of this article for the School 
-30 Building Authority, infrastructure pursuant to section eighteen-ct 
-31 of this article, higher education, and state park improvements 
-32 pursuant to section eighteen-e of this article an amount equal to 
-33 one tenth of the projected annual principal, interest and coverage 
-34 requirements on any and all revenue bonds issued, or to be 
-35 issued as certified to the Lottery Director. In the event there are 
-36 insufficient funds available in any month to transfer the amounts 
-37 required pursuant to this subsection, the deficiency shall be 
-38 added to the amount transferred in the next succeeding month in 
-39 which revenues are available to transfer the deficiency. 
-CHAPTER 31. CORPORA TIO NS. 
-ARTICLE 15. WEST VIRGINIA ECONOMIC DEVELOPMENT 
-AUTHORITY. 
-§31-15-16b. Lottery revenue bonds for Cacapon Resort State Park 
-and Beech Fork State Park. 
-1 (a)(l) The economic development authority shall, in 
-2 accordance with the provisions of this article, issue revenue 
-3 bonds, in one or more series, from time to time, to pay for all or 
-4 a portion of the cost of constructing, equipping, improving or 
-5 maintaining capital improvement projects under this section or 
-6 to refund the bonds, at the discretion of the authority. The 
-7 principal amount of the bonds issued under this section shall not 
-8 exceed, in the aggregate principal amount of $52.5 million. Any 
-9 revenue bonds issued on or after the effective date of this section 
-10 which are secured by lottery proceeds shall mature at a time or 
-11 times not exceeding thirty years from their respective dates. The 
-12 principal of, and the interest and redemption premium, if any, on 
-13 the bonds shall be payable solely from the Cacapon and Beech 
-14 Fork State Parks Lottery Revenue Debt Service Fund established 
-15 in this section. 
+1712 DISPOSITION OF BILLS 
+DISPOSITION OF BILLS ENACTED 
+The first column gives the number of the bill and the second 
+column gives the chapter assigned to it. 
+Bill No. Chapter 
+3 ............................... 181 
+58 ............................... 42 
+88 ............................... 94 
+90 ............................... 34 
+133 ........................... 107 
+140 ........................... 114 
+155 ........................... 109 
+165 ........................... 112 
+167 ........................... 111 
+181. .......................... 106 
+196 ........................... 108 
+202 ............................. 17 
+204 ............................. 31 
+209 ............................. 55 
+252 ........................... 100 
+253 ............................. 58 
+267 ............................. 89 
+306 ............................. 13 
+307 ............................. 38 
+314 ............................. 86 
+315 ........................... 119 
+317 ........................... 129 
+322 ........................... 146 
+325 ............................. 68 
+327 ........................... 174 
+328 ........................... 169 
+331 ........................... 171 
+341. ............................ 15 
+346 ............................. 14 
+350 ............................... l 
+353 ............................. 69 
+Regular Session, 2014 
+SENATE BILLS 
+Bill No. Chapter 
+356 ........................... 151 
+357 ............................. 70 
+359 ............................. 60 
+365 ............................... 4 
+373 ........................... 187 
+375 ........................... 162 
+376 ........................... 103 
+378 ........................... 178 
+380 ........................... 125 
+383 ............................. 25 
+387 ........................... 149 
+391. .......................... 158 
+393 ........................... 156 
+394 ............................. 84 
+395 ........................... 188 
+397 ............................. 33 
+402 ........................... 166 
+403 ........................... 189 
+405 ............................. 97 
+408 ........................... 136 
+414 ........................... 167 
+416 ........................... 165 
+425 ........................... 142 
+427 ........................... 128 
+431 ............................. 44 
+434 ........................... 126 
+439 ............................. 27 
+443 ........................... 155 
+444 ........................... 153 
+450 ............................... 6 
+452 ........................... 154 
+Bill No. Chapter 
+454 ............................. 64 
+456 ........................... 175 
+457 ............................. 26 
+458 ............................. 28 
+460 ........................... 147 
+461. ............................ 71 
+469 ............................... 2 
+470 ............................. 98 
+483 ............................. 81 
+485 ........................... 132 
+486 ........................... 160 
+499 ........................... 148 
+507 ........................... 144 
+523 ........................... 184 
+535 ............................. 72 
+547 ........................... 130 
+553 ............................. 61 
+558 ............................. 20 
+572 ........................... 180 
+574 ........................... 164 
+579 ............................. 88 
+585 ........................... 152 
+586 ............................. 99 
+600 ........................... 131 
+601. .......................... 163 
+602 ............................. 74 
+603 ........................... 122 
+619 ............................. 76 
+621 ............................. 96 
+623 ........................... 121 
+631 ........................... 192 
 
-Ch. 6] PUBLIC MONEYS 1653 
-16 (2) There is hereby created in the State Treasury a special 
-17 revenue fund named the "Cacapon and Beech Fork State Parks 
-18 Lottery Revenue Service Fund" into which shall be deposited 
-19 those amounts specified in section eighteen-e, article 
-20 twenty-two, chapter twenty-nine of this code. All amounts 
-21 deposited in the fund shall be pledged to the repayment of the 
-22 principal, interest and redemption premium, if any, on any 
-23 revenue bonds or refunding revenue bonds authorized by this 
-24 section. The authority may further provide in the trust agreement 
-25 for priorities on the revenues paid into the Cacapon and Beech 
-26 Fork State Parks Lottery Revenue Debt Service Fund as may be 
-27 necessary for the protection of the prior rights of the holders of 
-28 bonds issued at different times under the provisions of this 
-29 section. The Cacapon and Beech Fork State Parks Lottery 
-30 Revenue Debt Service Fund shall be pledged solely for the 
-31 repayment of bonds issued pursuant to this section. On or prior 
-32 to May 1 of each year, commencing, upon issuance of the bonds, 
-33 the authority shall certify to the state lottery director the 
-34 principal and interest and coverage ratio requirements for the 
-35 following fiscal year on any revenue bonds or refunding revenue 
-36 bonds issued pursuant to this section, and for which moneys 
-37 deposited in the Cacapon and Beech Fork State Parks Lottery 
-38 Revenue Debt Service Fund have been pledged, or will be 
-39 pledged, for repayment pursuant to this section. 
-40 (3) After the authority has issued bonds authorized by this 
-41 section, and after the requirements of all funds have been 
-42 satisfied, including coverage and reserve funds established in 
-43 connection with the bonds issued pursuant to this section, any 
-44 balance remaining in the Cacapon and Beech Fork State Parks 
-45 Lottery Revenue Debt Service Fund may be used for the 
-46 redemption of any of the outstanding bonds issued under this 
-47 section which, by their terms, are then redeemable or for the 
-48 purchase of the outstanding bonds at the market price, but not to 
-49 exceed the price, if any, at which redeemable, and all bonds 
+DISPOSITION OF BILLS 1713 
+DISPOSITION OF BILLS ENACTED 
+The first column gives the chapter assigned and the 
+second column gives the bill number. 
+Regular Session, 2014 
+House Bills = 4 Digits Senate Bills = 2, 3 Digits 
+Chapter Bill No. Chapter Bill No. Chapter Bill No. 
+1. ............................. 350 33 ............................ 397 65 .......................... 4298 
+2 .............................. 469 34 .............................. 90 66 .......................... 4372 
+3 ............................ 3011 35 .......................... 4006 67 .......................... 4460 
+4 .............................. 365 36 .......................... 4005 68 ............................ 325 
+5 ............................ 4402 37 .......................... 4210 69 ............................ 353 
+6 .............................. 450 38 ............................ 307 70 ............................ 357 
+7 ............................ 4529 39 .......................... 4290 71 ............................ 461 
+8 ............................ 4177 40 .......................... 4393 72 ............................ 535 
+9 ............................ 4178 41 .......................... 2757 73 .......................... 4335 
+10 .......................... 4182 42 .............................. 58 74 ............................ 602 
+11. ......................... 4183 43 .......................... 4139 75 .......................... 4332 
+12 .......................... 4621 44 ............................ 431 76 ............................ 619 
+13 ............................ 306 45 .......................... 4175 77 .......................... 4312 
+14 ............................ 346 46 .......................... 4302 78 .......................... 3108 
+15 ............................ 341 47 .......................... 4228 79 .......................... 4287 
+16 .......................... 4410 48 .......................... 4316 80 .......................... 4560 
+17 ............................ 202 49 .......................... 4270 81 ............................ 483 
+18 .......................... 4149 50 .......................... 4618 82 .......................... 4457 
+19 .......................... 4503 51 .......................... 4619 83 .......................... 4496 
+20 ............................ 558 52 .......................... 4373 84 ............................ 394 
+21 .......................... 4186 53 .......................... 4365 85 .......................... 4135 
+22 .......................... 4360 54 .......................... 4003 86 ............................ 314 
+23 .......................... 4208 55 ............................ 209 87 .......................... 2387 
+24 .......................... 4488 56 .......................... 4384 88 ............................ 579 
+25 ............................ 383 57 .......................... 4608 89 ............................ 267 
+26 ............................ 457 58 ............................ 253 90 .......................... 4301 
+27 ............................ 439 5 ............................ 4473 91 .......................... 4431 
+28 ............................ 458 60 ............................ 359 92 .......................... 4432 
+29 .......................... 4552 61. ........................... 553 93 .......................... 4204 
+30 .......................... 4294 62 .......................... 4147 94 .............................. 88 
+31. ........................... 204 63 .......................... 4346 95 .......................... 4359 
+32 .......................... 4445 64 ............................ 454 96 ............................ 621 
 
-1654 PUBLIC MONEYS [Ch. 6 
-50 redeemed or purchased shall be immediately canceled and shall 
-51 not again be issued. 
-52 (b) The authority shall expend the bond proceeds, net of 
-53 issuance costs, reserve funds and refunding costs, for certified 
-54 capital improvement projects at Cacapon Resort State Park and 
-55 Beech Fork State Park. The Division of Natural Resources shall 
-56 submit a proposed list of capital improvement projects to the 
-57 Governor on or before January 1, 2013. Thereafter, the Governor 
-58 shall certify to the authority on or before February 1, 2013, a list 
-59 of those capital improvement projects at Cacapon Resort State 
-60 Park and Beech Fork State Park that will receive funds from the 
-61 proceeds of bonds issued pursuant to this section. At any time 
-62 prior to the issuance of bonds under this section, the Governor 
-63 may certify to the authority a revised list of capital improvement 
-64 projects at Cacapon Resort State Park and Beech Fork State Park 
-65 that will receive funds from the proceeds of bonds issued 
-66 pursuant to this section. The Governor shall consult with the 
-67 Division of Natural Resources prior to certifying a revised list of 
-68 capital improvement projects to the authority. 
-69 ( c) Except as may otherwise be expressly provided by the 
-70 authority, every issue of its notes or bonds shall be special 
-71 obligations of the authority, payable solely from the property, 
-72 revenues or other sources of or available to the authority pledged 
-73 therefor. 
-74 (d) The bonds and the notes shall be authorized by the 
-7 5 authority pursuant to this section, and shall be secured, be in 
-76 such denominations, may bear interest at such rate or rates, 
-77 taxable or tax-exempt, be in such form, either coupon or 
-78 registered, carry such registration privileges, be payable in such 
-79 medium of payment and at such place or places and such time or 
-80 times and be subject to such terms of redemption as the authority 
-81 may authorize. The bonds and notes of the authority may be sold 
-82 by the authority, at public or private sale, at or not less than the 
-
-Ch. 6] PuBLIC MONEYS 1655 
-83 price the authority determines. The bonds and notes shall be 
-84 executed by manual or facsimile signature by the chairman of 
-85 the board, and the official seal of the authority or a facsimile 
-86 thereof shall be affixed to or printed on each bond and note and 
-87 attested, manually or by facsimile signature, by the secretary of 
-88 the board, and any coupons attached to any bond or note shall 
-89 bear the manual or facsimile signature of the chairman of the 
-90 board. In case any officer whose signature, or a facsimile of 
-91 whose signature, appears on any bonds, notes or coupons ceases 
-92 to be such officer before delivery of such bonds or notes, such 
-93 signature or facsimile is nevertheless sufficient for all purposes 
-94 the same as if he or she had remained in office until such 
-95 delivery; and, in case the seal of the authority has been changed 
-96 after a facsimile has been imprinted on such bonds or notes, such 
-97 facsimile seal will continue to be sufficient for all purposes. 
-ARTICLE 15A. WEST VIRGINIA INFRASTRUCTURE AND 
-JOBS DEVELOPMENT COUNCIL. 
-§31-15A-17b. Infrastructure lottery revenue bonds for watershed 
-compliance projects. 
-1 (a)(l) The Chesapeake Bay has been identified as an 
-2 impaired water body due to excessive nutrients entering the bay 
-3 from various sources in six states, including wastewater facilities 
-4 in West Virginia. To restore the Chesapeake Bay, the states have 
-5 agreed to reduce their respective nutrient contributions to the 
-6 Chesapeake Bay. 
-7 (2) The Greenbrier River Watershed in southeastern West 
-8 Virginia which encompasses approximately 1,646 square miles, 
-9 the majority of which lies within Pocahontas, Greenbrier, 
-10 Monroe and Summers counties, has been identified as an 
-11 impaired water body due to excessive levels of fecal coliform 
-12 and phosphorus entering the watershed from various sources, 
-13 including wastewater facilities in West Virginia. To restore the 
-
-1656 PUBLIC MONEYS [Ch. 6 
-14 Greenbrier River Watershed, the state agrees to reduce the fecal 
-15 coliform and phosphorus contributions to the Greenbrier River 
-16 Watershed. 
-17 (b) Notwithstanding any other provision of this code to the 
-18 contrary, the Water Development Authority may issue, in 
-19 accordance with the provisions of section seventeen of this 
-20 article, infrastructure lottery revenue bonds payable from the 
-21 West Virginia Infrastructure Lottery Revenue Debt Service Fund 
-22 created by section nine of this article and such other sources as 
-23 may be legally pledged for such purposes other than the West 
-24 Virginia Infrastructure Revenue Debt Service Fund created by 
-25 section seventeen of this article. 
-26 ( c) The council shall direct the Water Development 
-27 Authority to issue bonds in one or more series when it has 
-28 approved Chesapeake Bay watershed compliance projects and 
-29 Greenbrier River watershed compliance projects with an 
-30 authorized permitted flow of four hundred thousand gallons per 
-31 day or more. The proceeds of the bonds shall be used solely to 
-32 pay costs of issuance, fund a debt service reserve account, 
-33 capitalize interest, pay for security instruments necessary to 
-34 market the bonds and to make grants to governmental 
-35 instrumentalities of the state for the construction of approved 
-36 Chesapeake Bay watershed compliance projects and Greenbrier 
-37 River watershed compliance projects. To the extent funds are 
-38 available in the West Virginia Infrastructure Lottery Revenue 
-39 Debt Service Fund that are not needed for debt service, the 
-40 council may direct the Water Development Authority to make 
-41 grants to project sponsors for the design or construction of 
-42 approved Chesapeake Bay watershed compliance projects and 
-43 Greenbrier River watershed compliance projects: Provided, That 
-44 the council shall direct the Water Development Authority to 
-45 provide from moneys in the Lottery Revenue Debt Service Fund 
-46 not needed to pay debt service in fiscal year 2013 a grant of $6 
-47 million to a Chesapeake Bay watershed compliance project 
-
-Ch. 6] PlIBLIC MONEYS 1657 
-48 which opened bids on December 28, 2011, and further provided 
-49 that such Chesapeake Bay watershed compliance project shall 
-50 receive no further grant funding under this section after receipt 
-51 of the $6 million grant. 
-52 (d) No later than June 30, 2012, each publicly owned facility 
-53 with an authorized permitted flow of four hundred thousand 
-54 gallons per day or more that is subject to meeting Chesapeake 
-55 Bay compliance standards or Greenbrier River watershed 
-56 compliance standards shall submit to the council a ten-year 
-57 projected capital funding plan for Chesapeake Bay watershed 
-58 compliance projects or Greenbrier River watershed compliance 
-59 projects, as the case may be, including a general project 
-60 description, cost estimate and estimated or actual project start 
-61 date and project completion date, if any. The council shall timely 
-62 review the submitted capital funding plans and forward approved 
-63 plans to the Water Development Authority for further processing 
-64 and implementation pursuant to this article. If the council finds 
-65 a plan to be incomplete, inadequate or otherwise problematic, it 
-66 shall return the plan to the applicant with comment on the plan 
-67 shortcomings. The applicant may then resubmit to council an 
-68 amended capital funding plan for further consideration pursuant 
-69 to the terms of this subsection. 
-70 (e) Upon approval, each proposed Chesapeake Bay 
-71 watershed compliance project or Greenbrier River watershed 
-72 compliance project, or portion of a larger project, which portion 
-73 is dedicated to compliance with nutrient standards, or fecal 
-74 coliform and phosphorus standards, established for the 
-7 5 protection and restoration of the Chesapeake Bay or the 
-76 Greenbrier River watershed, as the case may be, shall be eligible 
-77 for grant funding by funds generated by the infrastructure lottery 
-78 revenue bonds described in subsection (b) of this section. At the 
-79 request of the applicant, the remaining percentage of project 
-80 funding not otherwise funded by grant under the provisions of 
-81 this article may be reviewed as a standard project funding 
-82 application. 
-
-1658 PUBLIC MONEYS [Ch. 6 
-83 (f) No later than December 1, 2012, the Water Development 
-84 Authority shall report to the Joint Committee on Government 
-85 and Finance the total cost of Chesapeake Bay watershed 
-86 compliance projects and the Greenbrier River watershed 
-87 compliance projects and the proposed grant awards for each 
-88 eligible project. From the proceeds of bonds issued under 
-89 subsection (b) of this section, the council shall direct the Water 
-90 Development Authority to make grants to eligible projects ready 
-91 to proceed to construction and those grant awards shall be pro 
-92 rated to an equal percentage of total eligible costs among all 
-93 applicants for each eligible project as certified by the Water 
-94 Development Authority in its report to the Joint Committee on 
-95 Government and Finance dated November 26, 2012: Provided, 
-96 That the final project, and its financing, is consistent with the 
-97 scope of the eligible project included in the council's approval 
-98 on December 5, 2012. 
-99 (g) Eligible projects that have obtained project financing 
-100 prior to December 31, 2012, may apply to the council for 
-101 funding under the provisions of this section. These applications 
-102 shall be processed and considered as all other eligible projects, 
-103 and a grant funding awarded shall, to the extent allowed by law, 
-104 be dedicated to prepay all or a portion of debt previously 
-105 incurred by governmental instrumentalities of the state for 
-106 required Chesapeake Bay nutrient removal projects or 
-107 Greenbrier River watershed fecal coliform and phosphorus 
-108 removal projects, subject to the bond covenants and contractual 
-109 obligations of the borrowing governmental entity. However, any 
-110 private portion of funding provided by agreement between a 
-111 political subdivision and one or more private entities, either by 
-112 direct capital investment or debt service obligation, shall not be 
-113 eligible for grant funding under the provisions of this article. 
-
-Ch. 7] REVENUE TRANSFER
+1714 DISPOSITION OF BILLS 
+Chapter Bill No. Chapter Bill No. Chapter Bill No. 
+97 ............................ 405 130 .......................... 547 163 .......................... 601 
+98 ............................ 470 131 .......................... 600 164 .......................... 574 
+99 ............................ 586 132 .......................... 485 165 .......................... 416 
+100 .......................... 252 133 ........................ 4012 166 .......................... 402 
+101 ........................ 4437 134 ........................ 4220 167 .......................... 414 
+102 ........................ 4504 135 ........................ 4284 168 ........................ 4449 
+103 .......................... 376 136 .......................... 408 169 .......................... 328 
+104 ........................ 4392 137 ........................ 4188 170 ........................ 4154 
+105 ........................ 4339 138 ........................ 4318 171. ......................... 331 
+106 .......................... 181 139 ........................ 4245 172 ........................ 4549 
+107 .......................... 133 140 ........................ 4151 173 ........................ 4159 
+108 .......................... 196 141 ........................ 4278 174 .......................... 327 
+109 .......................... 155 142 .......................... 425 175 .......................... 456 
+110 ........................ 4067 143 ........................ 4538 176 ........................ 4237 
+111. ......................... 167 144 .......................... 507 177 ........................ 4184 
+112 .......................... 165 145 ........................ 3156 178 .......................... 378 
+113 ........................ 4039 146 .......................... 322 179 ........................ 4304 
+114 .......................... 140 147 .......................... 460 180 .......................... 572 
+115 ........................ 4347 148 .......................... 499 181 .............................. 3 
+116 ........................ 4421 149 .......................... 387 182 ........................ 4349 
+117 ........................ 4217 150 ........................ 2803 183 ........................ 4601 
+118 ........................ 4363 151. ......................... 356 184 .......................... 523 
+119 .......................... 315 152 .......................... 585 185 ........................ 4350 
+120 ........................ 4480 153 .......................... 444 186 ........................ 4268 
+121. ......................... 623 154 .......................... 452 187 .......................... 373 
+122 .......................... 603 155 .......................... 443 188 .......................... 395 
+123 ........................ 2954 156 .......................... 393 189 .......................... 403 
+124 ........................ 4283 157 ........................ 4156 190 ........................ 4196 
+125 .......................... 380 158 .......................... 391 191 ........................ 4242 
+126 .......................... 434 159 ........................ 4256 192 .......................... 631 
+127 ........................ 2477 160 .......................... 486 193 ........................ 4259 
+128 .......................... 427 161... ..................... 2606 
+129 .......................... 317 162 .......................... 375
