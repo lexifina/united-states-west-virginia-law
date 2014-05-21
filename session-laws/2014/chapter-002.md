@@ -1,106 +1,48 @@
 # CHAPTER 2
 
-(Com. Sub. forS. B. 469 - By Senators Miller, Yost, Wells, 
-Carmichael, Snyder, Nohe, Williams, Jenkins, D. Hall, 
-Edgell, Stollings, Laird and Sypolt) 
-[Passed March 8, 2014; in effect ninety days from passage.] 
-[Approved by the Governor on March 27, 2014.] 
-3 
-AN ACT to amend the Code of West Virginia, 1931, as amended, by 
-adding thereto a new section, designated § 19-1-12, relating to the 
-Veterans and Warriors to Agriculture Program; granting the 
-Department of Agriculture the authority to integrate veterans into 
-the field of agriculture; creating the Veterans and Warriors to 
-Agriculture special revenue account and fund; exempting the 
-Department of Agriculture from certain purchasing requirements; 
-requiring state departments to work together; and permitting 
-rulemaking. 
+(H.B. 203 - By Mr. Speaker (Mr. Miley) 
+and Delegate Armstead) 
+[By Request of the Executive] 
+[Passed May 21, 2014; in effect from passage.] 
+[Approved by the Governor on May 29, 2014.] 
+1695 
+AN ACT to amend and reenact §20-9-3 and §20-9-4 of the Code of 
+West Virginia, 1931, as amended, all relating to boat dock and 
+marina safety; extending the deadline for electrical inspection, and 
+extending the deadline for compliance with this article. 
 Be it enacted by the Legislature of West Virginia: 
-That the Code of West Virginia, 1931, as amended, be amended by 
-adding thereto a new section, designated§ 19-1-12, to read as follows: 
-ARTICLE 1. DEPARTMENT OF AGRICULTURE. 
-§ 19-1-12. Veterans and Warriors to Agriculture Program and 
-fund. 
-1 (a) Legislative findings. -
-2 West Virginians have a longstanding tradition of service in 
-3 the armed forces of the United States. Many veterans suffer from 
-4 physical and emotional afflictions and are often unable to find 
-5 gainful employment upon returning from combat. Exploring 
+That §20-9-3 and §20-9-4 of the Code of West Virginia, 1931, as 
+amended, be amended and reenacted, all to read as follows: 
+ARTICLE 9. BOAT DOCK AND MARINA SAFETY 
+REQUIREMENTS - THE MICHAEL 
+CUNNINGHAM ACT. 
+§20-9-3. Boat dock and marina safety requirements-electrical 
+shock and electrocution. 
+1 All boat dock or marina owners or operators shall comply 
+2 with the following requirements to prevent electrical shock, 
+3 electrocution or injury to users of their facilities and the 
+4 surrounding areas: 
+5 (1) All electrical wiring involving 110 AC or 220 AC shall 
+6 be installed by and maintained by a holder of a valid West 
+7 Virginia journeyman electrician license or master electrician 
+8 license in accordance with the most recently adopted versions of 
 
-4 
-6 
-7 
-8 
-9 
-10 
-11 
-12 
-13 
-14 
-15 
-16 
-17 
-18 
-19 
-20 
-21 
-22 
-23 
-24 
-25 
-26 
-27 
-28 
-29 
-30 
-31 
-32 
-33 
-34 
-35 
-36 
-37 
-AGRICULTURE [Ch. 2 
-opportunities to engage West Virginia's veterans in agriculture 
-is beneficial to the health and welfare of veterans, as well as to 
-the future of West Virginia's agricultural economy. 
-(b) Veterans and Warriors to Agriculture Program. -
-The Department of Agriculture shall develop a Veterans and 
-Warriors to Agriculture Program to integrate veterans into the 
-field of agriculture, and support veterans currently working in 
-agriculture. These programs may include, but are not limited to, 
-using post-mine land for agricultural development, promoting 
-high tunnel crops and production, expanding the apiary industry, 
-developing cottage industries, exploring niche crops, raising 
-more livestock, increasing the aquaculture industry and helping 
-veterans promote their agricultural products through farmers 
-markets and cooperatives. The department, Department of 
-Veterans' Assistance and the state's Adjutant General shall work 
-together to recruit and train eligible veterans, and develop and 
-support the program. 
-(c) Veterans and Warriors to Agriculture Fund. -There is 
-hereby created in the State Treasury a special revenue account, 
-designated the Veterans and Warriors to Agriculture Fund. The 
-fund shall consist of income from leasing the department's 
-property for the program, surplus funds which may be 
-transferred from the fund created by section six-a, article twelve­
-a of this chapter, gifts, grants and donations, and legislative 
-appropriations which may be made to support the program. 
-Expenditures from the fund shall be used exclusively, in 
-accordance with appropriations by the Legislature, to pay costs, 
-fees and expenses necessary to administer the Veterans and 
-Warriors to Agriculture Program: Provided, That for fiscal year 
-ending June 30, 2015, expenditures are authorized from 
-collections rather than pursuant to an appropriation by the 
-Legislature. 
-
-Ch. 3] AGRICULTURE 5 
-38 (d) Notwithstanding any provision in this code to the 
-39 contrary, should the Department of Agriculture deem it 
-40 necessary to provide land for activities within this program, it is 
-41 exempt from the purchasing requirements as they relate to the 
-42 competitive leasing of state property. 
-43 ( e) The commissioner may propose emergency or legislative 
-44 rules for approval in accordance with the provisions of article 
-45 three, chapter twenty-nine-a of this code to effectuate the 
-46 provisions of this section.
+1696 COURTESY PATROL FuND [Ch. 3 
+9 the National Fire Protection Association's Standards for Marinas 
+10 and Boatyards (NFPA 303) and the National Electric Code 
+11 (NFPA 70); 
+12 (2) Install ground fault circuit interrupters on all boat dock 
+13 and marina electrical wiring circuits; and 
+14 (3) Cause an inspection before January 1, 2015, and at least 
+15 once every three years thereafter by a West Virginia licensed 
+16 electrical inspector of all sources of electrical supply, including 
+17 ship-to-shore power pedestals, submergible pumps, and sewage 
+18 pump-out facilities, that could result in unsafe electrical current 
+19 in the water. 
+§20-9-4. Compliance date and enforcement. 
+1 Each boat dock and marina shall be in full compliance with 
+2 this article by January 1, 2015. The penalties contained in 
+3 section seven of this article apply only to conduct on or after 
+4 January 1, 2015. Enforcement of sections three and four of this 
+5 article regarding the work of electricians shall be conducted by 
+6 the State Fire Marshal.
