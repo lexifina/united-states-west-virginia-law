@@ -1,63 +1,64 @@
 # CHAPTER 3
 
-(Com. Sub. for H.B. 3011- By Delegates Manypenny, Walker, 
-Swartzmiller, Canterbury and Ambler) 
-[Passed March 8, 2014; in effect ninety days from passage.] 
-[Approved by the Governor on March 21, 2014] 
-AN ACT to amend and reenact §19-12E-5 and §19-12E-9 of the Code 
-of West Virginia, 1931, as amended, all relating to removing the 
-provision that requires an applicant to meet federal requirements 
-concerning the production, distribution and sale of industrial hemp 
-prior to being licensed to grow hemp for industrial purposes in the 
-state or as part of a complete defense to a prosecution for the 
-possession or cultivation of marijuana; and limiting the cultivation 
-of industrial hemp to research conducted by the Commissioner of 
-Agriculture and institutions of higher learning authorized by the 
-commissioner to do so. 
+(Com. Sub. for S. B. 2004 - By Senators Kessler (Mr. President) 
+and M. Hall, 
+By Request of the Executive) 
+[Passed May 21, 2014; in effect from passage.] 
+[Approved by the Governor on May 29, 2014.] 
+AN ACT to amend and reenact §5B-2-12 of the Code of West 
+Virginia, 1931, as amended, relating to the distribution of funds 
+
+Ch. 3] COURTESY PATROL FuND 1697 
+from the Tourism Promotion Fund; authorizing the transfer of up 
+to $4,700,000 of moneys from the Tourism Promotion Fund to the 
+Courtesy Patrol Fund; and designating the Secretary of Commerce 
+as the approving authority for the expenditure of certain funds to 
+effectively promote and market the state's parks, state forests, state 
+recreation areas and wildlife recreational resources. 
 Be it enacted by the Legislature of West Virginia: 
-That §19-12E-5 and §19-12E-9 of the Code of West Virginia, 
-1931, as amended, be amended and reenacted to read as follows: 
+That §5B-2-12 of the Code of West Virginia, 1931, as amended, be 
+amended and reenacted to read as follows: 
+ARTICLE 2. WEST VIRGINIA DEVELOPMENT OFFICE. 
+§SB-2-12. Tourism Promotion Fund created; use of funds. 
+1 There is hereby continued in the State Treasury the special 
+2 revenue fund known as the Tourism Promotion Fund created 
+3 under prior enactment of section nine, article one of this chapter. 
+4 (a) The Legislature finds that a courtesy patrol program 
+5 providing assistance to motorists on the state's highways is one 
+6 of the most beneficial methods to introduce a tourist visiting the 
+7 state to the state's hospitality and good will. For that reason, up 
+8 to $4,700,000 of the moneys deposited in the fund each year 
+9 shall be transferred to a special revenue account in the State 
+10 Treasury known as the Courtesy Patrol Fund. Expenditures from 
+11 the fund shall be used solely to fund the courtesy patrol program 
+12 providing assistance to motorists on the state's highways. 
+13 Amounts collected in the fund which are found, from time to 
+14 time, to exceed funds needed for the purposes set forth in this 
+15 subdivision may be transferred to other accounts or funds and 
+16 redesignated for other purposes by appropriation of the 
+17 Legislature. 
+18 (b) If there are funds remaining after the transfers required 
+19 in subdivision (a) of this section, a minimum of five percent of 
+20 the moneys deposited remaining in the fund each year shall be 
 
-6 AGRICULTURE [Ch. 3 
-ARTICLE 12E. INDUSTRIAL HEMP DEVELOPMENT ACT. 
-§ 19-12E-5. Industrial hemp - licensing. 
-1 (a) A person growing industrial hemp for commercial 
-2 purposes shall apply to the commissioner for license on a form 
-3 prescribed by the commissioner. 
-4 (b) The application for a license must include the name and 
-5 address of the applicant and the legal description of the land area 
-6 to be used for the production of industrial hemp. 
-7 (c) The commissioner shall require each first-time applicant 
-8 for a license to file a set of the applicant's fingerprints, taken by 
-9 a law-enforcement officer, and any other information necessary 
-10 to complete a statewide and nationwide criminal history check 
-11 with the criminal investigation bureau of the department of 
-12 justice for state processing and with the federal Bureau of 
-13 Investigation for federal processing. All of the costs associated 
-14 with the criminal history check are the responsibility of the 
-15 applicant. Criminal history records provided to the department 
-16 under this section are confidential. The commissioner may use 
-17 the records only to determine if an applicant is eligible to receive 
-18 a license for the production of industrial hemp. 
-19 ( d) If the applicant has completed the application process to 
-20 the satisfaction of the commissioner, the commissioner shall 
-21 issue the license which is valid until December 31, of the year of 
-22 application. An individual licensed under this section is 
-23 presumed to be growing industrial hemp for commercial 
-24 purposes. 
-25 (e) Notwithstanding any provision of this article or the 
-26 provisions of chapter sixty-a of this code to the contrary, only 
-27 the Department of Agriculture and state institutions of higher 
-28 learning licensed and authorized by the commissioner to do so 
-29 may lawfully grow or cultivate industrial hemp in this state. 
-
-Ch. 4] AGRICULTURE 7 
-§19-12E-9. Defense for possession or cultivation of marijuana. 
-1 (a) It is a complete defense to a prosecution for the 
-2 possession or cultivation of marijuana pursuant to the provisions 
-3 of article four, chapter sixty-a of this code that defendant was 
-4 growing industrial hemp pursuant to the provisions of this 
-5 article. 
-6 (b) This section is not a defense to a charge of criminal sale 
-7 or distribution of marijuana as defined in chapter sixty-a of this 
-8 code which does not meet the definition of industrial hemp.
+1698 MECHANICS' LIENS [Ch.4 
+21 used solely for direct advertising for West Virginia travel and 
+22 tourism: Provided, That no less than twenty percent of these 
+23 funds be expended, with the approval of the Secretary of 
+24 Commerce, to effectively promote and market the state's parks, 
+25 state forests, state recreation areas and wildlife recreational 
+26 resources. "Direct advertising" means advertising which is 
+27 limited to television, radio, mailings, newspaper, magazines, the 
+28 Internet and outdoor billboards or any combination thereof. 
+29 ( c) The balance of the moneys deposited in the fund shall be 
+30 used for direct advertising within the state's travel regions as 
+31 defined by the commission. The funds shall be made available 
+32 to these districts beginning July 1, 1995, according to legislative 
+33 rules authorized for promulgation by the Tourism Commission. 
+34 (d) All advertising expenditures over $25,000 from the 
+35 Tourism Promotion Fund require prior approval by recorded vote 
+36 of the commission. No member of the commission or of any 
+37 committee created by the commission to evaluate applications 
+38 for advertising or other grants may participate in the discussion 
+39 of, or action upon, an application for or an award of any grant in 
+40 which the member has a direct financial interest.
