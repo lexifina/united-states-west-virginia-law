@@ -1,40 +1,62 @@
 # CHAPTER 4
 
-(S. B. 15 - By Senators Boso and Gaunch)
+(S. B. 1011 - By Senators Cole (Mr. President)
+and Kessler)
+[By Request of the Executive]
 __________
-[Passed February 17, 2016; in effect 90 days from passage.]
-[Approved by the Governor on February 25, 2016.]
+[Passed June 13, 2016; in effect from passage.]
+[Approved by the Governor on June 17, 2016.]
 __________
-AN ACT to amend the Code of West Virginia, 1931, as amended, by
-adding thereto a new section, designated §55-7-30, relating
-generally to manufacturers and sellers of prescription drugs and
-medical devices and liability of those entities for alleged
-inadequate warning or instruction; and adopting the learned
-intermediary doctrine as defense to civil action based upon
-inadequate warnings or instructions.
-Be it enacted by the Legislature of West Virginia:
-That the Code of West Virginia, 1931, as amended, be amended by
-adding thereto a new section, designated §55-7-30, to read as follows:
-ARTICLE  7. ACTIONS FOR INJURIES.
-§55-7-30. Adequate pharmaceutical warnings; limiting civil
-liability for manufacturers or sellers who provide
-warning to a learned intermediary.
+AN ACT to amend and reenact §29-22-18d of the Code of West
+Virginia, 1931, as amended, relating to the West Virginia
+Infrastructure Fund; and reducing the distributions to the West
+Virginia Infrastructure Fund to $20 million for fiscal year 2017.
+Be it enacted by the Legislature of West Virginia: 
 
-Ch. 5]   ACTIONS AND SUITS 11
-1 (a) A manufacturer or seller of a prescription drug or
-2 medical device may not be held liable in a product liability
-3 action for a claim based upon inadequate warning or instruction
-4 unless the claimant proves, among other elements, that:
-5 (1) The manufacturer or seller of a prescription drug or
-6 medical device acted unreasonably in failing to provide
-7 reasonable instructions or warnings regarding foreseeable risks
-8 of harm to prescribing or other health care providers who are in
-9 a position to reduce the risks of harm in accordance with the
-10 instructions or warnings; and
-11 (2) Failure to provide reasonable instructions or warnings
-12 was a proximate cause of harm.
-13 (b) It is the intention of the Legislature in enacting this
-14 section to adopt and allow the development of a learned
-15 intermediary doctrine as a defense in cases based upon claims of
-16 inadequate warning or instruction for prescription drugs or
-17 medical devices.
+2172 INFRASTRUCTURE [Ch. 4
+That §29-22-18d of the Code of West Virginia, 1931, as amended,
+be amended and reenacted to read as follows:
+ARTICLE 22. STATE LOTTERY ACT.
+§29-22-18d. Increase in allocation to West Virginia Infrastructure
+Fund from State Excess Lottery Revenue Fund.
+1 Notwithstanding any provision of subsection (d), section
+2 eighteen-a of this article to the contrary, the deposit of $40
+3 million into the West Virginia Infrastructure Fund set forth
+4 above is for the fiscal year beginning July 1, 2010, only. For the
+5 fiscal year beginning July 1, 2011, and each fiscal year
+6 thereafter, in lieu of the deposits required under subdivision (5),
+7 subsection (d), section eighteen-a of this article, the commission
+8 shall, first, deposit $6 million into the West Virginia
+9 Infrastructure Lottery Revenue Debt Service Fund created in
+10 subsection (h), section nine, article fifteen-a, chapter thirty-one
+11 of this code, to be spent in accordance with the provisions of that
+12 subsection and, second, deposit $40 million into the West
+13 Virginia Infrastructure Fund created in subsection (a), section
+14 nine, article fifteen-a, chapter thirty-one of this code, to be spent
+15 in accordance with the provisions of that article: Provided, That
+16 for the fiscal year beginning July 1, 2014, the deposit to the West
+17 Virginia Infrastructure Fund shall be $20 million: Provided,
+18 however, That notwithstanding the provisions of subsection (a),
+19 section ten, article fifteen-a, chapter thirty-one of this code, for
+20 the fiscal year beginning July 1, 2014, any moneys disbursed
+21 from the West Virginia Infrastructure Fund in the form of grants
+22 may not exceed fifty percent of the total funds available for the
+23 funding of projects: Provided further,  That for the fiscal year
+24 beginning July 1, 2015, the deposit to the West Virginia
+25 Infrastructure Fund shall be $30 million: And provided further,
+26 That notwithstanding the provisions of subsection (a), section
+27 ten, article fifteen-a, chapter thirty-one of this code, for the fiscal
+28 year beginning July 1, 2015, any moneys disbursed from the
+
+Ch. 5]   LEGISLATIVE RULES 2173
+29 West Virginia Infrastructure Fund in the form of grants may not
+30 exceed fifty percent of the total funds available for the funding
+31 of projects: And provided further, That for the fiscal year
+32 beginning July 1, 2016, the deposit to the West Virginia
+33 Infrastructure Fund shall be $20 million: And provided further,
+34 That notwithstanding the provisions of subsection (a), section
+35 ten, article fifteen-a, chapter thirty-one of this code, for the fiscal
+36 year beginning July 1, 2016, any moneys disbursed from the
+37 West Virginia Infrastructure Fund in the form of grants may not
+38 exceed fifty percent of the total funds available for the funding
+39 of projects.
