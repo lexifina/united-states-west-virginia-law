@@ -1,103 +1,97 @@
 # CHAPTER 8
 
-(Com. Sub. for S. B. 39 - By Senators Stollings and Gaunch)
+(H. B. 123 - By Mr. Speaker (Mr. Armstead) 
+and Delegate Miley)
+[By Request of the Executive]
 __________
-[Passed March 8, 2016; in effect 90 days from passage.]
-[Approved by the Governor on March 16, 2016.]
+[Passed June 14, 2016; in effect from passage.]
+[Approved by the Governor on June 17, 2016.]
 __________
-AN ACT to amend and reenact §17F-1-1 and §17F-1-9 of the Code of
-West Virginia,1931, as amended, all relating to regulation of all-
-terrain vehicles; clarifying circumstances in which all-terrain
-vehicles may operate and travel; and defining motorcycles as all-
-terrain vehicles.
-
-24 ALL-TERRAIN VEHICLES [Ch. 8
+AN ACT to amend the Code of West Virginia, 1931, as amended, by
+adding thereto a new section, designated §11B-2-32, relating to
+establishing a special revenue fund called the Public Employees
+Insurance Agency Financial Stability Fund and granting authority
+to the Secretary of Revenue to redirect certain special revenue
+funds to the Public Employees Insurance Agency Financial
+Stability Fund to be used to lower retiree premiums, to help reduce
+benefit cuts, to help reduce premium increases or any combination
+thereof.
 Be it enacted by the Legislature of West Virginia:
-That §17F-1-1 and §17F-1-9 of the Code of West Virginia, 1931,
-as amended, be amended and reenacted, all to read as follows:
-ARTICLE  1. REGULATION OF ALL-TERRAIN VEHICLES.
-§17F-1-1. Acts prohibited by operator; penalties for violations.
-1 (a) No all-terrain vehicle may be operated in this state:
-2 (1) On any interstate highway except by public safety
-3 personnel responding to emergencies;
-4 (2) On any road or highway with a center line or more than
-5 two lanes except for the purpose of crossing the road, street or
-6 highway, if:
-7 (A) The crossing is made at an angle of approximately
-8 ninety degrees to the direction of the highway and at a place
-9 where no obstruction prevents a quick and safe crossing;
-10 (B) The vehicle is brought to a complete stop before crossing
-11 the shoulder or main traveled way of the highway;
-12 (C) The operator yields his or her right-of-way to all
-13 oncoming traffic that constitutes an immediate potential hazard;
-14 and
-15 (D) Both the headlight and taillight are illuminated when the
-16 crossing is made if the vehicle is so equipped;
-17 (3) With more than one passenger unless more passengers
-18 are allowed under manufacturers’ recommendations;
-19 (4) With a passenger under the age of eighteen, unless the
-20 operator has at a minimum a level two intermediate driver’s
-21 license or its equivalent or is eighteen years of age or older;
+That the Code of West Virginia, 1931, as amended, be amended by
+adding thereto a new section, designated §11B-2-32, to read as follows:
+ARTICLE 2.  STATE BUDGET OFFICE.
+§11B-2-32. Establish a special revenue fund designated the Public
+Employees Insurance Agency Financial Stability
+Fund; authority of the Secretary of Revenue to
+redirect certain special revenue funds to the Public
+Employees Insurance Agency Financial Stability
+Fund.
+1 (a) There is hereby created a special revenue account in the
+2 State Treasury, designated the Public Employees Insurance
 
-Ch. 8]   ALL-TERRAIN VEHICLES 25
-22 (5) Unless riders under the age of eighteen are wearing size
-23 appropriate protective helmets that meet the current performance
-24 specifications established by the American National Standards
-25 Institute standard, z 90.1, the United States Department of
-26 Transportation federal motor vehicle safety standard no. 218 or
-27 Snell safety standards for protective headgear for vehicle users;
-28 (6) Anytime from sunset to sunrise without an illuminated
-29 headlight or lights and taillights;
-30 (7) Without a manufacturer-installed or equivalent spark
-31 arrester and a manufacturer-installed or equivalent muffler in
-32 proper working order and properly connected to the vehicle’s
-33 exhaust system; or
-34 (8) Unless operating in compliance with the provisions of
-35 section two of this article.
-36 (b) An all-terrain vehicle may be operated upon the shoulder,
-37 or as far to the right on the pavement as possible when there is
-38 not enough shoulder to safely operate, on any road, street or
-39 highway referred to in subdivision (2), subsection (a) of this
-40 section other than an interstate highway for a distance not to
-41 exceed ten miles to travel between a residence or lodging and
-42 off-road trails, fields and areas of operation, including stops for
-43 food, fuel, supplies and restrooms, if:
-44 (1) The vehicle is operated at speeds of twenty-five miles per
-45 hour or less; and
-46 (2) The vehicle is operated at any time from sunset to sunrise
-47 the all-terrain vehicle must be equipped with headlights and
-48 taillights which must be illuminated.
-49 (c) Operation of an all-terrain vehicle in accordance with
-50 subsection (b) shall not constitute operation of a motor vehicle
+2210 PUBLIC EMPLOYEES [Ch. 8
+3 Agency Financial Stability Fund, to be administered by the
+4 Secretary of Revenue.
+5 (b) The Public Employees Insurance Agency Financial
+6 Stability Fund shall consist of moneys appropriated by the
+7 Legislature and moneys transferred annually pursuant to the
+8 provisions of subsection (c) of this section.  These moneys shall
+9 be appropriated by the Legislature only for the purposes of
+10 lowering retiree premiums, to help reduce benefit cuts, to help
+11 reduce premium increases or any combination thereof.
+12 (c) Notwithstanding any other provisions of this code to the
+13 contrary, beginning July 1, 2016, and ending June 30, 2020, the
+14 Secretary of Revenue shall redirect nonaligned state special
+15 revenue funds, in the total aggregate amount of $15 million per
+16 fiscal year, to be deposited in the Public Employees Insurance
+17 Agency Financial Stability Fund.  Not more than three million
+18 seven hundred fifty thousand dollars may be transferred to the
+19 Public Employees Insurance Agency Financial Stability Fund in
+20 any quarter of a fiscal year.  Not later than thirty days before
+21 redirecting the nonaligned state special revenue funds, the
+22 secretary shall provide written notice of the amount that will be
+23 redirected in each affected account to the Speaker of the House
+24 of Delegates, to the President of the Senate and to the agency
+25 head who oversees any account that will have funds redirected
+26 into the Public Employee Insurance Agency Financial Stability
+27 Fund.
+28 (d) For purposes of this section:
+29 (1) “Nonaligned state special revenue funds” means state
+30 revenue funds that are:
+31 (A) Not derived from any federal fund, from any federal
+32 grant program or from any other federal revenue source
+33 established under the laws of the federal government of the
+34 United States of America;
 
-26 ALL-TERRAIN VEHICLES [Ch. 8
-51 on a road or highway of this state as contemplated by the
-52 provisions of section seven of this article.
-53 (d) Notwithstanding any provision of this chapter to the
-54 contrary, a municipality, county or other political subdivision of
-55 the state may authorize the operation of all-terrain vehicles on
-56 certain specified roads, streets or highways which are marked
-57 with centerline pavement markings, other than interstate
-58 highways, to allow participation in parades, exhibitions and
-59 other special events, in emergencies or for specified purposes.
-§17F-1-9. Definition of all-terrain and utility terrain vehicle.
-1 (a) As used in this chapter:
-2 (1) “All-terrain vehicle” or “AATV” means any motor
-3 vehicle designed for off-highway use and designed to travel on
-4 not less than three low-pressure tires, having a seat or saddle
-5 designed to be straddled by the operator and handlebars for
-6 steering control and intended by the manufacturer to be used by
-7 a single operator or by an operator and no more than one
-8 passenger.
-9 (2) “Utility-terrain vehicle” means any motor vehicle with
-10 four or more low-pressure tires designed for off-highway use
-11 having bench or bucket seating for each occupant and a steering
-12 wheel for control.
-13 (3) “Motorcycle” means any motor vehicle manufactured
-14 with no more than two wheels and having a seat or a saddle for
-15 the use of the operator.
-16 (b) As used in this article, “all-terrain vehicles” and
-17 “vehicle”, or the plural, mean all-terrain vehicles, utility-terrain
-18 vehicles and motorcycles.
+Ch. 8]   PUBLIC EMPLOYEES 2211
+35 (B) Not derived from any state special revenue fund
+36 dedicated, directed or designated to be used for operations of the
+37 Legislative Branch of government;
+38 (C) Not derived from any state special revenue fund
+39 dedicated, directed or designated to be used for operations of the
+40 Judicial Branch of government; 
+41 (D) Not expressly dedicated, directed or designated by the
+42 Constitution of this state to be used for an express and specified
+43 purpose; and
+44 (E) Not moneys held as retirement funds administered by the
+45 Consolidated Public Retirement Board, or not held as funds for
+46 benefits administered by the Public Employees Insurance
+47 Agency. 
+48 (2) “State special revenue funds” means specific revenue
+49 sources which, by legislative enactments, are not required to be
+50 accounted for as general revenue.
+51 (e) It is the intent of the Legislature that this section shall be
+52 interpreted to authorize the redirection, diminishment or
+53 modification of special revenue funding for constitutional
+54 officers, except that not more than twenty-five percent of the
+55 balance of moneys existing at the time of a transfer in any
+56 nonaligned state special revenue fund administered by a
+57 constitutional officer may be transferred to the Public Employees
+58 Insurance Agency Financial Stability Fund:  Provided, That not
+59 more than three million seven hundred fifty thousand dollars
+60 may be transferred from any nonaligned state special revenue
+61 fund administered by a constitutional officer to the Public
+62 Employees Insurance Agency Financial Stability Fund in any
+63 fiscal year without an express appropriation of the Legislature.
 
-Ch. 9]   AMUSEMENT RIDES 27
+2212 STATE BOND OR NOTE PAYMENTS [Ch. 9
