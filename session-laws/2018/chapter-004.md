@@ -1,279 +1,232 @@
 # CHAPTER 4
 
-(H. B. 201 - By Mr. Speaker (Mr. Armstead) and 
-Delegate Miley) 
-[By Request of the Executive] 
+(Com. Sub. for H. B. 4187 - By Delegates Foster, 
+Graves, Butler, Summers, Zatezalo, R. Miller, 
+Barrett, Isner, Hollen and Blair) 
 _________ 
-[Passed October 17, 2017; in effect from passage.] 
-[Approved by the Governor on October 24, 2017.] 
+[Passed March 10, 2018; in effect ninety days from passage.] 
+[Approved by the Governor on March 21, 2018.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT to amend and reenact §11 -21-12 of the Code of West 
-Virginia, 1931, as amended, relating to exempting military 
-retirement income from personal income tax after specified 
-date. 
+AN ACT to amend and reenact §61-7-14 of the Code of West 
+Virginia, 1931, as amended, relating to creating the “Business 
+Liability Protection Act”; providing definitions; prohibiting 
+owners, lessees, or other persons charged with the care, 
+
+20 ACTIONS AND SUITS [Ch. 4 
+ 
+custody, and cont rol of real property from prohibiting any 
+customer, employee, or invitee from possessing a legal owned 
+firearm under certain circumstances; prohibiting owners, 
+lessees, or other persons charged with the care, custody, and 
+control of real property from viol ating certain privacy rights 
+of a customer, employee, or invitee; providing that no 
+employer may condition employment under certain 
+circumstances; providing that no owner, lessee, or other 
+person charged with the care, custody, and control of real 
+property may prevent a customer, employee, or invitee from 
+entering the parking lot because the motor vehicle contains a 
+legal firearm; providing immunity and limitations of liability; 
+providing that the Attorney General is authorized to enforce 
+the such provisions; providing customers, employees, and 
+invitees with a civil cause of action; and providing forms of 
+relief and civil penalties. 
 Be it enacted by the Legislature of West Virginia: 
-That §11-21 -12 of the Code of West Virginia, 1931, as 
-amended, be amended and reenacted to read as follows: 
-ARTICLE 21. PERSONAL INCOME TAX. 
-§11-21-12. West Virginia adjusted gross income of resident 
-individual. 
-(a) General. — The West Virginia adjusted gross 1 
-income of a resident individual means his or her federal 2 
-adjusted gross income as defined in the laws of the United 3 
-States for the taxable year with the modifications specified 4 
-in this section. 5 
-(b) Modifications increasing federal adjusted gross 6 
-income. — There shall be added to federal adjusted gross 7 
-income, unless already included therein, the following 8 
-items: 9 
-(1) Interest income on obligations of any state other than 10 
-this state or of a political subdivision  of any other state 11 
+ARTICLE 7. DANGEROUS WEAPONS. 
+§61-7-14. Right of certain persons to limit possession of 
+firearms on premises. 
+This section may be referred to as “The Business 1 
+Liability Protection Act”. 2 
+(a) As used in this section: 3 
+(1) “Parking lot” means any property that is used for 4 
+parking motor vehicles and is available to customers, 5 
+employees, or invitees for temporary or long ‐term parking 6 
+or storage of motor vehicles: Provided, That for purposes of 7 
+this section, parking lot does not include the private parking 8 
+area at a business located at the primary residence of the 9 
+property owner. 10 
+(2) “Motor vehicle” means any privately -owned 11 
+automobile, truck, minivan, sports utility vehicle, motor 12 
+home, recreational vehicle, motorcycle, motor s cooter, or 13 
 
-Ch. 4] TAXATION 2193 
+Ch. 4] ACTIONS AND SUITS 21 
  
- 
-unless created by compact or agreement to which this state 12 
-is a party; 13 
-(2) Interest or dividend income on obligations or 14 
-securities of any authority, commission or instrumentality 15 
-of the United States, which the laws of the United State s 16 
-exempt from federal income tax but not from state income 17 
-taxes; 18 
-(3) Any deduction allowed when determining federal 19 
-adjusted gross income for federal income tax purposes for 20 
-the taxable year that is not allowed as a deduction under this 21 
-article for the taxable year; 22 
-(4) Interest on indebtedness incurred or continued to 23 
-purchase or carry obligations or securities the income from 24 
-which is exempt from tax under this article, to the extent 25 
-deductible in determining federal adjusted gross income; 26 
-(5) Interest on a depository institution tax- exempt 27 
-savings certificate which is allowed as an exclusion from 28 
-federal gross income under Section 128 of the Internal 29 
-Revenue Code, for the federal taxable year; 30 
-(6) The amount of a lump sum distribution for which the 31 
-taxpayer has elected under Section 402(e) of the Internal 32 
-Revenue Code of 1986, as amended, to be separately taxed 33 
-for federal income tax purposes; and 34 
-(7) Amounts withdrawn from a medical savings account 35 
-established by or for an individual under section twenty , 36 
-article fifteen, chapter thirty -three of this code or section 37 
-fifteen, article sixteen of said chapter that are used for a 38 
-purpose other than payment of medical expenses, as defined 39 
-in those sections. 40 
-(c) Modifications reducing federal adjusted gross 41 
-income. — There shall be subtracted from federal adjusted 42 
-gross income to the extent included therein: 43 
+any other vehicle operated on the roads of this state and, 14 
+which is required to be registered under state law: Provided, 15 
+That for purposes of this section, motor vehicle does not 16 
+mean vehicles owned, rented, or leased by an employer and 17 
+used by the employee in the course of employment. 18 
+(3) “Employee” means any person, who is over 18 years 19 
+of age, not prohibited from possessing firearms by the 20 
+provisions of this code or federal law; and 21 
+(A) Works for salary, wages, or other remuneration; 22 
+(B) Is an independent contractor; or 23 
+(C) Is a volunteer, intern, or other similar individual for 24 
+an employer. 25 
+(4) “Employer” means any business that is a sole 26 
+proprietorship, partnership, corporation, limited liability 27 
+company, professional association, cooperative , joint 28 
+venture, trust, firm, institution, association, or public-sector 29 
+entity, that has employees. 30 
+(5) “Invitee” means any business invitee, including a 31 
+customer or visitor, who is lawfully on the premises of a 32 
+public or private employer. 33 
+(6) “Locked inside or locked to” means; 34 
+(A) The vehicle is locked; or 35 
+(B) The firearm is in a locked trunk, glove box, or other 36 
+interior compartment; or  37 
+(C) The firearm is in a locked container securely fixed 38 
+to the vehicle; or 39 
+(D) The firearm is secured and locked to t he vehicle 40 
+itself by the use of some form of attachment and lock. 41 
+(b) Notwithstanding the provisions of this article, any 42 
+owner, lessee or other person charged with the care, 43 
 
-2194 TAXATION [Ch. 4 
+22 ACTIONS AND SUITS [Ch. 4 
  
- 
-(1) Interest income on obligations of the United States 44 
-and its possessions to the extent includable in gross income 45 
-for federal income tax purposes; 46 
-(2) Interest or dividend income on obligations or 47 
-securities of any authority, commission or instrumentality 48 
-of the United States or of the State of West Virginia to the 49 
-extent includable in gross income for federal income tax 50 
-purposes but exempt from state income taxes under the laws 51 
-of the United States or of the State of West Virginia, 52 
-including federal interest or dividends paid to shareholders 53 
-of a regulated investment company, under Section 852 of 54 
-the Internal Revenue Code for taxable years ending after 55 
-June 30, 1987; 56 
-(3) Any amount included in federal adjusted gross 57 
-income for federal income tax purposes for the taxable year 58 
-that is not included in federal adjusted gross income under 59 
-this article for the taxable year; 60 
-(4) The amount of any refund or credit for overpayment 61 
-of income taxes imposed by this state, or any other taxing 62 
-jurisdiction, to the extent properly included in gross income 63 
-for federal income tax purposes; 64 
-(5) Annuities, retirement allowances, returns of 65 
-contributions and any other benefit received under the West 66 
-Virginia Public Employees Retirement System, and the 67 
-West Virginia State Teachers Retirement System, including 68 
-any survivorship annuities derived therefrom, to the extent 69 
-includable in gross income for federal income tax purposes: 70 
-Provided, That notwithstanding any provisions in this code 71 
-to the contrary this modification shall be limited to the first 72 
-$2,000 of benefits received under the West Virginia Public 73 
-Employees Retirement System, the West Virginia State 74 
-Teachers Retir ement System and, including any 75 
-survivorship annuities derived therefrom, to the extent 76 
-includable in gross income for federal income tax purposes 77 
-for taxable years beginning after December 31, 1986; and 78 
-the first $2,000 of benefits received under any fede ral 79 
+custody, and control of real property may prohibit the 44 
+carrying openly or conceal ing of any firearm or deadly 45 
+weapon on property under his or her domain: Provided, 46 
+That for purposes of this section “person” means an 47 
+individual or any entity which may acquire title to real 48 
+property: Provided, however,  That for purposes of this 49 
+section “natural person” means an individual human being. 50 
+(c) Any natural person carrying or possessing a firearm 51 
+or other deadly weapon on the property of another who 52 
+refuses to temporarily relinquish possession of the firearm 53 
+or other deadly weapon, upon being re quested to do so, or 54 
+to leave the premises, while in possession of the firearm or 55 
+other deadly weapon, is guilty of a misdemeanor and, upon 56 
+conviction thereof, shall be fined not more than $1,000 or 57 
+confined in jail not more than six months, or both: Provided, 58 
+That the provisions of this section do not apply to a natural 59 
+person as set forth in §61-7-6(a)(5) through §61-7-6(a)(7) 60 
+and §61-7-6(a)(9) through §61-7-6(a)(10) of this code while 61 
+acting in his or her official capacity or to a natural person as 62 
+set f orth in §61- 7-6(b)(1) through §61-7-6(b)(8) of this 63 
+code, while acting in his or her official capacity: Provided, 64 
+however, That under no circumstances, except as provided 65 
+for by the provisions of §61-7-11a(b)(2)(A) through (I) of 66 
+this code, may any natural person possess or carry or cause 67 
+the possession or carrying of any firearm or other deadly 68 
+weapon on the premises of any primary or secondary 69 
+educational facility in this state unless the natural person is 70 
+a law -enforcement officer or he or she has the express 71 
+written permission of the county school superintendent. 72 
+(d) Prohibited acts. – Notwithstanding the provisions of 73 
+subsections (b) and (c) of this section: 74 
+(1) No owner, lessee, or other person charged with the 75 
+care, custody, and control of real property may prohibit any 76 
+customer, employee, or invitee from possessing any legally 77 
+owned firearm, when the firearm is: 78 
+(A) Lawfully possessed; 79 
 
-Ch. 4] TAXATION 2195 
+Ch. 4] ACTIONS AND SUITS 23 
  
- 
-retirement system to which Title 4 U.S.C. §111 applies: 80 
-Provided, however, That the total modification under this 81 
-paragraph shall not exceed $2,000 per person receiving 82 
-retirement benefits and this limitation shall apply to all 83 
-returns or amended returns filed after December 31, 1988; 84 
-(6) Retirement income received in the form of pensions 85 
-and annuities after December 31, 1979, under any West 86 
-Virginia police, West Virginia Firemen’s Retirement 87 
-System or the West Virginia State Police Death, Disability 88 
-and Retirement Fund, the West Virginia State Police 89 
-Retirement System or the West Virginia Deputy Sheriff 90 
-Retirement System, including any survivorship annuities 91 
-derived from any of these programs, to the extent includable 92 
-in gross income for federal income tax purposes; 93 
-(7) (A) For taxable years beginning after December 31, 94 
-2000, and ending prior to January 1, 2003, an amount equal 95 
-to two percent multiplied by the number of years of active 96 
-duty in the Armed Forces of the United States of America 97 
-with the product thereof multiplied by the first $30,000 of 98 
-military retirement income, including retirement income 99 
-from the regular Armed Forces, reserves and National 100 
-Guard paid by the United States or by this state after 101 
-December 31, 2000, including any survivorshi p annuities, 102 
-to the extent included in gross income for federal income 103 
-tax purposes for the taxable year. 104 
-(B) For taxable years beginning after December 31, 105 
-2000, the first $20,000 of military retirement income, 106 
-including retirement income from the regular Armed 107 
-Forces, Reserves and National Guard paid by the United 108 
-States or by this state after December 31, 2002, including 109 
-any survivorship annuities, to the extent included in gross 110 
-income for federal income tax purposes for the taxable year. 111 
-(C) For taxabl e years beginning after December 31, 112 
-2017, military retirement income, including retirement 113 
-income from the regular Armed Forces, Reserves and 114 
-National Guard paid by the United States or by this state 115 
+(B) Out of view;  80 
+(C) Locked inside or locked to a motor vehicle in a 81 
+parking lot; and  82 
+(D) When the customer, employee, or invitee is lawfully 83 
+allowed to be present in that area. 84 
+(2) No owner, lessee, or other person charged with the 85 
+care, custody, and control of real property may violate the 86 
+privacy rights of a customer, employee, or invitee either: 87 
+(A) By verbal or written inquiry, regarding the presence 88 
+or absence of a firearm locked inside or locked to a motor 89 
+vehicle in a parking lot; or  90 
+(B) By conducting an actual se arch of a motor vehicle 91 
+in a parking lot to ascertain the presence of a firearm within 92 
+the vehicle: Provided, That a search of a motor vehicle in a 93 
+parking lot to ascertain the presence of a firearm within that 94 
+motor vehicle may only be conducted by on-dut y, law 95 
+enforcement personnel, in accordance with statutory and 96 
+constitutional protections. 97 
+(C) No owner, lessee, or other person charged with the 98 
+care, custody, and control of real property may take any 99 
+action against a customer, employee, or invitee based upon 100 
+verbal or written statements of any party concerning 101 
+possession of a firearm stored inside a motor vehicle in a 102 
+parking lot for lawful purposes, except upon statements 103 
+made pertaining to unlawful purposes or threats of unlawful 104 
+actions involving a firearm made in violation of §61-6-24 of 105 
+this code.  106 
+(3) No employer may condition employment upon 107 
+either: 108 
+(A) The fact that an employee or prospective employee 109 
+holds or does not hold a license issued pursuant to §61-7-4 110 
+or §61-7-4a of this code; or 111 
 
-2196 TAXATION [Ch. 4 
+24 ACTIONS AND SUITS [Ch. 4 
  
- 
-after December 31, 2017, including any survivorship 116 
-annuities, to the extent included in federal adjusted gross 117 
-income for the taxable year. 118 
-(D) In the event that any of the provisions of this 119 
-subdivision are found by a court of competent jurisdiction 120 
-to violate either the Constitution of this state or of the United 121 
-States, or is held to be extended to persons other than 122 
-specified in this subdivision, this subdivision shall become 123 
-null and void by operation of law. 124 
-(8) Federal adjusted gross income in the amount of 125 
-$8,000 received from any source after December 31, 1986, 126 
-by any person who has attained the age of sixty -five on or 127 
-before the last day of the taxable year, or by any person 128 
-certified by proper authority as permanently and totally 129 
-disabled, regardless of age, on or before the last day of the 130 
-taxable year, to the extent includable in federal adjusted 131 
-gross income for federal tax purposes: Provided, That if a 132 
-person has a medical certification from a prior year and he 133 
-or she is still permanently and totally disabled, a copy of the 134 
-original certificate is acceptable as proof of disability. A 135 
-copy of the form filed for the federal disability income tax 136 
-exclusion is acceptable: Provided, however, That: 137 
-(i) Where the total modification under subdivisions (1), 138 
-(2), (5), (6) and (7) of this subsection is $8,000 per person 139 
-or more, no deduction shall be allowed under this 140 
-subdivision; and 141 
-(ii) Where the total modification under subdivisions (1), 142 
-(2), (5), (6) and (7) of this subsection is less than $8,000 per 143 
-person, the total modification allowed under this 144 
-subdivision for all gross income received by that person 145 
-shall be limited to the difference between $8,000 and the 146 
-sum of modifications under subdivisions (1), (2), (5), (6) 147 
-and (7) of this subsection; 148 
-(9) Federal adjusted gross income in the amount of 149 
-$8,000 received from any source after December 31, 1986, 150 
+(B) An a greement with an employee or a prospective 112 
+employee prohibiting that natural person from keeping a 113 
+legal firearm locked inside or locked to a motor vehicle in a 114 
+parking lot when the firearm is kept for lawful purposes. 115 
+(4) No owner, lessee, or other person charged with the 116 
+care, custody, and control of real property may prohibit or 117 
+attempt to prevent any customer, employee, or invitee from 118 
+entering the parking lot of the person’s place of business 119 
+because the customer’s, employee’s, or invitee’s motor 120 
+vehicle contains a legal firearm being carried for lawful 121 
+purposes that is out of view within the customer’s, 122 
+employee’s, or invitee’s motor vehicle. 123 
+(e) Limitations on duty of care; immunity from civil 124 
+liability. — 125 
+(1) When subject to the provisions of subsect ion (d) of 126 
+this section, an employer, owner, lessee, or other person 127 
+charged with the care, custody, and control of real property 128 
+has no duty of care related to the acts prohibited under said 129 
+subsection. 130 
+(2) An employer, owner, lessee, or other person charged 131 
+with the care, custody, and control of real property is not 132 
+liable in a civil action for money damages based upon any 133 
+actions or inactions taken in compliance with subsection (d) 134 
+of this section. The immunity provided in this subdivision 135 
+does not extend to civil actions based on actions or inactions 136 
+of employers, owners, lessees, or other persons charged 137 
+with the care, custody, and control of real property unrelated 138 
+to subsection (d) of this section. 139 
+(3) Nothing contained in this section may be interpreted 140 
+to expand any existing duty or create any additional duty on 141 
+the part of an employer, owner, lessee, or other person 142 
+charged with the care, custody, and control of real property. 143 
 
-Ch. 4] TAXATION 2197 
+Ch. 4] ACTIONS AND SUITS 25 
  
- 
-by the surviving spouse of any person who had attained the 151 
-age of sixty-five or who had been certified as permanently 152 
-and totally disabled, to the extent includable in federal 153 
-adjusted gross income for federal tax purposes: Provided,  154 
-That: 155 
-(i) Where the total modification under subdivisions (1), 156 
-(2), (5), (6), (7) and (8) of this subsection is $8,000 or more, 157 
-no deduction shall be allowed under this subdivision; and 158 
-(ii) Where the total modification under subdivisions (1), 159 
-(2), (5), (6), (7) and (8) of this subsection is less than $8,000 160 
-per person, the total modification allowed under this 161 
-subdivision for all gross income received by that person 162 
-shall be limited to the difference between $8,000 and the 163 
-sum of subdivisions (1), (2), (5), (6), (7) and (8) of this 164 
-subsection; 165 
-(10) Contributions from any source to a medical savings 166 
-account established by or for the individual pursuant to 167 
-section twenty, article fifteen, chapter thirty -three of this 168 
-code or section fifteen, article sixteen of said chapter, plus 169 
-interest earned on the account, to the extent includable in 170 
-federal adjusted gross income for federal tax purposes: 171 
-Provided, That the amount subtracted pursuant to this 172 
-subdivision for any one taxable year may not exceed $2,000 173 
-plus interest earned on the account. For married individuals 174 
-filing a joint return, the maximum deduction is computed 175 
-separately for each individual; 176 
-(11) For the 2006 taxable year only, severance wages 177 
-received by a taxpayer from an employer as the result of the 178 
-taxpayer’s permanent termination from employment 179 
-through a reduction in force and through no fault of the 180 
-employee, not to exceed $30,000. For purposes of this 181 
-subdivision: 182 
-(i) The term “severance wages” means any monetary  183 
-compensation paid by the employer in the taxable year as a 184 
+(f) Enforcement. – The Attorney General is authorized 144 
+to enforce the prov isions of subsection (d) of this section 145 
+and may bring an action seeking either: 146 
+(1) Injunctive or other appropriate equitable relief to 147 
+protect the exercise or enjoyment of the rights secured in 148 
+subsection (d) of any customer, employee, or invitee;  149 
+(2) Civil penalties of no more than $5,000 for each 150 
+violation of subsection (d) and all costs and attorney’s fees 151 
+associated with bringing the action; or  152 
+(3) Both the equitable relief and civil penalties 153 
+described in subdivisions (1) and (2) of this section, 154 
+including costs and attorney’s fees. This action must be 155 
+brought in the name of the state and instituted in the Circuit 156 
+Court of Kanawha County. The Attorney General may 157 
+negotiate a settlement with any alleged violator in the course 158 
+of his or her enforcement of subsection (d) of this section. 159 
+(4) Notwithstanding any other provision in this section 160 
+to the contrary, the authority granted to the Attorney 161 
+General in this subsection does not affect the right of a 162 
+customer, employee, or invitee aggrieved under the  163 
+authority of subsection (d) of this section to bring an action 164 
+for violation of the rights protected under this section in his 165 
+or her own name and instituted in the circuit court for the 166 
+county where the alleged violator resides, has a principal 167 
+place of business, or where the alleged violation occurred. 168 
+In any successful action brought by a customer, employee, 169 
+or invitee aggrieved under the authority of subsection (d) of 170 
+this section, the court may award injunctive or other 171 
+appropriate equitable relief and civil penalties as set forth in 172 
+subdivisions one, two and three of this subsection. In any 173 
+action brought by a customer, employee, or invitee 174 
+aggrieved under the authority of subsection (d) of this 175 
+section, the court shall award all court costs and attorney’s 176 
+fees to the prevailing party. 177 
 
-2198 TAXATION [Ch. 4 
+26 ACTIONS AND SUITS [Ch. 5 
  
- 
-result of permanent termination from employment in excess 185 
-of regular annual wages or regular annual salary; 186 
-(ii) The term “reduction in force” means a net reduction 187 
-in the number of employees empl oyed by the employer in 188 
-West Virginia, determined based on total West Virginia 189 
-employment of the employer’s controlled group; 190 
-(iii) The term “controlled group” means one or more 191 
-chains of corporations connected through stock ownership 192 
-with a common parent corporation if stock possessing at 193 
-least fifty percent of the voting power of all classes of stock 194 
-of each of the corporations is owned directly or indirectly 195 
-by one or more of the corporations and the common parent 196 
-owns directly stock possessing at least fifty percent of the 197 
-voting power of all classes of stock of at least one of the 198 
-other corporations; 199 
-(iv) The term “corporation” means any corporation, 200 
-joint-stock company or association and any business 201 
-conducted by a trustee or trustees wherein interest or 202 
-ownership is evidenced by a certificate of interest or 203 
-ownership or similar written instrument; and 204 
-(12) Any other income which this state is prohibited 205 
-from taxing under the laws of the United States. 206 
-(d) Modification for West Virginia fiduciary adjustment. 207 
-— There shall be added to or subtracted from federal 208 
-adjusted gross income, as the case may be, the taxpayer’s 209 
-share, as beneficiary of an estate or trust, of the West 210 
-Virginia fiduciary adjustment determined under section 211 
-nineteen of this article. 212 
-(e) Partners and S corporation shareholders. —  The 213 
-amounts of modifications required to be made under this 214 
-section by a partner or an S corporation shareholder, which 215 
-relate to items of income, gain, loss or deduction of a 216 
-partnership or an S corporation, shall be determined under 217 
-section seventeen of this article.218 
-
-Ch. 5] TAXATION 2199 
- 
- 
-(f) Husband and wife. — If husband and wife determine 219 
-their federal income tax on a joint return but determine their 220 
-West Virginia income taxes separately, they shall determine 221 
-their West Virginia adjusted gross incomes separately as if 222 
-their federal adjusted gross incomes had been determined 223 
-separately. 224 
-(g) Effective date. — 225 
-(1) Changes in the language of this section enacted in 226 
-the year 2000 shall apply to taxable years beginning after 227 
-December 31, 2000. 228 
-(2) Changes in the language of this section enacted in 229 
-the year 2002 shall apply to taxable years beginning after 230 
-December 31, 2002. 231 
 ____________________
