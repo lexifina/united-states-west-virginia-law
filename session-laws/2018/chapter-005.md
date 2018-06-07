@@ -1,34 +1,907 @@
 # CHAPTER 5
 
-(Com. Sub. for H. B. 4242 - By Delegates Shott and 
-Hanshaw) 
+(Com. Sub. for S. B. 1005 - By Senators Carmichael 
+(Mr. President) and Prezioso) 
+[By Request of the Executive] 
 _________ 
-[Passed February 16, 2018; in effect ninety days from passage.] 
-[Approved by the Governor on February 27, 2018.] 
+[Passed May 21, 2018; in effect e 7, 2018.] 
+[Approved by the Governor on June 7, 2018.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT to amend and reenact §50-4-8 of the Code of West 
-Virginia, 1931, as amended, relating to clarifying the 
-jurisdictional amount for removal of a civil action from 
-magistrate court to circuit court; and providing an exception 
-for landlord-tenant actions. 
+AN ACT to amend and reenact §30-41-2 of the Code of West 
+Virginia, 1931, as amended, as contained in Chapter 177, Acts 
+of the Legislature, Regular Session, 2018, related to creating 
+the Physical Therapy Licensure Compact Act; establ ishing 
+commission rule -making authority; providing for legal 
+enforcement of compact rules and provisions; establishing 
+proper venue; and retaining sovereign immunity. 
 Be it enacted by the Legislature of West Virginia: 
-ARTICLE 4. PROCEDURE BEFORE TRIAL. 
-§50-4-8. Removal to circuit court. 
-At any time before trial in a civil action involving less 1 
-than $5,000 the action may be removed to circuit court upon 2 
-the concurrence of all parties and upon the payment of the 3 
-circuit court filing fee. At any time before trial in a  civil 4 
-action involving $5,000 or more, any party may, upon 5 
-payment of the circuit court filing fee, cause such action to 6 
-be removed to the circuit court: Provided, That at any time 7 
-before trial in any action for wrongful occupation or 8 
-unlawful detainer involving $2,500 or more any party may, 9 
-upon payment of the circuit court filing fee, cause such 10 
-action to be removed to circuit court. All appropriate 11 
-documents shall then be forwarded along with the fee to the 12 
-clerk of the circuit court. The matter shall then be heard by 13 
-the circuit court. 14 
+ARTICLE 41. PHYSICAL THERAPY LICENSURE  
+COMPACT ACT. 
+§30-41-2. Authority to execute compact. 
 
-Ch. 6] ACTIONS AND SUITS 27 
+2136 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+The West Virginia Board of Physical Therapy, on behalf 1 
+of the State of West Virginia, is hereby authorized to 2 
+execute a compact in substantially the following form with 3 
+any one or more of the states of the United States, and the 4 
+Legislature hereby signifies in advance its approval and 5 
+ratification of such compact: 6 
+“PHYSICAL THERAPY LICENSURE COMPACT 7 
+SECTION 1. PURPOSE 8 
+The purpose of this Compact is to facilitate interstate 9 
+practice of physical therapy with the goal of improving 10 
+public access to physical therapy services. The practice of 11 
+physical therapy occurs in the state where the patient/client 12 
+is located at the time of the patient/client encounter. The 13 
+Compact preserves the regulatory authority of states to 14 
+protect public health and safety through the current system 15 
+of state licensure. 16 
+This Compact is designed to achieve the following 17 
+objectives: 18 
+1. Increase public access to physical therapy services by 19 
+providing for the mutual recognition of other member state 20 
+licenses; 21 
+2. Enhance the states’ ability to protect the public’s 22 
+health and safety; 23 
+3. Encourage the cooperation of member states in 24 
+regulating multi-state physical therapy practice; 25 
+4. Support spouses of relocating military members; 26 
+5. Enhance the exchange of licensure, investigative, and 27 
+disciplinary information between member states; and 28 
+6. Allow a remote state to hold a provider of services 29 
+with a compact privilege in that state accountable to that 30 
+state’s practice standards. 31 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2137 
+ 
+ 
+SECTION 2. DEFINITIONS 32 
+As used in this Compact, and except as otherwise 33 
+provided, the following definitions shall apply: 34 
+1. ‘Active duty military’ means full -time duty status in 35 
+the active uniformed service of the United States, including 36 
+members of the National Guard and Reserve on active duty 37 
+orders pursuant to 10 U.S.C. §§ 1209 and 1211. 38 
+2. ‘Adverse action’ means disciplinary action taken by 39 
+a physical therapy licensing board based upon misconduct, 40 
+unacceptable performance, or a combination of both. 41 
+3. ‘Alternative program’ means a non-disciplinary 42 
+monitoring or practice remediation process approved by a 43 
+physical therapy licensing board. This includes, but is not 44 
+limited to, substance abuse issues. 45 
+4. ‘Compact privilege’ means the authorization granted 46 
+by a remote state to allow a licensee from another member 47 
+state to practice as a physical therapist or work as a physical 48 
+therapist assistant in the remote state under its laws and 49 
+rules. The practice of physical therapy occurs in the member 50 
+state where the patient/client is located at the time of the 51 
+patient/client encounter. 52 
+5. ‘Continuing competence’ means a requirement, as a 53 
+condition of license renewal, to provide evidence of 54 
+participation in, and/or completion of, educational and 55 
+professional activities relevant to practice or area of work. 56 
+6. ‘Data system’ means a repository of information 57 
+about licensees, including examination, licensure, 58 
+investigative, compact privilege, and adverse action. 59 
+7. ‘Encumbered license’ means a license that a physical 60 
+therapy licensing board has limited in any way. 61 
+
+2138 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+8. ‘Executive Board’ means a group of directors elected 62 
+or appointed to act on behalf of, and within the powers 63 
+granted to them by, the Commission. 64 
+9. ‘Home state’ means the member state t hat is the 65 
+licensee’s primary state of residence. 66 
+10. ‘Investigative information’ means information, 67 
+records, and documents received or generated by a physical 68 
+therapy licensing board pursuant to an investigation. 69 
+11. ‘Jurisprudence requirement’ means the assessment 70 
+of an individual’s knowledge of the laws and rules 71 
+governing the practice of physical therapy in a state. 72 
+12. ‘Licensee’ means an individual who currently holds 73 
+an authorization from the state to practice as a physical 74 
+therapist or to work as a physical therapist assistant. 75 
+13. ‘Member state’ means a state that has enacted the 76 
+Compact. 77 
+14. ‘Party state’ means any member state in which a 78 
+licensee holds a current license or compact privilege or is 79 
+applying for a license or compact privilege. 80 
+15. ‘Physical therapist’ means an individual who is 81 
+licensed by a state to practice physical therapy. 82 
+16. ‘Physical therapist assistant’ means an individual 83 
+who is licensed/certified by a state and who assists the 84 
+physical therapist in sel ected components of physical 85 
+therapy. 86 
+17. ‘Physical therapy,’ ‘physical therapy practice,’ and 87 
+‘the practice of physical therapy’ mean the care and services 88 
+provided by or under the direction and supervision of a 89 
+licensed physical therapist. 90 
+18. ‘Physical Therapy Compact Commission’ or 91 
+‘Commission’ means the national administrative body 92 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2139 
+ 
+ 
+whose membership consists of all states that have enacted 93 
+the Compact. 94 
+19. ‘Physical therapy licensing board’ or ‘licensing 95 
+board’ means the agency of a state that is responsible for the 96 
+licensing and regulation of physical therapists and physical 97 
+therapist assistants. 98 
+20. ‘Remote state’ means a member state other than the 99 
+home state, where a licensee is exercising or seeking to 100 
+exercise the compact privilege. 101 
+21. ‘Rule’ means a regulation, principle, or directive 102 
+promulgated by the Commission that has the force of law. 103 
+22. ‘State’ means any state, commonwealth, district, or 104 
+territory of the United States of America that regulates the 105 
+practice of physical therapy. 106 
+SECTION 3. STATE PARTICIPATION IN THE COMPACT 107 
+A. To participate in the Compact, a state must: 108 
+1. Participate fully in the Commission’s data system, 109 
+including using the Commission’s unique identifier as 110 
+defined in rules; 111 
+2. Have a mechanism in place for receiving and 112 
+investigating complaints about licensees; 113 
+3. Notify the Commission, in compliance with the terms 114 
+of the Compact and rules, of any adverse action or the 115 
+availability of investigative information regarding a 116 
+licensee; 117 
+4. Fully implement a criminal background check 118 
+requirement, within a time frame established by rule, by 119 
+receiving the results of the Federal Bureau of Investigation 120 
+record search on criminal background checks and use the 121 
+results in making licensure decisions in accordance with 122 
+Section 3B; 123 
+
+2140 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+5. Comply with the rules of the Commission; 124 
+6. Utilize a recognized national examination as a 125 
+requirement for licensure pursuant to the rules of the 126 
+Commission; and 127 
+7. Have continuing competence requirements as a 128 
+condition for license renewal. 129 
+B. Upon adoption of this statute, the member state shall 130 
+have the authority to obtain biometric -based information 131 
+from each physical therapy licensure applicant and to 132 
+submit this information to the Federal Bureau of 133 
+Investigation for a criminal background check in 134 
+accordance with 28 U.S.C. § 534 and 42 U.S.C. § 14616. 135 
+C. A member state shall grant the compact privilege to 136 
+a licensee holding a valid unencumbered license in another 137 
+member state in accordance with the terms of the Compact 138 
+and rules. 139 
+D. Member states may charge a fee for granting a 140 
+compact privilege. 141 
+SECTION 4. COMPACT PRIVILEGE 142 
+A. To exercise the compact privilege under the terms 143 
+and provisions of the Compact, the licensee shall: 144 
+1. Hold a license in the home state; 145 
+2. Have no encumbrance on any state license; 146 
+3. Be eligible for a compact privilege in any member 147 
+state in accordance with Section 4D, G and H; 148 
+4. Have not had any adverse action against any license 149 
+or compact privilege within the previous 2 years; 150 
+5. Notify the Commission that the licensee is seeking 151 
+the compact privilege within a remote state(s); 152 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2141 
+ 
+ 
+6. Pay any applicable fees, including any state fee, for 153 
+the compact privilege; 154 
+7. Meet any jurisprudence requirements established by 155 
+the remote state(s) in which the licensee is seeking a 156 
+compact privilege; and 157 
+8. Report to the Commission adverse action taken by 158 
+any non-member state within 30 days from the date the 159 
+adverse action is taken. 160 
+B. The compact privilege is valid until the expiration 161 
+date of the home license. The licensee must comply with the 162 
+requirements of Section 4A to maintain the compact 163 
+privilege in the remote state. 164 
+C. A licensee providing physical therapy in a remote 165 
+state under the compact privilege shall function within the 166 
+laws and regulations of the remote state. 167 
+D. A licensee providing physical therapy in a remote 168 
+state is subject to that state’s regulatory authority. A remote 169 
+state may, in accordance with due process and that state’s 170 
+laws, remove a licensee’s compact privilege in the remote 171 
+state for a specific period of time, impose fines, and/or take 172 
+any other necessary actions to protect the health and safety 173 
+of its citizens. The licensee is not eligible for a compact 174 
+privilege in any state until the specific time for removal has 175 
+passed and all fines are paid. 176 
+E. If a home -state license is encumbered, the licensee 177 
+shall lose the compact privilege in any remote state until the 178 
+following occur: 179 
+1. The home state license is no longer encumbered; and 180 
+2. Two years have elapsed from the date of the adverse 181 
+action. 182 
+F. Once an encumb ered license in the home state is 183 
+restored to good standing, the licensee must meet the 184 
+
+2142 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+requirements of Section 4A to obtain a compact privilege in 185 
+any remote state. 186 
+G. If a licensee’s compact privilege in any remote state 187 
+is removed, the individual shall lose the compact privilege 188 
+in any remote state until the following occur: 189 
+1. The specific period of time for which the compact 190 
+privilege was removed has ended; 191 
+2. All fines have been paid; and 192 
+3. Two years have elapsed from the date of the adverse 193 
+action. 194 
+H. Once the requirements of Section 4G have been met, 195 
+the license must meet the requirements in Section 4A to 196 
+obtain a compact privilege in a remote state. 197 
+SECTION 5. ACTIVE DUTY MILITARY PERSONNEL 198 
+OR THEIR SPOUSES 199 
+A licensee who is active duty military or is the spouse 200 
+of an individual who is active duty military may designate 201 
+one of the following as the home state: 202 
+A. Home of record; 203 
+B. Permanent Change of Station (PCS); or 204 
+C. State of current residence if it is different than the 205 
+PCS state or home of record. 206 
+SECTION 6. ADVERSE ACTIONS 207 
+A. A home state shall have exclusive power to impose 208 
+adverse action against a license issued by the home state. 209 
+B. A home state may take adverse action based on the 210 
+investigative information of a remote state, so long as the 211 
+home state follows its own procedures for imposing adverse 212 
+action. 213 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2143 
+ 
+ 
+C. Nothing in this Compact shall override a member 214 
+state’s decision that participation in an alternative program 215 
+may be used in lieu of adverse action and that such 216 
+participation shall remain non-public if required by the 217 
+member state’s laws. Member states must require licensees 218 
+who enter any alternative programs in lieu of discipline to 219 
+agree not to practice in any other member state during the 220 
+term of the alternative program wi thout prior authorization 221 
+from such other member state. 222 
+D. Any member state may investigate actual or alleged 223 
+violations of the statutes and rules authorizing the practice 224 
+of physical therapy in any other member state in which a 225 
+physical therapist or physi cal therapist assistant holds a 226 
+license or compact privilege. 227 
+E. A remote state shall have the authority to: 228 
+1. Take adverse actions as set forth in Section 4D 229 
+against a licensee’s compact privilege in the state; 230 
+2. Issue subpoenas for both hearings and investigations 231 
+that require the attendance and testimony of witnesses and 232 
+the production of evidence. Subpoenas issued by a physical 233 
+therapy licensing board in a party state for the attendance 234 
+and testimony of witnesses, and/or the production of 235 
+evidence from another party state, shall be enforced in the 236 
+latter state by any court of competent jurisdiction, according 237 
+to the practice and procedure of that court applicable to 238 
+subpoenas issued in proceedings pending before it. The 239 
+issuing authority shall pay any witness fees, travel expenses, 240 
+mileage, and other fees required by the service statutes of 241 
+the state where the witnesses and/or evidence are located; 242 
+and 243 
+3. If otherwise permitted by state law, recover from the 244 
+licensee the costs of investigations and disposition of cases 245 
+resulting from any adverse action taken against that 246 
+licensee. 247 
+
+2144 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+F. Joint Investigations: 248 
+1. In addition to the authority granted to a member state 249 
+by its respective physical therapy practice act or other 250 
+applicable state law, a member state may participate with 251 
+other member states in joint investigations of licensees. 252 
+2. Member states shall share any investigative, 253 
+litigation, or compliance materials in furtherance of any 254 
+joint or individual investigation initiated under the 255 
+Compact. 256 
+SECTION 7. ESTABLISHMENT OF THE PHYSICAL 257 
+THERAPY COMPACT COMMISSION. 258 
+A. The Compact member states hereby create and 259 
+establish a joint public agency known as the Physical 260 
+Therapy Compact Commission: 261 
+1. The Commission is an instrumentality of the Compact 262 
+states. 263 
+2. Venue is proper and judicial proceedings by or 264 
+against the Commission shall be brought solely and 265 
+exclusively in a court of competent jurisdiction where the 266 
+principal office of the Commission is located. The 267 
+Commission may waive venue and jurisdictional d efenses 268 
+to the extent it adopts or consents to participate in alternative 269 
+dispute resolution proceedings.   270 
+3.  Nothing in this Compact shall be construed to be a 271 
+waiver of sovereign immunity. 272 
+B. Membership, Voting, and Meetings: 273 
+1. Each member state shall have and be limited to one 274 
+delegate selected by that member state’s licensing board. 275 
+2. The delegate shall be a current member of the 276 
+licensing board, who is a physical therapist, physical 277 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2145 
+ 
+ 
+therapist assistant, public member, or the board 278 
+administrator. 279 
+3. Any delegate may be removed or suspended from 280 
+office as provided by the law of the state from which the 281 
+delegate is appointed. 282 
+4. The member state board shall fill any vacancy 283 
+occurring in the Commission. 284 
+5. Each delegate shall be entitled to one vote with regard 285 
+to the promulgation of rules and creation of bylaws and shall 286 
+otherwise have an opportunity to participate in the business 287 
+and affairs of the Commission. 288 
+6. A delegate shall vote in person or by such other means 289 
+as provided in the bylaws. The  bylaws may provide for 290 
+delegates’ participation in meetings by telephone or other 291 
+means of communication. 292 
+7. The Commission shall meet at least once during each 293 
+calendar year. Additional meetings shall be held as set forth 294 
+in the bylaws. 295 
+C. The Commission  shall have the following powers 296 
+and duties: 297 
+1. Establish the fiscal year of the Commission; 298 
+2. Establish bylaws; 299 
+3. Maintain its financial records in accordance with the 300 
+bylaws; 301 
+4. Meet and take such actions as are consistent with the 302 
+provisions of this Compact and the bylaws; 303 
+5. Promulgate uniform rules to facilitate and coordinate 304 
+implementation and administration of this Compact. The 305 
+rules shall have the force and effect of law and shall be 306 
+binding in all member states;  307 
+
+2146 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+6. Bring and prosecute legal proceedings or actions in 308 
+the name of the Commission, provided that the standing of 309 
+any state physical therapy licensing board to sue or be sued 310 
+under applicable law shall not be affected; 311 
+7. Purchase and maintain insurance and bonds; 312 
+8. Borrow, accept, or contract for services of personnel, 313 
+including, but not limited to, employees of a member state; 314 
+9. Hire employees, elect or appoint officers, fix 315 
+compensation, define duties, grant such individuals 316 
+appropriate authority to carry out the purposes of the 317 
+Compact and to establish the Commission’s personnel 318 
+policies and programs relating to conflicts of interest, 319 
+qualifications of personnel, and other related personnel 320 
+matters; 321 
+10. Accept any and all appropriate donations and grants 322 
+of money, equipment, supplies, materials, and services, and 323 
+to receive, utilize, and dispose of the same; provided that at 324 
+all times the Commission shall avoid any appearance of 325 
+impropriety and/or conflict of interest; 326 
+11. Lease, purchase, accept appropriate gifts or 327 
+donations of, or otherwise to own, hold, improve or use any 328 
+property, real, personal or mixed; provided that at all times 329 
+the Commission shall avoid any appearance of impropriety; 330 
+12. Sell, convey, mortgage, pledge, lease, exchange, 331 
+abandon, or otherwise dispose of any property real, 332 
+personal, or mixed; 333 
+13. Establish a budget and make expenditures; 334 
+14. Borrow money; 335 
+15. Appoint committees, including standing committees 336 
+comprising of members, state regulators, state legislators or 337 
+their representatives, and consumer represent atives, and 338 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2147 
+ 
+ 
+such other interested persons as may be designated in this 339 
+Compact and the bylaws; 340 
+16. Provide and receive information from, and 341 
+cooperate with, law-enforcement agencies; 342 
+17. Establish and elect an Executive Board; and 343 
+18. Perform such other fu nctions as may be necessary 344 
+or appropriate to achieve the purposes of this Compact 345 
+consistent with the state regulation of physical therapy 346 
+licensure and practice. 347 
+D. The Executive Board 348 
+The Executive Board shall have the power to act on 349 
+behalf of the Commission according to the terms of this 350 
+Compact: 351 
+1. The Executive Board shall be comprised of nine 352 
+members: 353 
+a. Seven voting members who are elected by the 354 
+Commission from the current membership of the 355 
+Commission; 356 
+b. One ex-officio, nonvoting member from a recognized 357 
+national physical therapy professional association; and 358 
+c. One ex-officio, nonvoting member from a recognized 359 
+membership organization of the physical therapy licensing 360 
+boards. 361 
+2. The ex-officio members will be selected by their 362 
+respective organizations. 363 
+3. The Commission may remove any member of the 364 
+Executive Board as provided in bylaws. 365 
+4. The Executive Board shall meet at least annually. 366 
+
+2148 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+5. The Executive Board shall have the following duties 367 
+and responsibilities: 368 
+a. Recommend to the entire Commission changes to the 369 
+rules or bylaws, changes to this Compact legislation, fees 370 
+paid by Compact member states such as annual dues, and 371 
+any commission Compact fee charged to licensees for the 372 
+compact privilege; 373 
+b. Ensure Compact administration services a re 374 
+appropriately provided, contractual or otherwise; 375 
+c. Prepare and recommend the budget; 376 
+d. Maintain financial records on behalf of the 377 
+Commission; 378 
+e. Monitor Compact compliance of member states and 379 
+provide compliance reports to the Commission; 380 
+f. Establish additional committees as necessary; and 381 
+g. Other duties as provided in rules or bylaws. 382 
+E. Meetings of the Commission: 383 
+1. All meetings shall be open to the public, and public 384 
+notice of meetings shall be given in the same manner as 385 
+required under the rulemaking provisions in Section 9. 386 
+2. The Commission or the Executive Board or other 387 
+committees of the Commission may convene in a closed, 388 
+non-public meeting if the Commission or Executive Board 389 
+or other committees of the Commission must discuss: 390 
+a. Non-comp liance of a member state with its 391 
+obligations under the Compact; 392 
+b. The employment, compensation, discipline or other 393 
+matters, practices or procedures related to specific 394 
+employees, or other matters related to the Commission’s 395 
+internal personnel practices and procedures; 396 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2149 
+ 
+ 
+c. Current, threatened, or reasonably anticipated 397 
+litigation; 398 
+d. Negotiation of contracts for the purchase, lease, or 399 
+sale of goods, services, or real estate; 400 
+e. Accusing any person of a crime or formally censuring 401 
+any person; 402 
+f. Disclosure of trade secrets or commercial or financial 403 
+information that is privileged or confidential; 404 
+g. Disclosure of information of a personal nature where 405 
+disclosure would constitute a clearly unwarranted invasion 406 
+of personal privacy; 407 
+h. Disclosure of investigative records compiled for law- 408 
+enforcement purposes; 409 
+i. Disclosure of information related to any investigative 410 
+reports prepared by or on behalf of or for use of the 411 
+Commission or other committee charged with responsibility 412 
+of investigation or dete rmination of compliance issues 413 
+pursuant to the Compact; or 414 
+j. Matters specifically exempted from disclosure by 415 
+federal or member state statute. 416 
+3. If a meeting, or portion of a meeting, is closed 417 
+pursuant to this provision, the Commission’s legal counsel 418 
+or designee shall certify that the meeting may be closed and 419 
+shall reference each relevant exempting provision. 420 
+4. The Commission shall keep minutes that fully and 421 
+clearly describe all matters discussed in a meeting and shall 422 
+provide a full and accurate sum mary of actions taken and 423 
+the reasons therefore, including a description of the views 424 
+expressed. All documents considered in connection with an 425 
+action shall be identified in such minutes. All minutes and 426 
+documents of a closed meeting shall remain under sea l, 427 
+
+2150 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+subject to release by a majority vote of the Commission or 428 
+order of a court of competent jurisdiction. 429 
+F. Financing of the Commission: 430 
+1. The Commission shall pay, or provide for the 431 
+payment of, the reasonable expenses of its establishment, 432 
+organization, and ongoing activities. 433 
+2. The Commission may accept any and all appropriate 434 
+revenue sources, donations, and grants of money, 435 
+equipment, supplies, materials, and services. 436 
+3. The Commission may levy on and collect an annual 437 
+assessment from each member state or impose fees on other 438 
+parties to cover the cost of the operations and activities of 439 
+the Commission and its staff, which must be in a total 440 
+amount sufficient to cover its annual budget as approved 441 
+each year for which revenue is not provided by other 442 
+sources. The aggregate annual assessment amount shall be 443 
+allocated based upon a formula to be determined by the 444 
+Commission, which shall promulgate a rule binding upon 445 
+all member states. 446 
+4. The Commission shall not incur obligations of any 447 
+kind prior to securing the funds adequate to meet the same; 448 
+nor shall the Commission pledge the credit of any of the 449 
+member states, except by and with the authority of the 450 
+member state. 451 
+5. The Commission shall keep accurate accounts of all 452 
+receipts and disbursements. The receipts and disbursements 453 
+of the Commission shall be subject to the audit and 454 
+accounting procedures established under its bylaws. 455 
+However, all receipts and disbursements of funds handled 456 
+by the Commission shall be audited yearly by a certified or 457 
+licensed public accountant, and the report of the audit shall 458 
+be included in and become part of the annual report of the 459 
+Commission. 460 
+G. Qualified Immunity, Defense, and Indemnification: 461 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2151 
+ 
+ 
+1. The members, officers, executive director, 462 
+employees, and representatives of the Commission shall be 463 
+immune from suit and liability, either personally or in their 464 
+official capacity, for any claim for damage to or loss of 465 
+property or personal injury or other civil liability caused by 466 
+or arising out of any actual or alleged act, error, or omission 467 
+that occurred, or that the person against whom the claim is 468 
+made had a reasonable basis for believing occurred within 469 
+the scope of Commission employment, duties, or 470 
+responsibilities; provided that nothing in this paragraph 471 
+shall be construed to protect any such person from suit 472 
+and/or liability for any damage, loss, injury, or liability 473 
+caused by the intentional or willful or wanton misconduct 474 
+of that person. 475 
+2. The Commission shall defend any member, officer, 476 
+executive director, employee, or representative of the 477 
+Commission in any civil action seeking to impose liability 478 
+arising out of any actual or alleged act, error, or omission 479 
+that occurred within the scope of Commission employment, 480 
+duties, or responsibilities, or that the person against whom 481 
+the claim is made had a reasonable basis for believing 482 
+occurred within the scope of Commission employment, 483 
+duties, or responsibilities; provided that nothing herein shall 484 
+be construed to prohibit that person from retaining his or her 485 
+own counsel; and provided further, that the actual or alleged 486 
+act, error, or omission did not result from that person’s 487 
+intentional or willful or wanton misconduct. 488 
+3. The Commission shall indemnify and hold harmless 489 
+any member, officer, executive director, employee, or 490 
+representative of the Commission for the amount of any 491 
+settlement or judgment obtained against that person arising 492 
+out of any actual or alleged act, error, or omission that 493 
+occurred within the scope of Commission employment, 494 
+duties, or responsibilities, or t hat such person had a 495 
+reasonable basis for believing occurred within the scope of 496 
+Commission employment, duties, or responsibilities, 497 
+provided that the actual or alleged act, error, or omission did 498 
+
+2152 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+not result from the intentional or willful or wanton 499 
+misconduct of that person. 500 
+SECTION 8. DATA SYSTEM 501 
+A. The Commission shall provide for the development, 502 
+maintenance, and utilization of a coordinated database and 503 
+reporting system containing licensure, adverse action, and 504 
+investigative information on all license d individuals in 505 
+member states. 506 
+B. Notwithstanding any other provision of state law to 507 
+the contrary, a member state shall submit a uniform data set 508 
+to the data system on all individuals to whom this Compact 509 
+is applicable as required by the rules of the Com mission, 510 
+including: 511 
+1. Identifying information; 512 
+2. Licensure data; 513 
+3. Adverse actions against a license or compact 514 
+privilege; 515 
+4. Non-confidential information related to alternative 516 
+program participation; 517 
+5. Any denial of application for licensure, and the 518 
+reason(s) for such denial; and 519 
+6. Other information that may facilitate the 520 
+administration of this Compact, as determined by the rules 521 
+of the Commission. 522 
+C. Investigative information pertaining to a licensee in 523 
+any member state will only be available to other party states. 524 
+D. The Commission shall promptly notify all member 525 
+states of any adverse action taken against a licensee or an 526 
+individual applying for a license. Adverse action 527 
+information pertaining to a licensee in any member state 528 
+will be available to any other member state. 529 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2153 
+ 
+ 
+E. Member states contributing information to the data 530 
+system may designate information that may not be shared 531 
+with the public without the express permission of the 532 
+contributing state. 533 
+F. Any information submitted to the data system that is 534 
+subsequently required to be expunged by the laws of the 535 
+member state contributing the information shall be removed 536 
+from the data system. 537 
+SECTION 9. RULEMAKING 538 
+A. The Commission shall exercise its rulemaking 539 
+powers pursuant to the cr iteria set forth in this section and 540 
+the rules adopted thereunder. Rules and amendments shall 541 
+become binding as of the date specified in each rule or 542 
+amendment.  543 
+B. If a majority of the legislatures of the member states 544 
+rejects a rule, by enactment of a st atute, resolution, or 545 
+refusal to adopt the rules as promulgated by the state 546 
+licensing authority, in the same manner used to adopt the 547 
+Compact, within four years of the date of adoption of the 548 
+rule, then such rule shall have no further force and effect in 549 
+any member state. 550 
+C. Rules or amendments to the rules shall be adopted at 551 
+a regular or special meeting of the Commission. 552 
+D. Prior to promulgation and adoption of a final rule or 553 
+rules by the Commission, and at least 30 days in advance of 554 
+the meeting at which the rule will be considered and voted 555 
+upon, the Commission shall file a Notice of Proposed 556 
+Rulemaking: 557 
+1. On the website of the Commission or other publicly 558 
+accessible platform; and 559 
+2. On the website of each member state physical therapy 560 
+licensing board or other publicly accessible platform or the 561 
+
+2154 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+publication in which each state would otherwise publish 562 
+proposed rules. 563 
+E. The Notice of Proposed Rulemaking shall include: 564 
+1. The proposed time, date, and location of the meeting 565 
+in which the rule will be considered and voted upon; 566 
+2. The text of the proposed rule or amendment and the 567 
+reason for the proposed rule; 568 
+3. A request for comments on the proposed rule from 569 
+any interested person; and 570 
+4. The manner in which interested persons may submit 571 
+notice to the Commission of their intention to attend the 572 
+public hearing and any written comments. 573 
+F. Prior to adoption of a proposed rule, the Commission 574 
+shall allow persons to submit written data, facts, opinions, 575 
+and arguments, which shall be made available to the public. 576 
+G. The Commission shall grant an opportunity for a 577 
+public hearing before it adopts a rule or amendment if a 578 
+hearing is requested by: 579 
+1. At least 25 persons; 580 
+2. A state or federal governmental subdivision or 581 
+agency; or 582 
+3. An association having at least 25 members. 583 
+H. If a hearing is held on the proposed rule or 584 
+amendment, the Commission shall publish the place, time, 585 
+and date of the scheduled public hearing. If the hearing is 586 
+held via electronic means, the Commission shall publish the 587 
+mechanism for access to the electronic hearing: 588 
+1. All persons wishing to be heard at the hearing shall 589 
+notify the executive director of the Commission or other 590 
+designated member in writing of their desire to appear and 591 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2155 
+ 
+ 
+testify at the hearing no fewer than five business days before 592 
+the scheduled date of the hearing. 593 
+2. Hearings shall be conducted in a manner providing 594 
+each person who wishes to comment a fair and reasonable 595 
+opportunity to comment orally or in writing. 596 
+3. All hearings will be recorded. A copy of the recording 597 
+will be made available on request. 598 
+4. Nothing in this section shall be construed as requiring 599 
+a separate hearing on each rule. Rules may be grouped for 600 
+the convenience of the Commission at hearings required by 601 
+this section. 602 
+I. Following the scheduled hearing date, or by the close 603 
+of business on the scheduled hearing date if the hearing was 604 
+not held, the Commission shall consider all written and oral 605 
+comments received. 606 
+J. If no written notice of intent to attend the public 607 
+hearing by interested parties is received, the Commission 608 
+may proceed with promulgation of the proposed rule 609 
+without a public hearing. 610 
+K. The Commission shall, by majority vote of all 611 
+members, take final action on the proposed rule and shall 612 
+determine the effective date of the rule, if any, based on the 613 
+rulemaking record and the full text of the rule. 614 
+L. Upon determination that an emergency exists, the 615 
+Commission may consider and adopt an emergency rule 616 
+without prior notice, opportunity for comment or hearing, 617 
+provided that the usu al rulemaking procedures provided in 618 
+the Compact and in this section shall be retroactively 619 
+applied to the rule as soon as reasonably possible, in no 620 
+event later than 90 days after the effective date of the rule. 621 
+For the purposes of this provision, an emergency rule is one 622 
+that must be adopted immediately in order to: 623 
+
+2156 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+1. Meet an imminent threat to public health, safety, or 624 
+welfare; 625 
+2. Prevent a loss of Commission or member state funds; 626 
+3. Meet a deadline for the promulgation of an 627 
+administrative rule that is established by federal law or rule; 628 
+or 629 
+4. Protect public health and safety. 630 
+M. The Commission or an authorized committee of the 631 
+Commission may direct revisions to a previously adopted 632 
+rule or amendment for purposes of correcting typographical 633 
+errors, errors in format, errors in consistency, or 634 
+grammatical errors. Public notice of any revisions shall be 635 
+posted on the website of the Commission. The revision shall 636 
+be subject to challenge by any person for a period of 30 days 637 
+after posting. The revision may be challenged only on 638 
+grounds that the revision results in a material change to a 639 
+rule. A challenge shall be made in writing and delivered to 640 
+the chair of the Commission prior to the end of the notice 641 
+period. If no challenge is made, the revision will take effect 642 
+without further action. If the revision is challenged, the 643 
+revision may not take effect without the approval of the 644 
+Commission. 645 
+SECTION 10. OVERSIGHT, DISPUTE RESOLUTION, 646 
+AND ENFORCEMENT 647 
+A. Oversight: 648 
+1. The executive, legislative, and judicial branches of 649 
+state government in each member state shall enforce this 650 
+Compact and take all actions necessary and appropriate to 651 
+effectuate the Compact’s purposes and intent. The 652 
+provisions of this Compact and the rules promulgated 653 
+hereunder shall have standing as statutory law subject to the 654 
+limitations set forth herein. 655 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2157 
+ 
+ 
+2. All courts shall take judicial notice of the Compact 656 
+and the rules, if approved by the Legislature, in any judicial 657 
+or administrative proceeding in a member state pertaining 658 
+to the subject matter of this Compact which may affect the 659 
+powers, responsibilities, or actions of the Commission. 660 
+3. The Commission shall be entitled to receive service 661 
+of process in any such proceeding, and shall have standing 662 
+to intervene in such a proceeding for all purposes. Failure to 663 
+provide service of process to the Commission shall render a 664 
+judgment or order void as to the Commission, this Compact, 665 
+or promulgated rules. 666 
+B. Default, Technical Assistance, and Termination: 667 
+1. If the Commission determines that a member state has 668 
+defaulted in the performance of its obligations or 669 
+responsibilities under this Compact or the promulgated 670 
+rules, the Commission shall: 671 
+a. Provide written notice to the defaulting state and other 672 
+member states of the nature of the default, the pr oposed 673 
+means of curing the default and/or any other action to be 674 
+taken by the Commission; and 675 
+b. Provide remedial training and specific technical 676 
+assistance regarding the default. 677 
+2. If a state in default fails to cure the default, the 678 
+defaulting state may be terminated from, the Compact upon 679 
+an affirmative vote of a majority of the member states, and 680 
+all rights, privileges and benefits conferred by this Compact 681 
+may be terminated on the effective date of termination. A 682 
+cure of the default does not relieve t he offending state of 683 
+obligations or liabilities incurred during the period of 684 
+default. 685 
+3. Termination of membership in the Compact shall be 686 
+imposed only after all other means of securing compliance 687 
+have been exhausted. Notice of intent to suspend or 688 
+terminate shall be given by the Commission to the governor, 689 
+
+2158 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+the majority and minority leaders of the defaulting state’s 690 
+legislature, and each of the member states. 691 
+4. A state that has been terminated is responsible for all 692 
+assessments, obligations, and liabilities incurred through the 693 
+effective date of termination, including obligations that 694 
+extend beyond the effective date of termination. 695 
+5. The Commission shall not bear any costs related to a 696 
+state that is found to be in default or that has been terminated 697 
+from the Compact, unless agreed upon in writing between 698 
+the Commission and the defaulting state. 699 
+6. The defaulting state may appeal the action of the 700 
+Commission by petitioning the U.S. District Court for the 701 
+District of Columbia or the federal district where the 702 
+Commission has its principal offices. The prevailing 703 
+member shall be awarded all costs of such litigation, 704 
+including reasonable attorneys’ fees. 705 
+C. Dispute Resolution: 706 
+1. Upon request by a member state, the Commission 707 
+shall attempt to resolve disputes related to the Compact that 708 
+arise among member states and between member and non-709 
+member states. 710 
+2. The Commission shall promulgate a rule providing 711 
+for both mediation and binding dispute resolution for 712 
+disputes as appropriate. 713 
+D. Enforcement: 714 
+1. The Commission, in the reasonable exercise of its 715 
+discretion, shall enforce the provisions and rules of this 716 
+Compact. 717 
+2. By majority vote, the Commission may initiate legal 718 
+action in the United States District Court for the District of 719 
+Columbia or the federal district where the Commission has 720 
+its principal offices against a member state in default, in 721 
+
+Ch. 5] PROFESSIONS AND OCCUPATIONS 2159 
+ 
+ 
+order to enforce compliance with the provisions of the 722 
+Compact, its promulgated rules, and bylaws. The relief 723 
+sought may include both injunctive relief a nd damages. In 724 
+the event judicial enforcement is necessary, the prevailing 725 
+member shall be awarded all costs of such litigation, 726 
+including reasonable attorneys’ fees. 727 
+3. The remedies herein shall not be the exclusive 728 
+remedies of the Commission. The Commission may pursue 729 
+any other remedies available under federal or state law. 730 
+SECTION 11. DATE OF IMPLEMENTATION OF THE 731 
+INTERSTATE COMMISSION FOR PHYSICAL 732 
+THERAPY PRACTICE; ASSOCIATED RULES, 733 
+WITHDRAWAL, AND AMENDMENT 734 
+A. The Compact shall come into effect on the date on 735 
+which the Compact statute is enacted into law in the tenth 736 
+member state. The provisions, which become effective at 737 
+that time, shall be limited to the powers granted to the 738 
+Commission relating to assembly and the promulgation of 739 
+rules. Thereafter, t he Commission shall meet and exercise 740 
+rulemaking powers necessary to the implementation and 741 
+administration of the Compact. 742 
+B. Any state that joins the Compact subsequent to the 743 
+Commission’s initial adoption of the rules shall be subject 744 
+to the rules as they exist on the date on which the Compact 745 
+becomes law in that state. Any rule that has been previously 746 
+adopted by the Commission shall have the full force and 747 
+effect of law on the day the Compact becomes law in that 748 
+state. 749 
+C. Any member state may withdraw from this Compact 750 
+by enacting a statute repealing the same: 751 
+1. A member state’s withdrawal shall not take effect 752 
+until six months after enactment of the repealing statute. 753 
+
+2160 PROFESSIONS AND OCCUPATIONS [Ch. 5 
+ 
+ 
+2. Withdrawal shall not affect the continuing 754 
+requirement of the withdrawing state’s physical therapy 755 
+licensing board to comply with the investigative and 756 
+adverse action reporting requirements of this act prior to the 757 
+effective date of withdrawal. 758 
+D. Nothing contained in this Compact shall be construed 759 
+to invalidate or prevent any physical  therapy licensure 760 
+agreement or other cooperative arrangement between a 761 
+member state and a non-member state that does not conflict 762 
+with the provisions of this Compact. 763 
+E. This Compact may be amended by the member states. 764 
+No amendment to this Compact shall become effective and 765 
+binding upon any member state until it is enacted into the 766 
+laws of all member states. 767 
+SECTION 12. CONSTRUCTION AND SEVERABILITY 768 
+This Compact shall be liberally construed so as to 769 
+effectuate the purposes thereof. The provisions of this 770 
+Compact shall be severable and if any phrase, clause, 771 
+sentence, or provision of this Compact is declared to be 772 
+contrary to the constitution of any party state or of the 773 
+United States or the applicability thereof to any government, 774 
+agency, person, or circumstance is held invalid, the validity 775 
+of the remainder of this Compact and the applicability 776 
+thereof to any government, agency, person, or circumstance 777 
+shall not be affected thereby. If this Compact shall be held 778 
+contrary to the constitution of any party state, the Compact 779 
+shall remain in full force and effect as to the remaining party 780 
+states and in full force and effect as to the party state 781 
+affected as to all severable matters.” 782 
+
+Ch. 6] PUBLIC SAFETY 2161 
+ 
  
 ____________________
