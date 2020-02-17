@@ -1,55 +1,72 @@
 # CHAPTER 43
 
-(H. B. 111 - By Delegates Hanshaw (Mr. Speaker) 
-and Miley) 
-[By Request of the Executive] 
+(Com. Sub. for H. B. 4470 - By Delegates D. Kelly, 
+Shott, Criss, Graves, Steele, Howell, Miller, N. 
+Brown, Maynard, J. Kelly and Mandt) 
+[By Request of the Department of Military Affairs 
+and Public Safety] 
 _________ 
-[Passed May 20, 2019; in effect from passage.] 
-[Approved by the Governor on May 29, 2019.] 
+[Passed February 17, 2020; in effect from passage.] 
+[Approved by the Governor on March 5, 2020.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT to amend and reenact §11-14C-30 of the Code of West 
-Virginia, 1931, as amended, relating to refunds of excise taxes 
-collected from dealers of petroleum products under certain 
-circumstances; and increasing a cap on the amount of tax that 
-may be refunded for fuels lost through evaporation. 
-Be it enacted by the Legislature of West Virginia: 
-ARTICLE 14C. MOTOR FUEL EXCISE TAX. 
-§11-14C-30. Refund of taxes erroneously collected, etc.; 
-refund for gallonage exported or lost through casualty or 
-evaporation; change of rate; petition for refund. 
-(a) The commissioner is hereby authorized to refund 1 
-from the funds collected under the provisions of this article 2 
-any tax, interest, addit ions to tax or penalties which have 3 
-been erroneously collected from any person. 4 
-(b) Any supplier, distributor, producer, retail dealer, 5 
-exporter or importer, while the owner of motor fuel in this 6 
-state, that loses any invoiced gall ons of motor fuel through 7 
-fire, lightning, breakage, flood or other casualty, which 8 
-gallons having been previously included in the tax by or for 9 
-that person, may claim a refund of a sum equal to the 10 
-amount of the flat rate of the tax levied by section five  of 11 
-this article paid upon the invoiced gallons lost.12 
+AN ACT to amend and reenact §49-4-722 of the Code of West 
+Virginia, 1931, as amended, relating to persons 18 years of 
+age or older in the custody of the Bureau of Juvenile Services; 
+and authorizing the Commissioner of the Division of 
+Corrections and Rehabilitation to designate a unit in one or 
+more institutions to house adults remaining under the juvenile 
+jurisdiction of the circuit court to ensure that such persons are 
+not within sight or sound of adult inmates. 
+Be it enacted by the Legislature of West Virginia:  
+ARTICLE 4. COURT ACTIONS. 
+§49-4-722. Conviction for offense while in custody. 
+(a) Notwithstanding any other provision of law to the 1 
+contrary, any person who is 18 years of age or older who is 2 
+convicted as an adult of an offense that he or she committed 3 
+while in the custody of the Bureau of Juvenile Services and 4 
+who is sentenced for the conviction to a regional jail or state 5 
+correctional facility for the offense may not be returned to 6 
+the custody of the Bureau upon the completion of his or her 7 
+adult sentence. 8 
+(b) Whenever a person of 18 years of age or older is 9 
+charged with an offense while in the custody of the Bureau 10 
+of Juvenile Services, the Bureau shall provide notice of the 11 
 
-2988 TAXATION [Ch. 44 
-(c) Any dealer as defined in §47-11C-2 of this code, and 13 
-any bulk plant in this state that purchases or receives motor 14 
-fuel in this state upon which the tax levied by section five of 15 
-this article has been paid, is entitled to an annual refund of the 16 
-flat rate of the tax levied by section five of this article for 17 
-invoiced gallons lost through evaporation: Provided, That only 18 
-the owner of the bulk plant that is also the owner of the fuel in 19 
-the bulk plant may claim this refund for invoiced gallons lost 20 
-through evaporation. The refund is computed at the flat rate of 21 
-tax levied per gallon under this article on all invoiced gallons 22 
-of motor fuel actually lost due to evaporation, not exceeding 23 
-one percent of th e adjusted total accountable gallons, 24 
-computed as determined by the commissioner. 25 
-(d) Every supplier, distributor or producer, retail dealer, 26 
-exporter or importer is entitled to a refund of the flat rate of the 27 
-tax levied by section five of this article from this state of the 28 
-amount resulting from a change of rate decreasing the tax 29 
-under the provisions of this article on motor fuel on hand and 30 
-in inventory on the effective date of the rate change, which 31 
-motor fuel has been included in any previous computation by 32 
-which the tax levied by this article has been paid. 33 
+474 CHILD WELFARE [Ch. 43 
+ 
+person’s custodial status to the court in which the charge is 12 
+pending and provide notice of the pending charge to the 13 
+circuit court having juvenile jurisdiction over the person. 14 
+(c) At least 10 days prior to the sentencing on a criminal 15 
+charge referred to in subsection (b) of this section, the 16 
+sentencing court shall provide written notice of the 17 
+sentencing hearing to the Commissioner of the Division of 18 
+Corrections and Rehabilitation and to the circuit court 19 
+having juvenile jurisdiction over the person. The person 20 
+may not be released from custody until the sentencing court 21 
+has received notice from the circuit court having juvenile 22 
+jurisdiction over the person that it has held the hearing 23 
+required by subsection (d) of this section. 24 
+(d) Prior to completion of the adult sentence referenced 25 
+in subsection (c) of this section, the circuit court having 26 
+jurisdiction over the underlying juvenile matter shall 27 
+conduct a hearing to determine whether the person who has 28 
+turned 18 years of age shall remain in the  regional jail 29 
+during pendency of the underlying juvenile matter or if 30 
+another disposition or pretrial placement is appropriate and 31 
+available: Provided, That the court may not remand a child 32 
+who reached the age of 18 years to a juvenile facility or 33 
+placement during the pendency of the underlying juvenile 34 
+matter. 35 
+(e) Notwithstanding the provisions of §15A -3-12(i) of 36 
+this code, the Commissioner of the Division of Corrections 37 
+and Rehabilitation is authorized to designate a unit in one or 38 
+more institutions, either juvenile facilities, jails, or prisons, 39 
+under his or her management to house adults remaining 40 
+under the juvenile jurisdiction of the circuit court to ensure 41 
+that such persons are not within sight or sound of adult 42 
+inmates. 43 
+
+Ch. 44] CHILD WELFARE 475 
+ 
 ____________________
