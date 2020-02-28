@@ -1,47 +1,74 @@
 # CHAPTER 17
 
-(S. B. 1020 - By Senators Carmichael (Mr. President) 
+(S. B. 725 - By Senators Carmichael (Mr. President) 
 and Prezioso) 
 [By Request of the Executive] 
 _________ 
-[Passed June 18, 2019; in effect from passage.] 
-[Approved by the Governor on June 28, 2019.] 
+[Passed February 28, 2020; in effect from passage.] 
+[Approved by the Governor on March 12, 2020.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT supplementing and amending Chapter 31, Acts of the 
-Legislature, Regular Session, 2019, known as the Budget Bill, 
-by supplementing and amending the appropriation for the 
-fiscal year ending June 30, 2020. 
+AN ACT making a supplementary appropriation of federal funds 
+out of the Treasury from the balance of federal moneys 
+remaining unappropriated for the fiscal year ending June 30, 
+2020, to the Department of Education, State Board of 
+Education – State Department of Education, fund 8712, fiscal 
+year 2020, organization 0402, to the Department of 
+Education, State Board of Education – Vocational Division, 
+fund 8714, fiscal year 2020, organization 0402, and to the 
+Department of Education, State Board of Education – Aid for 
+Exceptional Children, fund 8715, fiscal year 2020, 
+organization 0402, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2020. 
+Whereas, The Governor has established the av ailability of 
+federal funds for expenditure in the fiscal year ending June 30, 
+2020, which are hereby appropriated by the terms of this 
+supplementary appropriation bill; therefore 
 Be it enacted by the Legislature of West Virginia: 
-That Chapter 31, Acts of the Legislature, Regular Session, 
-2019, known as the Budget Bill, be supplemented and amended 
-by creating Title II, Section 9 for the fiscal year ending June 30, 
-2020, to read as follows:   
+That the total appropriation for the fiscal year ending June 30, 
+2020, to fund 8712, fiscal year 2020, organization 0402, be 
+supplemented and amended by increasing an existing item of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
 
-2714 APPROPRIATIONS [Ch. 17 
-Sec. 9. Appropriations from general revenue fund surplus 
-accrued. — The following item is hereby appropriated from the 
-State Fund, General Revenue, and is to be available for 
-expenditure during the fiscal year 2020 out of surplus funds only, 
-accrued from the fiscal year ending June 30, 2019, subject to the 
-terms and conditions set forth in this section. 
-It is the intent and mandate of the Legislature that the 
-following appropriation be payable only from surplus as of July 
-31, 2019, from the fiscal year ending June 30, 2019, only after 
-first meeting requirements of W.Va. Code §11B-2-20(b). 
-In the event that surplus revenues available on July 31, 2019, 
-are not sufficient to meet the appropriation made pursuant to this 
-section, then the appropriation shall be made to the extent that 
-surplus funds are available as of the date mand ated to meet the 
-appropriation in this section and shall be allocated first to provide 
-the necessary funds to meet the first appropriation of this section 
-and each subsequent appropriation in the order listed in this 
-section. 
-378 – Division of Human Services – 
-(WV Code Chapters 9, 48, and 49) 
-Fund 0403 FY 2020 Org 0511
-Medical Services – Surplus ............  63300 $ 53,000,000 1 
- Total TITLE II, Section 9 – 2 
-   Surplus Accrued .......   $ 53,000,0003 
+314 APPROPRIATIONS [Ch. 17 
+ 
+DEPARTMENT OF EDUCATION 
+336 – State Board of Education – 
+State Department of Education 
+(WV Code Chapters 18 and 18A) 
+Fund 8712 FY 2020 Org 0402
+ Appro- Federal 
+ priation Funds
+3 Current Expenses .....................  13000 $ 10,000,0001 
+And, That the total appropriation for the fiscal year 2 
+ending June 30, 2020, to fund 8714, fiscal year 2020, 3 
+organization 0402, be supplemented and amended by 4 
+increasing an existing item of appropriation as follows:5 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
+DEPARTMENT OF EDUCATION 
+338 – State Board of Education – 
+Vocational Division 
+(WV Code Chapters 18 and 18A) 
+Fund 8714 FY 2020 Org 0402
+ Appro- Federal 
+ priation Funds
+3 Current Expenses .....................  13000 $ 1,000,0001 
+And, That the total appropriation for the fiscal year 2 
+ending June 30, 2020, to fund 8715, fiscal year 2020, 3 
+organization 0402, be supplemented and amended by 4 
+increasing an existing item of appropriation as follows:5 
 
-Ch. 18] APPROPRIATIONS 2715 
+Ch. 18] APPROPRIATIONS 315 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
+DEPARTMENT OF EDUCATION 
+339 – State Board of Education – 
+Aid for Exceptional Children 
+(WV Code Chapters 18 and 18A) 
+Fund 8715 FY 2020 Org 0402
+ Appro- Federal 
+ priation Funds
+3 Current Expenses .....................  13000 $ 10,000,0001 
 ____________________
