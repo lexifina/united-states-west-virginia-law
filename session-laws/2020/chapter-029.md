@@ -1,76 +1,61 @@
 # CHAPTER 29
 
-(H. B. 116 - By Delegates Hanshaw (Mr. Speaker) 
-and Miley) 
+(S. B. 852 - By Senators Carmichael (Mr. President) 
+and Prezioso) 
 [By Request of the Executive] 
 _________ 
-[Passed May 20, 2019; in effect from passage.] 
-[Approved by the Governor on May 29, 2019.] 
+[Passed March 6, 2020; in effect from passage.] 
+[Approved by the Governor on March 12, 2020.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT to amend and reenact §49-4-722 of the Code of West 
-Virginia, 1931, as amended, relating generally to persons 
-eighteen years of age and  older in the custody of the Bureau 
-of Juvenile Services; directing notice between courts in 
-criminal actions involving adults under the juvenile 
-jurisdiction of the circuit court when such adults are charged 
-or convicted of crimes while in custody of the Bureau of 
-Juvenile Services; requiring notice of pending disposition to 
-the circuit court with juvenile jurisdiction; prohibiting release 
-of persons until after the court with juvenile jurisdiction holds 
-a hearing as to future treatment of the person; and authorizing 
-the Commissioner of the Division of Corrections and 
-Rehabilitation to designate one or more units under his or her 
-management  to ensure that persons eighteen years of age or 
-older under the juvenile jurisdiction of the circuit court are 
-housed out of sight and sound of detained juveniles and 
-incarcerated adult offenders.     
+AN ACT supplementing and amending by decreasing an existing 
+item of appropriation and adding a new item of appropriation 
+for expenditure of public moneys out of the State Treasury 
+from the balance of moneys remaining as an unappropriated 
+balance in the State Fund, State Excess Lottery Revenue 
+Fund, to the State Department of Education, School Building 
+Authority, fund 3514, fiscal year 2020, organization 0402, by 
+supplementing and amending chapter 31, Acts of the 
+Legislature, regular session, 2019, known as the Budget Bill, 
+for the fiscal year ending June 30, 2020. 
+Whereas, The Governor submitted to the Legislature the 
+Executive Budget Document, dated January 8, 2020, which 
+included a statement of the State Fund, State Excess Lottery 
+Revenue Fund, setting forth therein the cash balance as of July 1, 
+2019, less net appropriation balances forwarded and regular and 
+
+336 APPROPRIATIONS [Ch. 29 
+ 
+recommended supplemental appropriations for the fiscal year 
+2020; and 
+Whereas, It appears from the statement of the S tate Fund, 
+State Excess Lottery Revenue Fund, and this supplemental 
+appropriation bill, there remains an unappropriated balance in the 
+State Treasury which is available for appropriation during the 
+fiscal year ending June 30, 2020; therefore 
 Be it enacted by the Legislature of West Virginia: 
-ARTICLE 4. COURT ACTIONS. 
-§49-4-722. Conviction for offense while in custody. 
-(a) Notwithstanding any other provision of law to the 1 
-contrary, any person who is 18 years of age or older who is 2 
-convicted as an adult of an offense that he or she committed 3 
-while in the custody of the Bureau of Juvenile Services and 4 
+That chapter 31, Acts of the Legislature, regular session, 
+2019, known as the Budget Bill, be supplemented and amended 
+by decreasing an existing item of appropriation and adding a new 
+item of appropriation to Title II, Section 5 thereof, to read as 
+follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 5. Appropriations from state excess 
+lottery revenue fund. 
+305 –Department of Education – 
+School Building Authority – 
+Fund 3514 FY 2020 Org 0402
+1 Debt Service - Total .................  31000 $ 18,999,900 1 
+2 SBA Construction Grants ........  24000  100 2 
+ Total .........................................   $ 19,000,000 3 
+The School Buil ding Authority shall have the 4 
+authority to transfer between the above appropriations in 5 
+accordance with W.Va. Code §29-22-18a. 6 
+The above appropriation for SBA Construction Grants 7 
+(fund 3514, appropriation 24000) may be transferre d to 8 
+the Department of Education, State Board of Education, 9 
+School Construction Fund, fund 3951, organization 0402, 10 
+to be used for school construction and maintenance 11 
+projects.12 
 
-Ch. 29] CHILD WELFARE 2749 
-who is sentenced for the conviction to a regional jail or state 5 
-correctional facility for the offense may not be returned to 6 
-the custody of the bureau upon the completion of his or her 7 
-adult sentence. 8 
-(b) Whenever a person of 18 years of age or older is 9 
-charged with an offense while in the custody of the Bureau 10 
-of Juvenile Services, the Bureau shall provide notice of the 11 
-person’s custodial status to the court in which the charge is 12 
-pending and provide notice of the pending charge to the 13 
-circuit court having juvenile jurisdiction over the person. 14 
-(c) At least 10 days prior to the sentencing on a criminal 15 
-charge referred to in subsection (b) of this section, the 16 
-sentencing court shall provide written notice of the 17 
-sentencing hearing to the Commissioner of the Division of 18 
-Corrections and Rehabilitation and to the circuit court 19 
-having juvenile jurisdiction over the person. The person 20 
-may not be released from custody until the sentencing court 21 
-has received notice from the circuit court having juvenile 22 
-jurisdiction over the person that  it has held the hearing 23 
-required by subsection (d) of this section. 24 
-(d) Prior to completion of the adult sentence referenced in 25 
-subsection (c) of this section, the circuit court having 26 
-jurisdiction over the underlying juvenile matter shall conduct 27 
-a hearing to determine whether the person who has turned 18 28 
-years of age shall remain in the regional jail during pendency 29 
-of the underlying juvenile matter or if another disposition or 30 
-pretrial placement is appropriate and available: Provided, That 31 
-the court may not remand a child who reached the age of 18 32 
-years to a juvenile facility or placement during the pendency 33 
-of the underlying juvenile matter. 34 
-(e)  Notwithstanding the provisions of §15A -3-12(i) of 35 
-this code, the Commissioner of the Division of Corrections 36 
-and Rehabilitation is authorized to designate a unit in one or 37 
-more institutions, either juvenile facilities, jails, or prisons, 38 
-under his or her management to house adults remaining 39 
-under the juvenile jurisdiction of the circuit court to ensure 40 
-that such persons are not within sight or sound of juvenile 41 
-detainees or adult inmates.     42 
-
-2750 ECONOMIC DEVELOPMENT [Ch. 30 
+Ch. 30] APPROPRIATIONS 337 
 ____________________
