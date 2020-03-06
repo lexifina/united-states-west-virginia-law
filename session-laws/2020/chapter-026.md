@@ -1,54 +1,40 @@
 # CHAPTER 26
 
-(S. B. 1057 - By Senators Carmichael (Mr. President) 
+(S. B. 843 - By Senators Carmichael (Mr. President) 
 and Prezioso) 
 [By Request of the Executive] 
 _________ 
-[Passed July 22, 2019; in effect from passage.] 
-[Approved by the Governor on July 29, 2019.] 
+[Passed March 6, 2020; in effect from passage.] 
+[Approved by the Governor on March 12, 2020.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT supplementing and amending items of appropriation of 
-public moneys out of the Treasury in the State Fund, General 
-Revenue, to the State Board of Education - State Department 
-of Education, fund 0313, fiscal year 2020, organization 0402, 
-by adding a new item of appropriation for the fiscal year 
-ending June 30, 2020. 
-
-Ch. 26] APPROPRIATIONS 2739 
-Whereas, The Governor submitted to the Legislature the 
-Executive Budget Document, dated January 9, 2019, which 
-included a statement of the State Fund, General Revenue, setting 
-forth therein the cash balance as of July 1, 2019, and further 
-included an estimate of revenues for the fiscal year 2020, less net 
-appropriation balances forwarded and regular appropriations for 
-the fiscal year 2020; and 
-Whereas, The Governor submitted to the Legislature an 
-Executive Message, dated June 17, 2019, which included a 
-revised estimate of revenues for the fiscal year ending June 30, 
-2020, and a statement of the State Fund, General Revenue, for the 
-fiscal year 2020; and 
-Whereas, It appears from the Executive Budget Document, 
-statement of the State Fund, General Revenue, and the Executive 
-Message, there remains an unappropriated balance in the State 
-Treasury which is available for appropriation during the fiscal 
-year ending June 30, 2020; therefore 
-Be it enacted by the Legislature of West Virginia:            
+AN ACT making a supplementary appropriation of federal funds 
+out of the State Treasury from the balance of federal moneys 
+remaining unappropriated for the fiscal year ending June 30, 
+2020, to the Department of Hea lth and Human Resources, 
+Division of Human Services, Energy Assistance, fund 8755, 
+fiscal year 2020, organization 0511, by supplementing and 
+amending the appropriations for the fiscal year ending June 
+30, 2020. 
+Whereas, The Governor has established the availability of 
+federal funds for expenditure in the fiscal year ending June 30, 
+2020, which is hereby appropriated by the terms of this 
+supplementary appropriation bill; therefore 
+Be it enacted by the Legislature of West Virginia: 
 That the total appropriation for the fiscal year ending June 30, 
-2020, to fund 0313, fiscal year 2020, organization 0402, be 
-supplemented and amende d by adding a new item of 
+2020, to fund 8755, fiscal year 2020, organization 0511, be 
+
+332 APPROPRIATIONS [Ch. 27 
+ 
+supplemented and amended by increasing an existing item of 
 appropriation as follows: 
 TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF EDUCATION 
-45 – State Board of Education – 
-State Department of Education 
-(WV Code Chapters 18 and 18A) 
-Fund 0313 FY 2020 Org 0402 
-
-2740 APPROPRIATIONS [Ch. 27 
-  General 
- Appro- Revenue 
- priation Fund
-8a Attendance Incentive Bonus ....  15001 $ 2,056,7171 
- 
+Sec. 7. Appropriations from federal block grants. 
+DEPARTMENT OF HEALTH AND HUMAN 
+RESOURCES 
+374 – Division of Human Services– 
+Energy Assistance 
+Fund 8755 FY 2020 Org 0511
+ Appro- Federal 
+ priation Funds
+3 Current Expenses .....................  13000 $ 5,000,0001 
 ____________________
