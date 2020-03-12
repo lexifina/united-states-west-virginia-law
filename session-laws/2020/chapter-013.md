@@ -1,40 +1,33 @@
 # CHAPTER 13
 
-(S. B. 1015 - By Senators Carmichael (Mr. President) 
-and Prezioso) 
+(Com. Sub. for S. B. 570 - By Senators Carmichael 
+(Mr. President) and Prezioso) 
 [By Request of the Executive] 
 _________ 
-[Passed June 18, 2019; in effect from passage.] 
-[Approved by the Governor on June 28, 2019.] 
+[Passed March 3, 2020; in effect ninety days from passage.] 
+[Approved by the Governor on March 12, 2020.] 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾ 
-AN ACT making a supplementary appropriation of public moneys 
-out of the Treasury from the balance of moneys remaining 
-unappropriated for the fiscal year ending June 30, 2020, to the 
-Secretary of State – General Administrative Fees Account, 
-fund 1617, fiscal year 2020, organization 1600, by 
-supplementing and amending the appropriations for the fiscal 
-year ending June 30, 2020. 
-Whereas, The Governor has established that there now 
-remains an unappropriated balance in the Secretary of State - 
-General Administrative Fees Account, fund 1617, fiscal year 
-2020, organization 1600, that is available for expenditure during 
-the fiscal year ending June 30, 2020, which is hereby appropriated 
-by the terms of this supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2020, to fund 1617, fiscal year 2020, organization 1600, be 
-supplemented and amend ed by increasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 3. Appropriations from other funds. 
-EXECUTIVE 
+AN ACT expiring funds to the balance of the Department of 
+Health and Human Resources, Division of Human Services, 
+Medical Services Program Fund, fund 5084, organization 
+0511, in the amount of $36,202,960, from the State Excess 
 
-Ch. 14] APPROPRIATIONS 2707 
-139 – Secretary of State – 
-General Administrative Fees Account 
-(WV Code Chapters 3, 5, and 59) 
-Fund 1617 FY 2020 Org 1600 
- Appro- Other 
- priation Funds
-4 Technology Improvements ......  59900 $ 1,500,0001 
+Ch. 14] APPROPRIATIONS 305 
+Lottery Revenue Fund, Division of Human Services, fund 
+5365, fiscal year 2020, organization 0511, by supplementing 
+and amending chapter 31, Acts of the Legislature, regular 
+session 2019, known as the Budget Bill. 
+Whereas, The Governor finds that the account balance in the 
+State Excess Lottery Revenue Fund, Division of Human Services, 
+fund 5365, fiscal year 2020, organization 0511 exceeds that which 
+is necessary for the purposes for which the account was 
+established; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the balance of funds available for expenditure in the 
+fiscal year ending June 30, 2020 to the State Excess Lottery 
+Revenue Fund, Division of Human Services, fund 5365, fiscal 
+year 2020, organization 0511, be decreased by expiring the 
+amount of $36,202,960 to the West Virginia Division of Human 
+Services, Medical Services Program Fund, fund 5084, 
+organization 0511.
 ____________________
