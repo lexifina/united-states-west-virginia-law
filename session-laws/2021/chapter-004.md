@@ -1,114 +1,75 @@
 # CHAPTER 4
 
-(Com. Sub. for H. B. 2495 - By Delegates Westfall, Kessinger, 
-L. Pack and Keaton) 
+(S. B. 1002 - By Senators Blair (Mr. President) and Baldwin) 
+[By Request of the Executive] 
 _________ 
-[Passed March 31, 2021; in effect ninety days from passage.] 
-[Approved by the Governor on April 15, 2021.] 
+[Passed June 7, 2021; in effect from passage] 
+[Approved by the Governor on June 11, 2021.] 
 _________ 
-AN ACT to amend and reenact §55-7G-4 of the Code of West 
-Virginia, 1931, as amended, relating to the filing of asbestos 
-and silica claims; providing that plaintiffs shall include a sworn 
-information form with any asbestos or silica action filed after 
-the effective date of the amendments to the Code; specifying 
-the information to be included in a sworn information form; 
-providing for the dismissal without prejudice of asbestos or 
-silica actions filed against defendants whose product or 
-premises have not been  identified; and providing for the 
-dismissal without prejudice of asbestos or silica actions for 
-failure to comply with sworn information filing requirements.  
+AN ACT making a supplementary appropriation of federal funds 
+out of the Treasury from the balance of federal moneys 
+remaining unappropriated for the fiscal year ending June 30, 
+2022, to the Department of Health and Human Resources, 
+Consolidated Medical Service Fund, fund 8723, fiscal year 
+2022, organization 0506; to the Department of Health and 
+Human Resources, Division of Health – Central Office, fund 
+8802, fiscal year 2022, organization 0506; and to the 
+Department of Health and Human Resources, Division of 
+Human Services, fund 8722, fiscal year 2022, organization 
+0511 by supplementing and amending the appropriations for 
+the fiscal year ending June 30, 2022. 
+Whereas, The Governor has established the availability of 
+federal funds for expenditure in the fiscal year ending June 30, 
+2022, which are hereby appropriated by the terms of this 
+supplementary appropriation bill; therefore 
 Be it enacted by the Legislature of West Virginia: 
-ARTICLE 7G. ASBESTOS AND SILICA CLAIMS 
-PRIORITIES ACT. 
-§55-7G-4. Filing claims; establishment of a prima facie case; 
-additional required information for claims; individual 
-actions to be filed. 
-(a) A plaintiff in an asbestos or silica action alleging a 
-nonmalignant condition shall file within ninety days of filing the 
-complaint or other initial pleading a detailed narrative medical 
-report and diagnosis, signed by a qualified physician and 
-accompanied by supporting test results, constituting prima facie 
-evidence that the exposed person meets the requirements of this 
+That the total appropriation for the fiscal year ending June 30, 
+2022, to fund 8723, fiscal year 2022, organization 0506, be 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
+  
 ____________________ 
 
-Ch. 4] ACTIONS AND SUITS 21 
-article. The report shall not be prepared by a lawyer or person 
-working for or on behalf of a lawyer or law firm. 
-(b) A defendant in an asbestos or silica action shall be afforded 
-a reasonable opportunity before trial to challenge the adequacy of 
-the prima facie evidence that the exposed person meets the 
-requirements of this article. An asbestos or silica action shall be 
-dismissed without prejudice upon a finding that the exposed person 
-has failed to make the prima facie showing required by this article. 
-(c) A plaintiff in an asbestos or silica action filed prior to the 
-effective date of the amendments to this article enacted during the 
-2021 regular session of the Legislature shall also include an 
-information form with the complaint for nonmalignant conditions 
-containing all of the following: 
-(1) The name, address, date of birth, social security number, 
-marital status, occupation and employer of the exposed person and 
-any person through which the exposed person alleges exposure; 
-(2) The plaintiff’s relationship to the exposed person or the 
-person through which the exposure is alleged; 
-(3) To the best of the plaintiff’s ability, the location and manner 
-of each alleged exposure, including the specific location and 
-manner of exposure for any person through which the exposed 
-person alleges exposure, the beginning and ending dates of each 
-alleged exposure and the identity of the manufacturer of t he 
-specific asbestos or silica product for each exposure when this 
-information is reasonably available; 
-(4) The identity of the defendant or defendants against whom 
-the plaintiff asserts a claim; 
-(5) The specific asbestos -related or silica -related disease 
-claimed to exist; and 
-(6) Any supporting documentation relating to subdivisions (3), 
-(4) and (5) of this subsection. 
+2486 APPROPRIATIONS [Ch. 4 
+ 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
+DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
+353 – Consolidated Medical Service Fund  
+ (WV Code Chapter 16) 
+Fund 8723 FY 2022 Org 0506 
+ Appro- Federal 
+ priation Funds 
+3a Federal Coronavirus Pandemic .............. 89101 $ 4,886,344 
+And, That the total appropriation for the fiscal year ending June 
+30, 2022, to fund 8802, fiscal year 2022, organization 0506, be 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
+DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
+354 – Division of Health – 
+Central Office  
+ (WV Code Chapter 16) 
+Fund 8802 FY 2022 Org 0506 
+ Appro- Federal 
+ priation Funds 
+6a Federal Coronavirus Pandemic .............. 89101 $ 248,917,788 
+And, That the total appropriation for the fiscal year ending June 
+30, 2022, to fund 8722, fiscal year 2022, organization 0511, be 
 
-22 ACTIONS AND SUITS [Ch. 4 
-(d) For any asbestos or silica action filed on or after the 
-amendments to this article enacted during the 2021 regular session 
-of the Legislature, a plaintiff shall file within 60 days of filing any 
-complaint a sworn information form that specifies the evidence that 
-provides the basis for each claim against each defendant. The 
-sworn information form shall include all of the following with 
-specificity: 
-(1) The name, address, date of birth, marital status, occupation, 
-smoking history, current and past worksites, and current and past 
-employers of the exposed person, and any person through which 
-the exposed person alleges exposure;  
-(2) Each person through whom the exposed person was 
-exposed to asbestos or silica and the exposed person’s relationship 
-to each such person; 
-(3) Each asbestos -containing or silica -containing product to 
-which the person was exposed and each physical location at which 
-the person was exposed to asbestos or silica, or the other person 
-was exposed if exposure was through another person; 
-(4) The identity of the manufacturer or seller of the specific 
-asbestos or silica product for each exposure; 
-(5) The specific l ocation and manner of each exposure, 
-including for any person through whom the exposed person was 
-exposed; 
-(6) The beginning and ending dates of each exposure and the 
-frequency of the exposure, including for any person through whom 
-the exposed person was exposed; 
-(7) The specific asbestos -related or silica -related disease 
-claimed to exist; and 
-(8) Any supporting documentation relating to the information 
-required under this section. 
-(e) Plaintiffs have a continuing duty to supplement the 
-information that is required to be disclosed in this section. 
+Ch. 4] APPROPRIATIONS 2487 
+ 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
+DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
+357 – Division of Human Services  
+ (WV Code Chapters 9, 48, and 49) 
+Fund 8722 FY 2022 Org 0511 
+ Appro- Federal 
+ priation Funds 
+8a Federal Coronavirus Pandemic .............. 89101 $ 151,642,105
 
-Ch. 4] ACTIONS AND SUITS 23 
-(f) The court, on motion by a defendant, shall dismiss a 
-plaintiff’s asbestos or silica action without prejudice as to any 
-defendant whose product or premises is not identified in the 
-required disclosures set forth in subsection (d) of this section. 
-(g) The court, on motion by a defendant, shall dismiss a 
-plaintiff’s asbestos or silica action without prejudice as to all 
-defendants if plaintiff fails to comply with the requirements of 
-subsection (d) this section. 
-(h) Asbestos and silica actions must be individually filed. No 
-asbestos or silica action filed on or after the effective date of this 
-article shall be permitted on behalf of a group or class of plaintiffs. 
-
-24 ACTIONS AND SUITS [Ch. 5
+2488 APPROPRIATIONS [Ch. 5
