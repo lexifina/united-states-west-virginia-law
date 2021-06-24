@@ -1,139 +1,62 @@
 # CHAPTER 8
 
-(Com. Sub. for H. B. 2823 - By Delegates Cooper and Pinson) 
+(S. B. 2009 - By Senators Blair (Mr. President) and Baldwin) 
+[By Request of the Executive] 
 _________ 
-[Passed April 6, 2021; in effect ninety days from passage.] 
-[Approved by the Governor on April 21, 2021.] 
+[Passed June 24, 2021; in effect from passage] 
+[Approved by the Governor on June 28, 2021.] 
 _________ 
-AN ACT to amend and reenact §15A -11-3 and §15A-11-5 of the 
-Code of West Virginia, 1931, as amended, relating to 
-exempting buildings or structures utilized primarily for 
-agricultural purposes from the provisions of the State Building 
-Code and State Fire Code; exempting buildings or structures 
-used exclusively for agricultural purposes from any county or 
-municipal building code or ordinance that is adopted or may be 
-adopted; defining the term “agricultural purposes”; requiring 
-any county or municipality that adopts a property maintenance 
-code or ordinance to exempt all property used primarily for 
-agricultural purposes. 
+AN ACT supplementing and amending Chapter 11, Acts of the 
+Legislature, Regular Session, 2021, known as the Budget Bill, 
+in Title II, from the appropriations of public moneys out of the 
+Treasury in the State Fund, General Revenue, to the 
+Department of Education, State Board of Education – State Aid 
+to Schools, fund 0317, fiscal year 2022, organization 0402 by 
+supplementing and amending the appropriations for the fiscal 
+year ending June 30, 2022. 
 Be it enacted by the Legislature of West Virginia: 
-ARTICLE 11. FIRE COMMISSION. 
-§15A-11-3. Promulgation of rules and State Fire Code. 
-(a) Pursuant to the provisions of § 29A-3- 1 et seq. of this code, 
-the State Fire Commission shall propose and promulgate 
-comprehensive rules for the safeguarding of life and property from 
-the hazards of fire and explosion to be known as the State Fire 
-Code. Rules embodied in the State Fire Code shall be in accordance 
-with standard safe practice as embodied in widely recognized 
-standards of good practice for fire prevention and fire protection 
-and have the force and effect of law in the several counties, 
-municipalities, and political subdivisions of the stat e: Provided, 
-That buildings or structures utilized primarily for agricultural 
-purposes shall be exempt from the provisions of the State Building 
+ That Chapter 11, Acts of the Legislature, Regular Session, 2021, 
+known as the Budget Bill, to fund 0317, fiscal year 2022, 
+organization 0402, be supplemented and amended to read as 
+follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF EDUCATION  
+47 - State Board of Education – 
+State Aid to Schools 
+(WV Code Chapters 18 and 18A) 
 ____________________ 
 
-Ch. 8] AGRICULTURE 99 
+2514 APPROPRIATIONS [Ch. 8 
  
-Code, the State Fire Code, and any county or municipal building 
-code or ordinance that is or may be adopted, such as the ICC 
-International Property Maintenance Code. The rule shall include, 
-but not be limited to, standard safe practices for the design, 
-construction, location, installation, maintenance, and operation of 
-liquefied petroleum gas systems, and training standards and 
-qualifications for persons who install or maintain liquefied 
-petroleum gas systems. 
-(b) The State Fire Commission may establish work groups and 
-seek input in the rulemaking process from groups or individuals 
-with an interest in any aspect of the fire code. 
-(c) For purposes of this section, the term “agricultural 
-purposes” means the raising, cultivation, drying, harvesting, 
-marketing, production, or storage of agricultural products, 
-including both crops and livestock, for sale or use in agriculture or 
-agricultural production, or the storage of machinery or equipment 
-used in support of agricultural production. 
-§15A-11-5. Promulgation of rules and statewide building code. 
-(a) The State Fire Commission shall propose rules for 
-legislative approval in accordance with the provisions of §29A -3-
-1 et seq. of this code to safeguard life and property and to ensure 
-the quality of construction of all structures erected or renovated 
-throughout this state through the adoption of a State Building Code. 
-The rule may include provisions regarding building construction, 
-renovation, and all other aspects as related to the construction and 
-mechanical operations of a structure. The rule shall include 
-building energy codes. The rules shall be in accordance with 
-standard safe practices so embodied in widely recognized standards 
-of good practice for building construction and all aspects related 
-thereto and have force and effect in those counties and 
-municipalities adopting the State Building Code: Provided, That 
-each county or municipality may adopt the code to the extent that 
-it is only prospective and not retroactive in its application ; 
-Provided, however, That buildings or structures utilized primarily 
-for agricultural purposes shall be exempt from the provisions of the 
-State Building Code, the State Fire Code, and any county or 
+Fund 0317 FY 2022 Org 0402 
+1 Other Current Expenses ......................... 02200 $ 161,739,678 
+2 Advanced Placement ............................. 05300  670,151 
+3 Professional Educators .......................... 15100  869,082,617 
+4 Service Personnel .................................. 15200  291,835,429 
+5 Fixed Charges ........................................ 15300  101,669,823 
+6 Transportation........................................ 15400  69,037,827 
+7 Improved Instructional Programs .......... 15600  51,974,496 
+8 Professional Student 
+ Support Services .................................... 65500  59,608,039 
+9 21 st Century Strategic Technology 
+  Learning Growth .............................. 93600  26,443,757 
+10 Teacher and Leader Induction ............... 93601  5,478,876 
+11 Basic Foundation Allowances .........................  1,637,540,693 
+12 Less Local Share..............................................  (476,260,743) 
+13 Adjustments .....................................................   (3,254,844) 
+14 Total Basic State Aid .......................................  1,158,025,106 
+15 Public Employees’ 
+  Insurance Matching .......................... 01200  206,938,256 
+16 Teachers’ Retirement System ................ 01900  60,784,000 
+17 School Building Authority .................... 45300  24,000,000 
+18 Retirement Systems – 
+  Unfunded Liability ........................... 77500  302,844,000 
+ Total .................................................................  $1,752,591,362 
+ The above appropriation for School Building Authority (fund 
+0317, appropriation 45300) shall be transferred to the State Board 
+of Education – School Construction Fund (fund 3952) in 
+accordance with the expenditure schedule approved by the State 
+Budget Office.
 
-100 AGRICULTURE [Ch. 8 
- 
-municipal building code or ordinance that is or may be adopted, 
-such as the ICC International Property Maintenance Code. 
-(b) The State Fire Commission may establish advisory boards 
-as it considers appropriate to encourage representative 
-participation in subsequent rulemaking from groups or individuals 
-with an interest in any aspect of the State Building Code or related 
-construction or renovation practices. 
-(c) For the purpose of this section, the term “building code” is 
-intended to include all aspects of safe building construction and 
-mechanical operations and all safety aspects relat ed thereto. 
-Whenever any other state law, county, or municipal ordinance, or 
-regulation of any agency thereof is more stringent or imposes a 
-higher standard than is required by the State Building Code, the 
-provisions of the state law, county or municipal ordinance, or 
-regulation of any agency thereof governs if they are not 
-inconsistent with the laws of West Virginia and are not contrary to 
-recognized standards and good engineering practices. In any 
-question, the decision of the State Fire Commission determines the 
-relative priority of any such state law, county or municipal 
-ordinance, or regulation of any agency thereof, and determines 
-compliance with State Building Code by officials of the state, 
-counties, municipalities, and political subdivisions of the state. 
-(d) Enforcement of the provisions of the State Building Code 
-is the responsibility of the respective local jurisdiction. Also, any 
-county or municipality may enter into an agreement with any other 
-county or municipality to provide inspection and enforcement 
-services: Provided, That any county or municipality may adopt the 
-State Building Code with or without adopting the BOCA National 
-Property Maintenance Code. If a county adopts a property 
-maintenance code or ordinance including, but not limited to, the 
-ICC International Property Maintenance Code, such code or 
-ordinance shall exempt all property used for agricultural purposes 
-or otherwise cause such property to be exempted from any such 
-code or ordinance from enforcement. Any such code that may be 
-or is adopted by any county shall be and is unenforceable as to 
-agricultural property. 
-
-Ch. 8] AGRICULTURE 101 
- 
-(e) After the State Fire Commission has promulgated rules as 
-provided in this section, each county or municipality intending to 
-adopt the State Building Code shall notify the State Fire Marshal 
-of its adoption. 
-(f) The State Fire Commission may conduct public meetings in 
-each county or municipality adopting the State Building Code to 
-explain the provisions of the rules. 
-(g) The provisions of the State Building Code relating to the 
-construction, repair, alteration, restoration, and movement of 
-structures are not mandatory for existing buildings and structures 
-identified and classified by the State Register of Historic Places 
-under the provisions of §29-1-8 of this code  or the National 
-Register of Historic Places, pursuant to 16 U.S.C. §470a. Prior to 
-renovations regarding the application of the State Building Code, 
-in relation to historical preservation of structures identified as such, 
-the authority having jurisdiction shall consult with the Division of 
-Culture and History, State Historic Preservation Office. The final 
-decision is vested in the State Fire Marshal. Additions constructed 
-on a historic building are not excluded from complying with the 
-State Building Code. 
-(h) For purposes of this section, the term “agricultural 
-purposes” has the same meaning as is set forth in §15A-11-3 of this 
-code. 
-
-102 ALCOHOL [Ch. 9
+Ch. 9] APPROPRIATIONS 2515
