@@ -1,53 +1,39 @@
 # CHAPTER 20
 
-(H. B. 2895 - By Delegates Hanshaw (Mr. Speaker) and Skaff) 
+(S. B. 2024 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed April 10, 2021; in effect from passage.] 
-[Approved by the Governor on April 15, 2021.] 
+[Passed June 24, 2021; in effect from passage] 
+[Approved by the Governor on June 28, 2021.] 
 _________ 
-AN ACT supplementing and amending the appropriations of 
-public moneys out of the Treasury from the balance of moneys 
-remaining as an unappropriated surplus balance in the State 
-Fund, General Revenue, to the Department of Veterans’ 
-Assistance, Department of Veterans’ Assistance fund 0456, 
-fiscal year 2021, organization 0613, by supplementing and 
-amending the appropriations for the fiscal year ending June 30, 
-2021. 
-WHEREAS, The Governor submitted to the Legislature the 
-Executive Budget document, dated February 10, 2021, which 
-included a Statement of the State Fund, General Revenue, se tting 
-forth therein the cash balance as of July 1, 2020, and further 
-included the estimate of revenues for the fiscal year 2021, less net 
-appropriation balances forwarded and regular appropriations for 
-the fiscal year 2021; and 
-WHEREAS, It appears from the Executive Budget Document, 
-Statement of the State Fund, General Revenue, and this legislation, 
-there now remains an unappropriated surplus balance in the State 
-Treasury which is available for appropriation during the fiscal year 
-ending June 30, 2021; therefore 
+AN ACT supplementing and amending by increasing an existing 
+item of appropriation of federal funds out of the Treasury to the 
+Miscellaneous Boards and Commissions, National Coal 
+Heritage Authority, fund 8869, fiscal year 2022, organization 
+0941, by supplementing and amending an appropriation for the 
+fiscal year ending June 30, 2022. 
+Whereas, The Governor has established the availability of 
+federal funds for expenditure in the fiscal year ending June 30, 
+2022, which are hereby appropriated by the terms of this 
+supplementary appropriation bill; therefore 
 Be it enacted by the Legislature of West Virginia: 
 That the total appropriation for the fiscal year ending June 30, 
-2021, to fund 0456, fiscal year 2021, organization 0613, be 
+2022, to fund 8869, fiscal year 2022, organization 0941, be 
+supplemented and amended by increasing an existing item of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 6. Appropriations of federal funds. 
+ MISCELLANEOUS BOARDS AND COMMISSIONS 
+375 – National Coal Heritage Area Authority 
+(WV Code Chapter 29) 
 ____________________ 
 
-Ch. 20] APPROPRIATIONS 469 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF VETERANS’ ASSISTANCE 
-81 – Department of Veterans’ Assistance 
-(WV Code Chapter 9A) 
-Fund 0456 FY 2021 Org 0613 
-  General 
- Appro- Revenue 
- priation Fund 
-5a Buildings – Surplus............................ XXXXX $ 8,500,000 
- Any unexpended balances remaining in the appropriations for 
-Buildings - Surplus (fund 0456, appropriation XXXXX) at the 
-close of the fiscal year 2021 are hereby reappropriated for 
-expenditure during the fiscal year 2022. 
+2564 APPROPRIATIONS [Ch. 20 
  
+Fund 8869 FY 2022 Org 0941 
+ Appro- Federal 
+ priation Funds 
+1 Personal Services 
+2  and Employee Benefits ..................... 00100 $ 25,000
 
-470 APPROPRIATIONS [Ch. 21
+Ch. 21] CORRECTIONS 2565
