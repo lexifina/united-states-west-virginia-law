@@ -1,44 +1,63 @@
 # CHAPTER 12
 
-(H. B. 2768 - By Delegates Hanshaw (Mr. Speaker), and 
-Skaff) 
+(S. B. 2014 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed April 6, 2021; in effect from passage.] 
-[Approved by the Governor on April 15, 2021.] 
+[Passed June 24, 2021; in effect from passage] 
+[Approved by the Governor on June 28, 2021.] 
 _________ 
-AN ACT supplementing, amending and increasing an existing item 
-of appropriation from the State Road Fund, to the Department 
-of Transportation, Division of Highways, fund 9017, fiscal 
-year 2021, organization 0803, for the fiscal year ending June 
-30, 2021. 
-WHEREAS, The Governor submitted to the Legislature the 
+AN ACT making a supplementary appropriation by adding a new 
+item of appropriation and increasing the expenditure of public 
+moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated balance in the State Fund, 
+General Revenue, to the Department of Commerce, West 
+Virginia Tourism Office, fund 0246, fiscal year 2021, 
+organization 0304, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2021. 
+Whereas, The Governor submitted to the Legislature  the 
 Executive Budget Document, dated February 10, 2021, which 
-included a statement of the State Road Fund setting forth therein 
-the cash balances an d investments as of July 1, 2020 , and further 
-included the estimate of revenues for the fiscal year 20 21, less 
-regular appropriations for the fiscal year 2021; and  
-WHEREAS, It appears from the Statement of the State Road 
-Fund there now remains an unappropriated balance in the State 
-Treasury which is available for appropriation during the fiscal year 
-ending June 30, 2021; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2021, to fund 9017, fiscal year 2021, organization 0803, be 
-supplemented and amended by increasing an  existing item of 
-appropriation as follows:  
-TITLE II – APPROPRIATIONS. 
-Sec. 2. Appropriations from state road fund. 
+included a Statement of the State Fund, General Revenue, setting 
+forth therein the cash balance as of July 1, 2020, and further 
+included an estimate of revenues for the fiscal year 2021, less net 
+appropriation balances forwarded and regular appropriations for 
+the fiscal year 2021; and 
+Whereas, The Governor submitted to the Legislature an 
+Executive Message dated June 7, 2021, which included a revised 
+estimate of revenues for the State Fund, General Revenue, and a 
+Statement of the State Fund, General Revenue, for the fiscal year 
+2021; and 
+Whereas, The Governor submitted to the Legislature an 
+Executive Message dated June 24, 2021, which included a revised 
+estimate of revenues for the State Fund, General Revenue, and a 
 ____________________ 
 
-Ch. 12] APPROPRIATIONS 453 
- DEPARTMENT OF TRANSPORTATION 
-111 – Division of Highways – 
- (WV Code Chapters 17 and 17C) 
-Fund 9017 FY 2021 Org 0803 
-  State 
- Appro- Road 
+Ch. 12] APPROPRIATIONS 2523 
+ 
+Statement of the State Fund, General Revenue, for the fiscal year 
+2021; and 
+Whereas, It appears from the Statement of the State Fund, 
+General Revenue, and Executive messages, there remains an 
+unappropriated balance in the State Treasury which is available for 
+appropriation during the fiscal year ending June 30, 2021; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2021, to fund 0246, fiscal year 2021, organization 0304, be 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF COMMERCE 
+32 – West Virginia Tourism Office 
+ (WV Code Chapter 5B) 
+Fund 0246 FY 2021 Org 0304 
+  General 
+ Appro- Revenue 
  priation Fund 
-2 Maintenance ............................................ 23700 $ 68,067,146
+4a Tourism – 
+  Development Opportunity Fund (R) ... 11601 $ 5,000,000 
+ Any unexpended balance remaining in the appropriation for 
+Tourism – Development Opportunity Fund (fund 0246, 
+appropriation 11601) at the close of the fiscal year 2021 is hereby 
+reappropriated for expenditure during the fiscal year 2022.
 
-454 APPROPRIATIONS [Ch. 13
+2524 APPROPRIATIONS [Ch. 13
