@@ -1,109 +1,115 @@
 # CHAPTER 3
 
-(S. B. 1001 - By Senators Blair (Mr. President) and Baldwin) 
+(S. B. 2003 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed June 7, 2021; in effect from passage] 
-[Approved by the Governor on June 11, 2021.] 
+[Passed June 24, 2021; in effect from passage] 
+[Approved by the Governor on June 28, 2021.] 
 _________ 
-AN ACT making a supplementary appropriation of federal funds 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2022, to the Department of Health and Human Resources, 
-Division of Health – Substance Abuse Prevention and 
-Treatment, fund 8793, fiscal year 2022, organization 0506; to 
-the Department of Health and Human Resources, Division of 
-Health – Community Mental Health Services, fund 8794, fiscal 
-year 2 022, organization 0506; to Department of Health and 
-Human Resources, Division of Human Services - Energy 
-Assistance, fund 8755, fiscal year 2022, organization 0511; to 
-the Department of Health and Human Resources, Division of 
-Human Services – Temporary Assistance for Needy Families, 
-fund 8816, fiscal year 2022, organization 0511; and to the 
-Department of Health and Human Resources, Division of 
-Human Services – Child Care and Development, fund 8817, 
-fiscal year 2022, organization 0511, by supplementing and 
-amending the appropriations for the fiscal year ending June 30, 
-2022. 
-Whereas, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2022, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
+AN ACT supplementing and amending the appropriations of 
+public moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated balance in the State Fund, 
+General Revenue, to the Department of Homel and Security – 
+Office of the Secretary, fund 0430, fiscal year 2021, 
+organization 0601; to the Department of Homeland Security, 
+Division of Emergency Management, fund 0443, fiscal year 
+2021, organization 0606; and to the Department of Homeland 
+Security, Division of Corrections and Rehabilitation – 
+Correctional Units, fund 0450, fiscal year 2021, organization 
+0608, by supplementing and amending the appropriations for 
+the fiscal year ending June 30, 2021. 
+Whereas, The Governor submitted to the Legislature the  
+Executive Budget Document, dated February 10, 2021, which 
+included a Statement of the State Fund, General Revenue, setting 
+forth therein the cash balance as of July 1, 2020, and further 
+included an estimate of revenues for the fiscal year 2021, less net 
+appropriation balances forwarded and regular appropriations for 
+the fiscal year 2021; and 
+Whereas, The Governor submitted to the Legislature an 
+Executive Message dated June 7, 2021, which included a revised 
+estimate of revenues for the State Fund, General R evenue, and a 
+Statement of the State Fund, General Revenue, for the fiscal year 
+2021; and 
 ____________________ 
 
-2482 APPROPRIATIONS [Ch. 3 
+Ch. 3] APPROPRIATIONS 2501 
  
+Whereas, The Governor submitted to the Legislature an 
+Executive Message dated June 24, 2021, which included a revised 
+estimate of revenues for the State Fund, General  Revenue, and a 
+Statement of the State Fund, General Revenue, for the fiscal year 
+2021; and 
+Whereas, It appears from the Statement of the State Fund, 
+General Revenue, and Executive messages, there remains an 
+unappropriated balance in the State Treasury which is available for 
+appropriation during the fiscal year ending June 30, 2021; therefore 
+Be it enacted by the Legislature of West Virginia: 
 That the total appropriation for the fiscal year ending June 30, 
-2022, to fund 8793, fiscal year 2022, organization 0506, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
+2021, to fund 0430, fiscal year 2021, organization 0601, be 
+supplemented and amended by increasing an existing item of 
+appropriation as follows: 
 TITLE II – APPROPRIATIONS. 
-Sec. 7. Appropriations from federal block grants. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-381 – Division of Health – 
-Substance Abuse Prevention and Treatment 
-Fund 8793 FY 2022 Org 0506 
- Appro- Federal 
- priation Funds 
-3a Federal Coronavirus Pandemic .............. 89101 $ 14,959,019 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF HOMELAND SECURITY 
+62 – Department of Homeland Security –  
+Office of the Secretary 
+ (WV Code Chapter 5F) 
+Fund 0430 FY 2021 Org 0601 
+  General 
+ Appro- Revenue 
+ priation Fund 
+10 WV Fire and EMS 
+  Survivor Benefit (R) ......................... 93900 $ 1,200,000 
 And, That the total appropriation for the fiscal year ending June 
-30, 2022, to fund 8794, fiscal year 2022, organization 0506, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 7. Appropriations from federal block grants. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-382 – Division of Health – 
-Community Mental Health Service 
-Fund 8794 FY 2022 Org 0506 
- Appro- Federal 
- priation Funds 
-3a Federal Coronavirus Pandemic .............. 89101 $ 12,477,493 
+30, 2021, to fund 0443, fiscal year 2021, organization 0606, be 
 
-Ch. 3] APPROPRIATIONS 2483 
+2502 APPROPRIATIONS [Ch. 3 
  
-And, That the total appropriation for the fiscal year ending June 
-30, 2022, to fund 8755, fiscal year 2022, organization 0511, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
+supplemented and amended by increasing an existing item of 
+appropriation and adding a new item of appropriation as follows: 
 TITLE II – APPROPRIATIONS. 
-Sec. 7. Appropriations from federal block grants. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-383 – Division of Human Services – 
-Energy Assistance 
-Fund 8755 FY 2022 Org 0511 
- Appro- Federal 
- priation Funds 
-3a Federal Coronavirus Pandemic .............. 89101 $ 40,464,237 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF HOMELAND SECURITY 
+64 – Division of Emergency Management 
+(WV Code Chapter 15) 
+Fund 0443 FY 2021 Org 0606 
+  General 
+ Appro- Revenue 
+ priation Fund 
+6 SIRN ...................................................... 55401 $ 5,000,000 
+11a Emergency Response 
+  Coordination Grants (R) ................... 95101  795,000 
+Any unexpended balance remaining in the appropriation for 
+Emergency Response Coordination Grants (fund 0443, 
+appropriation 95101), at the close of the fiscal year 2021 is hereby 
+reappropriated for expenditure during the fiscal year 2022. 
+From the above appropriation for SIRN (fund 0443, 
+appropriation 55401) an amount not less than $5,000,000 shall be 
+transferred to the Department of Homeland Security – Division of 
+Emergency Management – West Virgini a Interoperable Radio 
+Project (fund 6295). 
 And, That the total appropriation for the fiscal year ending June 
-30, 2022, to fund 8816, fiscal year 2022, organization 0511, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 7. Appropriations from federal block grants. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-385 – Division of Human Services – 
-Temporary Assistance for Needy Families 
-Fund 8816 FY 2022 Org 0511 
- Appro- Federal 
- priation Funds 
-3a Federal Coronavirus Pandemic .............. 89101 $ 4,617,546 
-
-2484 APPROPRIATIONS [Ch. 3 
+30, 2021, to fund 0450, fiscal year 2021, organization 0608, be 
+supplemented and amended by increasing existing items of 
+appropriation as follows: 
  
-And, That the total appropriation for the fiscal year ending June 
-30, 2022, to fund 8817, fiscal year 2022, organization 0511, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 7. Appropriations from federal block grants. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-386 – Division of Human Services– 
-Child Care and Development 
-Fund 8817 FY 2022 Org 0511 
- Appro- Federal 
- priation Funds 
-3a Federal Coronavirus Pandemic .............. 89101 $ 330,722,313
 
-Ch. 4] APPROPRIATIONS 2485
+Ch. 3] APPROPRIATIONS 2503 
+ 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF HOMELAND SECURITY 
+66 – Division of Corrections and Rehabilitation –  
+Correctional Units 
+(WV Code Chapter 15A) 
+Fund 0450 FY 2021 Org 0608 
+  General 
+ Appro- Revenue 
+ priation Fund 
+4 Current Expenses (R) ............................ 13000 $ 9,400,000 
+19 Capital Outlay and Maintenance (R) ..... 75500 $ 22,500,000 
+ From the above appropriation for Capital Outlay and 
+Maintenance (fund 0450, appropriation 75500), $15,000,000 shall 
+be used for Anthony Correctional Center.
+
+2504 APPROPRIATIONS [Ch. 4
