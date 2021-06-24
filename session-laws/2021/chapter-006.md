@@ -1,58 +1,57 @@
 # CHAPTER 6
 
-(S. B. 1004 - By Senators Blair (Mr. President) and Baldwin) 
+(S. B. 2007 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed June 7, 2021; in effect from passage] 
-[Approved by the Governor on June 11, 2021.] 
+[Passed June 24, 2021; in effect from passage] 
+[Approved by the Governor on June 28, 2021.] 
 _________ 
-AN ACT making a supplementary appropriation of federal funds 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2022, to the Department of Education, State Board of 
-Education – State Department of Education, fund 8712, fiscal 
-year 2022, organization 0402; and to the Department of 
-Education, State Board of Education – School Lunch Program, 
-fund 8713, fiscal year 2022, organization 0402, by 
-supplementing and amending the appropriations  for the fiscal 
-year ending June 30, 2022.  
-Whereas, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2022, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2022, to fund 8712, fiscal year 2022, organization 0402, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-  
+AN ACT supplementing and amending the appropriations of 
+public moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated balance in the State Fund, 
+General Revenue, to the Department of Arts, Culture, and 
+History, Division of Culture and History, fund 0293, fiscal year 
+2021, organization 0432, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2021. 
+Whereas, The Govern or submitted to the Legislature the 
+Executive Budget Document, dated February 10, 2021, which 
+included a Statement of the State Fund, General Revenue, setting 
+forth therein the cash balance as of July 1, 2020, and further 
+included an estimate of revenues for the fiscal year 2021, less net 
+appropriation balances forwarded and regular appropriations for 
+the fiscal year 2021; and 
+Whereas, The Governor submitted to the Legislature an 
+Executive Message dated June 7, 2021, which included a revised 
+estimate of revenues for the State Fund, General Revenue, and a 
+Statement of the State Fund, General Revenue, for the fiscal year 
+2021; and  
+Whereas, The Governor submitted to the Legislature an 
+Executive Message dated June 24, 2021, which included a revised 
+estimate of revenues for the State Fund, General Revenue, and a 
+Statement of the State Fund, General Revenue, for the fiscal year 
+2021; and 
 ____________________ 
 
-Ch. 6] APPROPRIATIONS 2491 
+Ch. 6] APPROPRIATIONS 2509 
  
-TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
-DEPARTMENT OF EDUCATION 
-344 – State Board of Education – 
-State Department of Education 
-(WV Code Chapters 18 and 18A) 
-Fund 8712 FY 2022 Org 0402 
- Appro- Federal 
- priation Funds 
-6a Federal Coronavirus Pandemic .............. 89101 $ 1,246,924 
-And, That the total appropriation for the fiscal year ending June 
-30, 2022, to fund 8713, fiscal year 2022, organization 0402, be 
+Whereas, It appears from the Statement of the State Fund, 
+General Revenue, and Executive messages, there remains an 
+unappropriated balance in the State Treasury which is available for 
+appropriation during the fiscal year ending June 30, 2021; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2021, to fund 0293, fiscal year 2021, organization 0432, be 
 supplemented and amended by increasing an existing item of 
 appropriation as follows: 
 TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
-DEPARTMENT OF EDUCATION 
-345 – State Board of Education – 
-School Lunch Program 
-(WV Code Chapters 18 and 18A) 
-Fund 8713 FY 2022 Org 0402 
- Appro- Federal 
- priation Funds 
-3 Current Expenses ................................... 13000 $ 52,000,000
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF ARTS, CULTURE, AND HISTORY 
+50 – Division of Culture and History 
+ (WV Code Chapter 29) 
+Fund 0293 FY 2021 Org 0432 
+  General 
+ Appro- Revenue 
+ priation Fund 
+12 Capital Outlay and Maintenance (R) ..... 75500 $ 2,100,000
 
-2492 BANKRUPTCY [Ch. 7
+2510 APPROPRIATIONS [Ch. 7
