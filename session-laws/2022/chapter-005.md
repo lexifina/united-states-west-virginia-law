@@ -1,39 +1,66 @@
 # CHAPTER 5
 
-(S. B. 3004 - By Senators Blair (Mr. President) and Baldwin) 
+(S. B. 1006 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed October 14, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed January 11, 2022; in effect from passage.] 
+[Approved by the Governor on January 12, 2022.] 
 _________ 
-AN ACT making a supplementary appropriation of federal funds 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2022, to the Department of Agriculture, fund 8736, fiscal year 
-2022, organization 1400, by supplementing, amending, and 
-adding a new item of appropriation for the fiscal year ending 
-June 30, 2022. 
-Whereas, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2022, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2022, to fund 8736, fiscal year 2022, organization 1400, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
- EXECUTIVE 
-327 – Department of Agriculture 
+AN ACT supplementing and amending the appropriations of public 
+moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated balance in the State Fund, 
+General Revenue, to the Department of Economic Development, 
+Department of Economic Development – Office of the 
+Secretary, fund 0256, fiscal year 2022, organization 0307, by 
+supplementing and amending the appropriations for the fiscal 
+year ending June 30, 2022. 
+WHEREAS, The Governor submitted to the Legislature the 
+Executive B udget document, dated February 10, 2021, which 
+included a Statement of the State Fund, General Revenue, setting 
+forth therein the cash balance as of July 1, 2020, and further 
+included an estimate of revenues for the fiscal year 2022 less net 
+appropriation balances forwarded and regular appropriations for 
+the fiscal year 2022; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated June 24, 2021, which included a revised 
+estimate of revenues for the State Fund, General Revenue and a 
+statement of the State Fund, General Revenue for the fiscal year 
+2021, and further included an estimate of revenues for the fiscal 
+year 2022 less net appropriation balances forwarded and regular 
+appropriations for the fiscal year 2022; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated January 11, 2022, whi ch included a 
 ____________________ 
 
-Ch. 5] APPROPRIATIONS 2749 
+2604 APPROPRIATIONS [Ch. 5 
  
-(WV Code Chapter 19)  
-Fund 8736 FY 2022 Org 1400 
- Appro- Federal 
- priation Funds 
-8a Federal Coronavirus Pandemic ............... 89101 $ 1,098,839 
+revised statement of the State Fund, General Revenue for the fiscal 
+year 2022, and further included an estimate of revenues for the 
+fiscal year 2022 less net appropriation balances forwarded and 
+regular appropriations for the fiscal year 2022; and 
+WHEREAS, It appears from the Executive Message dated 
+January 11, 2022, statement of the State Fund, General Revenue 
+and this legislation there remains an unappropriated balance in the 
+State Treasury which is available for appropriation during the fiscal 
+year ending June 30, 2022; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2022, to fund 0256, fiscal year 2022, organization 0307, be 
+supplemented and amended by increasing an existing item of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF ECONOMIC DEVELOPMENT 
+42 – Department of Economic Development – 
+Office of the Secretary 
+(WV Code Chapter 5B) 
+Fund 0256 FY 2022 Org 0307 
+  General 
+ Appro- Revenue 
+ priation Fund 
+8 Directed Transfer .................................... 70000  15,000,000 
+ The above appropriation for Directed Transfer (fund 0256, 
+appropriation 70000) shall be transferred to the Economic 
+Development Promotion and Closing Fund (3171). 
 
-2750 APPROPRIATIONS [Ch. 6
+Ch. 6] TAXATION 2605
