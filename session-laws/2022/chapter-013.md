@@ -1,39 +1,45 @@
 # CHAPTER 13
 
-(S. B. 3012 - By Senators Blair (Mr. President) and Baldwin) 
+(S. B. 517 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed October 14, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed March 7, 2022; in effect from passage.] 
+[Approved by the Governor on March 15, 2022.] 
 _________ 
-AN ACT making a supplementary appropriation of federal funds 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2022, to the Department of Arts, Culture, and History, Library 
-Commission, fund 8720, fiscal year 2022, organization 0433, 
-by supplementing, amending, and adding a new item of 
-appropriation for the fiscal year ending June 30, 2022. 
-Whereas, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2022, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June  30, 
-2022, to fund 8720, fiscal year 2022, organization 0433, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
- DEPARTMENT OF ARTS, CULTURE, AND HISTORY 
+AN ACT expiring funds to the unappropriated surplus balance in 
+the State Fund, General Revenue, for the fiscal year ending 
+June 30, 2022, in the amount of $22,500,000 from the balance 
+of moneys remaining as an unappropriated balance in the State 
+Excess Lottery Revenue Fund.  
+Whereas, The Governor submitted the Executive Budget 
+Document to the Legislature on January 12, 2022, containing a 
+Statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2021, and further included 
+the estimate of revenue for the fiscal year 2022, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2022, and further included 
+recommended expirations to the unappropriated surplus 
+balance of the State Fund, General Revenue; and 
+Whereas, It appears from the Governor’s Statement of the State 
+Excess Lottery Revenue Fund, there now remains an 
+unappropriated balance in the State Treasury which is available 
+for expiration during the fiscal year ending June 30, 2022; and 
+Whereas, It appears from the Governor’s Statement of the State 
+Fund, General Revenue, and this legislation, there now remains 
+an unappropriated surplus balance in the State Treasury which 
+is available for appropriation during the fiscal year ending June 
+30, 2022; therefore 
 ____________________ 
 
-Ch. 13] APPROPRIATIONS 2765 
+Ch. 13] APPROPRIATIONS 377 
  
-350 – Library Commission 
-(WV Code Chapter 10)  
-Fund 8720 FY 2022 Org 0433 
- Appro- Federal 
- priation Funds 
-3a Federal Coronavirus Pandemic ............... 89101 $ 2,388,880 
+Be it enacted by the Legislature of West Virginia: 
+That the balance of the funds remaining as an unappropriated 
+balance for the fiscal year ending June 30, 2022, in the State Excess 
+Lottery Revenue Fund be decrea sed by expiring the amount of 
+$22,500,000 to the unappropriated surplus balance of the State 
+Fund, General Revenue, to be available for appropriation during 
+the fiscal year ending June 30, 2022. 
+   
 
-2766 APPROPRIATIONS [Ch. 14
+378 APPROPRIATIONS [Ch. 14
