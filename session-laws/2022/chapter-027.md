@@ -1,46 +1,48 @@
 # CHAPTER 27
 
-(S. B. 3041 - By Senators Blair (Mr. President), Azinger, 
-Baldwin, Boley, Maroney, Plymale, Stollings, Takubo, Tarr, 
-Trump, and Weld) 
+(S. B. 636 - By Senators Blair (Mr. President) and Baldwin) 
+[By Request of the Executive] 
 _________ 
-[Passed October 20, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed March 7, 2022; in effect from passage.] 
+[Approved by the Governor on March 15, 2022.] 
 _________ 
-AN ACT making a supplementary appropriation of federal funds 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2022, to the Governor’s Office, Coronavirus State Fiscal 
-Recovery Fund, fund 8823, fiscal year 2022, organization 
-0100, by supplementing and amending Chapter 11, Acts of the 
-Legislature, Regular Session, 2021, known as the Budget Bill, 
-for the fiscal year ending June 30, 2022. 
-Whereas, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2022, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
+AN ACT supplementing and amending the appropriations of 
+public moneys out of the State Treasury from the balance of 
+moneys remaining as an unappropriated balance in the State 
+Fund, General Revenue, to the Department of Revenue, West 
+Virginia Office of Tax Appeals, fund 0593, fiscal year 2022, 
+organization 0709, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2022. 
+Whereas, The Governor submitted the Executive Budget 
+Document to the Legislature on January 12, 2022, containing a 
+statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2021, and further included 
+the revised estimate of revenue for the fiscal year 2022, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2022; and 
+Whereas, It appears from the Governor’s Statement of the State 
+Fund, General Revenue, there now remains an unappropriated 
+balance in the State Treasury which is available for 
+appropriation during the fiscal year ending June 30, 2022; 
+therefore 
 Be it enacted by the Legislature of West Virginia: 
-That Chapter 11, Acts of the Legislature, Regular Session, 
-2021, known as the Budget Bill, be supplemented and amended by 
-adding a new item of appropriation to Title II, Section 6 thereof, 
-the following: 
-TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
- 
+That the total appropriation for the fiscal year ending June 30, 
+2022, to fund 0593, fiscal year 2022, organization 0709, be 
 ____________________ 
 
-Ch. 27] APPROPRIATIONS 2793 
+Ch. 27] APPROPRIATIONS 405 
  
- EXECUTIVE 
-326a – Governor’s Office 
-Coronavirus State Fiscal Recovery Fund  
- (WV Code Chapter 5) 
-Fund 8823 FY 2022 Org 0100 
- Appro- Federal 
- priation Funds 
-1 Directed Transfer .................................... 70000 $ 90,000,000 
- T he above appropriation for Directed Transfer (fund 8823, 
-appropriation 70000) shall be transferred to the Broadband 
-Development Fund (fund ####). 
+supplemented and amended by increasing an existing item of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+DEPARTMENT OF REVENUE 
+76 – West Virginia Office of Tax Appeals 
+(WV Code Chapter 11) 
+Fund 0593 FY 2022 Org 0709 
+  General 
+ Appro- Revenue 
+ priation Fund 
+3 Current Expenses (R) .............................. 13000  74,816 
 
-2794 BROADBAND ENHANCEMENT [Ch. 28
+406 APPROPRIATIONS [Ch. 28
