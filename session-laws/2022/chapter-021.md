@@ -1,60 +1,44 @@
 # CHAPTER 21
 
-(S. B. 3020 - By Senators Blair (Mr. President) and Baldwin) 
+(S. B. 627 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed October 14, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed March 7, 2022; in effect from passage.] 
+[Approved by the Governor on March 15, 2022.] 
 _________ 
-AN ACT making a supplementary appropriation by adding a new 
-item of appropriation and increasing the expenditure of public 
-moneys out of the Treasury from the balance of moneys 
-remaining as an unappropriated balance in the State Fund, 
-General Revenue, to the Department of Administration, 
-Division of Personnel, fund 0206, fiscal year 2022, 
-organization 0222, by supplementing and amending Chapter 
-11, Acts of the Legislature, Regular Session, 2021, known as 
-the Budget Bill, for the fiscal year ending June 30, 2022. 
-Whereas, The Governor submitted to the Legislature the 
-Executive Budget Document, dated February 10, 2021, which 
-included a Statement of the State Fund, General Revenue, setting 
-forth therein the cash balance as of July 1, 2020, and further 
-included an estimate of revenues for the fiscal year 2022 less net 
-appropriation balances forwarded and regular appropriations for 
-the fiscal year 2022; and 
-Whereas, The Governor submitted to the Legislature an 
-Executive Message dated June 24, 2021, which included a revised 
-estimate of revenues for the State Fund, General Revenue, and a 
-statement of the State Fund, General Revenue, for the fiscal year 
-2021, and further included an estimate of revenues for the fiscal 
-year 2022 less net appropriation balances forwarded and regular 
-appropriations for the fiscal year 2022; and 
+AN ACT supplementing, amending, and increasing an existing 
+item of appropriation from the State Road Fund to the 
+Department of Transportation, Division of Highways, fund 
+9017, fiscal year 2022, organization 0803, for the fiscal year 
+ending June 30, 2022. 
+Whereas, The Governor submitted to the Legislature the Executive 
+Budget Document, dated January 12, 2022, which included a 
+Statement of the State Road Fund setting forth therein the cash 
+balances and investments as of July 1, 2021, and further 
+included the revised estimate of revenues for the fiscal year 
+2022, less regular appropriations for the fiscal year 2022; and  
+Whereas, It appears from the Statement of the State Road Fund 
+there now remains an unappropriated balance in t he State 
+Treasury which is available for appropriation during the fiscal 
+year ending June 30, 2022; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2022, to fund 9017, fiscal year 2022, organization 0803, be 
+supplemented and amended by increasing an existing item of 
+appropriation as follows:  
+TITLE II – APPROPRIATIONS. 
+Sec. 2. Appropriations from state road fund. 
 ____________________ 
 
-Ch. 21] APPROPRIATIONS 2781 
+Ch. 21] APPROPRIATIONS 393 
  
-Whereas, It appears from the Executive Message dated June 
-24, 2021, Statement of the State Fund, General Revenue, there 
-remains an unappropriated balance in the State  Treasury which is 
-available for appropriation during the fiscal year ending June 30, 
-2022; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That Chapter 11, Acts of the Legislature, Regular Session, 
-2021, known as the Budget Bill, be supplemented and amended by 
-adding a new item of appropriation to Title II, Section 1 thereof, 
-the following: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
- DEPARTMENT OF ADMINISTRATION 
-27a – Division of Personnel 
- (WV Code Chapter 29) 
-Fund 0206 FY 2022 Org 0222 
-  General 
- Appro- Revenue 
+ DEPARTMENT OF TRANSPORTATION 
+111 - Division of Highways  
+(WV Code Chapters 17 and 17C) 
+Fund 9017 FY 2022 Org 0803 
+  State 
+ Appro- Road 
  priation Fund 
-1 Directed Transfer .................................... 70000 $ 500,000 
-The above appropriation for Directed Transfer (fund 0206, 
-appropriation 70000) shall be transferred to the Department of 
-Administration, Division of Personnel (fund 2440). 
+7 General Operations ................................. 27700  21,200,000 
 
-2782 APPROPRIATIONS [Ch. 22
+394 APPROPRIATIONS [Ch. 22
