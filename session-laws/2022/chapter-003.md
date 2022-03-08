@@ -1,237 +1,200 @@
 # CHAPTER 3
 
-(S. B. 1004 - By Senators Blair (Mr. President) and Baldwin) 
-[By Request of the Executive] 
+(Com. Sub. for S. B. 452 - By Senators Woodrum, Trump, 
+Woelfel, Lindsay, and Romano) 
 _________ 
-[Passed January 11, 2022; in effect from passage.] 
-[Approved by the Governor on January 12, 2022.] 
+[Passed February 25, 2022; in effect 90 days from passage] 
+[Approved by the Governor on March 8, 2022.] 
 _________ 
-AN ACT supplementing and amending the appropriations of public 
-moneys out of the Treasury in the State Fund, General Revenue, 
-by decreasing items of appropriation to the Department of 
-Health and Human Resources, Division of Health – Central 
-Office, fund 0407, fiscal year 2022, organization 0506; to the 
-Department of Health and Human Resources, Consolidated 
-Medical Services Fund, fund 0525, fiscal year 2022, 
-organization 0506; to the Department of Homeland Security, 
-Division of Corrections and Reha bilitation – West Virginia 
-Parole Board, fund 0440, fiscal year 2022, organization 0608; to 
-the Department of Homeland Security, Division of Corrections 
-and Rehabilitation – Central Office, fund 0446, fiscal year 2022, 
-organization 0608; to the Department of Homeland Security, 
-Division of Corrections and Rehabilitation – Correctional Units, 
-fund 0450, fiscal year 2022, organization 0608; to the 
-Department of Homeland Security, Division of Corrections and 
-Rehabilitation – Bureau of Juvenile Services, fund 0570, fiscal 
-year 2022, organization 0608; and to the Department of 
-Homeland Security, West Virginia State Police, fund 0453, 
-fiscal year 2022, organization 0612, and by increasing items of 
-appropriation to the Department of Economic Development, 
-Department of Economic Development – Office of the 
-Secretary, fund 0256, fiscal year 2022, organization 0307, for 
-the fiscal year ending June 30, 2022. 
-WHEREAS, The Governor submitted to the Legislature the 
-Executive Budget document, dated February 10, 2021, which 
+AN ACT to amend the code of West Virginia, 1931, as amended, 
+by adding thereto a new article, designated §55 -20-1, §55-20-
+2, §55-20-3, §55-20-4, §55-20-5, §55-20-6, §55-20-7, §55-20-
+8, §55 -20-9, and §55 -20-10, all relating to permitting civil 
+remedies for the unauthorized disclosure of intimate images; 
+providing for a short title; defining terms; providing for a civil 
+action; providing exceptions to liability; providing for 
+plaintiff’s privacy; providing for remedies; creating a statute of 
+limitations; providing for construction; providing for 
+uniformity of application and construction; and addressing 
+effective date. 
+Be it enacted by the Legislature of West Virginia: 
+ARTICLE 20. CIVIL REMEDIES FOR UNAUTHORIZED 
+DISCLOSURE OF INTIMATE IMAGES. 
+§55-20-1. Short title. 
+This article shall be known and may be cited as the Uniform 
+Civil Remedies for Unauthorized Disclosure of Intimate Images 
+Act. 
+§55-20-2. Definitions. 
+For the purposes of this article: 
 ____________________ 
 
-2588 APPROPRIATIONS [Ch. 3 
+Ch. 3] ACTIONS AND SUITS 39 
  
-included a Statement of the State Fund, General Revenue, setting 
-forth therein the cash balance as of July 1, 2020, and further 
-included an estimate of revenues for the fiscal year 2022 less net 
-appropriation balances forwarded and regular appropriations for  
-the fiscal year 2022; and 
-WHEREAS, The Governor submitted to the Legislature an 
-Executive Message dated June 24, 2021, which included a revised 
-estimate of revenues for the State Fund, General Revenue and a 
-statement of the State Fund, General Revenue for the fiscal year 
-2021, and further included an estimate of revenues for the fiscal 
-year 2022 less net appropriation balances forwarded and regular 
-appropriations for the fiscal year 2022; and 
-WHEREAS, The Governor submitted to the Legislature an 
-Executive Message dated January 11, 2022, which included a 
-revised statement of the State Fund, General Revenue for the fiscal 
-year 2022, and further included an estimate of revenues for the 
-fiscal year 2022 less net appropriation balances forwarded and 
-regular appropriations for the fiscal year 2022; and 
-WHEREAS, It appears from the Executive Message dated 
-January 11, 2022, statement of the State Fund, General Revenue 
-and this legislation there remains an unappropriated balance in the 
-State Treasury which is available for appropriation during the fiscal 
-year ending June 30, 2022; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriations for the fiscal year ending June 30, 
-2022, to fund 0407, fiscal year 2022, organization 0506 be 
-supplemented and amended by decreasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
- DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-57 – Division of Health –  
-Central Office 
+(1) “Child” means an unemancipated individual who is less 
+than 18 years of age. 
+(2) “Consent” means affirmative, conscious, and voluntary 
+authorization by an individual with legal capacity to give 
+authorization.  
+(3) “Depicted individual” means the individual whose body is 
+shown, in whole or in part, in an intimate image. 
+(4) “Disclosure” means transfer, publication, or distribution to 
+another person. 
+(5) “Harm” means physical harm, economic harm, and 
+emotional distress whether, or not accompanied by physical or 
+economic harm.  
+(6) “Identifiable” means recogn izable by a person other than 
+the depicted individual: 
+(A) From an intimate image itself; or 
+(B) From an intimate image and identifying characteristic 
+displayed in connection with the intimate image. 
+(7) “Identifying characteristic” means information that may be 
+used to identify a depicted individual. 
+(8) “Individual” means a human being. 
+(9) “Intimate image” means a photograph, film, video 
+recording, or other similar medium that shows: 
+(A) The uncovered genitals, pubic area, anus, or female post -
+pubescent nipple of a depicted individual; or 
+(B) A depicted individual engaging in or being subjected to 
+sexual conduct. 
+(10) “Parent” means an individual recognized as a parent under 
+the laws of this state other than this article. 
 
-Ch. 3] APPROPRIATIONS 2589 
+40 ACTIONS AND SUITS [Ch. 3 
  
-(WV Code Chapter 16) 
-Fund 0407 FY 2022 Org 0506 
-5 State Aid for Local and 
-  Basic Public Health Services ............ 18400  2,540,000 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0525, fiscal year 2022, organization 0506 
-be supplemented and amended by decreasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-58 – Consolidated Medical Services Fund 
-(WV Code Chapter 16) 
-Fund 0525 FY 2022 Org 0506 
-5 Institutional Facilities Operations (R) .... 33500  55,136,000 
- And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0440, fiscal year 2022, organization 0608 
-be supplemented and amended by decreasing existing items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-64 – Division of Corrections and Rehabilitation –  
-West Virginia Parole Board 
-(WV Code Chapter 62) 
-Fund 0440 FY 2022 Org 0608 
+(11) “Person” means an individual , estate, business or 
+nonprofit entity, public corporation, government or governmental 
+subdivision, agency, or instrumentality, or other legal entity. 
+(12) “Private” means:  
+(A) Created or obtained under circumstances in which the 
+depicted individual had a reasonable expectation of privacy; or 
+(B) Made accessible through theft, bribery, extortion, fraud, 
+false pretenses, voyeurism, or exceeding authorized access to an 
+account, message, file, device, resource, or property. 
+(13) “Sexual conduct” means any act set forth below but is not 
+limited to this list: 
+(A) Masturbation; 
+(B) Genital, anal, or oral sex; 
+(C) Sexual penetration of, or with, an object; 
+(D) Bestiality; or 
+(E) The transfer of semen onto a depicted individual. 
+§55-20-3. Civil action. 
+(a) Except as otherwise provided in §55 -20-4 of this code, a 
+depicted individual who is identifiable and who suffers harm from 
+a person’s intentional disclosure or threatened disclosure of an 
+intimate image that was private without the depicted individual’s 
+consent has a cause of action against the person if the person knew 
+or acted with reckless disregard for whether: 
+(1) The depicted individual did not consent to the disclosure; 
+(2) The intimate image was private; and  
+(3) The depicted individual was identifiable. 
+(b) The following conduct by a depicted individual does not 
+establish, by itself, that the individual consented to the disclosure 
 
-2590 APPROPRIATIONS [Ch. 3 
+Ch. 3] ACTIONS AND SUITS 41 
  
-  General 
- Appro- Revenue 
- priation Fund 
-1 Personal Services 
-  and Employee Benefits ..................... 00100 $ 35,397 
-4 Salaries of Members of 
-  West Virginia Parole Board .............. 22700  365,532 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0446, fiscal year 2022, organization 0608 
-be supplemented and amended by decreasing existing items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-65 – Division of Corrections and Rehabilitation –  
-Central Office 
-(WV Code Chapter 15A) 
-Fund 0446 FY 2022 Org 0608 
-  General 
- Appro- Revenue 
- priation Fund 
-1 Personal Services 
-  and Employee Benefits ..................... 00100 $ 9,181 
-2 Salary and Benefits of Cabinet Secretary and 
-3 Agency Heads ......................................... 00201  52,949 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0450, fiscal year 2022, organization 0608 
+of the intimate image which is the subject of an action under this 
+article or that the individual lacked a reasonable ex pectation of 
+privacy: 
+(1) Consent to creation of the image; or 
+(2) Previous consensual disclosure of the image. 
+(c) A depicted individual who does not consent to the sexual 
+conduct or uncovering of the part of the body in an intimate image 
+of the individual retains a reasonable expectation of privacy even 
+if the image was created when the individual was in a public place.  
+§55-20-4. Exceptions to liability. 
+(a) A person is not liable under this article if the person proves 
+the disclosure of, or threat to disclose, an intimate image was: 
+(1) Made in good faith: 
+(A) To law enforcement; 
+(B) For a legal proceeding; or 
+(C) For medical education or treatment. 
+(2) Made in good faith in the reporting or investigation of: 
+(A) Unlawful conduct; or 
+(B) Unsolicited and unwelcome conduct.  
+(3) Related to a matter of public concern or public interest; or 
+(4) Reasonably intended to assist the depicted individual. 
+(b) Subject to this section, a defendant who is a parent, legal 
+guardian, or individual with legal custody of a child is not liable 
+under this article for a disclosure or threatened disclosure of an 
+intimate image, as defined in this article, of the child. 
 
-Ch. 3] APPROPRIATIONS 2591 
+42 ACTIONS AND SUITS [Ch. 3 
  
-be supplemented and amended by decreasing existing items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-66 – Division of Corrections and Rehabilitation –  
-Correctional Units 
-(WV Code Chapter 15A) 
-Fund 0450 FY 2022 Org 0608 
-  General 
- Appro- Revenue 
- priation Fund 
-6 Charleston Correctional Center .............. 45600  1,264,967 
-7 Beckley Correctional Center ................... 49000  1,138,350 
-8 Anthony Correctional Center .................. 50400  1,981,870 
-9 Huttonsville Correctional Center ............ 51400  6,532,850 
-10 Northern Correctional Center ................. 53400  2,896,290 
-12 Prunytown Correctional Center .............. 54300  3,939,980 
-13 Corrections Academy ............................. 56900  650,236 
-15 Martinsburg Correctional Center ............ 66300  1,587,018 
-16 Parole Services ........................................ 68600  2,654,322 
-17 Special Services ...................................... 68700  2,426,911 
-18 Investigative Services  ............................. 71600  1,439,172 
-20 Salem Correctional Center ...................... 77400  4,506,415 
+(c) If a defendant asserts an exception to liability under §55 -
+20-4(b) of this code, the exception does not app ly if the plaintiff 
+proves the disclosure was: 
+(1) Prohibited by law other than this article; or 
+(2) Made for the purpose of sexual arousal, sexual gratification, 
+humiliation, degradation, or monetary or commercial gain. 
+(d) Disclosure of, or threat to disclose, an intimate image is not 
+a matter of public concern or public interest solely because the 
+depicted individual is a public figure. 
+§55-20-5. Plaintiff’s privacy. 
+In an action under this article, a plaintiff may file a motion to 
+seal with the initi al pleading or any other motion as necessary to 
+protect the identity and privacy of the plaintiff. The court may 
+make further orders as necessary to protect the identity and privacy 
+of a plaintiff. 
+§55-20-6. Remedies. 
+(a) In an action under this article, a  prevailing plaintiff may 
+recover: 
+(1) The greater of: 
+(A) Economic and noneconomic damages proximately caused 
+by the defendant’s disclosure or threatened disclosure, including 
+damages for emotional distress, whether or not accompanied by 
+other damages; or 
+(B) Statutory damages not to exceed $10,000 against each 
+defendant found liable under this article for all disclosure and 
+threatened disclosures by the defendant of which the plaintiff knew 
+or reasonably should have known when filing the action or which 
+became known during the pendency of the action. In determining 
+the amount, if any, of statutory damages under §55 -20-6(a)(1)(B) 
+of this code, consideration shall be given to the age of the parties 
+at the time of disclosure or threatened disclosure, the numb er of 
 
-2592 APPROPRIATIONS [Ch. 3 
+Ch. 3] ACTIONS AND SUITS 43 
  
-23 Parkersburg Correctional Center ............ 82800  2,799,208 
-24 St. Mary’s Correctional Center ............... 88100  5,791,626 
-25 Denmar Correctional Center ................... 88200  1,985,447 
-26 Ohio County Correctional Center ........... 88300  894,880 
-27 Mt. Olive Correctional Complex ............ 88800  9,239,500 
-28 Lakin Correctional Center ...................... 89600  4,389,960 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0570, fiscal year 2022, organization 0608 
-be su pplemented and amended by decreasing existing items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-67 – Division of Corrections and Rehabilitation –  
-Bureau of Juvenile Services 
-(WV Code Chapter 15A) 
-Fund 0570 FY 2022 Org 0608 
-  General 
- Appro- Revenue 
- priation Fund 
-1 Statewide Reporting Centers .................. 26200 $ 2,291,934 
-2 Robert L. Shell Juvenile Center .............. 26700  1,245,389 
-4 Central Office ......................................... 70100  824,135 
-6 Gene Spadaro Juvenile Center ................ 79300  1,284,482 
-8 Kenneth Honey Rubenstein 
-  Juvenile Center (R) ........................... 98000  2,409,154 
+disclosures or threatened disclosures made by the defendant, the 
+breadth of distribution of the image by the defendant, and other 
+exacerbating or mitigating factors; 
+(2) An amount equal to any monetary gain made by the 
+defendant from disclosure of the intimate image; and  
+(3) Punitive damages as allowed under the law of this state 
+other than this article. 
+(b) In an action under this article, the court may award a 
+prevailing plaintiff: 
+(1) Reasonable attorney’s fees and costs; and 
+(2) Additional relief, including injunctive relief. 
+§55-20-7. Statute of limitations. 
+(a) Any action under this article for: 
+(1) An unauthorized disclosure may not be brought later than 
+four years from the date: 
+(A) The disclosure was discovered; or  
+(B) Should have been discovered with the exercise of 
+reasonable diligence. 
+(2) A threat to disclose may not be brought later than four years 
+from the date of the threat to disclose. 
+(b) Except as otherwise provided in §55 -20-7(c) of this code, 
+this section is subject to the tolling of statutes of this state. 
+(c) In an action under §55 -20-3(a) of this code by a depicted 
+individual who was a minor on the date of the disclosure or threat 
+to disclose, the time specified in §55-20-7(a) of this code does not 
+begin to run until the depicted individual attains the age of 
+majority. 
 
-Ch. 3] APPROPRIATIONS 2593 
+44 ACTIONS AND SUITS [Ch. 3 
  
-9 Vicki Douglas Juvenile Center ............... 98100  718,034 
-11 Lorrie Yeager Jr. Juvenile Center ........... 98300  1,085,405 
-12 Sam Perdue Juvenile Center ................... 98400  1,276,758 
-13 Tiger Morton Center ............................... 98500  1,191,431 
-14 Donald R. Kuhn Juvenile Center ............ 98600  2,219,867 
-15 J.M. “Chick” Buckbee Juvenile Center .. 98700  936,345 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0453, fiscal year 2022, organization 0612 
-be supplemented and amended by decreasing existing items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-68 – West Virginia State Police  
-(WV Code Chapter 15) 
-Fund 0453 FY 2022 Org 0612 
-  General 
- Appro- Revenue 
- priation Fund 
-1 Personal Services 
-  and Employee Benefits ..................... 00100 $ 27,256,787 
-2 Salary and Benefits of Cabinet Secretary and 
-3 Agency H eads ......................................... 00201  63,053 
-4 Children’s Protection Act ....................... 09000  196,745 
-7 Trooper Class .......................................... 52100  242,420 
+§55-20-8. Construction. 
+(a) This article shall be construed to be consistent with the 
+Communications Decency Act of 1996, 47 U.S.C., Section 230. 
+(b) This article may not be construed to alter the law of thi s 
+state on sovereign immunity. 
+§55-20-9. Uniformity of application and construction. 
+In applying and construing this act, consideration must be 
+given to the need to promote uniformity of the law with respect to 
+this subject matter among states that enact it. 
+§55-20-10. Effective date. 
+This article shall apply to any cause of action, subject to this 
+article, accruing on, or after, the effective date of the article.
 
-2594 APPROPRIATIONS [Ch. 3 
- 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0256, fiscal year 2022, organization 0307 
-be supplemented and amended by increasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF ECONOMIC DEVELOPMENT 
-42 – Department of Economic Development –  
-Office of the Secretary 
-(WV Code Chapter 5B) 
-Fund 0256 FY 2022 Org 0307 
-  General 
- Appro- Revenue 
- priation Fund 
-8 Directed Transfer .................................... 70000 $ 157,500,000 
-The above appropriation for Directed Transfer (fund 0256, 
-appropriation 70000) shall be transferred to the Economic 
-Development Promotion and Closing Fund (fund 3171). 
-
-Ch. 4] APPROPRIATIONS 2595
+Ch. 4] ACTIONS AND SUITS 45
