@@ -1,32 +1,43 @@
 # CHAPTER 36
 
-(S. B. 3033 - By Senators Swope, Sypolt, Tarr, Weld, and 
-Woelfel) 
+(S. B. 723 - By Senators Blair (Mr. President) and Baldwin) 
+[By Request of the Executive] 
 _________ 
-[Passed October 14, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed March 10, 2022; in effect from passage.] 
+[Approved by the Governor on March 18, 2022.] 
 _________ 
-AN ACT to amend and reenact §1-2-3 of the Code of West 
-Virginia, 1931, as amended, relating to the composition of 
-congressional districts; and providing for congressional 
-districts.  
+AN ACT making a supplementary appropriation of public moneys 
+out of the State Treasury from the balance of moneys remaining 
+unappropriated for the fiscal year ending June 30, 2022, to the 
+Department of Agriculture - West Virginia Spay Neuter 
+Assistance Fund, fund 1481, fiscal year 2022, organization 
+1400, by supplementing and amending the appropriations for 
+the fiscal year ending June 30, 2022. 
+Whereas, The Governor has established that there now remains an 
+unappropriated balance in Department of Agriculture - West 
+Virginia Spay Neuter Assistance Fund, fund 1481, fiscal year 
+2022, organization 1400, that is available for expenditure 
+during the fiscal year ending June 30, 2022, which is hereby 
+appropriated by the terms of this supplementary appropri ation 
+bill; therefore 
 Be it enacted by the Legislature of West Virginia: 
-ARTICLE 2. APPORTIONMENT OF REPRESENTATION. 
-§1-2-3. Congressional districts. 
-The number of members to which the state is entitled in the 
-House of Representatives of the Congress of the United States are 
-apportioned among the counties of the state, arranged into two 
-congressional districts, numbered as follows: 
-First District: Boone, Braxton, Cabell, Calhoun, Clay, Fayette, 
-Gilmer, Greenbrier, Jackson, Kanawha, Lincoln, Logan, Mason, 
-McDowell, Mercer, Mingo, Monroe, Nicholas, Pendleton, 
-Pocahontas, Putnam, Raleigh, Roane, Summers, Wayne, Webster, 
-Wirt, and Wyoming. 
-Second District: Barbour, Berkeley, Brooke, Doddridge, Grant, 
-Hampshire, Hancock, Hardy, Harrison, Jefferson, Lewis, Marion, 
-Marshall, Mineral, Monongalia, Morgan, Ohio, Pleasants, Preston, 
-Randolph, Ritchie, Taylor, Tucker, Tyler, Upshur, Wetzel, and 
-Wood. 
+That the total appropriation for the fiscal year ending June 30, 
+2022, to fund 1481, fiscal year 2022, organization 1400, be 
+supplemented and amended by increasing an existing item of  
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 3. Appropriations from other funds. 
 ____________________ 
 
-3754 REDISTRICTING [Ch. 37
+Ch. 36] APPROPRIATIONS 423 
+ 
+EXECUTIVE 
+133– Department of Agriculture – 
+West Virginia Spay Neuter Assistance Fund 
+(WV Code Chapter 19) 
+Fund 1481 FY 2022 Org 1400 
+ Appro- Other 
+ priation Funds 
+1 Current Expenses .................................... 13000 $ 100,000 
+
+424 APPROPRIATIONS [Ch. 37
