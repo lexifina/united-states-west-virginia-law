@@ -1,45 +1,70 @@
 # CHAPTER 29
 
-(S. B. 3029 - By Senators Blair (Mr. President) and Baldwin) 
+(S. B. 715 - By Senators Blair (Mr. President) and Baldwin) 
 [By Request of the Executive] 
 _________ 
-[Passed October 14, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed March 10, 2022; in effect from passage.] 
+[Approved by the Governor on March 18, 2022.] 
 _________ 
-AN ACT to amend the Code of West Virginia, 1931, as amended, 
-by adding thereto a new section, designated §51-1-23, relating 
-to the creation of a Court Facilities Maintenance Fund; 
-providing for administration of the fund; providing for moneys 
-received by the fund; providing for the uses for the funds; 
-providing for collections to be from rent and other payments; 
-and providing for expenditures for specified purposes in 
-accordance with legislative appropriation. 
+AN ACT supplementing and amending the appropriations of 
+public moneys out of the State Treasury in the State Fund, 
+General Revenue, by decreasing items of appropriation to the 
+Department of Economic Development - Office of the 
+Secretary, fund 0256, fiscal year 2022, organization 0307; and 
+by increasing items of appropriation to the Department of 
+Commerce - Office of the Secretary, fund 0606, fiscal year 
+2022, organization 0327 for the fiscal year ending June 30, 
+2022. 
+Whereas, The Governor submitted the Executive Budget 
+Document to the Legislature on January 12, 2022, containing a 
+statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2021, and further included 
+the revised estimate of revenue for the fiscal year 2022, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2022; and 
+Whereas, It appears from the Governor’s Statement of the State 
+Fund, General Revenue, there now remains an unappropriated 
+balance in the State Treasury which is available for 
+appropriation during the fiscal year ending June 30, 2022; 
+therefore 
 Be it enacted by the Legislature of West Virginia: 
-ARTICLE 1. SUPREME COURT OF APPEALS. 
-§51-1-23 Court Facilities Maintenance Fund created. 
-(a) There is created within the State Treasury a special revenue 
-fund designated the Court Facilities  Maintenance Fund to be 
-administered by the West Virginia Supreme Court of Appeals. 
-(b) The fund shall consist of moneys received from rent or 
-other payments from tenants leasing space owned by the Supreme 
-Court of Appeals of West Virginia.  
-(c) All moneys deposited into the State Treasury and credited 
-to the Court Facilities Maintenance Fund shall be used to offset the 
-cost to maintain property owned by the Supreme Court of Appeals 
-of West Virginia.  
 ____________________ 
 
-Ch. 29] COURTS 2797 
+Ch. 29] APPROPRIATIONS 409 
  
-(d) All moneys collected by the administrator of the Supreme 
-Court of Appeals from rent or other payments from tenants leasing 
-space owned by the Supreme Court of Appeals of West Virginia 
-shall be deposited into the Court Facilities Maintenance Fund. 
-Expenditures from the fund shall be for the purposes set fort h in 
-subsection (c) of this section and are not authorized from 
-collections but are to be made only in accordance with 
-appropriation by the Legislature in accordance with §12-3-1 et seq. 
-of this code and upon fulfillment of the requirements of §11B-2-1  
-et seq. of this code. 
+ That the total appropriations for the fiscal year ending June 30, 
+2022, to fund 0256, fiscal year 2022, organization 0307 be 
+supplemented and amended by decreasing existing items of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+DEPARTMENT OF ECONOMIC DEVELOPMENT 
+42 – Department of Economic Development –  
+Office of the Secretary 
+(WV Code Chapter 5B) 
+Fund 0256 FY 2022 Org 0307 
+1 Personal Services 
+  and Employee Benefits ..................... 00100 $ 686,550 
+3 Current Expenses .................................... 13000  121,300 
+ And, That the total appropriations for the fiscal year ending 
+June 30, 2022, to fund 0606, fiscal year 2022, organization 0327 
+be supplemented and amended by increasing existing items of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+ DEPARTMENT OF COMMERCE 
+39 – Department of Commerce –  
+Office of the Secretary 
+(WV Code Chapter 19) 
+Fund 0606 FY 2022 Org 0327 
 
-2798 COURTS [Ch. 30
+410 APPROPRIATIONS [Ch. 29 
+ 
+  General 
+ Appro- Revenue 
+ priation Fund 
+1 Personal Services 
+  and Employee Benefits ..................... 00100 $ 686,550 
+5 Current Expenses .................................... 13000  121,300  
+
+Ch. 30] APPROPRIATIONS 411
