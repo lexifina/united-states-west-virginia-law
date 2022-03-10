@@ -1,62 +1,48 @@
 # CHAPTER 19
 
-(S. B. 3018 - By Senators Blair (Mr. President) And Baldwin) 
-[By Request of the Executive] 
+(Com. Sub. for S. B. 625 - By Senators Blair (Mr. President) 
+and Baldwin) 
 _________ 
-[Passed October 15, 2021; in effect from passage.] 
-[Approved by the Governor on October 22, 2021.] 
+[Passed March 10, 2022; in effect from passage.] 
+[Approved by the Governor with objections on March 18, 2022.] 
 _________ 
 AN ACT making a supplementary appropriation of public moneys 
-out of the Treasury from the balance of moneys remaining as 
-an unappropriated balance in the State Fund, General Revenue, 
-by adding a new item of appropriation and increasing the 
-expenditure, to the Department of Education, State Board of 
-Education, State Department of Education, fund 0313, fiscal 
-year 2022, organization 0402, by supplementing and amending 
-Chapter 11, Acts of the Legislature, Regular Session, 2021, 
-known as the Budget Bill, for the fiscal year ending June 30, 
-2022. 
-Whereas, The Governor submitted to the Legislature the 
-Executive Budget Document, dated February 10, 2021, which 
-included a Statement of the State Fund, General Revenue, s etting 
-forth therein the cash balance as of July 1, 2020, and further 
-included an estimate of revenues for the fiscal year 2022 less net 
-appropriation balances forwarded and regular appropriations for 
-the fiscal year 2022; and  
-Whereas, The Governor submitted to the Legislature an 
-Executive Message dated June 24, 2021, which included a revised 
-estimate of revenues for the State Fund, General Revenue, and a 
-Statement of the State Fund, General Revenue, for the fiscal year 
-2021, and further included an estimate of revenues for the fiscal 
-year 2022 less net appropriation balances forwarded and regular 
-appropriations for the fiscal year 2022; and 
+out of the State Treasury from the balance of moneys remaining 
+unappropriated for the fiscal year ending June 30, 2022, to the 
+Department of Health and Human Resources, Division of 
+Health – The Vital Statistics Account, fund 5144, fiscal year 
+2022, organization 0506, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2022. 
+Whereas, The Governor has established that there now remains an 
+unappropriated balance in the Department of Health and 
+Human Resources, Division of Health – The Vital Statistics 
+Account, fund 5144, fiscal year 2022, organization 0506, that 
+is available for expenditure during the fiscal year ending June 
+30, 2022, which is hereby appropriated by the terms of this 
+supplementary appropriation bill; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2022, to fund 5144, fiscal year 2022, organization 0506, be 
+supplemented and amended by increasing existing items of 
+appropriation as follows: 
+TITLE II – APPROPRIATIONS. 
+Sec. 3. Appropriations from other funds. 
+ DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
 ____________________ 
 
-Ch. 19] APPROPRIATIONS 2777 
+Ch. 19] APPROPRIATIONS 389 
  
-Whereas, It appears from the Executive Message dated June 
-24, 2021, Statement of the State Fund, General Revenue, the re 
-remains an unappropriated balance in the State Treasury which is 
-available for appropriation during the fiscal year ending June 30, 
-2022; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That Chapter 11, Acts of the Legislature, Regular Sess ion, 
-2021, known as the Budget Bill, be supplemented and amended by 
-adding a new item of appropriation to Title II, Section 1 thereof, 
-the following: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
- DEPARTMENT OF EDUCATION 
-45 – State Board of Education – 
-State Department of Education 
- (WV Code Chapters 18 and 18A) 
-Fund 0313 FY 2022 Org 0402 
-  General 
- Appro- Revenue 
- priation Fund 
-26a Directed Transfer .................................... 70000 $ 250,000 
-The above appropriation for Directed Transfer (fund 0313, 
-appropriation 70000) shall be transferred to the West Virginia 
-Professional Charter School Board Fund (fund 3928). 
+ 
+*NOTE: The Governor struck out Appropriation Number “01300 ” on 
+line three . 
+205 - Division of Health – 
+The Vital Statistics Account 
+ (WV Code Chapter 16) 
+Fund 5144 FY 2022 Org 0506 
+ Appro- Other 
+ priation Funds 
+1 Personal Services 
+  and Employee Benefits ..................... 00100 $ 108,000 
+3 Current Expenses .................................. *01300  800,000 
 
-2778 APPROPRIATIONS [Ch. 20
+390 APPROPRIATIONS [Ch. 20
