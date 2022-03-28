@@ -1,66 +1,68 @@
 # CHAPTER 5
 
-(S. B. 1006 - By Senators Blair (Mr. President) and Baldwin) 
-[By Request of the Executive] 
+(Com. Sub. for S. B. 242 - By Senator Sypolt) 
 _________ 
-[Passed January 11, 2022; in effect from passage.] 
-[Approved by the Governor on January 12, 2022.] 
+[Passed March 11, 2022; in effect 90 days from passage] 
+[Approved by the Governor on March 28, 2022.] 
 _________ 
-AN ACT supplementing and amending the appropriations of public 
-moneys out of the Treasury from the balance of moneys 
-remaining as an unappropriated balance in the State Fund, 
-General Revenue, to the Department of Economic Development, 
-Department of Economic Development – Office of the 
-Secretary, fund 0256, fiscal year 2022, organization 0307, by 
-supplementing and amending the appropriations for the fiscal 
-year ending June 30, 2022. 
-WHEREAS, The Governor submitted to the Legislature the 
-Executive B udget document, dated February 10, 2021, which 
-included a Statement of the State Fund, General Revenue, setting 
-forth therein the cash balance as of July 1, 2020, and further 
-included an estimate of revenues for the fiscal year 2022 less net 
-appropriation balances forwarded and regular appropriations for 
-the fiscal year 2022; and 
-WHEREAS, The Governor submitted to the Legislature an 
-Executive Message dated June 24, 2021, which included a revised 
-estimate of revenues for the State Fund, General Revenue and a 
-statement of the State Fund, General Revenue for the fiscal year 
-2021, and further included an estimate of revenues for the fiscal 
-year 2022 less net appropriation balances forwarded and regular 
-appropriations for the fiscal year 2022; and 
-WHEREAS, The Governor submitted to the Legislature an 
-Executive Message dated January 11, 2022, whi ch included a 
+AN ACT to amend and reenact §8A -7-10 of the Code of West 
+Virginia, 1931, as amended, relating to municipal and county 
+ordinances generally; prohibiting ordinances that prevent or 
+limit a landowner’s complete use of natural resources or real 
+property for farm or agricultural operations outside of 
+municipalities or urban areas. 
+Be it enacted by the Legislature of West Virginia: 
+ARTICLE 7. ZONING ORDINANCE. 
+§8A-7-10. Effect of enacted zoning ordinance. 
+(a) After enactment of a zoning ordinance by a municipality or 
+county, all subsequent land development shall be done in 
+accordance with the provisions of the zoning ordinance. 
+(b) All zoning ordinances, and all amendments, supplements 
+and changes thereto, legally adopted under any prior enabling acts, 
+and all actions taken  under the authority of any such ordinances, 
+are hereby validated and continued in effect until amended or 
+repealed by action of the governing body of the municipality or the 
+county taken under authority of this article. These ordinances shall 
+have the sam e effect as though previously adopted as a 
+comprehensive plan of land use or parts thereof. 
+(c) Land, buildings or structures in use when a zoning 
+ordinance is enacted may continue the same use and that use may 
+not be prohibited by the zoning ordinance so long as the use of the 
 ____________________ 
 
-2604 APPROPRIATIONS [Ch. 5 
+50 AGRICULTURE [Ch. 5 
  
-revised statement of the State Fund, General Revenue for the fiscal 
-year 2022, and further included an estimate of revenues for the 
-fiscal year 2022 less net appropriation balances forwarded and 
-regular appropriations for the fiscal year 2022; and 
-WHEREAS, It appears from the Executive Message dated 
-January 11, 2022, statement of the State Fund, General Revenue 
-and this legislation there remains an unappropriated balance in the 
-State Treasury which is available for appropriation during the fiscal 
-year ending June 30, 2022; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2022, to fund 0256, fiscal year 2022, organization 0307, be 
-supplemented and amended by increasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
- DEPARTMENT OF ECONOMIC DEVELOPMENT 
-42 – Department of Economic Development – 
-Office of the Secretary 
-(WV Code Chapter 5B) 
-Fund 0256 FY 2022 Org 0307 
-  General 
- Appro- Revenue 
- priation Fund 
-8 Directed Transfer .................................... 70000  15,000,000 
- The above appropriation for Directed Transfer (fund 0256, 
-appropriation 70000) shall be transferred to the Economic 
-Development Promotion and Closing Fund (3171). 
+land, buildings or structures is maintained, and no zoning 
+ordinance may prohibit alterations or additions to or replacement 
+of buildings or structures owned by any farm, industry or 
+manufacturer, or the use of land presently owned by any farm, 
+industry or manufacturer but not used for agricultural, industrial or 
+manufacturing purposes, or the use or acquisition of additional land 
+which may be required for the protection, continuing development 
+or expansion of any agricultural, indust rial or manufacturing 
+operation of any present or future satellite agricultural, industrial 
+or manufacturing use. A zoning ordinance may provide for the 
+enlargement or extension of a nonconforming use, or the change 
+from one nonconforming use to another. 
+(d) If a use of a property that does not conform to the zoning 
+ordinance has ceased and the property has been vacant for one -
+year, abandonment will be presumed unless the owner of the 
+property can show that the property has not been abandoned: 
+Provided, That neither the absence of natural resources extraction 
+or harvesting nor the absence of any particular agricultural, 
+industrial or manufacturing process may be construed as 
+abandonment of the use. If the property is shown to be abandoned, 
+then any future us e of the land, buildings or structures shall 
+conform with the provisions of the zoning ordinance regulating the 
+use where the land, buildings or structures are located, unless the 
+property is a duly designated historic landmark, historic site or 
+historic district. 
+(e) Nothing in this chapter authorizes an ordinance, rule or 
+regulation preventing or limiting, outside of municipalities or 
+urban areas, the complete use (i) of natural resources by the owner; 
+or (ii) of a tract or contiguous tracts of land of any size for a farm 
+or agricultural operation as defined in §19-19-2 by the owner. For 
+purposes of this article, agritourism includes, but is not limited to, 
+the definition set forth in §19-36-2.
 
-Ch. 6] TAXATION 2605
+Ch. 6] AGRICULTURE 51
