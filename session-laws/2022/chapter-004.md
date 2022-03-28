@@ -1,236 +1,135 @@
 # CHAPTER 4
 
-(S. B. 1005 - By Senators Blair (Mr. President) and Baldwin) 
-[By Request of the Executive] 
+(Com. Sub. for H. B. 4629 - By Delegates Steele, Hanshaw 
+(Mr. Speaker), Summers, Espinosa, Ellington, Householder, 
+Foster, D. Jeffries, Barrett, Maynor, and Criss) 
 _________ 
-[Passed January 11, 2022; in effect from passage.] 
-[Approved by the Governor on January 12, 2022.] 
+[Passed March 12, 2022; in effect ninety days from passage.] 
+[Approved by the Governor on March 28, 2022.] 
 _________ 
-AN ACT expiring funds to the unappropriated surplus balance in the 
-State Fund, General Revenue, for the fiscal year ending June 30, 
-2022, in the amount of $157,500,000 from the balance of 
-moneys remaining as an unappropriated balance in Federal 
-Funds to the Executive, Governor’s Office, Coronavirus State 
-Fiscal Recovery Fund, fund 8823, organization 0100, and 
-making a supplementary appropriation of public moneys out of 
-the Treasury from the unappropriated surplus balance in the 
-State Fund, General Revenue, for the fiscal year ending June 30, 
-2022 to the Department of Health and Human Resources, 
-Division of Heath – Central Office, fund 0407, fiscal year 2022, 
-organization 0506; to the Department of Health and Human 
-Resources, Consolidated Medical Services Fund, fund 0525, 
-fiscal year 2022, organization 0506; to the Department of 
-Homeland Security, Division of Corrections and Rehabilitation 
-– West Virginia Parole Board, fund 0440, fiscal year 2022, 
-organization 0608; to the Department of Homeland Security, 
-Division of Corrections and Rehabilitation – Central Office, 
-fund 0446, fiscal year 2022, organization 0608; to the 
-Department of Homeland Security, Division of Corrections and 
-Rehabilitation – Correctional Units, fund 0450, fiscal year 2022, 
-organization 0608; to the Department of Homeland Security, 
-Division of Corrections and Rehabilitation – Bureau of Juvenile 
-Services, fund 0570, fiscal year 2022, organization 0608; and to 
-the Department of Homeland Security, West Virginia State 
-Police, fund 0453, fiscal year 2022, organization 0612. 
+AN ACT to amend and r eenact §55 -17-3 of the Code of West 
+Virginia, 1931, as amended; and to amend said code by adding 
+thereto a new section, designated §55 -17-3a, all relating to 
+actions against the State of West Virginia; providing for 
+expiration of notice of intent to instit ute an action where an 
+action has not been instituted within the prescribed time period; 
+requiring complaining party or parties to provide a new notice; 
+requiring new notices to be accompanied by the required fee 
+payable to the attorney general or chief of ficer of the state 
+agency; providing that applicable statute of limitations is not 
+tolled during second or subsequent notices; prohibiting a court 
+from issuing a writ of mandamus, a writ of prohibition or an 
+injunction against the Legislature under the sep aration of 
+powers provision of the state constitution; prohibiting the 
+naming of the Legislature or its presiding officers in any action 
+challenging the constitutionality of a statute under the 
+separation of powers provision of the state constitution; 
+requiring dismissal of such actions or dismissal of the 
+improperly joined parties; and providing for retrospective and 
+retroactive application of prohibitions to all actions pending at 
+the time of the enactment of this bill. 
+Be it enacted by the Legislature of West Virginia: 
+ARTICLE 17. PROCEDURES FOR CERTAIN ACTIONS 
+AGAINST THE STATE. 
 ____________________ 
 
-2596 APPROPRIATIONS [Ch. 4 
+46 ACTIONS AND SUITS [Ch. 4 
  
-WHEREAS, The Governor finds the account balance in the 
-Executive, Governor’s Office, Coronavirus State Fiscal Recovery 
-Fund, fund 8823, organization 0100 exceeds that which is 
-necessary for the purposes for which the a ccount was established; 
-and  
-WHEREAS, The Governor submitted to the Legislature an 
-Executive Message dated January 10, 2022, which included a 
-statement of the State Fund, General Revenue for the fiscal year 
-2022, and further included an estimate of revenue s for the fiscal 
-year 2022 less net appropriation balances forwarded and regular 
-appropriations for the fiscal year 2022; and 
-WHEREAS, It appears from the Executive Message dated 
-January 11, 2022, statement of the State Fund, General Revenue 
-and this legis lation there remains an unappropriated surplus 
-balance in the State Treasury which is available for appropriation 
-during the fiscal year ending June 30, 2022; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the balance of the federal funds out of the Treasury 
-remaining unappropriated for the fiscal year ending June 30, 2022, 
-to the Executive, Governor’s Office, Coronavirus State Fiscal 
-Recovery Fund, fund 8823, organization 0100, be decreased by 
-expiring the amount of $157,500,000 to the unappropriated surplus 
-balance of the State Fund, General Revenue to be available for 
-appropriation during the fiscal year ending June 30, 2022; 
-That the total appropriations for the fiscal year ending June 30, 
-2022, to fund 0407, fiscal year 2022, organiza tion 0506 be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-57 – Division of Health –  
-Central Office 
+§55-17-3. Preliminary procedures; service on Attorney 
+General; notice to the Legislature. 
+(a)(1) Notwithstanding any provision of law to the contrary, at 
+least 30 days prior to the institution of an action against a 
+governmental agency, the complaining party or parties shall 
+provide the chief officer of the governmental agency and the 
+Attorney General written notice, by certified mail, return receipt 
+requested, of the alleged claim and the relief desired. Upon receipt, 
+the chief officer of the governmental agency shall immediately 
+forward a copy of the notice to the President of the Senate and the 
+Speaker of the House of Delegates. The provisions of this 
+subdivision do not apply in actions seeking injunctive relief where 
+the court finds that irreparable harm would have occurred if the 
+institution of the action was delayed by the provisions of this 
+subsection. 
+(2) The written notice to the chief officer of the governmental 
+agency and the Attorney General required by subdivision (1) of this 
+subsection is considered to be provided on the date of mailing of 
+the notice by certified mail, return receipt requested. If the written 
+notice is provided to the chief officer of the governmental agency 
+as required by subdivision (1) of this subsection, any applicable 
+statute of limitations is tolled for 30 days from the date the notice 
+is provided and, if received by the governmental agency as 
+evidenced by the return receipt of the certified mail,  for 30 days 
+from the date of the returned receipt. 
+(3) A copy of any complaint filed in an action as defined in 
+§55-17-2 of this code shall be served on the Attorney General. 
+(b) (1) Notwithstanding any procedural rule or any provision 
+of this code to the  contrary in an action instituted against a 
+governmental agency that seeks a judgment, as defined in §55-17-
+2 of this code, the chief officer of the governmental agency which 
+is named a party to the action shall, upon receipt of service, 
+immediately give w ritten notice thereof, together with a copy of 
+the complaint filed, to the President of the Senate and the Speaker 
+of the House of Delegates. 
 
-Ch. 4] APPROPRIATIONS 2597 
+Ch. 4] ACTIONS AND SUITS 47 
  
-(WV Code Chapter 16) 
-Fund 0407 FY 2022 Org 0506 
-5a State Aid for Local and Basic Public 
-  Health Services – Surplus ................. 18499  2,540,000 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0525, fiscal year 2022, organization 0506 
-be supplemented and amended by adding a new item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-58 – Consolidated Medical Services Fund 
-(WV Code Chapter 16) 
-Fund 0525 FY 2022 Org 0506 
-6a Institutional Facilities Operations – 
-  Surplus .............................................. 63200  55,136,000 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0440, fiscal year 2022, organization 0608 
-be supplemented and amended by adding new items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-64 – Division of Corrections and Rehabilitation –  
-West Virginia Parole Board 
-(WV Code Chapter 62) 
+(2) Upon request, the chief officer of the governmental agency 
+shall furnish the President of the Senate and Speaker of the House 
+with copies of pleadings filed and discovery produced in the 
+proceeding and other documents, information, and periodic reports 
+relating to the proceeding as may be requested. 
+(3) The chief officer of a governmental agency who fails 
+without good cause to comply with the provisions of this 
+subsection is guilty of misfeasance. This subsection does not 
+require a notice or report to the President of the Senate and the 
+Speaker of the House that no action has been instituted or is 
+pending against a governmental agency during a specified period. 
+(c) The requirements for notice and delivery of pleadings and 
+other documents to the President of the Senate or Speaker of the 
+House of Delegates pursuant to the provisions of this section do not 
+constitute a waiver of any constitutional immunity or protection 
+that proscribes or limits actions, suits, or proceedings against the 
+Legislature or the State of West Virginia. 
+(d) The exercise of authority granted by the provisions of this 
+section does not subje ct the Legislature or any member of the 
+Legislature to any terms of a judgment. 
+(e) If 90 days elapse after service of notice required by 
+subsection (a) of this section has been effected and action has not 
+been instituted, then the notice shall be considered to have expired, 
+and before an action may be instituted, the complaining party or 
+parties must provide new notice as required by subsection (a) of 
+this section which shall be accompanied by a second or subsequent 
+notice fee of $250 to the attorney gener al and by a second or 
+subsequent notice fee of $250 to the chief officer of the 
+governmental agency: Provided, That no further tolling of any 
+applicable statute of limitations shall occur during any second or 
+subsequent notice. 
+§55-17-3a. Legislature and i ts presiding officers never to be 
+named as parties to a civil action in court. 
+(a)  Article V of the Constitution of West Virginia provides 
+that the legislative, executive, and judicial departments of the 
+government of West Virginia shall be separate and distinct, so that 
 
-2598 APPROPRIATIONS [Ch. 4 
+48 ACTIONS AND SUITS [Ch. 4 
  
-Fund 0440 FY 2022 Org 0608 
-  General 
- Appro- Revenue 
- priation Fund 
-1a Personal Services and Employee Benefits – 
-  Surplus .............................................. 24301 $ 35,397 
-4a Salaries of Members of West Virginia 
-  Parole Board - Surplus...................... 22799  365,532 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0446, fiscal year 2022, organization 0608 
-be supplemented and amended by adding new items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-65 – Division of Corrections and Rehabilitation –  
-Central Office 
-(WV Code Chapter 15A) 
-Fund 0446 FY 2022 Org 0608 
-  General 
- Appro- Revenue 
- priation Fund 
-1a Personal Services and Employee Benefits – 
-  Surplus .............................................. 24301 $ 9,181 
-3a Salary and Benefits of Cabinet Secretary and 
-3b  Agency Heads - Surplus ................... 00299  52,949 
+neither shall exercise the powers properly belonging to either of the 
+others. 
+(b) It is an unconstitutional violation of the separation of 
+powers mandated by Article V of the Constitution of West Virginia 
+for: 
+(1) Any court of this state to issue a writ of mandamus, a writ 
+of prohibition, or an injunction against the Legislature; or 
+(2) Any person to name the Legislature or the presiding officers 
+thereof, in any action challenging the constitutionality of a statute. 
+(c) Pursuant to the separation of powers required by Article V 
+of the West Virginia Constitution, if any suit is filed seeking relief 
+under subdivision (1), subsection (a) of this section, or if any suit 
+is filed naming the legislature, or the presiding officers thereof, in 
+violation of the provisions of subdivision (2), subsection (a) of this 
+section, the court must, upon motion, summarily dismiss the action, 
+or dismiss the parties improperly joined. 
+(c) This section shall be applied retrospectively and 
+retroactively to all actions pending at the time of the enactment of 
+this section.
 
-Ch. 4] APPROPRIATIONS 2599 
- 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0450, fiscal year 2022, organization 0608 
-be supplemented and amended by adding new items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-66 – Division of Corrections and Rehabilitation –  
-Correctional Units 
-(WV Code Chapter 15A) 
-Fund 0450 FY 2022 Org 0608 
-  General 
- Appro- Revenue 
- priation Fund 
-4a Huttonsville Correctional Center – 
-  Surplus .............................................. 28500  6,532,850 
-6a Charleston Correctional Center – 
-  Surplus .............................................. 45699  1,264,967 
-7a Beckley Correctional Center - Surplus ...... 45099  1,138,350 
-8a Anthony Correctional Center - Surplus ..... 50499  1,981,870 
-10a Northern Correctional Center - Surplus .... 53499  2,896,290 
-12a Pruntytown Correctional Center – 
-  Surplus .............................................. 54399  3,939,980 
-13a Corrections Academy - Surplus .............. 56999  650,236 
-15a Martinsburg Correctional Center – 
- Surplus .................................................... 66399  1,587,018 
-
-2600 APPROPRIATIONS [Ch. 4 
- 
-16a Parole Services - Surplus ........................ 68699  2,654,322 
-17a Special Services - Surplus ...................... 68799  2,426,911 
-18a Investigative Services - Surplus .............. 71699  1,439,172 
-20a Salem Correctional Center - Surplus ...... 77499  4,506,415 
-23a Parkersburg Correctional Center – 
- Surplus .................................................... 82899  2,799,208 
-24a St. Mary’s Correctional Center – 
- Surplus .................................................... 88199  5,791,626 
-25a Denmar Correctional Center - Surplus ... 88299  1,985,447 
-26a Ohio County Correctional Center – 
- Surplus .................................................. 883v99  894,880 
-27a Mt. Olive Correctional Complex – 
- Surplus .................................................... 88899  9,239,500 
-28a Lakin Correctional Center - Surplus ....... 89699  4,389,960 
-And, That the total appropriations for the fiscal year ending 
-June 30, 2022, to fund 0570, fiscal year 2022, organization 0608 
-be supplemented and amended by adding new items of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HOMELAND SECURITY 
-67 – Division of Corrections and Rehabilitation –  
-Bureau of Juvenile Services 
-(WV Code Chapter 15A) 
-Fund 0570 FY 2022 Org 0608 
-
-Ch. 4] APPROPRIATIONS 2601 
- 
-  General 
- Appro- Revenue 
- priation Fund 
-1a Statewide Reporting Centers – 
-  Surplus .............................................. 26299 $ 2,291,934 
-2a Robert L. Shell Juvenile Center – 
-  Surplus .............................................. 26799  1,245,389 
-4a Central Office - Surplus  ......................... 70199  824,135 
-6a Gene Spadaro Juvenile Center – 
-  Surplus .............................................. 79399  1,284,482 
-8a Kenneth Honey Rubenstein 
-  Juvenile Center –Surplus .................. 98099  2,409,154 
- 
-9a Vicki Douglas Juvenile Center – 
-  Surplus .............................................. 98199  718,034 
-11a Lorrie Yeager Jr. Juvenile Center – 
-  Surplus .............................................. 98399  1,085,405 
-12a Sam Perdue Juvenile Center - Surplus .... 98499  1,276,758 
-13a Tiger Morton Center - Surplus ............... 98599  1,191,431 
-14a Donald R. Kuhn Juvenile Center – 
-  Surplus .............................................. 98699  2,219,867 
-15a J.M. “Chick” Buckbee Juvenile Center – 
-  Surplus .............................................. 98799  936,345 
- And, That the total appropriations for the fiscal year ending June 
-30, 2022, to fund 0453, fiscal year 2022, organization 0612 be 
-supplemented and amended by adding new items of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-
-2602 APPROPRIATIONS [Ch. 4 
- 
-DEPARTMENT OF HOMELAND SECURITY 
-68 – West Virginia State Police  
-(WV Code Chapter 15) 
-Fund 0453 FY 2022 Org 0612 
-  General 
- Appro- Revenue 
- priation Fund 
-1a Personal Services and Employee Benefits – 
-  Surplus .............................................. 24399 $ 27,256,787 
-3a Salary and Benefits of Cabinet Secretary and 
-3b  Agency Heads - Surplus ................... 02099  63,053 
-4a Children’s Protection Act - Surplus ........ 09099  196,745 
-7a Trooper Class - Surplus .......................... 66000  242,420 
-
-Ch. 5] APPROPRIATIONS 2603
+Ch. 5] AGRICULTURE 49
