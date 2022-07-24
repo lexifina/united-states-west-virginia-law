@@ -1,135 +1,203 @@
 # CHAPTER 4
 
-(Com. Sub. for H. B. 4629 - By Delegates Steele, Hanshaw 
-(Mr. Speaker), Summers, Espinosa, Ellington, Householder, 
-Foster, D. Jeffries, Barrett, Maynor, and Criss) 
+(S. B. 2009 - By Senators Blair (Mr. President) and Baldwin) 
+[By Request of the Executive] 
 _________ 
-[Passed March 12, 2022; in effect ninety days from passage.] 
-[Approved by the Governor on March 28, 2022.] 
+[Passed April 25, 2022; in effect 90 days from passage (July 24, 2022).] 
+[Approved by the Governor on May 3, 2022.] 
 _________ 
-AN ACT to amend and r eenact §55 -17-3 of the Code of West 
-Virginia, 1931, as amended; and to amend said code by adding 
-thereto a new section, designated §55 -17-3a, all relating to 
-actions against the State of West Virginia; providing for 
-expiration of notice of intent to instit ute an action where an 
-action has not been instituted within the prescribed time period; 
-requiring complaining party or parties to provide a new notice; 
-requiring new notices to be accompanied by the required fee 
-payable to the attorney general or chief of ficer of the state 
-agency; providing that applicable statute of limitations is not 
-tolled during second or subsequent notices; prohibiting a court 
-from issuing a writ of mandamus, a writ of prohibition or an 
-injunction against the Legislature under the sep aration of 
-powers provision of the state constitution; prohibiting the 
-naming of the Legislature or its presiding officers in any action 
-challenging the constitutionality of a statute under the 
-separation of powers provision of the state constitution; 
-requiring dismissal of such actions or dismissal of the 
-improperly joined parties; and providing for retrospective and 
-retroactive application of prohibitions to all actions pending at 
-the time of the enactment of this bill. 
-Be it enacted by the Legislature of West Virginia: 
-ARTICLE 17. PROCEDURES FOR CERTAIN ACTIONS 
-AGAINST THE STATE. 
+AN ACT to amend and reenact §18-2-7f of the Code of West 
+Virginia, 1931, as amended, relating to establishing alternative 
+educational opportunities for elective course credit; requiring 
+the state board to establish, develop, and maintain a program 
+whereby students can earn elective course credit for extended 
+learning opportunities that take place outside of the traditional 
+classroom setting; specifying minimum entities eligible to 
+provide extended learning opportunity programs; requiring 
+individuals or entities seeking certification as an eligible 
+extended learning opportunity program to successfully 
+complete an application process; imposing requirements on 
+extended learning opportunity providers pertaining to 
+compliance with applicable federal and state health and safety 
+laws and regulations, compliance with standards and 
+safeguards provided by the West Virginia Board of Education, 
+background checks for key personnel or instructional staff, and 
+proof of insurance; addressing the denial of a program 
+application; providing for monitoring, evaluation, and 
+inspection of approved programs; allowing extension  of 
+approval or disqualification for violation of state law or state 
+board policies; allowing appeal of disqualification; requiring 
+the county boards of education to adopt an alternative 
+educational opportunities policy that facilitates 
+implementation and participation; requiring parental or legal 
+guardian approval for participation of student under 18 years 
+of age; allowing students transferring schools to request 
 ____________________ 
 
-46 ACTIONS AND SUITS [Ch. 4 
+2642 EDUCATION [Ch. 4 
  
-§55-17-3. Preliminary procedures; service on Attorney 
-General; notice to the Legislature. 
-(a)(1) Notwithstanding any provision of law to the contrary, at 
-least 30 days prior to the institution of an action against a 
-governmental agency, the complaining party or parties shall 
-provide the chief officer of the governmental agency and the 
-Attorney General written notice, by certified mail, return receipt 
-requested, of the alleged claim and the relief desired. Upon receipt, 
-the chief officer of the governmental agency shall immediately 
-forward a copy of the notice to the President of the Senate and the 
-Speaker of the House of Delegates. The provisions of this 
-subdivision do not apply in actions seeking injunctive relief where 
-the court finds that irreparable harm would have occurred if the 
-institution of the action was delayed by the provisions of this 
-subsection. 
-(2) The written notice to the chief officer of the governmental 
-agency and the Attorney General required by subdivision (1) of this 
-subsection is considered to be provided on the date of mailing of 
-the notice by certified mail, return receipt requested. If the written 
-notice is provided to the chief officer of the governmental agency 
-as required by subdivision (1) of this subsection, any applicable 
-statute of limitations is tolled for 30 days from the date the notice 
-is provided and, if received by the governmental agency as 
-evidenced by the return receipt of the certified mail,  for 30 days 
-from the date of the returned receipt. 
-(3) A copy of any complaint filed in an action as defined in 
-§55-17-2 of this code shall be served on the Attorney General. 
-(b) (1) Notwithstanding any procedural rule or any provision 
-of this code to the  contrary in an action instituted against a 
-governmental agency that seeks a judgment, as defined in §55-17-
-2 of this code, the chief officer of the governmental agency which 
-is named a party to the action shall, upon receipt of service, 
-immediately give w ritten notice thereof, together with a copy of 
-the complaint filed, to the President of the Senate and the Speaker 
-of the House of Delegates. 
+acceptance of elective course credits awarded for program 
+completion; addressing transportation to and from an approved 
+program; allowing auditing of approved programs at any time 
+and disqualification for not meeting certain provisions; and 
+requiring report to the Legislative Oversight Commission on 
+Education Accountability with respect to the implementation 
+of extended learning opportunity programs. 
+Be it enacted by the Legislature of West Virginia: 
+ARTICLE 2. STATE BOARD OF EDUCATION. 
+§18-2-7f. Alternative educational opportunities for elective 
+course credit. 
+(a) The Legislature finds and declares that:  
+(1) Programs outside of the traditional classroom have 
+educational value; 
+(2) Many entities, including, but not limited to, nonprofit 
+organizations, afterschool programs, businesses, and trade 
+associations may have an interest in offering programs  outside of 
+the traditional classroom that are attractive to students and contain 
+educational value; 
+(3) Learning opportunities that are designed to address the 
+interests and aptitudes of the individual student will enable students 
+to discover, develop, and apply their individual talents to realize 
+their full potential; 
+(4) Policies that allow for educational opportunities outside of 
+the traditional classroom exist in other states; 
+(5) Providing credit for alternative educational opportunities 
+will enrich the learning environment of students and develop well-
+rounded individuals ready for a life of learning, productive work, 
+and community involvement. 
+(b) Program established. — The State Board of Education shall 
+establish, develop, and maintain a program whereby students can 
 
-Ch. 4] ACTIONS AND SUITS 47 
+Ch. 4] EDUCATION 2643 
  
-(2) Upon request, the chief officer of the governmental agency 
-shall furnish the President of the Senate and Speaker of the House 
-with copies of pleadings filed and discovery produced in the 
-proceeding and other documents, information, and periodic reports 
-relating to the proceeding as may be requested. 
-(3) The chief officer of a governmental agency who fails 
-without good cause to comply with the provisions of this 
-subsection is guilty of misfeasance. This subsection does not 
-require a notice or report to the President of the Senate and the 
-Speaker of the House that no action has been instituted or is 
-pending against a governmental agency during a specified period. 
-(c) The requirements for notice and delivery of pleadings and 
-other documents to the President of the Senate or Speaker of the 
-House of Delegates pursuant to the provisions of this section do not 
-constitute a waiver of any constitutional immunity or protection 
-that proscribes or limits actions, suits, or proceedings against the 
-Legislature or the State of West Virginia. 
-(d) The exercise of authority granted by the provisions of this 
-section does not subje ct the Legislature or any member of the 
-Legislature to any terms of a judgment. 
-(e) If 90 days elapse after service of notice required by 
-subsection (a) of this section has been effected and action has not 
-been instituted, then the notice shall be considered to have expired, 
-and before an action may be instituted, the complaining party or 
-parties must provide new notice as required by subsection (a) of 
-this section which shall be accompanied by a second or subsequent 
-notice fee of $250 to the attorney gener al and by a second or 
-subsequent notice fee of $250 to the chief officer of the 
-governmental agency: Provided, That no further tolling of any 
-applicable statute of limitations shall occur during any second or 
-subsequent notice. 
-§55-17-3a. Legislature and i ts presiding officers never to be 
-named as parties to a civil action in court. 
-(a)  Article V of the Constitution of West Virginia provides 
-that the legislative, executive, and judicial departments of the 
-government of West Virginia shall be separate and distinct, so that 
+earn elective course credit for extended learning opportunities that 
+take place outside of the traditional classroom setting. In 
+accordance with the requirements of this section, the State Board 
+of Education shall permit any high school student to receive up to 
+six elective course credits towards graduation for participating and 
+completing any approved extended learning opportunity program. 
+(c) Eligibility of extended learning opportunity programs. — 
+Entities eligible to provide extended learning opportunity programs 
+within a county shall be broadly defined and shall include, but are 
+not limited to, the following: 
+(1) Nonprofit organizations; 
+(2) Businesses with established locations in the state; 
+(3) Trade associations; 
+(4) Parents of students involved in programs that may 
+otherwise qualify as an alternative educational program; 
+(5) Teachers involved in programs outside of the traditional 
+classroom; and 
+(6) School personnel involved in programs outside of the 
+traditional classroom. 
+In order to be certified as an eligible extended learning 
+opportunity program, an individual or entity shall successfully 
+complete an application process as established by the State Board 
+of Education pursuant to the requirements of this section.  
+(d) Application process. — An extended learning opportunity 
+program shall qualify for elective course credit if it has been 
+approved by the State Board of Education. Individuals or entities 
+seeking program accreditation shall complete an application form 
+promulgated by the board, which shall include the following 
+application criteria: 
+(1) A general explanation of the program’s qualifications and 
+benefits; 
 
-48 ACTIONS AND SUITS [Ch. 4 
+2644 EDUCATION [Ch. 4 
  
-neither shall exercise the powers properly belonging to either of the 
-others. 
-(b) It is an unconstitutional violation of the separation of 
-powers mandated by Article V of the Constitution of West Virginia 
-for: 
-(1) Any court of this state to issue a writ of mandamus, a writ 
-of prohibition, or an injunction against the Legislature; or 
-(2) Any person to name the Legislature or the presiding officers 
-thereof, in any action challenging the constitutionality of a statute. 
-(c) Pursuant to the separation of powers required by Article V 
-of the West Virginia Constitution, if any suit is filed seeking relief 
-under subdivision (1), subsection (a) of this section, or if any suit 
-is filed naming the legislature, or the presiding officers thereof, in 
-violation of the provisions of subdivision (2), subsection (a) of this 
-section, the court must, upon motion, summarily dismiss the action, 
-or dismiss the parties improperly joined. 
-(c) This section shall be applied retrospectively and 
-retroactively to all actions pending at the time of the enactment of 
-this section.
+(2) An outline of the overall program, including its goals, 
+competencies, and expected student outcomes; 
+(3) An outline of specific instructional activities, materials, and 
+learning environments; 
+(4) Written content standards and objectives;  
+(5) A description of the facilities, if any, utilized by the 
+program; and 
+(6) An explanation of how the program intends to monitor 
+student progress and complete assessment and grading for 
+participating students. 
+The State Board of Education shall consider a completed 
+extended learning opportunity program application within 45 days 
+of receipt. An approved extended learning opport unity provider 
+shall comply with all applicable federal and state health and safety 
+laws and regulations, as well as any standards and safeguards as 
+provided by the State Board of Education. Background checks are 
+required for all key personnel or instructional staff of an extended 
+learning opportunity provider, and a program shall provide its 
+background check policy to participating families. A participating 
+program shall also have proof of insurance. 
+(e) Program denial. — If an extended learning opportunit y 
+program application is denied, the State Board of Education shall 
+provide a detailed explanation of the reasons for the denial as well 
+as an explanation of ways in which the program may improve its 
+application in order to obtain a more favorable review by the board. 
+Denial of an extended learning opportunity program application 
+may not prohibit a provider from submitting another application 
+aimed at addressing the concerns or improvements originally 
+suggested by the board. 
+(f) Program evaluation. — An approved extended learning 
+opportunity program shall be monitored and evaluated at the end 
+of its first year by the State Board of Education, which may 
+consider in its evaluation input from any participating school’s 
+principal or guidance counselors. If an ex tended learning 
 
-Ch. 5] AGRICULTURE 49
+Ch. 4] EDUCATION 2645 
+ 
+opportunity program continues to meet the requirements of this 
+section, its approval may be extended by the board for a period of 
+five years. 
+Thereafter, the extended learning opportunity program shall be 
+inspected and monitored on an annua l basis. The State Board of 
+Education may evaluate an approved program at any time and may 
+disqualify an approved program if the provider has violated the 
+requirements of state law or State Board of Education policies. An 
+extended learning opportunity program may appeal any 
+disqualification to the circuit court of Kanawha County or to the 
+circuit court of the county in which the program is administered. 
+(g) Program implementation and participation. — Approved 
+extended learning opportunity programs shall be implemented and 
+coordinated at the local school level. The county boards of 
+education shall adopt an alternative educational opportunities 
+policy that facilitates implementation and participation in 
+accordance with this section. The policy shall: 
+(1) Provide for a designee within each school that shall have 
+primary responsibility for ensuring implementation and 
+coordination of the extended learning opportunity policy; and 
+(2) Provide for a student seeking elective course credit in an 
+accredited extended learning opportunity program to work with his 
+or her designated advisor or guidance counselor towards 
+participation in the program. 
+Students under the age of 18 shall have approval from a parent 
+or legal guardian to participate in an extended learning opportunity 
+program. 
+(h) Student credit transfer. — Students transferring from other 
+schools may request acceptance of elective course credits awarded 
+for completed extended learning opportunity programs. If the 
+transferring student has completed a program previously approved 
+by the State Board of Education, the credits shall be accepted and 
+applied toward the student’s transcript. Completion of 
+nonapproved extended learning opportunity programs shall be 
+
+2646 EDUCATION [Ch. 4 
+ 
+evaluated in accordance with a county board of education’s 
+adopted policy on alternative educational opportunities for 
+purposes of awarding credit. 
+(i) Transportation. — Because extending learning opportunity 
+programs take place outside of the traditional classroom, 
+transportation to and from an approved program is  the 
+responsibility of a student and his or her parent or legal guardian: 
+Provided, That a local school district may provide transportation at 
+its discretion. 
+(j) Auditing of approved programs. —  The State Board of 
+Education may audit approved extended lea rning opportunity 
+programs at any time. If the audit results in findings that an 
+approved program is not meeting the provisions of this section, 
+then the board may disqualify the program immediately. 
+(k) The Department of Education shall prepare a report with 
+respect to the implementation of extended learning opportunity 
+programs in accordance with the provisions of this section to the 
+Legislative Oversight Commission on Education Accountability 
+no later than December 31, 2022. 
+  
+  
+
+Ch. 5] GOVERNMENT AGENCIES, BOARDS AND COMMISSIONS 2647
