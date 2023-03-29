@@ -1,58 +1,80 @@
 # CHAPTER 1
 
-(S. B. 4002 - By Senators Blair (Mr. President) and Baldwin) 
-[By Request of the Executive] 
+(Com. Sub. for H. B. 2605 - By Delegates Zatezalo, Anderson, 
+Fehrenbacher, Reynolds, Barnhart, Cooper, Nestor, Riley, 
+Linville, Howell and Gearhart) 
 _________ 
-[Passed September 12, 2022; in effect from passage] 
-[Approved by the Governor on September 13, 2022.] 
+[Passed March 6, 2023; in effect ninety days from passage.] 
+[Approved by the Governor on March 29, 2023.] 
 _________ 
-AN ACT making a supplementary appropriation by adding a new 
-item of appropriation and increasing the expenditure of public 
-moneys out of the State Treasury from the balance of moneys 
-remaining as an unappropriated surplus balance in the State 
-Fund, General Revenue, to the Department of Transportation, 
-Division of Highways, fund 0620, fiscal year 2023, 
-organization 0803, by supplementing and amending chapter 
-11, Acts of the Legislature, Regular Session, 2022, known as 
-the budget bill for the fiscal year ending June 30, 2023. 
-Whereas, The Governor submitte d to the Legislature the 
-Executive Budget document, dated January 12, 2022, which 
-included a Statement of the State Fund, General Revenue, setting 
-forth therein the cash balance as of July 1, 2021, and further 
-included an estimate of revenues for the fiscal years 2022 and 2023, 
-less net appropriation balances forwarded and regular 
-appropriations for the fiscal years 2022 and 2023; and 
-Whereas, The Governor submitted to the Legislature an 
-Executive Message dated September 12, 2022, which included an 
-updated Statement of the State Fund, General Revenue, setting 
-forth therein the cash balance as of July 1, 2022, and further 
-
-2576 A PPROPRIATIONS  [Ch. 1 
- 
-included an estimate of revenues for the fiscal year 2023, less net 
-appropriation balances forwarded and regular appropriations for 
-the fiscal year 2023; and 
-Whereas, It appears from the Executive Message dated 
-September 12, 2022, Statement of the State Fund, General Revenue 
-there remains an unappropriated surplus balance in the State 
-Treasury which is available for appropriation during the fiscal year 
-ending June 30, 2023; therefore 
+AN ACT to amend and reenact §55-7-15 and §55-7-17 of the Code 
+of West Virginia, 1931, as amended, all relating to actions for 
+injuries; providing that certain persons or an entity who in good 
+faith render or provide emergency care or assistance to a person 
+at the scene of an accident, emergency, or disaster, voluntarily 
+and without remuneration, are not liable for civil damages for 
+acts or omissions at the scene; providing that persons trained in 
+a qualified program of emergency services who in good faith 
+render or provide advice, assistance, equipment, or materials at 
+the scene of an actual or threatened accident, emergency, or 
+disaster, voluntarily and without remuneration, are not liable 
+for civil damages for acts or omissions at the scene; allowing 
+reimbursement for out-of-pocket expenses for equipment and 
+materials without losing immunity; and defining terms. 
 Be it enacted by the Legislature of West Virginia: 
-That chapter 11, Acts of th e Legislature, Regular Session, 
-2022, known as the budget bill, be supplemented and amended by 
-adding a new item of appropriation to Title II, Section 1 thereof, 
-the following: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
- DEPARTMENT OF TRANSPORTATION 
-77a – Division of Highways 
- (WV Code Chapters 17 and 17C) 
-Fund 0620 FY 2023 Org 0803 
-   General 
-  Appro- Revenue 
-  priation Fund 
-1 Directed Transfer - Surplus .................... 70099 $ 150,000,000 
- The above appropriation shall be transferred to the Department 
-of Transportation, Division of Highways, fund 9017.
+ARTICLE 7. ACTIONS FOR INJURIES. 
+§55-7-15. Aid to victim of accident, emergency, or disaster; 
+immunity from civil liability, definitions. 
 
-Ch. 2] A PPROPRIATIONS  2577
+2 A CTIONS AND SUITS [Ch. 1 
+(a) A person, including, without limitation, trained, licensed, or 
+certified professionals, or an enti ty who in good faith renders or 
+provides emergency care, or assistance at the scene of an accident, 
+emergency, or disaster, voluntarily and without remuneration, may 
+not be liable for any civil damages as the result of any act or 
+omission at the scene in rendering, or providing emergency care or 
+assistance. 
+(b) For purposes of this section, the term "emergency" means 
+any instance where a person suffers from a medical condition 
+requiring immediate treatment due to natural causes, accident, or 
+crime. 
+(c) For purposes of this secti on, "disaster" has the same 
+meaning as that term is defined in §15-5-2 of this code. 
+§55-7-17. Aid by trained emergency services personnel; 
+entities, immunity from civil liability; definitions. 
+(a) A person trained in a qualified program of emergency 
+services or an entity, who voluntar ily and in good faith renders or 
+provides advice, assistance, equipment, or materials at the scene of 
+an actual or threatened accident, emergency, or disaster, and 
+receives no remuneration for rendering or providing the advice, 
+assistance, equipment, or materials is not liable for any civil 
+damages as the result of any act or omission at the scene in 
+rendering or providing advice, assistance, equipment, or materials: 
+Provided, That the exemption from liability for civil damages of 
+this section shall be extended  to any person who receives 
+reimbursement for out-of-pocket expenses incurred in rendering or 
+providing the advice, assistance, equipment, or materials or 
+compensation from his or her regular employer for the time period 
+during which he or she was actually engaged in rendering or 
+providing advice, assistance, equipment, or materials, but is not 
+extended to that person or an entity who by his, or her, or its act or 
+omission caused or contributed to the cause of the actual or 
+threatened accident, emergency, or disaster. 
+(b) For purposes of this secti on, the term "emergency" 
+includes, without limitation, any instance where a person suffers 
+
+Ch. 1] A CTIONS AND SUITS 3 
+from a medical condition requiring immediate treatment due to 
+natural causes, accident, or crime. 
+(c) For purposes of this section, the term "disaster" has the 
+same meaning as that term is defined in §15-5-2 of this code and 
+temporally includes the imminent threat of disaster as well as its 
+occurrence. 
+(d) For purposes of this section, the term “emergency services” 
+means any mine rescue response services, hazardous substance 
+response services, chemical subs tance and materials response 
+services, hazardous wa ste response services and further has the 
+meaning as the term is defined in §15-5-2 of the code. 
+ 
+
+4 A GRICULTURE [Ch. 2
