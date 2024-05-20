@@ -1,31 +1,66 @@
 # CHAPTER 2
 
-(S. B. 428 - By Senator Woodrum) 
+(S. B. 1002 - By Senators Blair (Mr. President) and Woelfel) 
+ 
+[By Request of the Executive] 
 _________ 
-[Passed February 12, 2024; in effect 90 days from passage (May 12, 2024)] 
-[Approved by the Governor on February 20, 2024.] 
+[Passed May 20, 2024; in effect from passage] 
+[Approved by the Governor on May 24, 2024.] 
 _________ 
-AN ACT to amend and reenact §19-11B- 12 of the Code of West 
-Virginia, 1931, as amended, relating to establishing that 
-appeals from administrative rulings are to be filed with the 
-Intermediate Court of Appeals. 
-Be it enacted by the Legislature of West Virginia: 
-ARTICLE 11B. FROZEN DESSERTS AND IMITATION 
-FROZEN DESSERTS LAW. 
-§19-11B-12. Hearings and appeals. 
-(a) Any person aggrieved by any action taken under this article 
-shall be afforded the opportunity for a hearing before the 
-commissioner under the rules promulgated by the commissioner. 
-(b) Hearings shall be conducted in accordance with procedures 
-set forth by rule. 
-(c) All the testimony and evidence at a hearing shall be 
-recorded by mechanical means, which may include the use of tape 
-recordings. The mechanical record shall be maintained for 90 days 
-from the date of the hearing and a transcript shall be made available 
-to the aggrieved party. 
-(d) Any party who feels aggrieved of the suspension, 
-revocation, or denial order may appeal to the Intermediate Court of 
-Appeals pursuant to the provisions of §29A-5-4 of this code. 
+AN ACT supplementing and amending the appropriations of 
+public moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated balance in the State Fund, 
+General Revenue, to the Department of Transportation, 
+Division of Highways, fund 0620, fiscal year 2024, 
+organization 0803, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2024, by 
+increasing an existing item of appropriation. 
+WHEREAS, The Governor submitted the Executive Budget 
+Document to the Legislature on January 10, 2024, containing a 
+statement of the State Fund, General Revenue, setting forth therein 
+the cash balance as of July 1, 2023, and further included the 
+estimate of revenue for the fiscal year 2024, less net appropriation 
+balances forwarded and regular and surplus appropriations for the 
+fiscal year 2024, and further included recommended supplemental 
+appropriations from the balance of the State Fund, General 
+Revenue;  
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated May 19, 2024, which included a revised 
+estimate of revenues for the State Fund, General Revenue, for the 
+fiscal year 2024; and 
+WHEREAS, It appears from the Executive Budget document, 
+Statement of the State Fund, General Revenue and the Executive 
+message, there remains an unappropriated balance in the State 
 ____________________ 
 
-Ch. 3] AGRICULTURE 5
+Ch. 2] APPROPRIATIONS 2935 
+ 
+Treasury which is available for appropriation during the fiscal year 
+ending June 30, 2024; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That Chapter 11, Acts of the Legislature, Regular Session, 
+2023, known as the budget bill, fund 0620, fiscal year 2024, 
+organization 0803, be supplemented and amended to read a as 
+follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+DEPARTMENT OF TRANSPORTATION 
+87a - Division of Highways 
+(W.V. Code Chapters 17 and 17C) 
+Fund 0620 FY 2024 Org 0803 
+  General 
+ Appro- Revenue 
+ priation Fund 
+1 Directed Transfer ...........................  70000 $ 150,000,000 
+2 Directed Transfer – Surplus  ..........  70099  150,000,000 
+3  The above appropriation for Directed Transfer (fund 
+0620, appropriation 70000) shall be  
+4 transferred to the cash balance of the State Road Fund to be 
+utilized by the Division of  
+5 Highways. 
+6  The above appropriation for Directed Transfer - Surplus 
+(fund 0620, appropriation  
+7 70099) shall be transferred to the cash balance of the State 
+Road Fund to be utilized by the 8Division of Highways. 
+
+2936 APPROPRIATIONS [Ch. 3
