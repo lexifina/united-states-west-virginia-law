@@ -1,59 +1,58 @@
 # CHAPTER 4
 
-(S. B. 1004 - By Senators Blair (Mr. President) and Woelfel) 
-[By Request of the Executive] 
+(Com. Sub. for S. B. 690 - By Senators Rucker, Barrett, 
+Chapman, Clements, Deeds, Hamilton, Hunt, Karnes, Martin, 
+Queen, Roberts, Smith, Stuart, Taylor, and Nelson) 
 _________ 
-[Passed May 20, 2024; in effect from passage] 
-[Approved by the Governor on May 24, 2024.] 
+[Passed March 7, 2024; in effect 90 days from passage (June 5, 2024)] 
+[Approved by the Governor on March 27, 2024.] 
 _________ 
-AN ACT supplementing and amending the appropriations of 
-public moneys out of the Treasury from the balance of moneys 
-remaining as an unappropriated balance in the State Fund, 
-General Revenue, to the Governor’s Office, fund 0101, fiscal 
-year 2024, organization 0100, by supplementing and amending 
-the appropriations for the fiscal year ending June 30, 2024, by 
-adding a new item of appropriation. 
-WHEREAS, The Governor submitted the Executive Budget 
-Document to the Legislature on January 10, 2024, containing a 
-statement of the State Fund, General Revenue, setting forth therein 
-the cash balance as of July 1, 2023, and further included the 
-estimate of revenue for the fiscal year 2024, less net appropriation 
-balances forwarded and regular and surplus appropriations for the 
-fiscal year 2024, and further included recommended supplemental 
-appropriations from the balance of the State Fund, General 
-Revenue;  
-WHEREAS, The Governor submitted to the Legislature an 
-Executive Message dated May 19, 2024, which included a revised 
-estimate of revenues for the State Fund, General Revenue, for the 
-fiscal year 2024; and 
-WHEREAS, It appears from the Executive Budget document, 
-Statement of the State Fund, General Revenue and the Executive 
-message, there remains an unappropriated balance in the State 
-Treasury which is available for appropriation during the fiscal year 
-ending June 30, 2024; therefore 
+AN ACT to amend the Code of West Virginia, 1931, as amended, 
+by adding thereto a new section, designated §19-36-6, relating 
+to creating a commission on West Virginia Agritourism; 
+providing for membership, appointment, and term lengths; 
+clarifying members receive no compensation or reimbursement 
+for expenses; providing for powers and duties; and requiring 
+report to Legislature and Governor. 
+Be it enacted by the Legislature of West Virginia: 
+ARTICLE 36. AGRITOURISM RESPONSIBILITY ACT. 
+§19-36-6. West Virginia Agritourism Commission created; 
+composition; appointment; terms in office; compensation 
+and expenses; powers and duties. 
+(a) There is hereby created the Agritourism Commission which 
+shall consist of the Commissioner of Agriculture or designee, who 
+shall serve as chair, and 10 members, who shall be residents and 
+citizens of the state. The citizen members shall have experience in 
+agritourism and represent the sectors of: (1) Economic 
+development; (2) tourism; (3) agriculture extension service; (4) 
+farm distilleries; (5) vineyards; (6) wineries; (7) small farms; (8) 
+the Farm Bureau; (9) Equestrianism; and (10) Farm-to-Table.  
+(b) The citizen members shall be appointed by the Governor, 
+by and with the advice and consent of the Senate, no later than July 
 ____________________ 
 
-Ch. 4] APPROPRIATIONS 2939 
+Ch. 4] AGRICULTURE 35 
  
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2024, to fund 0101, fiscal year 2024, organization 0100, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-EXECUTIVE 
-5 - Governor’s Office 
-(W.V. Code Chapter 5) 
-Fund 0101 FY 2024 Org 0100 
-  General 
- Appro- Revenue 
- priation Fund 
-9a Posey Perry Emergency 
-  Food Bank Fund (R) ................  XXXXX  10,000,000 
- Any unexpended balance remaining in the appropriation for 
-Posey Perry Emergency Food Bank Fund (fund 0101, 
-appropriation XXXXX) at the close of the fiscal year 2024 is 
-hereby reappropriated for expenditure during the fiscal year 2025. 
+1, 2025. No more than five members may belong to the same 
+political party. The commission members shall serve a term 
+concurrent with that of the Governor's term in office. Commission 
+members may be reappointed to additional terms. 
+(c) The commission members shall review and investigate 
+means of preserving our farmland and growing our agricultural 
+tourism and agricultural economic development. 
+(d) Commission members shall not be compensated for their 
+services or reimbursed for expenses. 
+(e) The commission: 
+(1) May meet with similar commissions or bodies of any of the 
+several states whose purpose in their respective states is to preserve 
+farmland, grow agricultural tourism, and agricultural economic 
+development; 
+(2) Shall recommend appropriate legislation to the Legislature, 
+including establishing regulatory and legislative relief to foster the 
+development and growth of agritourism and successful farms; and 
+(3) Shall prepare an annual report to the Legislature and 
+Governor, by the first day of the regular legislative session, 
+concerning commission activities, recommendations, and other 
+necessary information. 
 
-2940 APPROPRIATIONS [Ch. 5
+36 AGRICULTURE [Ch. 5
