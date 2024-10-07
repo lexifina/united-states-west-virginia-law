@@ -1,92 +1,68 @@
 # CHAPTER 5
 
-(S. B. 752 - By Senators Hamilton and Deeds) 
+(H. B. 205 - By Delegates Hanshaw (Mr. Speaker) and 
+Hornbuckle) 
+[By Request of the Executive] 
 _________ 
-[Passed February 29, 2024; in effect 90 days from passage (May 29, 2024)] 
-[Approved by the Governor on March 22, 2024.] 
+[Passed October 7, 2024; in effect from passage.] 
+[Approved by the Governor on October 10, 2024.] 
 _________ 
-AN ACT to amend and reenact §19 -1-4 of the Code of West 
-Virginia, 1931, as amended, relating to authorizing the 
-Department of Agriculture to complete certain land transfers. 
-Be it enacted by the Legislature of West Virginia: 
-ARTICLE 1. DEPARTMENT OF AGRICULTURE. 
-§19-1-4. Duties of commissioner. 
-The Commissioner of Agriculture shall perform the following 
-duties: 
-(a) Devise means of advancing the agricultural interests of the 
-state and, in the performance of such duty, he or she shall have 
-authority to call upon any state department, or officer of the state 
-or county, to cooperate in promoting the agricultural inte rests of 
-the state. It shall be the duty of any such department, or officer, 
-upon request of the commissioner to render the assistance desired; 
-(b) Promote and encourage the organization of such societies 
-and associations as have for their object the improvement and 
-development of the state’s agricultural, horticultural and kindred 
-interests, especially in production, processing for market, and 
-distribution; 
-(c) Conduct cooperative work with the United States 
-Department of Agriculture in inspecting and determining the grade 
+AN ACT supplementing and amending the appropriations of public 
+moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated surplus balance in the State Fund, 
+General Revenue, to Miscellaneous Boards and Commissions, 
+Adjutant General, State Militia, fund 0433, fiscal year 2025, 
+organization 0603, by supplementing and amending the 
+appropriations for the fiscal year ending June 30, 2025. 
+WHEREAS, The Governor submitted the Executive Budget 
+Document to the Legislature on January 10, 2024, containing a 
+statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2023, and further included 
+the estimate of  revenue for the fiscal year 2024, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2024, and further included 
+recommended expirations to the unappropriated surplus 
+balance of the State Fund, General Revenue; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated May 19, 2024, which included a 
+revised estimate of revenues for the State Fund, General 
+Revenue, and recommended supplementary appropriations for 
+the fiscal year 2024; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated September 30, 2024, which included 
+a statement of the State Fund, General Revenue, setting forth 
 ____________________ 
 
-Ch. 5] AGRICULTURE 37 
+2978 APPROPRIATIONS [Ch. 5 
  
-and condition of farm produce at collecting centers, receiving 
-centers, and shipping points; 
-(d) Induce the investment of capital in, and immigration into, 
-this state by the dissemination of information relative to the soil, 
-climate, health, natural resources, market opportunities, and 
-advantages of the state; 
-(e) Investigate and report upon the kinds, conditions, and extent 
-of the mineral products of the state and their value; 
-(f) Take charge of the museum of the Department of 
-Agriculture, collect, preserve, and exhibit therein specimens of 
-agricultural, horticultural, and kindred products, products of the 
-forests, minerals, flora, and fauna of the state; 
-(g) Publish and distribute, from time to time, such reports and 
-bulletins concerning agriculture, horticulture, and kindred subjects 
-as may be of value to the farmers of the state and, as conditions 
-may demand, publish a handbook giving the resources of th e 
-several counties of the state, the varieties of soil and products, both 
-mineral and vegetable, and the adaptability of the different sections 
-of the state to the different branches of agriculture, horticulture, 
-and kindred interests; 
-(h) Submit a biennial report to the Governor and Legislature 
-containing such information as to the operations of the department 
-as may be helpful to the agricultural interests of the state, together 
-with an itemized statement of all receipts and disbursements during 
-the biennial period covered thereby and giving the name of every 
-person employed during such period, the time employed, and the 
-amount paid each employee; 
-(i) Perform such other duties and exercise such other powers as 
-are provided in this chapter and by general law; 
-(j) Enter into an agreement with the Secretary of the 
-Department of Veterans’ Assistance to transfer without 
-consideration all or part of the approximately 17 acres of 
-Department of Agriculture property in Beckley, West Virginia, 
-located adjacent to the Jackie Withrow Hospital which was 
+therein the cash balance as of July 1, 2024, and further included 
+the estimate of revenue for the fiscal year 2025, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2025; and 
+WHEREAS, It appears from the Executive Message, Statement of 
+the State Fund, General Revenue, there remains an 
+unappropriated surplus balance in the State Treasury which is 
+available for appropriation during the fiscal year ending June 
+30, 2025; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2025, to fund 0433, fiscal year 2025, organization 0603, be 
+supplemented and amended by adding new items of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+MISCELLANEOUS BOARDS AND COMMISSIONS 
+152 - Adjutant General –  
+State Militia 
+(W.V. Code Chapter 15) 
+Fund 0433 FY 2025 Org 0603 
+  General 
+ Appro- Revenue 
+ priation Fund 
+5a Capital Outlay, Repairs and Equipment – 
+  Surplus .....................................  67700  6,700,000 
+8a Military Authority – Surplus .........  74899  3,350,000 
+9a Recruit WV Employment Program – 
+  Surplus .....................................  30799  2,500,000 
 
-38 AGRICULTURE [Ch. 5 
- 
-formerly known as Pinecrest Hospital, for construction of a 
-veterans skilled nursing facility;  
-(k) Propose rules, including regulatory standards, for 
-legislative approval in accordance with the provisions of §29A -3-
-1 et seq. of this code for the purpose of carrying out the 
-requirements of this chapter;  
-(l) Cooperate with the State Resiliency Office to the fullest 
-extent practicable to assist that office in fulfilling its duties; 
-(m) Notwithstanding any provision of this code to the contrary, 
-transfer to the Village of Barboursville, without consideration, all 
-the approximately 250 acres of land known as the Huntington State 
-Hospital institutional farm, located at Barboursville, Ca bell 
-County, for the purpose of providing public services; and  
-(n) Notwithstanding any provision of this code to the contrary, 
-transfer to the City of Ellenboro, without consideration, all the lots 
-owned by the Department of Agriculture located in the City of 
-Ellenboro, for public services. 
-
-Ch. 6] AGRICULTURE 39 
- 
- 
-*NOTE: This section was also amended by H. B. 4274 (Chapter 149), which 
-passed prior to this Act.
+Ch. 6] APPROPRIATIONS 2979
