@@ -1,40 +1,62 @@
 # CHAPTER 25
 
-(S. B. 696 - By Senators Blair (Mr. President) and Woelfel) 
+(S. B. 2032 - By Senators Blair (Mr. President) and Woelfel) 
 [By Request of the Executive] 
 _________ 
-[Passed March 4, 2024; in effect from passage] 
-[Approved by the Governor on March 14, 2024.] 
+[Passed October 8, 2024; in effect from passage] 
+[Approved by the Governor on October 10, 2024.] 
 _________ 
-AN ACT making a supplementary appropriation of public moneys 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2024, to the Department of Homeland Security, Division of 
-Emergency Management, fund 8727, fiscal year 2024, 
-organization 0606, by supplementing and amending the 
-appropriations for the fiscal year ending June 30, 2024. 
-WHEREAS, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2024, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2024, to fund 8727, fiscal year 2024, organization 0606, be 
-supplemented and amended by increasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
-DEPARTMENT OF HOMELAND SECURITY 
-370 - Division of Emergency Management 
- (W.V. Code Chapter 15) 
+AN ACT supplementing and amending the appropriations of public 
+moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated surplus balance in the State Fund, 
+General Revenue, to Executive, Department of Agriculture, fund 
+0131, fiscal year 2025, organization 1400, by supplementing and 
+amending the appropriations for the fiscal year ending June 30, 
+2025. 
+WHEREAS, The Governor submitted the Executive Budget 
+Document to the Legislature on January 10, 2024, containing a 
+statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2023, and further included 
+the estimate of  revenue for the fiscal year 2024, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2024, and further included 
+recommended expirations to the unappropriated surplus 
+balance of the State Fund, General Revenue; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated May 19, 2024, which included a 
+revised estimate of revenues for the State Fund, General 
+Revenue, and recommended supplementary appropriations for 
+the fiscal year 2024; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated September 30, 2024, which included 
+a statement of the State Fund, General Revenue, setting forth 
 ____________________ 
 
-396 APPROPRIATIONS [Ch. 25 
+3024 APPROPRIATIONS [Ch. 25 
  
-Fund 8727 FY 2024 Org 0606 
- Appro- Federal 
- priation Funds 
-1 Personal Services 
-  and Employee Benefits ............  00100  310,000 
+therein the cash balance as of July 1, 2024, and further included 
+the estimate of revenue for the fiscal year 2025, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2025; and 
+WHEREAS, It appears from the Executive Message, Statement of 
+the State Fund, General Revenue, there remains an 
+unappropriated surplus balance in the State Treasury which is 
+available for appropriation during the fiscal year ending June 
+30, 2025; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2025, to fund 0131, fiscal year 2025, organization 1400, be 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+EXECUTIVE 
+10 - Department of Agriculture 
+(W.V. Code Chapter 19) 
+Fund 0131 FY 2025 Org 1400 
+  General 
+ Appro- Revenue 
+ priation Fund 
+21a 2024 Drought Relief - Surplus .......  XXXXX  10,000,000 
 
-Ch. 26] APPROPRIATIONS 397
+Ch. 26] APPROPRIATIONS 3025
