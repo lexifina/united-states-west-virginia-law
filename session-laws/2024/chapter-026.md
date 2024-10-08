@@ -1,41 +1,63 @@
 # CHAPTER 26
 
-(S. B. 697 - By Senators Blair (Mr. President) and Woelfel) 
+(S. B. 2034 - By Senators Blair (Mr. President) and Woelfel) 
 [By Request of the Executive] 
 _________ 
-[Passed March 7, 2024; in effect from passage] 
-[Approved by the Governor on March 14, 2024.] 
+[Passed October 8, 2024; in effect from passage] 
+[Approved by the Governor on October 10, 2024.] 
 _________ 
-AN ACT making a supplementary appropriation of public moneys 
-out of the Treasury from the balance of federal moneys 
-remaining unappropriated for the fiscal year ending June 30, 
-2024, to the Department of Health and Human Resources, 
-Division of Health – Consolidated Medical Service Fund, fund 
-8723, fiscal year 2024, organization 0506, by supplementing 
-and amending the appropriations for the fiscal year ending June 
-30, 2024. 
-WHEREAS, The Governor has established the availability of 
-federal funds for expenditure in the fiscal year ending June 30, 
-2024, which are hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
-Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2024, to fund 8723, fiscal year 2024, organization 0506, be 
-supplemented and amended by increasing an existing item of 
-appropriation as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 6. Appropriations of federal funds. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
+AN ACT supplementing and amending the appropriations of public 
+moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated surplus balance in the State Fund, 
+General Revenue, to the Department of Homeland Security, West 
+Virginia State Police, fund 0453, fiscal year 2025, organization 
+0612, by supplementing and amending the appropriations for the 
+fiscal year ending June 30, 2025. 
+WHEREAS, The Governor submitted the Executive Budget 
+Document to the Legislature on January 10, 2024, containing a 
+statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2023, and further included 
+the estimate of  revenue for the fiscal year 2024, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2024, and further included 
+recommended expirations to the unappropriated surplus 
+balance of the State Fund, General Revenue; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated May 19, 2024, which included a 
+revised estimate of revenues for the State Fund, General 
+Revenue, and recommended supplementary appropriations for 
+the fiscal year 2024; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated September 30, 2024, which included 
+a statement of the State Fund, General Revenue, setting forth 
 ____________________ 
 
-398 APPROPRIATIONS [Ch. 26 
+3026 APPROPRIATIONS [Ch. 26 
  
-365 - Division of Health –  
-Consolidated Medical Service Fund 
- (W.V. Code Chapter 16) 
-Fund 8723 FY 2024 Org 0506 
- Appro- Federal 
- priation Funds 
-3 Current Expenses ...........................  13000  6,000,000 
+therein the cash balance as of July 1, 2024, and further included 
+the estimate of revenue for the fiscal year 2025, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2025; and 
+WHEREAS, It appears from the Executive Message, Statement of 
+the State Fund, General Revenue, there remains an 
+unappropriated surplus balance in the State Treasury which is 
+available for appropriation during the fiscal year ending June 
+30, 2025; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2025, to fund 0453, fiscal year 2025, organization 0612, be 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+DEPARTMENT OF HOMELAND SECURITY 
+111 – West Virginia State Police 
+(W.V. Code Chapter 15) 
+Fund 0453 FY 2025 Org 0612 
+  General 
+ Appro- Revenue 
+ priation Fund 
+11a Capital Outlay, Repairs and Equipment – 
+  Surplus .....................................  67700  175,000 
 
-Ch. 27] APPROPRIATIONS 399
+Ch. 27] APPROPRIATIONS 3027
