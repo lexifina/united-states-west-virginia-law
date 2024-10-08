@@ -1,57 +1,69 @@
 # CHAPTER 9
 
-(S. B. 1009 - By Senators Blair (Mr. President) and Woelfel) 
+(H. B. 212 - By Delegates Hanshaw (Mr. Speaker) and 
+Hornbuckle) 
 [By Request of the Executive] 
 _________ 
-[Passed May 20, 2024; in effect from passage] 
-[Approved by the Governor on May 24, 2024.] 
+[Passed October 8, 2024; in effect from passage.] 
+[Approved by the Governor on October 10, 2024.] 
 _________ 
-AN ACT supplementing and amending Chapter 11, Acts of the 
-Legislature, Regular Session, 2024, known as the budget bill, 
-in Title II from the appropriations of public moneys out of the 
-Treasury in the State Fund, General Revenue, to the 
-Department of Education, State Board of Education – State Aid 
-to Schools, fund 0317, fiscal year 2025, organization 0402, by 
-supplementing and amending the appropriations for the fiscal 
-year ending June 30, 2025, by decreasing items of 
-appropriation. 
-Be it enacted by the Legislature of West Virginia: 
-That Chapter 11, Acts of the Legislature, Regular Session, 
-2024, known as the budget bill, fund 0317, fiscal year 2025, 
-organization 0402 be supplemented and amended to read as 
-follows: 
-TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
- DEPARTMENT OF EDUCATION  
-47 - State Board of Education –  
-State Aid to Schools 
-(W.V. Code Chapters 18 and 18A) 
+AN ACT supplementing and amending the appropriations of public 
+moneys out of the Treasury from the balance of moneys 
+remaining as an unappropriated surplus balance in the State Fund, 
+General Revenue, to the Higher Education Policy Commission, 
+Higher Education Policy Commission, Administration, Control 
+Account, fund 0589, fiscal year 2025, organization 0441, by 
+supplementing and amending the appropriations for the fiscal year 
+ending June 30, 2025. 
+WHEREAS, The Governor submitted the Executive Budget 
+Document to the Legislature on January 10, 2024, containing a 
+statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2023, and further included 
+the estimate of  revenue for the fiscal year 2024, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2024, and further included 
+recommended expirations to the unappropriated surplus 
+balance of the State Fund, General Revenue; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated May 19, 2024, which included a 
+revised estimate of revenues for the State Fund, General 
+Revenue, and recommended supplementary appropriations for 
+the fiscal year 2024; and 
+WHEREAS, The Governor submitted to the Legislature an 
+Executive Message dated September 30, 2024, which included 
 ____________________ 
 
-Ch. 9] APPROPRIATIONS 2949 
+2986 APPROPRIATIONS [Ch. 9 
  
-Fund 0317 FY 2025 Org 0402 
-1  Other Current Expenses ..............  02200 $ 198,222,172 
-2  Advanced Placement ..................  05300  716,707 
-3  Professional Educators ...............  15100  968,083,481 
-4  Service Personnel .......................  15200  384,280,888 
-5  Fixed Charges .............................  15300  116,934,718 
-6  Transportation .............................  15400  99,231,183 
-7  Improved Instructional Programs  15600  63,626,561 
-8  Professional Student 
-  Support Services ......................  65500  66,746,268 
-9  21 st Century Strategic Technology 
-  Learning Growth .....................  93600  49,747,886 
-10  Teacher and Leader Induction ....  93601  28,783,005 
-11  Basic Foundation Allowances ....    1,976,372,869 
-12  Less Local Share .........................    (592,781,390) 
-13  Adjustments ................................    8,212,243 
-14  Total Basic State Aid ..................    1,391,803,722 
-15  Public Employees’ 
-  Insurance Matching .................  01200  292,043,423 
-16  Teachers’ Retirement System .....  01900  71,801,000 
-17  Retirement Systems – 
-  Unfunded Liability ..................  77500  283,653,000 
-18     Total  .........................................   $ 2,039,301,145  
+a statement of the State Fund, General Revenue, setting forth 
+therein the cash balance as of July 1, 2024, and further included 
+the estimate of revenue for the fiscal year 2025, less net 
+appropriation balances forwarded and regular and surplus 
+appropriations for the fiscal year 2025; and 
+WHEREAS, It appears from the Executive Message, Statement of 
+the State Fund, General Revenue, there remains an 
+unappropriated surplus balance in the State Treasury which is 
+available for appropriation during the fiscal year ending June 
+30, 2025; therefore 
+Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2025, to fund 0589, fiscal year 2025, organization 0441, be 
+supplemented and amended by adding new items of appropriation 
+as follows: 
+TITLE II – APPROPRIATIONS. 
+Section 1. Appropriations from general revenue. 
+HIGHER EDUCATION POLICY COMMISSION 
+138 - Higher Education Policy Commission – 
+Administration – 
+Control Account 
+(W.V. Code Chapters 18B and 18C) 
+Fund 0589 FY 2025 Org 0441 
+  General 
+ Appro- Revenue 
+ priation Fund 
+8a Fire and EMS Training Program 
+  Support – Surplus ....................  31099  5,000,000 
+10a Nursing Program Expansion Support – 
+  Surplus .....................................  42299  17,000,000 
 
-2950 APPROPRIATIONS [Ch. 10
+Ch. 10] APPROPRIATIONS 2987
