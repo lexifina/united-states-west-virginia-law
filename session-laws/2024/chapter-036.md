@@ -1,49 +1,30 @@
 # CHAPTER 36
 
-(S. B. 708 - By Senators Blair (Mr. President) and Woelfel) 
+(H. B. 226 - By Delegates Hanshaw (Mr. Speaker) and 
+Hornbuckle) 
 [By Request of the Executive] 
 _________ 
-[Passed March 4, 2024; in effect from passage] 
-[Approved by the Governor on March 14, 2024.] 
+[Passed October 8, 2024; in effect from passage.] 
+[Approved by the Governor on October 16, 2024.] 
 _________ 
-AN ACT making a supplementary appropriation of public moneys 
-out of the Treasury from the balance of moneys remaining 
-unappropriated for the fiscal year ending June 30, 2024, to the 
-Executive, Department of Agriculture – West Virginia Spay 
-Neuter Assistanc e Fund, fund 1481, fiscal year 2024, 
-organization 1400, by supplementing and amending the 
-appropriations for the fiscal year ending June 30, 2024. 
-WHEREAS, The Governor has established that there now remains 
-an unappropriated balance in the Executive, Department of 
-Agriculture – West Virginia Spay Neuter Assistance Fund, 
-fund 1481, fiscal year 2024, organization 1400, that is available 
-for expenditure during the fiscal year ending June 30, 2024, 
-which is hereby appropriated by the terms of this 
-supplementary appropriation bill; therefore 
+AN ACT to amend the Code of West Virginia, 1931, as amended, by 
+adding thereto a new section, designated §11-21-26, providing for 
+a child and dependent care credit against the personal income tax 
+in the amount of 50 percent of the allowed federal tax credi t 
+provided under 26 U.S.C. § 21; and specifying retrospective 
+effect. 
 Be it enacted by the Legislature of West Virginia: 
-That the total appropriation for the fiscal year ending June 30, 
-2024, to fund 1481, fiscal year 2024, organization 1400, be 
-supplemented and amended by adding a new item of appropriation 
-as follows: 
-TITLE II – APPROPRIATIONS. 
-Sec. 3. Appropriations from other funds. 
- EXECUTIVE 
+ARTICLE 21. PERSONAL INCOME TAX. 
+§11-21-26 – Child and dependent care credit. 
+For tax years beginning on and after January 1, 2024, a person 
+who is allowed a federal tax credit for child and dependent care 
+pursuant to 26 U.S.C. § 21 is also allowed a nonrefundable credit 
+against the tax imposed by §11-21-1 et seq  of this code . The 
+amount of the credit allowed to the person claiming the credit under 
+this section is 50 percent of the federal child and dependent care 
+tax credit allowed to the person under the provisions of 26 U.S.C. 
+§ 21. This section shall have retrospective effect to apply to taxable 
+years beginning on and after January 1, 2024. 
 ____________________ 
 
-Ch. 36] APPROPRIATIONS 421 
- 
-145 - Department of Agriculture – 
-   West Virginia Spay Neuter Assistance Fund  
- (W.V. Code Chapter 19) 
-Fund 1481 FY 2024 Org 1400 
- Appro- Other 
- priation Funds 
-1 Personal Services and 
-  Employee Benefits...................  00100 $ 100,000 
-
-422 APPROPRIATIONS [Ch. 37 
- 
- 
-‡NOTE: Both houses voted to make the bill effective from passage but this 
-incorrect effective date was on the enrolled bill.  The bill above reflects the 
-enrolled bill presented to the Governor.
+Ch. 37] TAXATION 3089
