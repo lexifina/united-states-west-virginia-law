@@ -1,54 +1,45 @@
 # CHAPTER 23
 
-(Com. Sub. for S. B. 665 - By Senators Blair (Mr. President) 
-and Woelfel) 
- 
+(S. B. 2024 - By Senators Blair (Mr. President) and Woelfel) 
 [By Request of the Executive] 
 _________ 
-[Passed March 8, 2024; in effect from passage] 
-[Approved by the Governor on March 14, 2024.] 
+[Passed October 8, 2024; in effect from passage] 
+[Approved by the Governor on October 10, 2024.] 
 _________ 
-AN ACT supplementing and amending the appropriations of 
-public moneys out of the Treasury from the balance of moneys 
-remaining as an unappropriated balance in the State Fund, 
-General Revenue, to the Department of Health and Human 
-Resources, Division of Hea lth - Central Office, fund 0407, 
-fiscal year 2024, organization 0506, by supplementing and 
-amending the appropriations for the fiscal year ending June 30, 
-2024. 
-WHEREAS, The Governor submitted the Executive Budget 
-Document to the Legislature on January 10, 2024, containing a 
-statement of the State Fund, General Revenue, setting forth 
-therein the cash balance as of July 1, 2023, and further included 
-the estimate of revenue for the fiscal year 2024, less net 
-appropriation balances forwarded and regular and surplus 
-appropriations for the fiscal year 2024, and further included 
-recommended expirations to the unappropriated surplus 
-balance of the State Fund, General Revenue; and 
-WHEREAS, It appears from the Governor's Statement of the State 
-Fund, General Revenue, there now remains an unappropriated 
-balance in the Treasury which is available for appropriation 
-during the fiscal year ending June 30, 2024; therefore 
+AN ACT making a supplementary appropriation of public moneys 
+out of the Treasury from the balance of moneys remaining 
+unappropriated for the fiscal year ending June 30, 2025, to the 
+Department of Homeland Security, Division of Corrections 
+and Rehabilitation, Regional Jail and Correctional Facility 
+Authority, fund 6675, fiscal year 2025, organization 0608, by 
+supplementing and amending the appropriations for the fiscal 
+year ending June 30, 2025. 
+WHEREAS, The Governor has established that there now remains 
+an unappropriated balance in the Department of Homeland 
+Security, Division of Corrections and Rehabilitation, Regional 
+Jail and Correctional Facility Authority, fund 6675, fiscal year 
+2025, organization 0608, that is available for expenditure 
+during the fiscal year ending June 30, 2025, which is hereby 
+appropriated by the terms of this supplementary appropriation 
+bill; therefore 
 Be it enacted by the Legislature of West Virginia: 
+That the total appropriation for the fiscal year ending June 30, 
+2025, to fund 6675, fiscal year 2025, organization 0608, be 
+supplemented and amended by adding a new item of appropriation 
+as follows: 
 ____________________ 
 
-Ch. 23] APPROPRIATIONS 391 
+3020 APPROPRIATIONS [Ch. 23 
  
-That the total appropriation for the fiscal year ending June 30, 
-2024, to fund 0407, fiscal year 2024, organization 0506, be 
-supplemented and amended by increasing items of appropriation as 
-follows: 
 TITLE II – APPROPRIATIONS. 
-Section 1. Appropriations from general revenue. 
-DEPARTMENT OF HEALTH AND HUMAN RESOURCES 
-57 - Division of Health – 
-Central Office 
-(W.V. Code Chapter 16) 
-Fund 0407 FY 2024 Org 0506 
-  General 
- Appro- Revenue 
- priation Fund 
-4 Chief Medical Examiner (R) .........  04500  4,390,787 
-14 Vaccine for Children ......................  55100  264,134 
+Sec. 3. Appropriations from other funds. 
+ DEPARTMENT OF HOMELAND SECURITY 
+275 - Division of Corrections and Rehabilitation – 
+Regional Jail and Correctional Facility Authority 
+(W.V. Code Chapter 15A) 
+Fund 6675 FY 2025 Org 0608 
+ Appro- Other 
+ priation Funds 
+6a Buildings ........................................  25800     15,000,000 
 
-392 APPROPRIATIONS [Ch. 24
+Ch. 24] APPROPRIATIONS 3021
